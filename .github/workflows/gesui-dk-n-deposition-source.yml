@@ -1,0 +1,48 @@
+name: DK host guild sensitivity and nitrogen source gate
+on:
+  push:
+    branches: ["analysis/gesui-dk-host-guild-dominance-20261130"]
+    paths: [".github/workflows/gesui-dk-n-deposition-source.yml","analysis/20261130_dk_n_deposition/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  sensitivity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: dk-host-guild-dominance-derived
+          run-id: 46314075241
+          github-token: ${{ github.token }}
+          path: prior
+      - name: Print fixed sensitivity contrasts from completed artifact
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=list(Path("prior").rglob("summary.json"));assert len(p)==1
+          j=json.loads(p[0].read_text());assert j["counts_replayed"]
+          ends=["grass_share","grass_rate","other_known_rate","grass_minus_other","top_share","top_minus_rest","D","S","excess","N2S"]
+          for k,v in j["models"].items():
+            cut,subset,denom,exposure,end=k.split("/")
+            if cut=="2" and end in ends and (exposure=="near_vs_remote" or (subset=="all" and denom=="linked")):
+              print(json.dumps({"model":k,**v},separators=(",",":")))
+          PY
+  n_source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy==1.26.4 pyarrow==18.1.0 shapely==2.0.7 pyproj==3.7.1
+      - name: Source-only spatial exposure audit
+        run: python -u analysis/20261130_dk_n_deposition/source_gate.py --input "$RUNNER_TEMP/n.parquet" --out derived_n_gate/receipt.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dk-n-deposition-source-gate
+          path: derived_n_gate/
