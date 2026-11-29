@@ -1,0 +1,24 @@
+name: DK expanded 2025 nitrogen source gate
+on:
+  push:
+    branches: ["analysis/gesui-dk-host-guild-dominance-20261130"]
+    paths: [".github/workflows/gesui-dk-n-deposition-expanded.yml","analysis/20261130_dk_n_deposition_expanded/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy==1.26.4 pyarrow==18.1.0 shapely==2.0.7 pyproj==3.7.1
+      - run: python -u analysis/20261130_dk_n_deposition_expanded/source_gate.py --input "$RUNNER_TEMP/n.parquet" --out derived_expanded/receipt.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dk-n-deposition-expanded-source
+          path: derived_expanded/
