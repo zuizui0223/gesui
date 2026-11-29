@@ -30,6 +30,7 @@ def main():
    b=r.read(10_000_001)
   assert len(b)<10_000_001 and b[:4]==b"PAR1" and b[-4:]==b"PAR1"
   a.input.write_bytes(b);receipt.update(bytes=len(b),sha256=hashlib.sha256(b).hexdigest())
+  assert receipt["sha256"]=="49babb5e1a260fbb743416eb5997c3b23c19c2141b9e49e3183e2cc2469ed00c"
   tab=pq.read_table(a.input)
   receipt.update(columns=tab.column_names,n_rows=tab.num_rows,geo_metadata=(tab.schema.metadata or {}).get(b"geo",b"").decode())
   assert tab.num_rows==4406
@@ -38,7 +39,7 @@ def main():
   receipt.update(units=dict(Counter(map(str,d["enhed"]))),years=dict(Counter(map(str,d["aarstal"]))),providers=dict(Counter(map(str,d["ansvar"]))))
   # Units and dates independently checked against government release. STOP if ambiguous.
   unit=lambda x:re.sub(r"\s+","",str(x).lower())
-  assert all("kg" in unit(x) and "ha" in unit(x) for x in d["enhed"]),"ambiguous unit"
+  assert set(d["enhed"])=={"kilogram N pr. hektar pr. aar, i gennemsnit over 3 aar"},"ambiguous unit"
   assert all("2022" in str(x) and "2024" in str(x) for x in d["aarstal"]),"ambiguous period"
   if receipt["geo_metadata"]:
    meta=json.loads(receipt["geo_metadata"])["columns"]["the_geom"]
