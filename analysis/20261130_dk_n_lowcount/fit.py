@@ -209,7 +209,7 @@ def main():
  for z in low:lowgrp[z["cell"]].append(z)
  rr=[];max_error=0
  for a0 in fullcommon:
-  k=a0["cell"];h=highmap[k];ll=lowgrp[k];n=len(allgrp[k]);p=len(ll)/n
+  k=a0["cell"];h=highmap[k];ll=lowgrp.get(k,[]);n=len(allgrp[k]);p=len(ll)/n
   assert a0["region"]==h["region"] and math.isclose(a0["N"],h["N"],rel_tol=0,abs_tol=1e-12)
   assert len({q["N"] for q in allgrp[k]})==1
   z=a0.copy();z["low_fraction"]=p;z["high_D"]=h["D_pair"]
@@ -261,6 +261,7 @@ def main():
  loo=[calc([i for i in ix if i!=j]) for j in ix];assert all(z for z in loo)
  result={k:{"estimate":v,"ci95":np.quantile([z[k] for z in boot],[.025,.975]).tolist(),"loo_minmax":[min(z[k] for z in loo),max(z[k] for z in loo)]} for k,v in point.items()}
  # Low-count sites are not an independent regional sample: descriptive only.
+ assert len(lowgrp)<=len(low) and all(lowgrp.values())
  ls={"sites":len(low),"cells":len(lowgrp),"regions":len({z["region"] for z in low}),"cells_with_both":sum(k in common for k in lowgrp),"low_only_cells":sum(k not in common for k in lowgrp),"mean_D_low":float(np.mean([z["D_pair"] for z in low])),"mean_D_high":float(np.mean([z["D_pair"] for z in high])),"mean_linked_days_low":float(np.mean([math.exp(z["logdays"]) for z in low])),"mean_linked_days_high":float(np.mean([math.exp(z["logdays"]) for z in high])),"mean_S_low":float(np.mean([z["S"] for z in low])),"mean_S_high":float(np.mean([z["S"] for z in high]))}
  out.update(status="COMPLETED_POSTHOC_SELECTION_DIAGNOSTIC",support_high=gh,descriptive_low=ls,decomposition=result,cell_identity_max_error=max_error,independent_FWL_max_error=max(qa.values()),bootstrap_n=len(boot),warning="Algebraic sample composition decomposition, not causal mechanism; low-count stratum not independently fitted. No recovery of failed previous joint test.")
  a.out.write_text(json.dumps(out,indent=2,allow_nan=False)+"\n")
