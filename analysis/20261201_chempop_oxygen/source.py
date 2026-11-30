@@ -38,7 +38,7 @@ def main(work,out):
      region,analyte=a.groups();candidates[analyte.lower()][region]=name
    # Record all original tokens. Fixed semantic rules, not association-selected.
    bod=[k for k in candidates if re.search(r"biochemicaloxygendemand|biologicaloxygendemand|^bod",k)]
-   do=[k for k in candidates if re.search(r"dissolvedoxygen|^do$",k)]
+   do=[k for k in candidates if re.search(r"dissolvedoxygen|oxygendissolved|^do$",k)]
    meta={}
    for name in files:
     if not name.startswith("data/") and name.lower().endswith((".html",".txt",".json",".csv",".md")):
@@ -54,7 +54,7 @@ def main(work,out):
    # Prefer only unambiguous named dissolved oxygen concentration, not saturation,
    # and BOD (not COD), unambiguous source token. Do not select by coverage or outcome.
    bod_exact=[k for k in bod if k in ("bod","bod5","biochemicaloxygendemand","biologicaloxygendemand")]
-   do_exact=[k for k in do if k in ("dissolvedoxygen","dissolvedoxygenconcentration","do")]
+   do_exact=[k for k in do if k in ("dissolvedoxygen","dissolvedoxygenconcentration","oxygendissolved","do")]
    # If ambiguous, source STOP with full candidate census; never guess semantics.
    if len(bod_exact)!=1 or len(do_exact)!=1:
     status["status"]="STOP_ANALYTE_IDENTITY"
