@@ -210,7 +210,8 @@ def main():
  rr=[];max_error=0
  for a0 in fullcommon:
   k=a0["cell"];h=highmap[k];ll=lowgrp[k];n=len(allgrp[k]);p=len(ll)/n
-  assert a0["region"]==h["region"] and a0["N"]==h["N"]
+  assert a0["region"]==h["region"] and math.isclose(a0["N"],h["N"],rel_tol=0,abs_tol=1e-12)
+  assert len({q["N"] for q in allgrp[k]})==1
   z=a0.copy();z["low_fraction"]=p;z["high_D"]=h["D_pair"]
   z["low_component"]=p*(float(np.mean([q["D_pair"] for q in ll]))-h["D_pair"]) if ll else 0.
   z["full_D"]=a0["D_pair"]
