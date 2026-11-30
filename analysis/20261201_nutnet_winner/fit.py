@@ -96,7 +96,22 @@ def losses(z,true,actual):
 def main(path,out):
  out.mkdir(parents=True,exist_ok=True);d,m=load(path);x,a,means=make(d,m)
  countries=sorted(x.country.unique());rows=[];support=[];maxerr=0
+ # Audit every held-country training support before fitting any responses.
+ folds=[];stops=[]
  for country in countries:
+  te=x[x.country==country].copy();tr=x[x.country!=country].copy()
+  tr=tr[~tr.coord.isin(set(te.coord))]
+  assert not set(tr.site)&set(te.site) and not set(tr.coord)&set(te.coord)
+  z=dict(country=country,train_sites=int(tr.site.nunique()),target_sites=int(te.site.nunique()))
+  if z["train_sites"]<40:stops.append(z)
+  else:folds.append(z)
+ print("COUNTRY_SOURCE_SUPPORT",json.dumps({"eligible":folds,"stopped":stops}),flush=True)
+ allowed={z["country"] for z in folds}
+ evalsites=x[x.country.isin(allowed)].site.nunique()
+ if evalsites<50 or len(allowed)<8:
+  summary={"status":"STOP_COUNTRY_TRAIN_SUPPORT","source_sha":SOURCE_SHA,"original_replay":means,"eligible_folds":folds,"stopped_folds":stops,"eligible_sites":int(evalsites),"eligible_countries":len(allowed),"no_ecological_models_fitted":True}
+  (out/"receipt.json").write_text(json.dumps(summary,indent=2,allow_nan=False)+"\n");print("FINAL_STATUS",json.dumps(summary),flush=True);return
+ for country in sorted(allowed):
   te=x[x.country==country].copy();tr=x[x.country!=country].copy()
   forbidden=set(te.coord);tr=tr[~tr.coord.isin(forbidden)]
   assert tr.site.nunique()>=40 and not set(tr.site)&set(te.site) and not set(tr.coord)&set(te.coord)
@@ -115,14 +130,15 @@ def main(path,out):
     for arm in ["npk","control"]:
      ll=losses(q[model].to_numpy(),q["true_"+arm].to_numpy(),q[arm].to_numpy())
      rows.append({"country":country,"site":q.site.iloc[0],"block":block,"model":model,"arm":arm,**ll})
- df=pd.DataFrame(rows);assert len(df)==216*5*2
+ df=pd.DataFrame(rows);assert len(df)==int(evalsites)*3*5*2
  # Primary conditional NLL averages observed winner mass across supported blocks per site.
  # Other metrics retain all blocks, even when the winner is outside the donor pool.
  s=df.groupby(["country","site","model","arm"]).mean(numeric_only=True).reset_index()
  tab=s.groupby(["country","model","arm"]).mean(numeric_only=True).reset_index()
  for k in ["npk","control"]:
-  v=df[(df.arm==k)&(df.model=="donor_only")];assert len(v)==216
-  assert abs(v.groupby("site").coverage.mean().mean()-means["cov_"+k])<1e-12
+  v=df[(df.arm==k)&(df.model=="donor_only")];assert len(v)==int(evalsites)*3
+  expected=a[a.country.isin(allowed)].groupby("site")["cov_"+k].mean().mean()
+  assert abs(v.groupby("site").coverage.mean().mean()-expected)<1e-12
  nvalid=s[(s.arm=="npk")&(s.model=="shared")].dropna(subset=["winner_nll"])
  gate=nvalid.site.nunique()>=50 and nvalid.country.nunique()>=8
  result=[];rng=np.random.default_rng(20261201)
@@ -141,7 +157,7 @@ def main(path,out):
      z["primary_pass"]=bool(gate and z["ci97_5"][0]>0 and min(loo)>0)
     result.append(z)
  tab.to_csv(out/"country_losses.csv",index=False);pd.DataFrame(support).to_csv(out/"support.csv",index=False)
- summary={"status":"COMPLETE" if gate else "STOP_CONDITIONAL_WINNER_SUPPORT","source_sha":SOURCE_SHA,"original_replay":means,"sites":72,"blocks":216,"countries":len(countries),"conditional_npk_sites":int(nvalid.site.nunique()),"conditional_npk_countries":int(nvalid.country.nunique()),"candidate_rows":len(x),"solver_error":maxerr,"country_equal_means":tab.groupby(["arm","model"]).mean(numeric_only=True).reset_index().replace({np.nan:None}).to_dict(orient="records"),"contrasts":result,"interpretation":"Conditional on donor-observed candidates; no temporal, universal causal nutrient, biomass or sewage inference."}
+ summary={"status":"COMPLETE" if gate else "STOP_CONDITIONAL_WINNER_SUPPORT","source_sha":SOURCE_SHA,"original_replay":means,"sites":72,"blocks":216,"countries":len(countries),"evaluated_sites":int(evalsites),"eligible_folds":folds,"stopped_folds":stops,"conditional_npk_sites":int(nvalid.site.nunique()),"conditional_npk_countries":int(nvalid.country.nunique()),"candidate_rows":len(x),"solver_error":maxerr,"country_equal_means":tab.groupby(["arm","model"]).mean(numeric_only=True).reset_index().replace({np.nan:None}).to_dict(orient="records"),"contrasts":result,"interpretation":"Conditional on donor-observed candidates; no temporal, universal causal nutrient, biomass or sewage inference."}
  (out/"receipt.json").write_text(json.dumps(summary,indent=2,allow_nan=False)+"\n")
  print("NUTNET_SUPPORT",json.dumps({k:v for k,v in summary.items() if k not in {"contrasts","country_equal_means"}},allow_nan=False),flush=True)
  print("MEANS",json.dumps(summary["country_equal_means"],allow_nan=False),flush=True)
