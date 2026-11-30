@@ -71,8 +71,10 @@ for era in ERAS:
  np.testing.assert_allclose(beta["share_contrast"],beta["share_CG"]+beta["share_CF"]-beta["share_SC"],atol=1e-9)
  np.testing.assert_allclose(beta["G_total"],sum(beta["G_"+k] for k in CAT),atol=1e-9)
 r=pd.DataFrame(rows)
-for names in [["share_collector","share_SC","share_contrast"],["share_"+k for k in CODES],["G_"+k for k in CAT]]:
- ix=r.response.isin(names);r.loc[ix,"holm_p"]=multipletests(r.loc[ix,"p"],method="holm")[1]
+# The SC outcome belongs to two pre-specified multiplicity families.
+# Store each correction separately, never overwrite the primary p value.
+for col,names in [("holm_primary",["share_collector","share_SC","share_contrast"]),("holm_seven_roles",["share_"+k for k in CODES]),("holm_G_components",["G_"+k for k in CAT])]:
+ ix=r.response.isin(names);r.loc[ix,col]=multipletests(r.loc[ix,"p"],method="holm")[1]
 r.to_csv(OUT/"role_results.csv",index=False);pd.DataFrame(loss).to_csv(OUT/"role_losses.csv",index=False)
 # Independent measured areal chlorophyll, not observed diet, production, or source-specific material.
 sources=[("2013_14","gesui1314_independent_numeric/AUDIT_ONLY_NRSA1314_BERW_EPT_CHLA_SOURCE_PANEL.csv","logchla"),("2018_19","gesui1819_triad_numeric/AUDIT_ONLY_2018_19_EPT_Chla_PHAB_SOURCE_PANEL.csv","log_chla")]
