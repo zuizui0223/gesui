@@ -1,0 +1,43 @@
+name: DK nitrogen low-count selection decomposition
+on:
+  push:
+    branches: ["analysis/gesui-dk-host-guild-dominance-20261130"]
+    paths: [".github/workflows/gesui-dk-n-lowcount.yml","analysis/20261130_dk_n_lowcount/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  model:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy==1.26.4 rasterio==1.4.3
+      - uses: actions/download-artifact@v4
+        with:
+          name: dk-n-deposition-expanded-source
+          run-id: 46316803646
+          github-token: ${{ github.token }}
+          path: source
+      - name: Recover pinned Clarke audit
+        run: |
+          git fetch --depth=1 origin 07a7f44b4edfd701a2af848e1414d61cc10c44d3
+          git show 07a7f44b4edfd701a2af848e1414d61cc10c44d3:analysis/20261124_lycaenidae_resource_network/gesui_clarke_appendix_mapping_audit.csv.gz > "$RUNNER_TEMP/clarke.csv.gz"
+          echo "d4289738eee7556c93ca060784d0a100af18afb5f5fd6775417a156e18f18a1f  $RUNNER_TEMP/clarke.csv.gz" | sha256sum -c -
+      - name: Exact selection decomposition with paired region resampling
+        run: |
+          python -m py_compile analysis/20261130_dk_n_lowcount/fit.py
+          python -u analysis/20261130_dk_n_lowcount/fit.py --source source --audit "$RUNNER_TEMP/clarke.csv.gz" --out derived_lowcount/summary.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: dk-n-lowcount-derived
+          path: derived_lowcount/summary.json
+          if-no-files-found: warn
