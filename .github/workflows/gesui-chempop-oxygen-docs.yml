@@ -1,0 +1,29 @@
+name: ChemPop official oxygen source documentation
+on:
+  push:
+    branches:
+      - analysis/gesui-chempop-nutrient-quantity-diversity-20261126
+    paths:
+      - 'analysis/20261201_chempop_oxygen/docs.py'
+      - '.github/workflows/gesui-chempop-oxygen-docs.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  docs:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q pypdf openpyxl
+      - run: python analysis/20261201_chempop_oxygen/docs.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-chempop-oxygen-docs
+          path: ${{ runner.temp }}/oxygen_docs/
+          retention-days: 90
+          if-no-files-found: warn

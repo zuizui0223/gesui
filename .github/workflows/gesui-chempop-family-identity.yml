@@ -1,0 +1,41 @@
+name: ChemPop named family nutrient response regional transfer
+on:
+  push:
+    branches:
+      - analysis/gesui-chempop-nutrient-quantity-diversity-20261126
+    paths:
+      - 'analysis/20261130_chempop_family_identity/**'
+      - '.github/workflows/gesui-chempop-family-identity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q 'numpy>=1.26,<3' 'pandas>=2,<3' 'scipy>=1.12,<2' 'statsmodels>=0.14,<1' 'scikit-learn>=1.5,<2' 'pyreadr>=0.5,<1'
+      - name: Recover original receipts and fit fixed named-family comparison
+        run: |
+          mkdir -p "$RUNNER_TEMP/receipt" "$RUNNER_TEMP/identity"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14599583276/zip > "$RUNNER_TEMP/receipt/chemistry.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14598879538/zip > "$RUNNER_TEMP/receipt/order.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15315851131/zip > "$RUNNER_TEMP/receipt/concentration.zip"
+          python -m py_compile analysis/20261130_chempop_family_identity/audit_identity.py
+          python -u analysis/20261130_chempop_family_identity/audit_identity.py --work "$RUNNER_TEMP/receipt" --out "$RUNNER_TEMP/identity"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-chempop-family-identity
+          path: ${{ runner.temp }}/identity/
+          retention-days: 90

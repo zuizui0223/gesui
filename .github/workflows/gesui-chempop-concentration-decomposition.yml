@@ -1,0 +1,41 @@
+name: ChemPop concentration and maximum-family count decomposition
+on:
+  push:
+    branches:
+      - analysis/gesui-chempop-nutrient-quantity-diversity-20261126
+    paths:
+      - 'analysis/20261129_chempop_concentration/**'
+      - '.github/workflows/gesui-chempop-concentration-decomposition.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q 'numpy>=1.26,<3' 'pandas>=2,<3' 'scipy>=1.12,<2' 'statsmodels>=0.14,<1' 'scikit-learn>=1.5,<2' 'pyreadr>=0.5,<1'
+      - name: Replay exact source and five old models, then fixed new decomposition
+        run: |
+          mkdir -p "$RUNNER_TEMP/receipt" "$RUNNER_TEMP/decomp"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14599583276/zip > "$RUNNER_TEMP/receipt/chemistry.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14598879538/zip > "$RUNNER_TEMP/receipt/order.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15087709684/zip > "$RUNNER_TEMP/receipt/quantity.zip"
+          python -m py_compile analysis/20261129_chempop_concentration/audit.py
+          python -u analysis/20261129_chempop_concentration/audit.py --work "$RUNNER_TEMP/receipt" --out "$RUNNER_TEMP/decomp"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-chempop-concentration-decomposition
+          path: ${{ runner.temp }}/decomp/
+          retention-days: 90
