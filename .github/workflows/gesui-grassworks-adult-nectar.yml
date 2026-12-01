@@ -1,0 +1,34 @@
+name: Grassworks observed adult nectar associations
+on:
+  push:
+    branches: ["analysis/gesui-grassworks-plant-butterfly-soil-20261201"]
+    paths: ["analysis/20261201_grassworks_adult_nectar/**",".github/workflows/gesui-grassworks-adult-nectar.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy==1.26.4 pandas==2.2.3 scipy==1.14.1 statsmodels==0.14.4
+      - name: Reproduce source and test observed nectar association margins
+        run: |
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15460334038/zip > "$RUNNER_TEMP/grassworks.zip"
+          python -m py_compile analysis/20261201_grassworks_adult_nectar/fit.py
+          python -u analysis/20261201_grassworks_adult_nectar/fit.py --source "$RUNNER_TEMP/grassworks.zip" --out derived_adult_nectar
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: grassworks-adult-nectar-derived
+          path: derived_adult_nectar/
+          if-no-files-found: warn
