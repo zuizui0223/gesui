@@ -1,0 +1,29 @@
+name: Grassworks matched plant butterfly soil source audit
+on:
+  push:
+    branches:
+      - analysis/gesui-grassworks-plant-butterfly-soil-20261201
+    paths:
+      - 'analysis/20261201_grassworks/**'
+      - '.github/workflows/gesui-grassworks-source.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q 'pandas>=2,<3' openpyxl
+      - run: python -u analysis/20261201_grassworks/source.py --out "$RUNNER_TEMP/grassworks"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-grassworks-source
+          path: ${{ runner.temp }}/grassworks/
+          retention-days: 90
+          if-no-files-found: warn
