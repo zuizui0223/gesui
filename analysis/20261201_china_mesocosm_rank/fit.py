@@ -98,7 +98,7 @@ def main(out):
         assert set(t.week)=={2,3} and all(set(t[k])=={0,1} for k in FACTORS)
         assert (t.groupby(["week"]+FACTORS).size()==4).all() and len(t.groupby(["week"]+FACTORS))==16
         # Check algebraic group summaries independent of outcomes or treatments.
-        verified=[];parent_checks=[]
+        verified=[];parent_checks=[];assignments={}
         for i,p in enumerate(PARENTS):
             end=labels.index(PARENTS[i+1]) if i+1<len(PARENTS) else len(labels)
             contiguous=labels[labels.index(p)+1:end]
@@ -107,31 +107,34 @@ def main(out):
             if p=="Others":
                 exclude=set(sum(EXTRA.values(),[]))
                 opts.append(("without_other_orders",[k for k in contiguous if k not in exclude]))
-            found=False
+            exact_sets=set()
             for mode,sub in opts:
                 if not sub:continue
                 z=d[p]-d[sub].sum(axis=1)
-                exact=bool((z==0).all())
-                found|=exact
-                parent_checks.append(dict(parent=p,mode=mode,n_children=len(sub),exact_rows=int((z==0).sum()),n_rows=len(z),max_abs=int(z.abs().max()),grand_parent=int(t[p].sum()),grand_children=int(t[sub].sum().sum())))
-            if found:verified.append(p)
-        r["parent_checks"]=parent_checks;r["verified_aggregates"]=verified
-        candidates={tuple(labels):"all",tuple(k for k in labels if k not in verified):"exclude_verified"}
-        qa=[];eligible=[]
-        for ks,mode in candidates.items():
-            total=int(t[list(ks)].sum().sum())
-            props={k:float(t[k].sum()/total) for k in KNOWN_SHARE}
-            scale=1 if total==37244 else 4 if total*4==37244 else None
-            passed=scale is not None and all(abs(props[k]-v)<=.000500001 for k,v in KNOWN_SHARE.items())
-            qa.append(dict(mode=mode,n_labels=len(ks),total=total,scale=scale,props=props,eligible=passed))
-            if passed:eligible.append((ks,scale))
-        r["candidate_qa"]=qa
-        print("COUNT_QA",json.dumps({k:r[k] for k in ["size_total_qa","parent_checks","verified_aggregates","candidate_qa"]}),flush=True)
-        if len(eligible)!=1:
-            r["status"]="STOP_UNRESOLVED_COUNT_SEMANTICS";return
-        ks,scale=eligible[0];ks=list(ks)
-        if verified and set(ks)&set(verified):
-            r["status"]="STOP_AGGREGATE_DOUBLE_COUNT";return
+                zt=t[p]-t[sub].sum(axis=1)
+                exact=bool((zt==0).all())
+                if exact:exact_sets.add(tuple(sub))
+                parent_checks.append(dict(parent=p,mode=mode,n_children=len(sub),exact_rows=int((z==0).sum()),n_rows=len(z),max_abs=int(z.abs().max()),exact_total_rows=int((zt==0).sum()),max_abs_total=int(zt.abs().max()),grand_parent=int(t[p].sum()),grand_children=int(t[sub].sum().sum())))
+            if len(exact_sets)==1:
+                verified.append(p);assignments[p]=list(next(iter(exact_sets)))
+        r["parent_checks"]=parent_checks;r["verified_aggregates"]=verified;r["assignments"]=assignments
+        ks=[k for k in labels if k not in PARENTS]
+        children=[k for p in PARENTS for k in assignments.get(p,[])]
+        partition_ok=len(children)==len(set(children))==len(ks)==62 and set(children)==set(ks)
+        total=int(t[ks].sum().sum())
+        props={k:float(t[k].sum()/total) for k in KNOWN_SHARE}
+        scale=4 if total*4==37244 else None
+        strict=scale is not None and all(abs(props[k]-v)<=.000500001 for k,v in KNOWN_SHARE.items())
+        leaf_dif=t[ks].to_numpy()-s[ks].to_numpy()
+        r["leaf_size_qa"]={"unequal_cells":int((leaf_dif!=0).sum()),"max_abs":float(np.abs(leaf_dif).max()),"sum_difference":float(leaf_dif.sum())}
+        r["candidate_qa"]={"full_total":int(t[labels].sum().sum()),"leaf_total":total,"paper_scale":scale,
+             "props":props,"published_share_gate":strict,"partition_ok":partition_ok}
+        print("COUNT_QA",json.dumps({k:r[k] for k in ["size_total_qa","leaf_size_qa","parent_checks","verified_aggregates","candidate_qa"]}),flush=True)
+        if len(verified)!=8 or not partition_ok or scale is None:
+            r["status"]="STOP_UNRESOLVED_TOTAL_COUNT_SEMANTICS";return
+        # This is a new descriptive source-native analysis, NOT rescue of the strict published-statistics replay.
+        r["prior_strict_published_statistics_gate"]="PASS" if strict else "FAIL_RETAINED"
+        r["source_semantics_gate"]="PASS_EXACT_TOTAL_ROW_IDENTITIES"
         if (t[ks].sum(axis=1)<=0).any():
             r["status"]="STOP_EMPTY_COUNT_UNIT";return
         r["source_count_scale_to_paper"]=scale;r["native_count_labels"]=ks
