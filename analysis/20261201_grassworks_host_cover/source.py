@@ -38,20 +38,26 @@ def main(path,audit,receipt,out):
  status["published_plant_field_values"]={k:plant[k].value_counts().to_dict() for k in cols}
  status["plant_metadata_parameter_excerpt"]="\n".join(x for x in meta.splitlines() if re.search(r"quadrat|cover|survey method|subtransect|qualifier|parameter",x,re.I))[:14000]
  print("SOURCE_FIELD_QA",json.dumps(status,ensure_ascii=False),flush=True)
- methods=[x for x in plant["Survey method"].unique() if "quadrat" in x.casefold()]
+ # Source metadata explicitly defines the two native method labels.
+ semantics=('"Vegetation survey" = data from full vegetation survey of the 2 m × 2 m quadrat' in meta and '"Total species list" = Data from supplemental search of the full transect' in meta and '"cf." (confer)' in meta)
+ methods=["Vegetation survey"] if semantics and set(plant["Survey method"])=={"Vegetation survey","Total species list"} else []
  if len(methods)!=1:
   status["status"]="STOP_QUADRAT_SEMANTICS";save();return
  q=plant[plant["Survey method"]==methods[0]].copy()
  q["site"]=q.Event.str.replace("-","_",regex=False);q["year"]=pd.to_datetime(q["Date/Time"],errors="coerce",format="mixed").dt.year
  years=env.set_index("id.site")["obs.year"].astype(int)
  assert len(q)==16272 and set(q.site)==set(years.index)
+ assert set(q["Sample area [m**2]"])=={"4"} and set(q.Subtransect)=={"A1","A2","A3","A4"}
+ extra=plant[plant["Survey method"]=="Total species list"]
+ assert len(extra)==2999 and set(extra["Sample area [m**2]"])=={"1000"} and extra["Cov [%]"].eq("").all()
+ assert q.groupby("site").Subtransect.apply(lambda a:set(a)=={"A1","A2","A3","A4"}).all()
  assert q.groupby("site").Subtransect.nunique().eq(4).all()
  assert not q.duplicated(["site","Subtransect","Taxa"]).any()
  assert q.year.notna().all() and np.array_equal(q.year.to_numpy(int),q.site.map(years).to_numpy(int))
  q["cover"]=pd.to_numeric(q["Cov [%]"],errors="coerce")
  assert q.cover.notna().all() and q.cover.between(0,100).all()
  qualifiers=set(q["ID qualifier"]);status["quadrat_qualifier_values"]=q["ID qualifier"].value_counts().to_dict()
- if not qualifiers<={"","cf"}:
+ if not qualifiers<={"","cf."}:
   status["status"]="STOP_QUALIFIER_SEMANTICS";save();return
  q["name"]=q.Taxa.map(bn)
  q=q[q.name.notna() & q["ID qualifier"].eq("")].copy()
@@ -90,7 +96,7 @@ def main(path,audit,receipt,out):
   summary.append({"butterfly":b,"catalogue_host_labels":len(rel[b]),"strict_quadrat_host_labels":len(hs),"positive_sites":int(H.gt(0).sum()),"zero_recorded_sites":int(H.eq(0).sum()),"mean_host_cover":float(H.mean()),"regional_support":by,"pass":bool(ok)})
   if ok:resources[b]=(H,nc)
  blocks=block["nat.reg.OD3"].nunique();passed=len(resources)>=30 and len(W)>=120 and blocks>=30
- status.update(status="PASS_HOST_RESOURCE_SOURCE_ONLY" if passed else "STOP_HOST_RESOURCE_SUPPORT",sites=len(W),blocks=int(blocks),quadrat_rows=16272,strict_unqualified_quadrat_rows=len(q),strict_plant_labels=len(W.columns),exact_host_labels_in_quadrats=len(set().union(*(rel[k] for k in eligible))&set(W.columns)),matched_butterflies=len(eligible),supported_butterflies=len(resources),species_support=summary)
+ status.update(source_method_metadata_verified=True,status="PASS_HOST_RESOURCE_SOURCE_ONLY" if passed else "STOP_HOST_RESOURCE_SUPPORT",sites=len(W),blocks=int(blocks),quadrat_rows=16272,strict_unqualified_quadrat_rows=len(q),strict_plant_labels=len(W.columns),exact_host_labels_in_quadrats=len(set().union(*(rel[k] for k in eligible))&set(W.columns)),matched_butterflies=len(eligible),supported_butterflies=len(resources),species_support=summary)
  # Derived resource metrics can be recomputed locally; do not export per-site rows until model protocol.
  save()
 if __name__=="__main__":
