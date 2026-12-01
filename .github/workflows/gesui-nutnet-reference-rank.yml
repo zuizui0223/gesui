@@ -1,0 +1,42 @@
+name: NutNet reference-anchored rank allocation
+on:
+  pull_request:
+    branches: ["analysis/gesui-chempop-winner-hierarchy-20261201"]
+    paths:
+      - "analysis/20261201_reference_rank/**"
+      - ".github/workflows/gesui-nutnet-reference-rank.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q numpy==1.26.4 pandas==2.2.3 scipy==1.14.1 scikit-learn==1.5.2 statsmodels==0.14.4
+      - name: Compile and synthetic QA
+        run: |
+          python -m py_compile analysis/20261201_reference_rank/rank_fit.py
+          python analysis/20261201_reference_rank/rank_fit.py --self-test
+      - name: Replay signed source and analyze ranks
+        run: |
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15085929755/zip > "$RUNNER_TEMP/nutnet.zip"
+          echo "23dfc003ad8fe09399d52e24cc3b3e27c6a3fe853b1ac87a1a847bcfdf6f64da  $RUNNER_TEMP/nutnet.zip" | sha256sum -c -
+          python -u analysis/20261201_reference_rank/rank_fit.py --source "$RUNNER_TEMP/nutnet.zip" --out "$RUNNER_TEMP/reference_rank"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-nutnet-reference-rank
+          path: ${{ runner.temp }}/reference_rank/
+          if-no-files-found: warn
+          retention-days: 90
