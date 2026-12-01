@@ -28,10 +28,34 @@ def main(path,audit,out):
  with gzip.open(audit,"rt",encoding="utf8",newline="") as f:cl=list(csv.DictReader(f))
  assert len(cl)==5589
  rel=collections.defaultdict(set)
+ # The original Clarke accepted plant labels include botanical author strings.
+ # Reuse the archived strict author/rank parser, not fuzzy matching or synonyms.
+ rank=re.compile(r"\b(?:subsp|ssp|var|subvar|forma|nothosubsp|nothovar|agg|sensu|auct|cf|aff)\b|\bs\.\s*l\.\b|\bf\.\s+[a-z][a-z-]+\b",re.I)
+ def plant_binomial(s):
+  s=" ".join(s.split())
+  if "×" in s or rank.search(s):return None
+  m=re.match(r"^([A-Z][A-Za-z-]+ [a-z][a-z-]+)(?:\s+(.*))?$",s)
+  if not m:return None
+  n,author=m.groups()
+  if author and re.match(r"^[a-z][a-z-]+(?:\s|$)",author):return None
+  return n.casefold()
+ forms=collections.defaultdict(set)
+ for row in cl:
+  p=plant_binomial(row["accepted_plant"])
+  assert (p or "")==row["plant_binomial"],row["accepted_plant"]
+  if p:forms[p].add(" ".join(row["accepted_plant"].split()))
+ filter_qc=collections.Counter()
  for row in cl:
   if int(row["status"])>2 or row["valid_country_present"]!="True":continue
-  b=binomial(row["accepted_butterfly"]);p=binomial(row["accepted_plant"])
-  if b and p:rel[b].add(p)
+  filter_qc["reliable_evidence_rows"]+=1
+  b=binomial(row["accepted_butterfly"]);p=plant_binomial(row["accepted_plant"])
+  if not b or not p:
+   filter_qc["nonbinomial"]+=1;continue
+  if len(forms[p])!=1:
+   filter_qc["ambiguous_source_author_forms"]+=1;continue
+  filter_qc["strict_eligible_rows"]+=1
+  rel[b].add(p)
+ assert len(rel)>100 and len(set().union(*rel.values()))>500,"strict catalogue unexpectedly empty"
  allhost=set().union(*rel.values())
  obs=obs[obs["observation"].isin(["May","June","July","August"]) & obs["sub.transect"].isin(["A1","A2","A3","A4"])] if set(["May","June","July","August"])<=set(obs.observation) else obs[obs["observation"].ne("April") & obs["sub.transect"].isin(["A1","A2","A3","A4"])]
  # Only structural label coverage, do not read butterfly.no or cover.
@@ -52,7 +76,7 @@ def main(path,audit,out):
  # No cover extraction or model until exact source metadata fields reviewed.
  taxcols=[x for x in schema if x["observed_butterfly_host_overlap"]>0]
  taxcols.sort(key=lambda x:-x["observed_butterfly_host_overlap"])
- outrec={"status":"SOURCE_SCHEMA_REVIEW_REQUIRED","plant_rows":len(plant),"sites":len(ids),"source_butterfly_species_labels":len(bnames),"strict_catalogue_butterfly_overlap":len(overlap),"strict_catalogue_host_labels_for_overlap":len(localhosts),"strict_catalogue_global_butterfly_labels":len(rel),"event_field_candidates":events,"plant_field_candidates":taxcols,"all_plant_columns":schema,"butterfly_labels_without_strict_catalogue":sorted(set(bnames)-set(rel)),"no_counts_or_cover_used":True,"no_ecological_models":True}
+ outrec={"status":"SOURCE_SCHEMA_REVIEW_REQUIRED","plant_rows":len(plant),"sites":len(ids),"source_butterfly_species_labels":len(bnames),"strict_catalogue_butterfly_overlap":len(overlap),"strict_catalogue_host_labels_for_overlap":len(localhosts),"strict_catalogue_global_butterfly_labels":len(rel),"event_field_candidates":events,"plant_field_candidates":taxcols,"all_plant_columns":schema,"butterfly_labels_without_strict_catalogue":sorted(set(bnames)-set(rel)),"catalogue_filter_QA":dict(filter_qc),"plant_author_parser_replayed_all_5589_rows":True,"no_counts_or_cover_used":True,"no_ecological_models":True}
  (out/"receipt.json").write_text(json.dumps(outrec,indent=2,allow_nan=False)+"\n")
  print("HOST_SOURCE_GATE",json.dumps(outrec,allow_nan=False),flush=True)
 if __name__=="__main__":
