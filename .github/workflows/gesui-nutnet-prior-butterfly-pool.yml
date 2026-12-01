@@ -1,0 +1,37 @@
+name: NutNet pre-enrichment local butterfly source
+on:
+  push:
+    branches:
+      - analysis/gesui-nutnet-host-resource-experiment-20261126
+    paths:
+      - 'analysis/20261201_nutnet_prior_butterfly_pool/**'
+      - '.github/workflows/gesui-nutnet-prior-butterfly-pool.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  census:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q pandas pyproj
+      - name: Source archive and fixed pre-treatment GBIF queries
+        run: |
+          mkdir -p "$RUNNER_TEMP/pool"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15085929755/zip > "$RUNNER_TEMP/nutnet.zip"
+          python -m py_compile analysis/20261201_nutnet_prior_butterfly_pool/source.py
+          python -u analysis/20261201_nutnet_prior_butterfly_pool/source.py --archive "$RUNNER_TEMP/nutnet.zip" --out "$RUNNER_TEMP/pool"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-nutnet-prior-butterfly-pool
+          path: ${{ runner.temp }}/pool/
+          retention-days: 90
+          if-no-files-found: warn
