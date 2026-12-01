@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import argparse,json,pathlib,sys,collections,math
+import argparse,json,pathlib,sys,collections,math,zipfile
 import numpy as np,pandas as pd
 ROOT=pathlib.Path(__file__).resolve().parents[2]
 sys.path.insert(0,str(ROOT/"analysis/20261130_chempop_family_identity"))
@@ -78,7 +78,7 @@ def fit_partition(q):
   assert abs(v["simpson"]-v["floor"]-v["excess"])<1e-7
   assert abs(v["low_minus_high"]-v["low_share"]+v["high_share"])<1e-8
  return rows,dict(bootstrap_n=len(draws),vif=vif,site_count=G,regional_support={str(r):len(a) for r,a in zip(sorted(set(region)),groups)},max_partition_error=float(np.max(np.abs(obs[0]-obs[1]-obs[3:6].sum(0)))))
-def predict(q):
+def predict(q,work):
  rows=[];summary=[]
  models={"B":BG,"EDF":BG+[EDF],"chem":BG+CHEM,"joint":BG+[EDF]+CHEM}
  for y in Y0+["top_count","rest_count","excess","hill2_over_S","low_minus_high"]+CHEM:
@@ -105,10 +105,12 @@ def predict(q):
    p=100*a.mean()/b.mean();ci=np.quantile(100*a[J].mean(1)/b[J].mean(1),[.025,.975])
    summary.append(dict(response=y,contrast=tag,gain=float(p),lo=float(ci[0]),hi=float(ci[1]),regions_improved=int((a>0).sum())))
  # Exact old point gains, using original prior BASE order (joint columns same).
- gold={"log_rare50":8.352628}
+ with zipfile.ZipFile(work/"concentration.zip") as z:
+  original=pd.read_csv(z.open("results.csv")).set_index("response")
+ gold={y:float(original.loc[y,"gain"]) for y in Y0}
  for y,v in gold.items():
   g=next(r["gain"] for r in summary if r["response"]==y and r["contrast"]=="chem_after_EDF")
-  assert abs(g-v)<1e-5,(g,v)
+  assert abs(g-v)<1e-8,(g,v)
  return summary,rows
 def main(work,out):
  out.mkdir(parents=True,exist_ok=True)
@@ -121,7 +123,7 @@ def main(work,out):
  key=["site_region_id","site","region","year"]
  x=d.groupby(key,sort=True,as_index=False)[["low_share","high_share","low_minus_high"]].mean()
  q=q.merge(x,on=key,validate="one_to_one");assert len(q)==700
- coeff,qa=fit_partition(q);gain,loss=predict(q)
+ coeff,qa=fit_partition(q);gain,loss=predict(q,work)
  pd.DataFrame(coeff).to_csv(out/"coefficients.csv",index=False);pd.DataFrame(gain).to_csv(out/"prediction.csv",index=False);pd.DataFrame(loss).to_csv(out/"regional_losses.csv",index=False)
  s={"status":"COMPLETE","prior14_replayed":True,"source_35_members":hashes,"source_wrapper":wrapper,"samples":len(d),"siteyears":len(q),"sites":q.site_region_id.nunique(),"edf_site_constant":True,"edf_pct_range":[float(d.edf_pct.min()),float(d.edf_pct.max())],"qa":qa,"coefficients":coeff,"prediction":gain,"limits":["static modeled effluent percentage, not measured mass","algebraic OVB not causal mediation","no true abundance, biomass or source apportionment","fixed regional prediction losses"]}
  (out/"receipt.json").write_text(json.dumps(s,indent=2,allow_nan=False)+"\n")
