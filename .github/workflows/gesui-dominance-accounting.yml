@@ -1,0 +1,63 @@
+name: Dominance quantity accounting
+on:
+  pull_request:
+    branches: ["analysis/gesui-chempop-reference-rank-20261201"]
+    paths:
+      - "analysis/20261201_dominance_accounting/**"
+      - ".github/workflows/gesui-dominance-accounting.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+  MKL_NUM_THREADS: "1"
+jobs:
+  experiments:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q numpy==1.26.4 pandas==2.2.3 scipy==1.14.1 scikit-learn==1.5.2 statsmodels==0.14.4 requests==2.32.3
+      - name: Replay and decompose experimental contrasts
+        run: |
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15085929755/zip > "$RUNNER_TEMP/nutnet.zip"
+          echo "23dfc003ad8fe09399d52e24cc3b3e27c6a3fe853b1ac87a1a847bcfdf6f64da  $RUNNER_TEMP/nutnet.zip" | sha256sum -c -
+          python -m py_compile analysis/20261201_dominance_accounting/experiments.py
+          python -u analysis/20261201_dominance_accounting/experiments.py --source "$RUNNER_TEMP/nutnet.zip" --out "$RUNNER_TEMP/experiments"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-dominance-accounting-experiments
+          path: ${{ runner.temp }}/experiments/
+          if-no-files-found: warn
+          retention-days: 90
+  river:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q 'numpy>=1.26,<3' 'pandas>=2,<3' 'scipy>=1.12,<2' 'statsmodels>=0.14,<1' 'scikit-learn>=1.5,<2' 'pyreadr>=0.5,<1'
+      - name: Replay original river data and conditional accounting
+        run: |
+          mkdir -p "$RUNNER_TEMP/receipt"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14599583276/zip > "$RUNNER_TEMP/receipt/chemistry.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14598879538/zip > "$RUNNER_TEMP/receipt/order.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15315851131/zip > "$RUNNER_TEMP/receipt/concentration.zip"
+          python -m py_compile analysis/20261201_dominance_accounting/river.py
+          python -u analysis/20261201_dominance_accounting/river.py --work "$RUNNER_TEMP/receipt" --out "$RUNNER_TEMP/river"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-dominance-accounting-river
+          path: ${{ runner.temp }}/river/
+          if-no-files-found: warn
+          retention-days: 90
