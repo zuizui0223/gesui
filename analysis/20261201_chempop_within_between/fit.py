@@ -15,8 +15,12 @@ def main(work,out):
  assert gold["status"]=="COMPLETE" and gold["prior14_replayed"]
  d,q,C,_,_,scores,orders,wrapper,hashes=P.load(work)
  assert (len(d),len(q),q.site_region_id.nunique())==(1152,700,279) and hashes==gold["source_35_members"]
- assert q.groupby("site_region_id").edf_log1p.nunique().max()==1
- q=q.copy();q["original_year"]=q.year;z=q[CHEM];z=(z-z.mean())/z.std(ddof=0)
+ assert d.groupby("site_region_id").edf_pct.nunique().max()==1
+ edf=q.site_region_id.map(np.log1p(d.groupby("site_region_id").edf_pct.first())).to_numpy()
+ error=float(np.max(np.abs(q.edf_log1p.to_numpy()-edf)))
+ assert error<1e-12,error
+ print("EDF_SOURCE_QA",json.dumps({"raw_site_constancy":True,"maximum_siteyear_roundoff":error}),flush=True)
+ q=q.copy();q["edf_log1p"]=edf;q["original_year"]=q.year;z=q[CHEM];z=(z-z.mean())/z.std(ddof=0)
  q["nutrient_index"]=z.mean(axis=1)/z.mean(axis=1).std(ddof=0)
  for col in CHEM:q[col]=z[col]
  # Global standardization fixed, identical between and within estimands.
@@ -31,6 +35,13 @@ def main(work,out):
   # Recover actual years from original scaling for source gap report.
   gaps=[float(x) for _,g in groups for x in np.diff(np.sort(g.original_year.to_numpy()))]
   support={"threshold_years":min_years,"siteyears":len(q0),"sites":len(groups),"regions":dict(rc),"nonzero_within_index_fraction":float(vary.mean()) if len(vary) else 0.}
+  if groups:
+   mu=np.array([g.nutrient_index.mean() for _,g in groups])
+   within=float(np.mean([g.nutrient_index.var(ddof=0) for _,g in groups]))
+   between=float(mu.var(ddof=0))
+   support["site_equal_nutrient_within_variance"]=within
+   support["site_equal_nutrient_between_variance"]=between
+   support["within_variance_fraction"]=within/(within+between)
   support["year_gap_min_median_max"]=[min(gaps),float(np.median(gaps)),max(gaps)] if gaps else None
   support["pass"]=len(groups)>=100 and len(q0)>=200 and sum(n>=10 for n in rc.values())>=4 and support["nonzero_within_index_fraction"]>=.8
   summaries.append(support);print("SUPPORT",json.dumps(support),flush=True)
