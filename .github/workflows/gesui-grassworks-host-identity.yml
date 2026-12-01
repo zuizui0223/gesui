@@ -1,0 +1,33 @@
+name: Grassworks exact local host identity source audit
+on:
+  push:
+    branches: ["analysis/gesui-grassworks-plant-butterfly-soil-20261201"]
+    paths: ["analysis/20261201_grassworks_host_identity/**",".github/workflows/gesui-grassworks-host-identity.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas==2.2.3
+      - name: Replay signed Grassworks and Clarke source-only schemas
+        run: |
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15460334038/zip > "$RUNNER_TEMP/grassworks.zip"
+          git fetch --depth=1 origin 07a7f44b4edfd701a2af848e1414d61cc10c44d3
+          git show 07a7f44b4edfd701a2af848e1414d61cc10c44d3:analysis/20261124_lycaenidae_resource_network/gesui_clarke_appendix_mapping_audit.csv.gz > "$RUNNER_TEMP/clarke.csv.gz"
+          python -u analysis/20261201_grassworks_host_identity/source.py --source "$RUNNER_TEMP/grassworks.zip" --audit "$RUNNER_TEMP/clarke.csv.gz" --out derived_host_identity
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: grassworks-host-identity-source
+          path: derived_host_identity/
+          if-no-files-found: warn

@@ -1,0 +1,8 @@
+# Numerical reproducibility resolved: old OD3 folds differed
+2026-12-01. Run 46621784056 at 03c707fc6109409b320a504aa67d6c8902e40638, artifact 15472653296 SHA256 342b8e081cede22321c75d87823b194d9b942a8098ca9699424ab35481d86b1e. Signed original host-model artifacts 15470650782 and 15469399462 verified. Same 35 blocks but unequal unlabeled partitions; only 16/35 shared fold assignments. Fixed macroregion losses match to 1.35e-10. Explicitly replayed both original fold assignments on original signed source; max absolute block CE errors 4.44e-16 and 2.28e-10. Thus numerical discrepancy is explained by different fold assignments (do not speculate about underlying environment/library tie behavior). New deterministic lexical tie-break greedy partition fixed before re-evaluation: 37/36/36/36/36 sites. Independent PYTHONHASHSEED=11 and 97 processes reproduced identical input, output, and QA hashes, numpy1.26.4/pandas2.2.3/scipy1.14.1/sklearn1.5.2, one BLAS thread.
+| Held block partition | B->P % | P->PQ % | PQ->PQH % | B->PQH % |
+|---|---:|---:|---:|---:|
+| original0 | -.487470 | -.520974 | -.705617 | -1.723735 |
+| original1 | -.543209 | -.453707 | -.420501 | -1.424084 |
+| canonical | -.044649 | -.649866 | -.583163 | -1.282020 |
+Canonical fold SHA ea85f2a392e26ff412bf3f78a06d9edd1439837f4fc183e0c3d95754558e0bbe; prediction SHA acf7f45f14f8d0799534a1cceaa22568298c6f5707f7b678c0a2b9a1e6903f7f. Same source and objective; not independent ecological replication. All point gains negative. Retain both original joint FAILs; no new inferential claim from canonical diagnostic alone, no selection by favorable score. Further modeling should use explicit fixed partition. Adult seasonal flower/height original source audit separate, no response fit yet. No main merge.

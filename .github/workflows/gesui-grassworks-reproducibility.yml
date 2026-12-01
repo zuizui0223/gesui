@@ -1,0 +1,47 @@
+name: Grassworks host model numerical reproducibility
+on:
+  push:
+    branches: ["analysis/gesui-grassworks-plant-butterfly-soil-20261201"]
+    paths: ["analysis/20261201_grassworks_reproducibility/**",".github/workflows/gesui-grassworks-reproducibility.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy==1.26.4 pandas==2.2.3 scipy==1.14.1 scikit-learn==1.5.2
+      - name: Signed source and independent hash-seed replay
+        run: |
+          for pair in '15460334038 grassworks' '15469745589 host_receipt' '15469767608 cover_receipt' '15470650782 run0' '15469399462 run1'; do
+            set -- $pair
+            gh api repos/$GITHUB_REPOSITORY/actions/artifacts/$1/zip > "$RUNNER_TEMP/$2.zip"
+          done
+          git fetch --depth=1 origin 07a7f44b4edfd701a2af848e1414d61cc10c44d3
+          git show 07a7f44b4edfd701a2af848e1414d61cc10c44d3:analysis/20261124_lycaenidae_resource_network/gesui_clarke_appendix_mapping_audit.csv.gz > "$RUNNER_TEMP/clarke.csv.gz"
+          for seed in 11 97; do
+            PYTHONHASHSEED=$seed python -u analysis/20261201_grassworks_reproducibility/fit.py --source "$RUNNER_TEMP/grassworks.zip" --audit "$RUNNER_TEMP/clarke.csv.gz" --old "$RUNNER_TEMP/host_receipt.zip" --gate "$RUNNER_TEMP/cover_receipt.zip" --run0 "$RUNNER_TEMP/run0.zip" --run1 "$RUNNER_TEMP/run1.zip" --out "derived_repro/$seed"
+          done
+          python - <<'PY'
+          import json,pathlib
+          a,b=[json.loads(pathlib.Path(f'derived_repro/{k}/receipt.json').read_text()) for k in [11,97]]
+          print("HASH_SEED_REPLAY",json.dumps({"same_inputs":a["inputs"]==b["inputs"],"same_outputs":a["outputs"]==b["outputs"],"same_qa":a["qa"]==b["qa"]}))
+          assert a["inputs"]==b["inputs"] and a["outputs"]==b["outputs"]
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: grassworks-reproducibility-derived
+          path: derived_repro/
+          if-no-files-found: warn

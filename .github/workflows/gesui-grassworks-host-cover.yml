@@ -1,0 +1,34 @@
+name: Grassworks local host cover source support
+on:
+  push:
+    branches: ["analysis/gesui-grassworks-plant-butterfly-soil-20261201"]
+    paths: ["analysis/20261201_grassworks_host_cover/**",".github/workflows/gesui-grassworks-host-cover.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install numpy==1.26.4 pandas==2.2.3
+      - name: Verify source semantics and local resource opportunity
+        run: |
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15460334038/zip > "$RUNNER_TEMP/grassworks.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15469745589/zip > "$RUNNER_TEMP/host_receipt.zip"
+          git fetch --depth=1 origin 07a7f44b4edfd701a2af848e1414d61cc10c44d3
+          git show 07a7f44b4edfd701a2af848e1414d61cc10c44d3:analysis/20261124_lycaenidae_resource_network/gesui_clarke_appendix_mapping_audit.csv.gz > "$RUNNER_TEMP/clarke.csv.gz"
+          python -u analysis/20261201_grassworks_host_cover/source.py --source "$RUNNER_TEMP/grassworks.zip" --audit "$RUNNER_TEMP/clarke.csv.gz" --receipt "$RUNNER_TEMP/host_receipt.zip" --out derived_host_cover
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: grassworks-host-cover-support
+          path: derived_host_cover/
+          if-no-files-found: warn
