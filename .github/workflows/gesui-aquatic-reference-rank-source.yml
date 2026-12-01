@@ -1,0 +1,31 @@
+name: Aquatic nutrient experimental source and schema audit
+on:
+  pull_request:
+    branches: ["analysis/gesui-nutnet-reference-rank-20261201"]
+    paths:
+      - "analysis/20261201_aquatic_reference_rank/**"
+      - ".github/workflows/gesui-aquatic-reference-rank-source.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sources:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q pandas==2.2.3 numpy==1.26.4 openpyxl==3.1.5 requests==2.32.3
+      - name: Audit published source schemas
+        run: |
+          python -m py_compile analysis/20261201_aquatic_reference_rank/source_audit.py
+          python -u analysis/20261201_aquatic_reference_rank/source_audit.py "$RUNNER_TEMP/aquatic_sources"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-aquatic-reference-rank-source
+          path: ${{ runner.temp }}/aquatic_sources/
+          if-no-files-found: warn
+          retention-days: 90
