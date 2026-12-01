@@ -89,9 +89,10 @@ def fetch_figshare():
     meta,url,sha=jget("https://api.figshare.com/v2/articles/11791287")
     doi=meta.get("doi","")
     assert doi.startswith("10.6084/m9.figshare.11791287"),doi
+    print("FIGSHARE_METADATA",json.dumps({"title":meta.get("title"),"version":meta.get("version"),"files":[{k:f.get(k) for k in ["id","name","size","download_url","computed_md5"]} for f in meta["files"]]},ensure_ascii=False),flush=True)
     result=dict(doi=doi,version=meta.get("version"),title=meta.get("title"),description=meta.get("description"),metadata_url=url,metadata_sha256=sha,files=[])
     for f in meta["files"]:
-        b,final,ctype=download(f["downloadUrl"])
+        b,final,ctype=download(f["download_url"])
         checksum=f.get("computed_md5") or f.get("supplied_md5")
         r=file_receipt(f["name"],b,final,checksum)
         assert int(f["size"])==len(b)
