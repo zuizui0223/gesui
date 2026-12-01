@@ -1,0 +1,38 @@
+name: ChemPop within versus between site nutrient contrasts
+on:
+  push:
+    branches: ["analysis/gesui-chempop-edf-rank-partition-20261201"]
+    paths: ["analysis/20261201_chempop_within_between/**",".github/workflows/gesui-chempop-within-between.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q 'numpy>=1.26,<3' 'pandas>=2,<3' 'scipy>=1.12,<2' 'statsmodels>=0.14,<1' 'scikit-learn>=1.5,<2' 'pyreadr>=0.5,<1'
+      - name: Exact source replay and fixed repeated-site support
+        run: |
+          mkdir -p "$RUNNER_TEMP/receipt" "$RUNNER_TEMP/within_between"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14599583276/zip > "$RUNNER_TEMP/receipt/chemistry.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14598879538/zip > "$RUNNER_TEMP/receipt/order.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15315851131/zip > "$RUNNER_TEMP/receipt/concentration.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15460868203/zip > "$RUNNER_TEMP/receipt/edf.zip"
+          python -m py_compile analysis/20261201_chempop_within_between/fit.py
+          python -u analysis/20261201_chempop_within_between/fit.py --work "$RUNNER_TEMP/receipt" --out "$RUNNER_TEMP/within_between"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-chempop-within-between
+          path: ${{ runner.temp }}/within_between/
+          retention-days: 90

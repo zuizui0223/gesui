@@ -1,0 +1,7 @@
+# ChemPop repeated-site support STOP, 2026-12-01
+Final run 46596698312 at 8a7edddffe08292d8175f31e110a3dd6d63b6285, artifact 15461848100 SHA256 8182043e9a3439577df986b56c72b9402217e011420c0affa243c6df30e272bc. Source hashes, 14 original coefficients and signed EDF partition verified. Initial run 46595830683 stopped on exact equality of aggregated floating-point EDF. Raw EDF exactly constant by site; max site-year averaging roundoff 2.22e-16. Corrected by retaining original site-constant value, no change to gate.
+| Minimum observed years | Sites | Site-years | Regions | Regions >=10 sites | Within nutrient variance fraction | Decision |
+|---|---:|---:|---|---:|---:|---|
+| 2 | 138 | 559 | mi71 ne40 nw21 so3 sw3 | 3 | .0691508932 | STOP |
+| 3 | 87 | 457 | mi44 ne24 nw18 sw1 | 3 | .0574519683 | STOP |
+Both sets have 100% nonzero within-site index variation; gaps 1/1/7 years min/median/max. Site-balanced within/between index variances .0753222184/1.0139221129 (2+) and .0675675184/1.1085021692 (3+). These are exact descriptive variance components on selected observational support, not population fractions or causal effects. Both gates fail >=4 adequately supported regions; >=3-year sensitivity also fails 100 sites. No within/between ecological coefficient fitted; do not claim temporal effect or absence of effect. Previous adjacent-year STOP retained. Do not lower thresholds. Cross-sectional chemistry/EDF evidence remains. No main merge.
