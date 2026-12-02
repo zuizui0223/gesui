@@ -38,7 +38,11 @@ def four(B0,B1,P0,P1,A,i,j,prob=True):
     a,b,c,d=[state(B,P,A,i,j,prob) for B,P in [(B0,P0),(B0,P1),(B1,P0),(B1,P1)]]
     pl=.5*(b-a+d-c);bu=.5*(c-a+d-b)
     ps=.5*(split(a,b)+split(c,d));bs=.5*(split(a,c)+split(b,d))
-    np.testing.assert_allclose(pl+bu,d-a,atol=1e-10,rtol=0)
+    # Raw-count sensitivity has masses up to many millions. Check the same identity
+    # on a per-element scale, not against a fixed absolute tolerance on counts.
+    scale=np.maximum(1.,np.abs(a)+np.abs(b)+np.abs(c)+np.abs(d))
+    np.testing.assert_allclose((pl+bu-(d-a))/scale,0.,atol=2e-15,rtol=0)
+    np.testing.assert_allclose((pl+bu)[:,0],(d-a)[:,0],atol=1e-11,rtol=0)
     np.testing.assert_allclose(ps.sum(1),pl[:,0],atol=1e-11,rtol=0)
     np.testing.assert_allclose(bs.sum(1),bu[:,0],atol=1e-11,rtol=0)
     z=pd.DataFrame(np.column_stack([a,d,d-a,pl,bu,ps,bs,ps[:,1]-ps[:,0]]),columns=[s+"_"+k for s in ["early","late","delta","plant","butterfly"] for k in NAMES]+["plant_overlap","plant_normalization","butterfly_overlap","butterfly_normalization","plant_norm_minus_overlap"])
