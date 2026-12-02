@@ -1,0 +1,52 @@
+name: Basin-scale fixed-effort expected sharing
+on:
+  pull_request:
+    branches: ["analysis/gesui-basin-host-support-transitions-20261202"]
+    paths:
+      - "analysis/20261202_basin_fixed_effort_sharing/**"
+      - ".github/workflows/gesui-basin-fixed-effort-sharing.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.5"
+      - run: pip install -q numpy==2.3.5 pandas==2.2.3 scipy==1.17.0 scikit-learn==1.8.0
+      - name: Replay fixed macro source and test fixed-effort expected sharing
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/macro"
+          root="$RUNNER_TEMP/macro"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/13943392394/zip > "$root/gesui_original_panel.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14114436781/zip > "$root/gesui_host_source.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14113695873/zip > "$root/gesui_gbif_facets.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/13946624127/zip > "$root/gesui_atlas.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/13998357515/zip > "$root/gesui_h6.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14013312711/zip > "$root/FR73_original_14013312711.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14163481376/zip > "$root/gesui_eiv_source.zip"
+          gh api repos/$GITHUB_REPOSITORY/git/blobs/715dbe4510e9a04b837f138309957abe3b7f9e94 --jq .content | base64 -d > "$root/gesui_fab_resource_consumer.py"
+          gh api repos/$GITHUB_REPOSITORY/git/blobs/3646cebf16691b81aca3d80ab5d2613d47d189fa --jq .content | base64 -d > "$root/gesui_rebuilt_network.csv"
+          gh api repos/$GITHUB_REPOSITORY/git/blobs/1be721502c730e33a0249ef67b01265682550cf8 --jq .content | base64 -d > "$root/clarke.csv"
+          gh api repos/$GITHUB_REPOSITORY/git/blobs/1529afe532132a88f3c5931fbb3d4c99524e6e1d --jq .content | base64 -d > "$root/roster.csv"
+          python -m py_compile analysis/20261202_basin_fixed_effort_sharing/fit.py
+          python -u analysis/20261202_basin_fixed_effort_sharing/fit.py --work "$root" --out "$RUNNER_TEMP/basin_fixed_effort_sharing"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-basin-fixed-effort-sharing
+          path: ${{ runner.temp }}/basin_fixed_effort_sharing/
+          if-no-files-found: warn
+          retention-days: 90
