@@ -1,0 +1,18 @@
+# Park Grass observed plant–visitor interaction source audit
+2026-12-02. Independent data domain after PR185 same-site Grassworks joint FAIL, PR196 host residual joint FAIL, PR197 breadth STOP and PR198 cohost cancellation FAIL. Do not rescue prior gates. Study Balfour et al. (2025), npj Biodiversity 4:1, doi:10.1038/s44185-024-00070-6. Published 2025-01-20; e-RA news 2026-10-27 lists later open data releases. The original paper states 1416 40-m² transects and 1285 insect foraging individuals, 18 and 32 study plots in 2022 and 2023, 21 study days, flowers in two 1-m² quadrats per transect. Direct visit observations, not larval host use. Historic single-site experiment with unreplicated fertilizer treatments; lime subplots and repeated days are not independent fertilizer replication. Some plot histories changed since 1990.
+
+## Fixed source registry
+1. 10.23637/rpg5-fspecies_2223-01: flowering plant survey 2022–2023.
+2. 10.23637/rpg5-PGinsects_2223-1: insect pollinator survey 2022–2023.
+3. 10.23637/rpg5-species_1991-2000-01: botanical composition 1991–2000.
+4. 10.23637/rpg5-species_2010-2012-01: botanical composition 2010–2012.
+5. 10.23637/rpg5-PGtimeline-1856-2025-01: plot histories/treatments.
+6. 10.23637/rpg5-PGsoilpH-1876-2023-01: soil pH.
+7. 10.23637/rpg5-PGYields19652024-2: hay yields and fertilizer treatment.
+Use DataCite DOI metadata and official landing pages, verify DOI/title and rights, follow only publicly advertised GET links to files, no login, no bypass of required terms/registration. Record URLs, response statuses, file sizes and SHA256, provider checksum when available, machine-readable schema, frictionless descriptors, workbook sheets and row counts. Do not commit or redistribute source bytes before reuse terms verified. If a public file requires agreeing to terms manually or access fails, STOP with exact source link; no invention of table contents. Do not treat HTTP 200 HTML as raw data. No model fitting in source audit.
+
+## Scientific eligibility after schema
+- For observed interaction network: insect taxon and flower taxon in same event or plot-day rows, count unit and survey exposure explicit. All effort rows including no visits needed for total/rate comparisons; if missing, condition explicitly on sampled visit events and avoid inferring zero effort. Reconcile published totals where definitions match; do not force counts to match.
+- For resource linkage: independent floral census and visitation table at same subplot/date; transect IDs if documented. Flowers/stems/inflorescences not equivalent; prefer paper's flower-area units if provided, otherwise report count-unit limitation. Map plot histories and lime treatment, do not merge by treatment labels alone. No arbitrary matching of visits and floral quadrats, no inferred plant absence from unobserved visits.
+- For independent inference: distinguish full parent fertilizer plot from subplots and repeated days, analyze paired within-plot liming contrasts only if supported, no fertilizer randomization test. Hold whole parent plots or years out for transport/replication tests; no pooled time-series across 1991–2000 and 2022–23 as contemporary observations.
+- New target: decompose visit concentration and identities from measured floral resource concentration, and distinguish resource availability from preferential visit allocation using matched resource composition and fixed survey support. Prior paper already tests flower and insect abundance/richness versus fertilizer, so do not claim those as new. Any treatment gradient inference conditional to one historical experiment. No causal sewage or pollination effectiveness.
