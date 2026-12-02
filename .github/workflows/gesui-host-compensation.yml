@@ -1,7 +1,7 @@
 name: NutNet observed cohost cover compensation
 on:
   pull_request:
-    branches: ["analysis/gesui-host-compensation-20261202"]
+    branches: ["analysis/gesui-host-breadth-sensitivity-20261202"]
     paths:
       - "analysis/20261202_host_compensation/**"
       - ".github/workflows/gesui-host-compensation.yml"
