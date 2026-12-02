@@ -1,0 +1,31 @@
+name: Park Grass observed interaction source audit
+on:
+  pull_request:
+    branches: ["analysis/gesui-host-compensation-20261202"]
+    paths:
+      - "analysis/20261202_parkgrass_source/**"
+      - ".github/workflows/gesui-parkgrass-source.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q pandas==2.2.3 numpy==1.26.4 requests==2.32.3 beautifulsoup4==4.12.3 openpyxl==3.1.5
+      - name: Audit public source metadata, file hashes and schemas
+        run: |
+          python -m py_compile analysis/20261202_parkgrass_source/audit.py
+          python -u analysis/20261202_parkgrass_source/audit.py "$RUNNER_TEMP/parkgrass_receipts"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-parkgrass-source-receipts
+          path: ${{ runner.temp }}/parkgrass_receipts/
+          if-no-files-found: warn
+          retention-days: 90
