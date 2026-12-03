@@ -51,9 +51,9 @@ def test():
     B=np.ones((2,2));X=np.array([[60,30,10],[60,0,40]]);A=np.array([[1,1,0],[0,0,1]])
     H=head(X,1);z=measure(B,X,np.array([100,100]),A,H,20)
     assert np.all(z["full"]<=1+1e-12)
-    assert z.tail.iloc[1]>0
+    assert z["tail"].iloc[1]>0
     Z=measure(B,np.array([[60,0,0],[50,0,0]]),np.array([100,100]),A,H,20)
-    assert np.all(Z.tail==0)
+    assert np.all(Z["tail"]==0)
 def summarize(D,nodes):
     z=D.assign(h6=nodes).groupby("h6").mean()
     X=z.to_numpy(float);means=X.mean(0)
@@ -114,9 +114,9 @@ def main(work,out):
                 # Late outcome conditional on early host access and original covariate roster.
                 base=np.column_stack([Z0,a[["head","tail"]].to_numpy()])
                 back=np.column_stack([Z1,b[["head","tail"]].to_numpy(),q1.W.to_numpy()])
-                for label,x,ex,y,cats in [("W_after_EQR",np.column_stack([base,E0]),W0,b.tail.to_numpy(),c0),
-                  ("EQR_after_W",np.column_stack([base,W0]),E0,b.tail.to_numpy(),c0),
-                  ("reverse_EQR",back,E1,a.tail.to_numpy(),c1)]:
+                for label,x,ex,y,cats in [("W_after_EQR",np.column_stack([base,E0]),W0,b["tail"].to_numpy(),c0),
+                  ("EQR_after_W",np.column_stack([base,W0]),E0,b["tail"].to_numpy(),c0),
+                  ("reverse_EQR",back,E1,a["tail"].to_numpy(),c1)]:
                     r,L=h.prev.model(y,x,ex,ii,nodes,fold,cats);r.update(mode=label,catalogue=cat,cohort=cohort,endpoint="tail");forecasts.append(r)
                     losses.append(L.assign(mode=label,catalogue=cat,cohort=cohort))
     primary=[x for x in results if "supported" in x];assert len(primary)==4
