@@ -66,7 +66,7 @@ def river(work,out):
         cols=list(Z.columns);Y=a[cols].to_numpy(float);identities(a)
         # Some empty-tail endpoints are constant; do not fit them.
         active=[k for k in cols if np.ptp(a[k])>1e-12]
-        wls={k:p.p.prev.regression(a,k) for k in active}
+        wls={k:p.p.p.prev.regression(a,k) for k in active}
         if m==20:np.testing.assert_allclose(wls["C1"]["beta"],-.5939480515061278,atol=1e-8,rtol=0)
         identities({k:wls[k]["beta"] if k in wls else 0. for k in cols})
         for k in KS:
