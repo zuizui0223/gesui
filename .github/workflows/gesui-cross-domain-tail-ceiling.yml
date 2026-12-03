@@ -1,0 +1,65 @@
+name: Cross-domain tail support ceiling
+on:
+  pull_request:
+    branches: ["analysis/gesui-cross-domain-tail-opportunity-20261204"]
+    paths:
+      - "analysis/20261204_cross_domain_tail_ceiling/**"
+      - ".github/workflows/gesui-cross-domain-tail-ceiling.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+env:
+  GH_TOKEN: ${{ github.token }}
+  OPENBLAS_NUM_THREADS: "1"
+  OMP_NUM_THREADS: "1"
+  MKL_NUM_THREADS: "1"
+jobs:
+  grass:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q numpy==1.26.4 pandas==2.2.3 scipy==1.14.1 scikit-learn==1.5.2 statsmodels==0.14.4
+      - name: Replay global NutNet and test all-support tail cover opportunities
+        run: |
+          set -euo pipefail
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15085929755/zip > "$RUNNER_TEMP/nutnet.zip"
+          echo "23dfc003ad8fe09399d52e24cc3b3e27c6a3fe853b1ac87a1a847bcfdf6f64da  $RUNNER_TEMP/nutnet.zip" | sha256sum -c -
+          python -m py_compile analysis/20261204_cross_domain_tail_ceiling/fit.py
+          python -u analysis/20261204_cross_domain_tail_ceiling/fit.py --domain grass --source "$RUNNER_TEMP/nutnet.zip" --out "$RUNNER_TEMP/grass_tail_ceiling"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-grass-tail-ceiling
+          path: ${{ runner.temp }}/grass_tail_ceiling/
+          if-no-files-found: warn
+          retention-days: 90
+  river:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q 'numpy>=1.26,<3' 'pandas>=2,<3' 'scipy>=1.12,<2' 'statsmodels>=0.14,<1' 'scikit-learn>=1.5,<2' 'pyreadr>=0.5,<1'
+      - name: Replay UK original source and test all-support tail count opportunities
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/receipt"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14599583276/zip > "$RUNNER_TEMP/receipt/chemistry.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14598879538/zip > "$RUNNER_TEMP/receipt/order.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15315851131/zip > "$RUNNER_TEMP/receipt/concentration.zip"
+          python -m py_compile analysis/20261204_cross_domain_tail_ceiling/fit.py
+          python -u analysis/20261204_cross_domain_tail_ceiling/fit.py --domain river --source "$RUNNER_TEMP/receipt" --out "$RUNNER_TEMP/river_tail_ceiling"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-river-tail-ceiling
+          path: ${{ runner.temp }}/river_tail_ceiling/
+          if-no-files-found: warn
+          retention-days: 90
