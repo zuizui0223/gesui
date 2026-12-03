@@ -9,13 +9,26 @@ sp=importlib.util.spec_from_file_location("prior208",P);v=importlib.util.module_
 p=v.p;h=v.h;q=v.q
 assert p.blob(P.read_bytes())=="04ad27ad0ce139e5241a4705e10f2429b8a1e8d1"
 SEED=20261204
+QA={"max_library_sf_abs_error":0.0}
 def inc(n,N,m):
     n=np.asarray(n,dtype=np.int64);N=np.asarray(N,dtype=np.int64)
     assert np.all(N>=m) and np.all(n>=0) and np.all(n<=N)
-    z=hypergeom.sf(0,N,n,m)
-    a=np.ones_like(z)
-    for i in range(m):a*=np.maximum(0,1-n/(N-i))
-    np.testing.assert_allclose(z,1-a,atol=1e-11,rtol=0)
+    # The exact product formula is the primary numerical evaluator. Use log1p/expm1
+    # to avoid cancellation in rare events; compare a long-double integer-factor
+    # product independently and the library SF at its empirically adequate precision.
+    shape=np.broadcast_shapes(n.shape,N.shape)
+    lp=np.zeros(shape,float);prod=np.ones(shape,np.longdouble)
+    for i in range(m):
+        den=N-i
+        with np.errstate(divide="ignore"):
+            lp+=np.log1p(-np.minimum(1.,n/den))
+        prod*=np.maximum(0,den-n).astype(np.longdouble)/den.astype(np.longdouble)
+    z=-np.expm1(lp)
+    np.testing.assert_allclose(z,np.asarray(1-prod,float),atol=2e-13,rtol=0)
+    sf=hypergeom.sf(0,N,n,m)
+    err=float(np.max(np.abs(z-sf)))
+    QA["max_library_sf_abs_error"]=max(QA["max_library_sf_abs_error"],err)
+    np.testing.assert_allclose(z,sf,atol=1e-8,rtol=0)
     return z
 def head(X,k):
     order=np.argsort(-X,axis=1,kind="stable")
@@ -86,6 +99,9 @@ def main(work,out):
         G=pd.concat([keys,z],axis=1).groupby(["country","a","b"],sort=True).mean()
         np.testing.assert_allclose(G[["plant_D","plant_S","plant_sharing"]].mean(),gold[cat],atol=1e-11,rtol=0)
     NB=np.asarray(e["NB"]);NP=np.asarray(e["NP"]);assert NB.min()>=20 and NP.min()>=50
+    for B,P,A in cap[:2]:
+        np.testing.assert_allclose(B,inc(BR,NB[:,None],20),atol=1e-12,rtol=0)
+        np.testing.assert_allclose(P,inc(PR,NP[:,None],50),atol=1e-12,rtol=0)
     X0=PR[early];X1=PR[late];results=[];losses=[];forecasts=[];tables=[]
     K=e["K"];E=h.E
     Z0=q0[[k for k in K if k!="W"]].to_numpy(float)
@@ -120,12 +136,13 @@ def main(work,out):
                     r,L=h.prev.model(y,x,ex,ii,nodes,fold,cats);r.update(mode=label,catalogue=cat,cohort=cohort,endpoint="tail");forecasts.append(r)
                     losses.append(L.assign(mode=label,catalogue=cat,cohort=cohort))
     primary=[x for x in results if "supported" in x];assert len(primary)==4
-    rec=dict(status="COMPLETE",joint=all(x["supported"] for x in primary),source=src,prior208_replay=True,results=results,forecast=forecasts,limits="GBIF host record access on fixed documented compatibility, not ecological abundance, observed feeding, true occupancy, causal sewage or field resource depletion.")
+    rec=dict(status="COMPLETE",joint=all(x["supported"] for x in primary),source=src,prior208_replay=True,numeric_QA=QA,results=results,forecast=forecasts,limits="GBIF host record access on fixed documented compatibility, not ecological abundance, observed feeding, true occupancy, causal sewage or field resource depletion.")
     (out/"receipt.json").write_text(json.dumps(rec,indent=2,allow_nan=False)+"\n")
     pd.DataFrame(results).to_csv(out/"results.csv",index=False)
     pd.DataFrame(forecasts).to_csv(out/"forecast.csv",index=False)
     pd.concat(losses,ignore_index=True).to_csv(out/"h6_losses.csv",index=False)
     pd.concat(tables,ignore_index=True).to_csv(out/"basin_opportunities.csv",index=False)
+    print("NUMERIC_QA",json.dumps(QA),flush=True)
     print("RESULTS",json.dumps([x for x in results if x["mode"]=="primary" or x["endpoint"] in ["full","tail","tail_minus_head"]],allow_nan=False),flush=True)
     print("FORECAST",json.dumps(forecasts,allow_nan=False),flush=True)
     print("FINAL_STATUS COMPLETE",rec["joint"],flush=True)
