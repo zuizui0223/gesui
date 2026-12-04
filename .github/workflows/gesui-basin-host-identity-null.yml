@@ -4,7 +4,7 @@ on:
     branches: ["analysis/gesui-basin-host-family-recovery-20261204"]
     paths:
       - "analysis/20261204_basin_host_identity_null/**"
-      - ".github/workflows/gesui-basin-host-family-recovery.yml"
+      - ".github/workflows/gesui-basin-host-identity-null.yml"
   workflow_dispatch:
 permissions:
   contents: read
