@@ -69,7 +69,7 @@ def main(work,out):
     plants=sorted(fammap);assert len(plants)==824;union=set(plants)
     d=e["d"];check=np.array([[e["fac"][r.h,r.period,"Plantae"]["source_speciesKey_counts"].get(k,0) for k in plants] for r in d.itertuples()],np.int64)
     np.testing.assert_array_equal(PR,check)
-    file=work/"FR73_original_14013312711.zip";assert v.sha(file.read_bytes())=="7c3b9f1976e410526e396fabdfbd5047ca4819ee6c29588443e5e2"
+    file=work/"FR73_original_14013312711.zip";assert v.sha(file.read_bytes())=="7c3b9f1976e410526e396fabdfbd527319bdde5047ca4819ee6c29588443e5e2"
     with zipfile.ZipFile(file) as z:raw=z.read("FR73_HYBAS7_NATIVE_2018_2022_REAL_TP_I2M2_EQR_AND_GBIF_INDEX_DELTA.csv")
     assert v.sha(raw)=="f2ff4e56f245e1aa8f84f5ac099d68ec1c7e27a786c1067439db388b186dd90b"
     fr=pd.read_csv(io.BytesIO(raw),dtype={"HYBAS_ID_L07":str,"HYBAS_ID_L06":str}).rename(columns={"HYBAS_ID_L07":"h","HYBAS_ID_L06":"h6"})
