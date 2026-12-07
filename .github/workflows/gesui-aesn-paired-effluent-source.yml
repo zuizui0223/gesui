@@ -1,0 +1,36 @@
+name: AESN paired actual effluent source census
+on:
+  pull_request:
+    branches: ["analysis/gesui-fr73-water-land-temporal-contrast-20261207"]
+    paths:
+      - "analysis/20261207_aesn_paired_effluent_source/**"
+      - ".github/workflows/gesui-aesn-paired-effluent-source.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.5"
+      - name: Retrieve byte-pinned original public-source downloader and audit paired sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          dir=analysis/20261207_aesn_paired_effluent_source
+          gh api repos/$GITHUB_REPOSITORY/git/blobs/b0656bbab350702fc5aa2253ce8af6fddda353e3 --jq .content | base64 -d > "$dir/original_downloader.py"
+          python -m py_compile "$dir/fit.py"
+          python -u "$dir/fit.py" --work "$RUNNER_TEMP/aesn_inputs" --out "$RUNNER_TEMP/aesn_source"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-aesn-paired-effluent-source
+          path: ${{ runner.temp }}/aesn_source/
+          if-no-files-found: warn
+          retention-days: 90
