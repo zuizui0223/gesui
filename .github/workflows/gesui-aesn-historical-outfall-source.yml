@@ -1,0 +1,41 @@
+name: AESN historical discharge point identity gate
+on:
+  pull_request:
+    branches: ["analysis/gesui-aesn-paired-effluent-source-20261207"]
+    paths:
+      - "analysis/20261207_aesn_historical_outfall_source/**"
+      - ".github/workflows/gesui-aesn-historical-outfall-source.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.5"
+      - run: pip install -q pandas==2.2.3 requests==2.32.5
+      - name: Audit fixed roster against dated official outfall registries
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/outfall_inputs"
+          mkdir -p "$root"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16026307564/zip > "$root/prior233.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/13600769381/zip > "$root/inventory.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/13601649443/zip > "$root/qc2018.zip"
+          python -m py_compile analysis/20261207_aesn_historical_outfall_source/fit.py
+          python -u analysis/20261207_aesn_historical_outfall_source/fit.py --work "$root" --out "$RUNNER_TEMP/outfall_audit"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-aesn-historical-outfall-source
+          path: ${{ runner.temp }}/outfall_audit/
+          if-no-files-found: warn
+          retention-days: 90
