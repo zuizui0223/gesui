@@ -41,13 +41,15 @@ def main():
     require({"Study_id","Network_id","Day","Month","Year","Site_id","Plant_species","Flower_count","Units","Flower_data_merger"}<=set(f.fieldnames),"flower schema mismatch")
     # Count source support, not abundance response. No zero filling missing censuses.
     flower=C.defaultdict(lambda:{"keys":set(),"units":set(),"plants":set(),"n":0})
-    flower_year=C.defaultdict(set);fkeys=C.defaultdict(set);fstat=C.Counter();fstud=C.Counter();quarantine=set()
+    flower_year=C.defaultdict(set);fkeys=C.defaultdict(set);fstat=C.Counter();fstud=C.Counter();quarantine=set();quarantine_study=set()
     for r in f:
         fstat["rows"]+=1;fstud[value(r["Study_id"])]+=1
         s,n,d=value(r["Study_id"]),value(r["Network_id"]),fdate(r)
         if corrupted(r):
-            require(d and present(s) and present(n) and not corrupted({"s":s,"n":n}),"invalid UTF8 row without recoverable observation key")
-            quarantine.add((s,n,d));fstat["invalid_utf8_rows_quarantined"]+=1;continue
+            require(present(s) and not corrupted({"s":s}),"invalid UTF8 row without recoverable study key")
+            if d and present(n) and not corrupted({"n":n}):quarantine.add((s,n,d))
+            else:quarantine_study.add(s)
+            fstat["invalid_utf8_rows_quarantined"]+=1;continue
         if not d or not present(s) or not present(n):fstat["invalid_site_date"]+=1;continue
         unit,plant=value(r["Units"]),value(r["Plant_species"])
         try:x=float(r["Flower_count"]);valid=math.isfinite(x) and x>=0
@@ -67,8 +69,12 @@ def main():
         istat["rows"]+=1;istud[value(r["Study_id"])]+=1
         s,n,d=value(r["Study_id"]),value(r["Network_id"]),day(value(r["Date"]))
         if corrupted(r):
-            require(present(s) and present(n) and not corrupted({"s":s,"n":n,"d":d}),"invalid UTF8 interaction key")
-            dt.date.fromisoformat(d);quarantine.add((s,n,d));istat["invalid_utf8_rows_quarantined"]+=1;continue
+            require(present(s) and not corrupted({"s":s}),"invalid UTF8 interaction study key")
+            try:dt.date.fromisoformat(d);valid_d=True
+            except ValueError:valid_d=False
+            if valid_d and present(n) and not corrupted({"n":n}):quarantine.add((s,n,d))
+            else:quarantine_study.add(s)
+            istat["invalid_utf8_rows_quarantined"]+=1;continue
         try:dt.date.fromisoformat(d)
         except ValueError:istat["invalid_date"]+=1;continue
         if not present(s) or not present(n):istat["invalid_network"]+=1;continue
@@ -88,6 +94,7 @@ def main():
     by=C.defaultdict(list);study_day=C.Counter();cohort_counts=C.Counter()
     cohort_counts["quarantined_site_dates"]=len(quarantine)
     for k in sorted((flower.keys() & visits.keys()) - quarantine):
+        if k[0] in quarantine_study:cohort_counts["quarantined_study_days"]+=1;continue
         a,b=flower[k],visits[k]
         cohort_counts["same_day_keys"]+=1
         if len(a["units"])!=1 or len(b["methods"])!=1 or len(b["coordinates"])!=1:
@@ -118,7 +125,7 @@ def main():
         if maxrun>=4:
             eligible[s].add((n,sig[2]))
             cohort_rows.append({"study":s,"years":ys,"longest_consecutive":maxrun,"unit":sig[0],"method":sig[1],"n_qualified_years":len(ys)})
-    out={"status":"SOURCE_AUDIT_COMPLETE","claim":"structural upper bound only; no abundance effects fitted; original effort and study-year matching not yet certified","source_commit":PIN,"receipts":{"flower":fr,"interaction":ir,"metadata":mr},"flower":dict(fstat),"interaction":dict(istat),"study_counts":{"flower":len(fstud),"interaction":len(istud),"metadata":len(meta_ids)},"flower_site_years":sum(map(len,flower_year.values())),"same_day_audit":dict(cohort_counts),"qualified_site_year_semantics":sum(map(len,sy.values())),"longest_run_histogram":dict(lengths),"eligible_study_site_counts":{s:len(v) for s,v in sorted(eligible.items())},"studies_with_at_least_five_sites":sum(len(v)>=5 for v in eligible.values()),"candidate_panels":cohort_rows,"spain":spain()}
+    out={"status":"SOURCE_AUDIT_COMPLETE","claim":"structural upper bound only; no abundance effects fitted; original effort and study-year matching not yet certified","source_commit":PIN,"receipts":{"flower":fr,"interaction":ir,"metadata":mr},"flower":dict(fstat),"interaction":dict(istat),"study_counts":{"flower":len(fstud),"interaction":len(istud),"metadata":len(meta_ids)},"flower_site_years":sum(map(len,flower_year.values())),"quarantined_studies":sorted(quarantine_study),"same_day_audit":dict(cohort_counts),"qualified_site_year_semantics":sum(map(len,sy.values())),"longest_run_histogram":dict(lengths),"eligible_study_site_counts":{s:len(v) for s,v in sorted(eligible.items())},"studies_with_at_least_five_sites":sum(len(v)>=5 for v in eligible.values()),"candidate_panels":cohort_rows,"spain":spain()}
     return out
 if __name__=="__main__":
     dest=pathlib.Path(sys.argv[1]);dest.mkdir(parents=True,exist_ok=True)
