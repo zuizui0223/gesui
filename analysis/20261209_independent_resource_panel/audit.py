@@ -18,14 +18,17 @@ def load(name):
     require(len(b)==n,"original file size mismatch "+name)
     require(hashlib.sha1(b"blob "+str(n).encode()+b"\0"+b).hexdigest()==sha,"original Git blob mismatch "+name)
     payload=gzip.decompress(b) if name.endswith(".gz") else b
-    reader=csv.DictReader(io.StringIO(payload.decode("utf-8-sig")))
-    return reader,{"size":n,"blob":sha,"sha256":digest(b),"header":reader.fieldnames}
+    decoded=payload.decode("utf-8-sig",errors="surrogateescape")
+    bad=sum(0xDC80<=ord(ch)<=0xDCFF for ch in decoded)
+    reader=csv.DictReader(io.StringIO(decoded))
+    return reader,{"size":n,"blob":sha,"sha256":digest(b),"header":reader.fieldnames,"invalid_utf8_bytes":bad}
 def fdate(r):
     try:return dt.date(int(r["Year"]),int(r["Month"]),int(r["Day"])).isoformat()
     except (TypeError,ValueError):return None
 def day(s):return s[0:10] if len(s)>=10 else ""
 def year(d):return int(d[:4])
 def counts(d):return len(d)
+def corrupted(r):return any(0xDC80<=ord(ch)<=0xDCFF for v in r.values() for ch in str(v or ""))
 def spain():
     u="https://zenodo.org/api/records/17362189"
     try:
@@ -38,10 +41,13 @@ def main():
     require({"Study_id","Network_id","Day","Month","Year","Site_id","Plant_species","Flower_count","Units","Flower_data_merger"}<=set(f.fieldnames),"flower schema mismatch")
     # Count source support, not abundance response. No zero filling missing censuses.
     flower=C.defaultdict(lambda:{"keys":set(),"units":set(),"plants":set(),"n":0})
-    flower_year=C.defaultdict(set);fkeys=C.defaultdict(set);fstat=C.Counter();fstud=C.Counter()
+    flower_year=C.defaultdict(set);fkeys=C.defaultdict(set);fstat=C.Counter();fstud=C.Counter();quarantine=set()
     for r in f:
         fstat["rows"]+=1;fstud[value(r["Study_id"])]+=1
         s,n,d=value(r["Study_id"]),value(r["Network_id"]),fdate(r)
+        if corrupted(r):
+            require(d and present(s) and present(n) and not corrupted({"s":s,"n":n}),"invalid UTF8 row without recoverable observation key")
+            quarantine.add((s,n,d));fstat["invalid_utf8_rows_quarantined"]+=1;continue
         if not d or not present(s) or not present(n):fstat["invalid_site_date"]+=1;continue
         unit,plant=value(r["Units"]),value(r["Plant_species"])
         try:x=float(r["Flower_count"]);valid=math.isfinite(x) and x>=0
@@ -60,6 +66,9 @@ def main():
     for r in i:
         istat["rows"]+=1;istud[value(r["Study_id"])]+=1
         s,n,d=value(r["Study_id"]),value(r["Network_id"]),day(value(r["Date"]))
+        if corrupted(r):
+            require(present(s) and present(n) and not corrupted({"s":s,"n":n,"d":d}),"invalid UTF8 interaction key")
+            dt.date.fromisoformat(d);quarantine.add((s,n,d));istat["invalid_utf8_rows_quarantined"]+=1;continue
         try:dt.date.fromisoformat(d)
         except ValueError:istat["invalid_date"]+=1;continue
         if not present(s) or not present(n):istat["invalid_network"]+=1;continue
@@ -72,11 +81,13 @@ def main():
         if present(link) and value(r["Plant_original_name"]) in fkeys.get((s,n,d,link),set()):z["matched"]+=1
     m,mr=load("Metadata.csv");metadata=list(m)
     require("Study_id" in m.fieldnames,"metadata study id")
+    require(not any(corrupted(r) for r in metadata),"metadata invalid UTF8")
     meta_ids={value(r["Study_id"]) for r in metadata}
     # Strict same-study/network/day, only single floral unit, single method and coordinate per day.
     # Link-match fraction is a linkage diagnostic, not an ecological endpoint.
     by=C.defaultdict(list);study_day=C.Counter();cohort_counts=C.Counter()
-    for k in sorted(flower.keys() & visits.keys()):
+    cohort_counts["quarantined_site_dates"]=len(quarantine)
+    for k in sorted((flower.keys() & visits.keys()) - quarantine):
         a,b=flower[k],visits[k]
         cohort_counts["same_day_keys"]+=1
         if len(a["units"])!=1 or len(b["methods"])!=1 or len(b["coordinates"])!=1:
@@ -113,5 +124,5 @@ if __name__=="__main__":
     dest=pathlib.Path(sys.argv[1]);dest.mkdir(parents=True,exist_ok=True)
     try:result=main()
     except Exception as e:result={"status":"SOURCE_OR_SCHEMA_HOLD","type":type(e).__name__,"reason":str(e)[:400]}
-    (dest/"audit.json").write_text(json.dumps(result,indent=2,ensure_ascii=False)+"\n");print(json.dumps(result,ensure_ascii=False),flush=True)
+    (dest/"audit.json").write_text(json.dumps(result,indent=2,ensure_ascii=True)+"\n");print(json.dumps(result,ensure_ascii=False),flush=True)
     if result["status"]!="SOURCE_AUDIT_COMPLETE":raise SystemExit(1)
