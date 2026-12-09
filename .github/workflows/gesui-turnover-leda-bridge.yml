@@ -1,0 +1,46 @@
+name: Gesui Turnover LEDA trait-host geometry bridge
+on:
+  push:
+    branches: [analysis/gesui-turnover-leda-bridge-20261209]
+    paths:
+      - 'analysis/20261209_turnover_leda_bridge/**'
+      - '.github/workflows/gesui-turnover-leda-bridge.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  bridge:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q numpy==1.26.4 pandas==2.2.3 scipy==1.14.1 scikit-learn==1.5.2 statsmodels==0.14.4
+      - name: Acquire signed original inputs and pinned LEDA sources
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/host_sources"
+          mkdir -p "$root"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15085929755/zip > "$root/nutnet.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14114436781/zip > "$root/host.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/14163481376/zip > "$root/eiv.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/15450707241/zip > "$root/pool.zip"
+          gh api repos/$GITHUB_REPOSITORY/git/blobs/1be721502c730e33a0249ef67b01265682550cf8 --jq .content | base64 -d > "$root/clarke.csv"
+          gh api repos/$GITHUB_REPOSITORY/git/blobs/1529afe532132a88f3c5931fbb3d4c99524e6e1d --jq .content | base64 -d > "$root/roster.csv"
+          python -m py_compile analysis/20261209_turnover_leda_bridge/fit.py
+          python -u analysis/20261209_turnover_leda_bridge/fit.py --work "$root" --out "$RUNNER_TEMP/bridge_results"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-turnover-leda-geometry-aggregate
+          path: ${{ runner.temp }}/bridge_results/
+          if-no-files-found: warn
+          retention-days: 90
