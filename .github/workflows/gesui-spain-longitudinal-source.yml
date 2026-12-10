@@ -1,0 +1,28 @@
+name: Spain longitudinal resource source audit
+on:
+  push:
+    branches: [source/gesui-turnover-spain-longitudinal-20261211]
+    paths:
+      - 'analysis/20261211_spain_longitudinal/**'
+      - '.github/workflows/gesui-spain-longitudinal-source.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -u analysis/20261211_spain_longitudinal/audit.py "${{ runner.temp }}/spain_source"
+      - run: pip install -q numpy==1.26.4
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/20261211_spain_longitudinal/compensation.py "${{ runner.temp }}/spain_source"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: spain-longitudinal-source-audit
+          path: ${{ runner.temp }}/spain_source/
+          retention-days: 90
