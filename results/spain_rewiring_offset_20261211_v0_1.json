@@ -1,0 +1,351 @@
+{
+  "run_id": 48586797040,
+  "job_id": 149295433623,
+  "source_commit": "4198395f423714896556d7fcd6f72896b6e39240",
+  "artifact_id": 16424860822,
+  "reported_artifact_sha256": "9e660572858573f8ed99416a1eacf73fc7d75b43334b3716585f8716a0674bdd",
+  "result": {
+    "status": "COMPLETE",
+    "prior_accounting_replayed": true,
+    "source": {
+      "sites": 12,
+      "site_years": 96,
+      "edge_rows": 3285,
+      "baseline_annual_consumer_keys": 2179,
+      "plant_records": 605,
+      "visitor_records": 1058,
+      "link_rows_missing_current_plant_abundance": 551,
+      "consumer_keys_missing_current_abundance": 1121,
+      "statuses": {
+        "baseline_consumer_rows": 1849,
+        "zero_baseline_flower": 57,
+        "scored_degree_or_coverage_HOLD": 1168,
+        "primary_eligible": 128,
+        "no_loss": 46,
+        "no_both_year_scored_plant": 368,
+        "consumer_not_scored_both_years": 82
+      }
+    },
+    "statuses": {
+      "baseline_consumer_keys": 1849,
+      "not_recorded_next_year": 1168,
+      "observed_both_years": 681,
+      "no_net_fixed_link_loss": 160,
+      "loss_accounting_rows": 213,
+      "no_new_scored_link": 92,
+      "link_coverage_HOLD": 181,
+      "no_scored_link_in_either_year": 112,
+      "eligible_reference_rows": 81,
+      "new_link_outside_positive_pool": 14,
+      "zero_baseline_flower": 15,
+      "no_overlap_choice_alternative": 26
+    },
+    "accounting": {
+      "support": {
+        "rows": 213,
+        "sites": 12,
+        "site_years": 60,
+        "consumer_labels": 69
+      },
+      "site_equal_means": {
+        "fixed_loss": 0.5600918167644127,
+        "link_state_delta": 4.173767737743625,
+        "observed_fraction": 0.32618097114256256,
+        "gain_only_fraction": 0.35131117650955823,
+        "any_offset": 0.40354139890324103,
+        "full_offset": 0.3106084656084656
+      },
+      "site_bootstrap95": {
+        "fixed_loss": [
+          0.4779974168156012,
+          0.6440792973703264
+        ],
+        "link_state_delta": [
+          1.2091945884898272,
+          8.77229874711221
+        ],
+        "observed_fraction": [
+          0.22672649720283083,
+          0.4217983183886359
+        ],
+        "gain_only_fraction": [
+          0.24372016856160159,
+          0.45434491204554384
+        ],
+        "any_offset": [
+          0.28950890246449457,
+          0.5111769869385
+        ],
+        "full_offset": [
+          0.21571378968253968,
+          0.4022619047619047
+        ]
+      },
+      "positive_sites": {
+        "fixed_loss": 12,
+        "link_state_delta": 11,
+        "observed_fraction": 11,
+        "gain_only_fraction": 11,
+        "any_offset": 11,
+        "full_offset": 11
+      },
+      "n_with_any_new_link": 121,
+      "n_equal_new_dropped": 60
+    },
+    "primary_overlap_choice": {
+      "support": {
+        "rows": 81,
+        "sites": 11,
+        "site_years": 33,
+        "consumer_labels": 43
+      },
+      "site_equal_means": {
+        "observed_fraction": 0.6688999272088008,
+        "ref": 0.6164251352744006,
+        "excess": 0.05247479193440018,
+        "ref_stratified": 0.6708497632287945,
+        "excess_stratified": -0.0019498360199938112,
+        "mass_gain_excess": 0.049103320835044005
+      },
+      "site_bootstrap95": {
+        "observed_fraction": [
+          0.494361081975485,
+          0.8218110427553473
+        ],
+        "ref": [
+          0.47216250505739893,
+          0.7275894114033999
+        ],
+        "excess": [
+          -0.03664044015773679,
+          0.15666884228473674
+        ],
+        "ref_stratified": [
+          0.49440653952092223,
+          0.8233961550077219
+        ],
+        "excess_stratified": [
+          -0.046648241992099354,
+          0.04534390213840556
+        ],
+        "mass_gain_excess": [
+          -0.06069206610662957,
+          0.17141430821710152
+        ]
+      },
+      "positive_sites": {
+        "observed_fraction": 11,
+        "ref": 11,
+        "excess": 5,
+        "ref_stratified": 11,
+        "excess_stratified": 3,
+        "mass_gain_excess": 4
+      },
+      "informative_rows": 54,
+      "stratified_informative_rows": 33,
+      "status": "REFERENCE_COMPLETE",
+      "primary_supported": false
+    },
+    "secondary_observed_plant_choice": {
+      "support": {
+        "rows": 101,
+        "sites": 11,
+        "site_years": 38,
+        "consumer_labels": 53
+      },
+      "site_equal_means": {
+        "observed_fraction": 0.662101890302147,
+        "ref": 0.570483790077676,
+        "excess": 0.09161810022447078,
+        "ref_stratified": 0.6507298470110113,
+        "excess_stratified": 0.011372043291135543,
+        "mass_gain_excess": 0.09335272745915836
+      },
+      "site_bootstrap95": {
+        "observed_fraction": [
+          0.5560715475500365,
+          0.7758686431538911
+        ],
+        "ref": [
+          0.4757199995852114,
+          0.6538638397087961
+        ],
+        "excess": [
+          0.027357789470168484,
+          0.16480068658253214
+        ],
+        "ref_stratified": [
+          0.5513877351348048,
+          0.7548023058825236
+        ],
+        "excess_stratified": [
+          -0.014227305887884718,
+          0.04039623367553203
+        ],
+        "mass_gain_excess": [
+          0.006990091218928149,
+          0.21502704883583915
+        ]
+      },
+      "positive_sites": {
+        "observed_fraction": 11,
+        "ref": 11,
+        "excess": 9,
+        "ref_stratified": 11,
+        "excess_stratified": 6,
+        "mass_gain_excess": 7
+      }
+    },
+    "secondary_full_link_coverage": {
+      "support": {
+        "rows": 74,
+        "sites": 11,
+        "site_years": 31,
+        "consumer_labels": 40
+      },
+      "site_equal_means": {
+        "observed_fraction": 0.6893144217721043,
+        "ref": 0.6193882451796924,
+        "excess": 0.06992617659241192,
+        "ref_stratified": 0.6847395089755786,
+        "excess_stratified": 0.0045749127965257486,
+        "mass_gain_excess": 0.07014440526556767
+      },
+      "site_bootstrap95": {
+        "observed_fraction": [
+          0.5049946310187511,
+          0.8508787541651495
+        ],
+        "ref": [
+          0.4768101477046964,
+          0.7274421507253896
+        ],
+        "excess": [
+          -0.027084457060627645,
+          0.175744763244234
+        ],
+        "ref_stratified": [
+          0.50148906689393,
+          0.8440693883416743
+        ],
+        "excess_stratified": [
+          -0.03737098305253412,
+          0.04918417299549409
+        ],
+        "mass_gain_excess": [
+          -0.06055916579543164,
+          0.21486408592369702
+        ]
+      },
+      "positive_sites": {
+        "observed_fraction": 11,
+        "ref": 11,
+        "excess": 4,
+        "ref_stratified": 11,
+        "excess_stratified": 3,
+        "mass_gain_excess": 5
+      }
+    },
+    "secondary_equal_link_degree": {
+      "support": {
+        "rows": 38,
+        "sites": 8,
+        "site_years": 18,
+        "consumer_labels": 29
+      },
+      "site_equal_means": {
+        "observed_fraction": 0.6029439712208292,
+        "ref": 0.5391267069792105,
+        "excess": 0.06381726424161871,
+        "ref_stratified": 0.5718259312962812,
+        "excess_stratified": 0.031118039924547983,
+        "mass_gain_excess": 0.07438696879300467
+      },
+      "site_bootstrap95": {
+        "observed_fraction": [
+          0.406228785818064,
+          0.8024680670001947
+        ],
+        "ref": [
+          0.4099573960608887,
+          0.679405019818383
+        ],
+        "excess": [
+          -0.06390096938334103,
+          0.20961086818028124
+        ],
+        "ref_stratified": [
+          0.39134500962215446,
+          0.7579222149503703
+        ],
+        "excess_stratified": [
+          -0.04460546041376878,
+          0.1162319452050048
+        ],
+        "mass_gain_excess": [
+          -0.05274816412519071,
+          0.22363694876086046
+        ]
+      },
+      "positive_sites": {
+        "observed_fraction": 8,
+        "ref": 8,
+        "excess": 3,
+        "ref_stratified": 8,
+        "excess_stratified": 3,
+        "mass_gain_excess": 3
+      }
+    },
+    "secondary_permanent_visitors": {
+      "support": {
+        "rows": 81,
+        "sites": 11,
+        "site_years": 33,
+        "consumer_labels": 43
+      },
+      "site_equal_means": {
+        "observed_fraction": 0.6688999272088008,
+        "ref": 0.6164251352744006,
+        "excess": 0.05247479193440018,
+        "ref_stratified": 0.6708497632287945,
+        "excess_stratified": -0.0019498360199938112,
+        "mass_gain_excess": 0.049103320835044005
+      },
+      "site_bootstrap95": {
+        "observed_fraction": [
+          0.494361081975485,
+          0.8218110427553473
+        ],
+        "ref": [
+          0.47216250505739893,
+          0.7275894114033999
+        ],
+        "excess": [
+          -0.03664044015773679,
+          0.15666884228473674
+        ],
+        "ref_stratified": [
+          0.49440653952092223,
+          0.8233961550077219
+        ],
+        "excess_stratified": [
+          -0.046648241992099354,
+          0.04534390213840556
+        ],
+        "mass_gain_excess": [
+          -0.06069206610662957,
+          0.17141430821710152
+        ]
+      },
+      "positive_sites": {
+        "observed_fraction": 11,
+        "ref": 11,
+        "excess": 5,
+        "ref_stratified": 11,
+        "excess_stratified": 3,
+        "mass_gain_excess": 4
+      }
+    },
+    "limits": "Effort-normalized flower counts for permanent species, observed link changes in consumers detected in both years. Annual presence is not true ecological rewiring; quantity is unweighted potential flower exposure not nectar, flux, abundance or population persistence. Reference fixes observed lost links and gain count; conditional on target-year observations, not prospective choice or causal inference. Site bootstrap descriptive conditional on single regional study. Prior OOF HOLD preserved."
+  }
+}
