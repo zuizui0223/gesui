@@ -1,0 +1,27 @@
+name: Spain observed partner replacement and resource offset
+on:
+  push:
+    branches: [analysis/gesui-turnover-spain-rewiring-offset-20261211]
+    paths:
+      - 'analysis/20261211_spain_longitudinal/rewiring_offset.py'
+      - '.github/workflows/gesui-spain-rewiring-offset.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offset:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q numpy==1.26.4
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/20261211_spain_longitudinal/rewiring_offset.py "${{ runner.temp }}/spain_offset"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: spain-rewiring-offset-aggregate
+          path: ${{ runner.temp }}/spain_offset/
+          retention-days: 90
