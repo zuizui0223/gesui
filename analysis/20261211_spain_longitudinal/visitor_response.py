@@ -113,8 +113,8 @@ def fit(rows,indices,endpoint="y",pheno=False,primary=False):
         return beta/scale
     beta=solve(w,True)
     if beta is None:return {"status":"DESIGN_RANK_HOLD","support":stats}
-    # Pigeonhole sensitivity with resampled consumer and site labels, re-center the
-    # within-cell design under the sampled consumer weights rather than reusing fixed means.
+    # Site-cluster bootstrap preserves all within-cell rows and original site-equal weights.
+    # Separate leave-consumer diagnostic below recomputes centering and weights.
     uniq=np.unique(S);rng=np.random.default_rng(SEED+1);ix=np.searchsorted(uniq,S)
     b=[]
     for draw in rng.integers(0,len(uniq),(BOOT,len(uniq))):
