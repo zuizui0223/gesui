@@ -68,9 +68,29 @@ def main(out):
     url=(f.get("links") or {}).get("self")
     need(isinstance(url,str),"public API download URL unavailable")
     b=get(url,SIZE);need(len(b)==SIZE and hashlib.md5(b).hexdigest()==MD5,"archive bytes mismatch")
-    with zipfile.ZipFile(io.BytesIO(b)) as z:inventory=inspect(z)
+    with zipfile.ZipFile(io.BytesIO(b)) as z:
+        inventory=inspect(z)
+        readme=z.read("Sup_CODE/Readme").decode("utf-8",errors="replace")
+        code_refs={}
+        for name in ("Figure4_Table1_FigS5.py","Functions.py","Figure2.py","Table_S2.py","Fig_S10_S11_S12_TableS4.py","Fig_S8_S9.py"):
+            t=z.read("Sup_CODE/Code/"+name).decode("utf-8",errors="replace")
+            lines=t.splitlines()
+            ix=set()
+            for k,line in enumerate(lines):
+                if re.search(r"Abn_Pheno|AbundanceP|P_Abn|A_Abn|Ilist_byyear|Abundance\b|sampling effort",line):
+                    ix.update(range(max(0,k-1),min(len(lines),k+2)))
+            code_refs[name]=[str(i+1)+": "+lines[i][:300] for i in sorted(ix)][:130]
+        # Source presence and key coverage only, not effect magnitudes.
+        panels={}
+        for name,keys in [("Abn_Pheno_P.csv",["Site_ID","Year","Plant_gen_sp"]),("Abn_Pheno.csv",["Site_ID","Year","Pol_gen_sp"]),("Ilist_byyear.csv",["Site_ID","Year","Plant_gen_sp","Pollinator_gen_sp"]),("Overlap_matrices.csv",["Site_ID","Year","Plant_gen_sp","Pollinator_gen_sp"])]:
+            rd=csv.DictReader(io.StringIO(z.read("Sup_CODE/Data/"+name).decode("utf-8-sig")))
+            rr=[tuple(r[k] for k in keys) for r in rd]
+            groups={}
+            for site,y,*rest in rr:groups.setdefault(site,set()).add(y)
+            panels[name]={"key_rows":len(rr),"unique_keys":len(set(rr)),"site_count":len(groups),"site_year_counts":sorted(len(ys) for ys in groups.values()),"year_literals":sorted(set(r[1] for r in rr))}
+        print("SEMANTICS",json.dumps({"readme":readme,"code_refs":code_refs,"panels":panels},ensure_ascii=True),flush=True)
     # No raw bytes are committed, uploaded, or rehosted. Only source inventory.
-    return {"status":"SOURCE_ACQUIRED_SCHEMA_REVIEW_REQUIRED","doi":DOI,"title":m["title"],"access_right":rights,"license":lic,"metadata_sha256":sha(raw),"archive":{"key":KEY,"size":SIZE,"md5":MD5,"sha256":sha(b)},"members":inventory,"ecological_model_fitted":False}
+    return {"status":"SOURCE_ACQUIRED_SCHEMA_REVIEW_REQUIRED","doi":DOI,"title":m["title"],"access_right":rights,"license":lic,"metadata_sha256":sha(raw),"archive":{"key":KEY,"size":SIZE,"md5":MD5,"sha256":sha(b)},"members":inventory,"source_key_support":panels,"ecological_model_fitted":False}
 if __name__=="__main__":
     out=pathlib.Path(sys.argv[1]);out.mkdir(parents=True,exist_ok=True)
     try:r=main(out)
