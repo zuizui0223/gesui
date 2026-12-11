@@ -1,0 +1,319 @@
+{
+  "run_id": 48701769337,
+  "job_id": 149702863255,
+  "source_commit": "61ecbddfa666adb873e336532b65061052d0c48c",
+  "artifact_id": 16481728674,
+  "reported_artifact_sha256": "ff17fd31292a36a11d1032c54cd38b7c36ae3843cde6412f194138bb2038fdf1",
+  "result": {
+    "status": "COMPLETE",
+    "replay": {
+      "source": {
+        "sites": 12,
+        "site_years": 96,
+        "edge_rows": 3285,
+        "baseline_annual_consumer_keys": 2179,
+        "plant_records": 605,
+        "visitor_records": 1058,
+        "link_rows_missing_current_plant_abundance": 551,
+        "consumer_keys_missing_current_abundance": 1121,
+        "statuses": {
+          "baseline_consumer_rows": 1849,
+          "zero_baseline_flower": 57,
+          "scored_degree_or_coverage_HOLD": 1168,
+          "primary_eligible": 128,
+          "no_loss": 46,
+          "no_both_year_scored_plant": 368,
+          "consumer_not_scored_both_years": 82
+        }
+      },
+      "statuses": {
+        "baseline_keys": 1849,
+        "not_redetected": 1168,
+        "no_fixed_link_loss": 160,
+        "link_coverage_HOLD": 181,
+        "no_scored_link": 112,
+        "zero_initial_flowers": 15
+      },
+      "previous_213_replayed": true
+    },
+    "primary": {
+      "status": "COMPLETE",
+      "support": {
+        "rows": 188,
+        "sites": 11,
+        "cells": 35,
+        "consumer_labels": 68
+      },
+      "target": {
+        "rows": 188,
+        "sites": 11,
+        "cells": 35
+      },
+      "folds": 11,
+      "MSE": {
+        "base": 0.2574066365433906,
+        "topology": 0.15133313997183526,
+        "quantity": 0.2616720906350261,
+        "both": 0.16354879089185592
+      },
+      "contrasts": {
+        "topology_over_base": {
+          "gain": 0.4120853214818908,
+          "site_bootstrap95": [
+            0.2915547004361012,
+            0.5372129790680373
+          ],
+          "site_bootstrap97_5": [
+            0.27344017064462306,
+            0.5537921154805113
+          ],
+          "sites_improved": 10
+        },
+        "quantity_over_base": {
+          "gain": -0.016570878470402173,
+          "site_bootstrap95": [
+            -0.1213162722723471,
+            0.08102794445327119
+          ],
+          "site_bootstrap97_5": [
+            -0.13735513094170027,
+            0.0946341416169321
+          ],
+          "sites_improved": 7
+        },
+        "quantity_over_topology": {
+          "gain": -0.08072026340228011,
+          "site_bootstrap95": [
+            -0.13301162524163268,
+            -0.005107795903246831
+          ],
+          "site_bootstrap97_5": [
+            -0.13948878256767475,
+            0.0072294575585174475
+          ],
+          "sites_improved": 5
+        },
+        "topology_over_quantity": {
+          "gain": 0.3749857292959462,
+          "site_bootstrap95": [
+            0.23382704631859308,
+            0.5332296996788138
+          ],
+          "site_bootstrap97_5": [
+            0.2158972056436646,
+            0.5547438065422945
+          ],
+          "sites_improved": 10
+        },
+        "topology_model_vs_quantity_model": {
+          "gain": 0.42166877787929224,
+          "site_bootstrap95": [
+            0.30152035196633686,
+            0.5571691099908073
+          ],
+          "site_bootstrap97_5": [
+            0.2862817209789698,
+            0.5760203666588096
+          ],
+          "sites_improved": 10
+        }
+      },
+      "primary_tests": {
+        "topology_over_base": true,
+        "quantity_over_topology": false
+      },
+      "conditional_fixed_OOF_site_intervals": true
+    },
+    "symmetric_sensitivity": {
+      "status": "COMPLETE",
+      "support": {
+        "rows": 188,
+        "sites": 11,
+        "cells": 35,
+        "consumer_labels": 68
+      },
+      "target": {
+        "rows": 188,
+        "sites": 11,
+        "cells": 35
+      },
+      "folds": 11,
+      "MSE": {
+        "base": 0.041717555399469024,
+        "topology": 0.025092037361590904,
+        "quantity": 0.04317573967513578,
+        "both": 0.02672393711884754
+      },
+      "contrasts": {
+        "topology_over_base": {
+          "gain": 0.3985257016783329,
+          "site_bootstrap95": [
+            0.2826006629841475,
+            0.5017965560112287
+          ],
+          "site_bootstrap97_5": [
+            0.2618191504170059,
+            0.5160058789238214
+          ],
+          "sites_improved": 9
+        },
+        "quantity_over_base": {
+          "gain": -0.034953732588207,
+          "site_bootstrap95": [
+            -0.15383737701890773,
+            0.08075495006319766
+          ],
+          "site_bootstrap97_5": [
+            -0.17095847934221703,
+            0.0986232763443411
+          ],
+          "sites_improved": 6
+        },
+        "quantity_over_topology": {
+          "gain": -0.0650365585599928,
+          "site_bootstrap95": [
+            -0.16233848634535647,
+            0.03818823918245525
+          ],
+          "site_bootstrap97_5": [
+            -0.17597034841214526,
+            0.05291841593033138
+          ],
+          "sites_improved": 5
+        },
+        "topology_over_quantity": {
+          "gain": 0.38104274947170325,
+          "site_bootstrap95": [
+            0.2400210443218293,
+            0.5079953973682794
+          ],
+          "site_bootstrap97_5": [
+            0.21333354586618514,
+            0.5246034158706938
+          ],
+          "sites_improved": 8
+        },
+        "topology_model_vs_quantity_model": {
+          "gain": 0.418839432737246,
+          "site_bootstrap95": [
+            0.2738805103299397,
+            0.5433199041635101
+          ],
+          "site_bootstrap97_5": [
+            0.25059110314270117,
+            0.5591663253386298
+          ],
+          "sites_improved": 9
+        }
+      },
+      "primary_tests": {
+        "topology_over_base": true,
+        "quantity_over_topology": false
+      },
+      "conditional_fixed_OOF_site_intervals": true
+    },
+    "full_coverage_sensitivity": {
+      "status": "COMPLETE",
+      "support": {
+        "rows": 167,
+        "sites": 11,
+        "cells": 32,
+        "consumer_labels": 66
+      },
+      "target": {
+        "rows": 167,
+        "sites": 11,
+        "cells": 32
+      },
+      "folds": 11,
+      "MSE": {
+        "base": 0.25234893465948544,
+        "topology": 0.17699104534244373,
+        "quantity": 0.2547882320660924,
+        "both": 0.19374380882365852
+      },
+      "contrasts": {
+        "topology_over_base": {
+          "gain": 0.2986257477913593,
+          "site_bootstrap95": [
+            0.21151034253179857,
+            0.4007935403399095
+          ],
+          "site_bootstrap97_5": [
+            0.19813356861930706,
+            0.41707756398239515
+          ],
+          "sites_improved": 10
+        },
+        "quantity_over_base": {
+          "gain": -0.009666366968810625,
+          "site_bootstrap95": [
+            -0.12939957193346963,
+            0.09583375107392536
+          ],
+          "site_bootstrap97_5": [
+            -0.14634986254016116,
+            0.1090694373472548
+          ],
+          "sites_improved": 7
+        },
+        "quantity_over_topology": {
+          "gain": -0.09465316987535388,
+          "site_bootstrap95": [
+            -0.15182487418122975,
+            -0.009380361384577917
+          ],
+          "site_bootstrap97_5": [
+            -0.1589365325909134,
+            0.005042544035968883
+          ],
+          "sites_improved": 5
+        },
+        "topology_over_quantity": {
+          "gain": 0.23958886463248774,
+          "site_bootstrap95": [
+            0.10393014642045725,
+            0.3976141010275449
+          ],
+          "site_bootstrap97_5": [
+            0.08685854787343521,
+            0.4177510878787127
+          ],
+          "sites_improved": 9
+        },
+        "topology_model_vs_quantity_model": {
+          "gain": 0.3053405806570689,
+          "site_bootstrap95": [
+            0.18018973903762395,
+            0.4377869964684427
+          ],
+          "site_bootstrap97_5": [
+            0.16237083139413255,
+            0.455510955570857
+          ],
+          "sites_improved": 9
+        }
+      },
+      "primary_tests": {
+        "topology_over_base": true,
+        "quantity_over_topology": false
+      },
+      "conditional_fixed_OOF_site_intervals": true
+    },
+    "earlier_year_sensitivity": {
+      "status": "OOF_SUPPORT_HOLD",
+      "support": {
+        "rows": 188,
+        "sites": 11,
+        "cells": 35,
+        "consumer_labels": 68
+      },
+      "target": {
+        "rows": 113,
+        "sites": 11,
+        "cells": 13
+      }
+    },
+    "limits": "Prediction of within-site-year deviations conditional on observed target-year community and target cell mean; not prospective forecasts or absolute abundance prediction. Contemporary interaction degree and visitor counts share detection and observation effort. Held sites, not necessarily held consumer labels. No causal quantity effect, population persistence, biological rewiring or wastewater attribution. Prior PR237/238/239 gates unchanged."
+  }
+}
