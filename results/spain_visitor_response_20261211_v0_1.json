@@ -1,0 +1,430 @@
+{
+  "run_id": 48649020714,
+  "job_id": 149519015775,
+  "source_commit": "71e6b883ba40492cec94141f14606dad73aaf2a1",
+  "artifact_id": 16455634351,
+  "reported_artifact_sha256": "263f2d213342fba3478cd6bcb1b609d26ad25c4ff49396880b230e8f34779b25",
+  "result": {
+    "status": "COMPLETE",
+    "replay": {
+      "source": {
+        "sites": 12,
+        "site_years": 96,
+        "edge_rows": 3285,
+        "baseline_annual_consumer_keys": 2179,
+        "plant_records": 605,
+        "visitor_records": 1058,
+        "link_rows_missing_current_plant_abundance": 551,
+        "consumer_keys_missing_current_abundance": 1121,
+        "statuses": {
+          "baseline_consumer_rows": 1849,
+          "zero_baseline_flower": 57,
+          "scored_degree_or_coverage_HOLD": 1168,
+          "primary_eligible": 128,
+          "no_loss": 46,
+          "no_both_year_scored_plant": 368,
+          "consumer_not_scored_both_years": 82
+        }
+      },
+      "statuses": {
+        "baseline_keys": 1849,
+        "not_redetected": 1168,
+        "no_fixed_link_loss": 160,
+        "link_coverage_HOLD": 181,
+        "no_scored_link": 112,
+        "zero_initial_flowers": 15
+      },
+      "previous_213_replayed": true
+    },
+    "matched_descriptives": {
+      "support": {
+        "rows": 213,
+        "sites": 12,
+        "site_years": 60,
+        "consumer_labels": 69
+      },
+      "site_equal_means": {
+        "fixed_loss": 0.5600918167644127,
+        "observed_fraction": 0.32618097114256256,
+        "full_offset": 0.3106084656084656,
+        "decline": 0.5228579595355911,
+        "y": 0.017520606607948897,
+        "relative_matched_amount": 0.14779942456502818
+      },
+      "site_bootstrap95": {
+        "fixed_loss": [
+          0.4779974168156012,
+          0.6440792973703264
+        ],
+        "observed_fraction": [
+          0.22672649720283083,
+          0.4217983183886359
+        ],
+        "full_offset": [
+          0.21571378968253968,
+          0.4022619047619047
+        ],
+        "decline": [
+          0.4261713562083627,
+          0.6138576824004452
+        ],
+        "y": [
+          -0.07532095681116742,
+          0.11104886972532399
+        ],
+        "relative_matched_amount": [
+          0.08748502652394594,
+          0.2166286764489741
+        ]
+      },
+      "positive_sites": {
+        "fixed_loss": 12,
+        "observed_fraction": 11,
+        "full_offset": 11,
+        "decline": 12,
+        "y": 7,
+        "relative_matched_amount": 11
+      }
+    },
+    "visitor_change_by_offset": {
+      "no_positive_offset": {
+        "support": {
+          "rows": 130,
+          "sites": 12,
+          "site_years": 45,
+          "consumer_labels": 56
+        },
+        "site_equal_means": {
+          "decline": 0.6643506647673313,
+          "y": -0.19979068547630388,
+          "fixed_loss": 0.6075709221524423,
+          "relative_matched_amount": 0
+        },
+        "site_bootstrap95": {
+          "decline": [
+            0.5671283831908831,
+            0.7722222222222221
+          ],
+          "y": [
+            -0.30232724472164535,
+            -0.09755400027013376
+          ],
+          "fixed_loss": [
+            0.5334068505050953,
+            0.6804612888589535
+          ],
+          "relative_matched_amount": [
+            0,
+            0
+          ]
+        },
+        "positive_sites": {
+          "decline": 12,
+          "y": 2,
+          "fixed_loss": 12,
+          "relative_matched_amount": 0
+        }
+      },
+      "partial_offset": {
+        "support": {
+          "rows": 31,
+          "sites": 10,
+          "site_years": 17,
+          "consumer_labels": 23
+        },
+        "site_equal_means": {
+          "decline": 0.6861111111111111,
+          "y": -0.15231770942536532,
+          "fixed_loss": 0.6353819369198261,
+          "relative_matched_amount": 0.10166292335490143
+        },
+        "site_bootstrap95": {
+          "decline": [
+            0.4666666666666666,
+            0.8833333333333332
+          ],
+          "y": [
+            -0.6032963516722747,
+            0.4313865068739749
+          ],
+          "fixed_loss": [
+            0.5207479447933108,
+            0.7558699769986672
+          ],
+          "relative_matched_amount": [
+            0.0588469026070998,
+            0.14738006978487037
+          ]
+        },
+        "positive_sites": {
+          "decline": 9,
+          "y": 3,
+          "fixed_loss": 10,
+          "relative_matched_amount": 10
+        }
+      },
+      "full_offset": {
+        "support": {
+          "rows": 52,
+          "sites": 11,
+          "site_years": 29,
+          "consumer_labels": 38
+        },
+        "site_equal_means": {
+          "decline": 0.37992424242424244,
+          "y": 0.3122757570623084,
+          "fixed_loss": 0.4987362438788253,
+          "relative_matched_amount": 0.4987362438788253
+        },
+        "site_bootstrap95": {
+          "decline": [
+            0.1844602272727273,
+            0.596600378787878
+          ],
+          "y": [
+            0.04850673400133849,
+            0.5542744459199214
+          ],
+          "fixed_loss": [
+            0.3546224140462214,
+            0.6391780216754392
+          ],
+          "relative_matched_amount": [
+            0.3546224140462214,
+            0.6391780216754392
+          ]
+        },
+        "positive_sites": {
+          "decline": 8,
+          "y": 9,
+          "fixed_loss": 11,
+          "relative_matched_amount": 11
+        }
+      }
+    },
+    "visitor_signed_accounting": {
+      "support": {
+        "rows": 60,
+        "sites": 12,
+        "site_years": 60,
+        "consumer_labels": 1
+      },
+      "site_equal_means": {
+        "visitor_cancellation": 0.10718752359500856,
+        "visitor_net_change_over_baseline": 0.25870176104593756,
+        "visitor_loss_fraction": 0.2316036217057569
+      },
+      "site_bootstrap95": {
+        "visitor_cancellation": [
+          0.05491202303099949,
+          0.1607411184723062
+        ],
+        "visitor_net_change_over_baseline": [
+          0.0410652365899837,
+          0.5083243958829765
+        ],
+        "visitor_loss_fraction": [
+          0.19475771769492448,
+          0.2687134042615991
+        ]
+      },
+      "positive_sites": {
+        "visitor_cancellation": 9,
+        "visitor_net_change_over_baseline": 7,
+        "visitor_loss_fraction": 12
+      }
+    },
+    "primary_within_site_year": {
+      "status": "COMPLETE",
+      "support": {
+        "rows": 188,
+        "sites": 11,
+        "site_years": 35,
+        "consumer_labels": 68,
+        "within_cell_df": 153,
+        "variable_offset_cells": 28,
+        "variable_offset_sites": 10,
+        "parameters": 11,
+        "constant_columns": []
+      },
+      "offset_coefficient": 0.0375776662953462,
+      "site_bootstrap95": [
+        -0.023574486392720077,
+        0.1151210029555149
+      ],
+      "valid_bootstrap": 10000,
+      "leave_site_range": [
+        0.00908660068524748,
+        0.0568221442812725
+      ],
+      "leave_site_valid": 11,
+      "leave_consumer_range": [
+        0.00249833798163069,
+        0.0494040326264168
+      ],
+      "leave_consumer_valid": 68,
+      "all_coefficients": {
+        "baseline_log_visits": -0.6209330750892514,
+        "baseline_log_phenology": -0.07881889989251777,
+        "baseline_log_flowers": 0.03608445277058441,
+        "fixed_relative_loss": 0.10179906233141393,
+        "minimum_link_coverage": 0.005512282583481216,
+        "baseline_log_degree": 1.3024455471592522,
+        "log_degree_ratio": 1.7777888081927995,
+        "log_new_link_count": -0.24793741478326844,
+        "log_extra_loss": -0.042683054633157816,
+        "log_surplus": -0.06411473206508495,
+        "offset_per_tenth_initial_resource": 0.0375776662953462
+      },
+      "primary_positive": false
+    },
+    "secondary_symmetric_visit_change": {
+      "status": "COMPLETE",
+      "support": {
+        "rows": 188,
+        "sites": 11,
+        "site_years": 35,
+        "consumer_labels": 68,
+        "within_cell_df": 153,
+        "variable_offset_cells": 28,
+        "variable_offset_sites": 10,
+        "parameters": 11,
+        "constant_columns": []
+      },
+      "offset_coefficient": 0.02130683081696561,
+      "site_bootstrap95": [
+        -0.0019901498021646057,
+        0.05160447143753674
+      ],
+      "valid_bootstrap": 10000,
+      "leave_site_range": [
+        0.011882322746595664,
+        0.028138751061106224
+      ],
+      "leave_site_valid": 11,
+      "leave_consumer_range": [
+        0.007370591826579644,
+        0.026103307015754165
+      ],
+      "leave_consumer_valid": 68,
+      "all_coefficients": {
+        "baseline_log_visits": -0.19590281636386614,
+        "baseline_log_phenology": -0.052225260257384755,
+        "baseline_log_flowers": 0.014462694038249757,
+        "fixed_relative_loss": 0.03264405788362464,
+        "minimum_link_coverage": 0.2904296403525278,
+        "baseline_log_degree": 0.5196966688372533,
+        "log_degree_ratio": 0.7232852746330001,
+        "log_new_link_count": -0.11496621400055308,
+        "log_extra_loss": 0.07550990928333924,
+        "log_surplus": -0.03394428231514167,
+        "offset_per_tenth_initial_resource": 0.02130683081696561
+      },
+      "primary_positive": false
+    },
+    "secondary_no_contemporary_degree_controls": {
+      "status": "COMPLETE",
+      "support": {
+        "rows": 188,
+        "sites": 11,
+        "site_years": 35,
+        "consumer_labels": 68,
+        "within_cell_df": 153,
+        "variable_offset_cells": 28,
+        "variable_offset_sites": 10,
+        "parameters": 9,
+        "constant_columns": []
+      },
+      "offset_coefficient": 0.05312142561114921,
+      "site_bootstrap95": [
+        -0.009628070065341823,
+        0.14024478132561122
+      ],
+      "valid_bootstrap": 10000,
+      "leave_site_range": [
+        0.033762256614309476,
+        0.07577448393170146
+      ],
+      "leave_site_valid": 11,
+      "leave_consumer_range": [
+        0.019903796683899556,
+        0.06514199459923539
+      ],
+      "leave_consumer_valid": 68,
+      "all_coefficients": {
+        "baseline_log_visits": -0.4821869391612138,
+        "baseline_log_phenology": -0.1398483442261243,
+        "baseline_log_flowers": 0.031839072031563,
+        "fixed_relative_loss": -0.2048511027672118,
+        "minimum_link_coverage": -2.6999628571426815,
+        "baseline_log_degree": 0.252773920658412,
+        "log_extra_loss": -0.8702868960559159,
+        "log_surplus": -0.16150861512042067,
+        "offset_per_tenth_initial_resource": 0.05312142561114921
+      },
+      "primary_positive": false
+    },
+    "secondary_full_link_coverage": {
+      "status": "CONSTANT_CONTROL_HOLD",
+      "support": {
+        "rows": 167,
+        "sites": 11,
+        "site_years": 32,
+        "consumer_labels": 66,
+        "within_cell_df": 135,
+        "variable_offset_cells": 26,
+        "variable_offset_sites": 10,
+        "parameters": 11,
+        "constant_columns": [
+          4
+        ]
+      }
+    },
+    "secondary_target_phenology_control": {
+      "status": "COMPLETE",
+      "support": {
+        "rows": 188,
+        "sites": 11,
+        "site_years": 35,
+        "consumer_labels": 68,
+        "within_cell_df": 153,
+        "variable_offset_cells": 28,
+        "variable_offset_sites": 10,
+        "parameters": 12,
+        "constant_columns": []
+      },
+      "offset_coefficient": 0.044101785780043416,
+      "site_bootstrap95": [
+        -0.004893527426598364,
+        0.09929011442842622
+      ],
+      "valid_bootstrap": 10000,
+      "leave_site_range": [
+        0.014908475077265601,
+        0.0582532137692371
+      ],
+      "leave_site_valid": 11,
+      "leave_consumer_range": [
+        0.01882722801877877,
+        0.05488028517328473
+      ],
+      "leave_consumer_valid": 68,
+      "all_coefficients": {
+        "baseline_log_visits": -0.7041990414866234,
+        "baseline_log_phenology": 0.20209435991816033,
+        "baseline_log_flowers": 0.013107256620520494,
+        "fixed_relative_loss": 0.2294883710098576,
+        "minimum_link_coverage": -0.8049088987994526,
+        "baseline_log_degree": 0.5099494688710624,
+        "log_degree_ratio": 0.7892737700584135,
+        "log_new_link_count": -0.23755259721898858,
+        "log_extra_loss": 0.18893092940524242,
+        "log_surplus": -0.0836233400116422,
+        "target_phenology_change": 0.28755331974653736,
+        "offset_per_tenth_initial_resource": 0.044101785780043416
+      },
+      "primary_positive": false
+    },
+    "limits": "Retrospective conditional association among both-year recorded consumers losing fixed-link exposure. Abundance is effort-normalized recorded visitors; not population density or persistence. Target-year links and visitor records share detection/effort; adjusting link counts cannot identify causality. Within-cell comparisons are not forecasts; previous PR237 OOF HOLD and PR238 choice-reference FAIL unchanged. Site bootstrap conditional on species roster and one regional programme; species deletion sensitivity not independent species inference. No measured resource flux, causal nutrients, adaptive rewiring, or population rescue."
+  }
+}
