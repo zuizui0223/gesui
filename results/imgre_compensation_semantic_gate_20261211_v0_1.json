@@ -1,0 +1,46 @@
+{
+  "run_id": 48704628525,
+  "job_id": 149712556061,
+  "source_commit": "d6a3791533a3d615181832060341fca10654d7fa",
+  "artifact_id": 16483156123,
+  "reported_artifact_sha256": "95f773edda738aa2b046601116e6e7e8e2d5a66d9ff4fac0f55fdc2d964f726d",
+  "result": {
+    "status": "SEMANTIC_REPLAY_HOLD",
+    "source": {
+      "plant_rows": 3053,
+      "plots": 128,
+      "plot_years": 384,
+      "blocks": [
+        "2",
+        "4",
+        "6",
+        "8"
+      ],
+      "treatment_combinations": 32,
+      "sampled_quadrat_implicit_zeros": 1540,
+      "replay": {
+        "rawANPPstability": {
+          "finite": 128,
+          "max_scaled_abs_error": 3.767199771877785e-10,
+          "matched_1e_5": 128
+        },
+        "PlantAsynchrony": {
+          "finite": 128,
+          "max_scaled_abs_error": 0.21368591598131514,
+          "matched_1e_5": 0
+        },
+        "PlantRichness": {
+          "finite": 128,
+          "max_scaled_abs_error": 0.6,
+          "matched_1e_5": 8
+        }
+      },
+      "common_label_coverage_min_median_max": [
+        0.13534927332395685,
+        0.8550600703037867,
+        0.9905628197839682
+      ]
+    },
+    "model_fitted": false
+  }
+}
