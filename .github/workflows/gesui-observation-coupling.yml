@@ -1,0 +1,27 @@
+name: EuPPollNet fixed visit effort and observation coupling
+on:
+  push:
+    branches: [analysis/gesui-turnover-observation-coupling-20261211]
+    paths:
+      - 'analysis/20261211_observation_coupling/**'
+      - '.github/workflows/gesui-observation-coupling.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reference:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q numpy==1.26.4
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/20261211_observation_coupling/fit.py "${{ runner.temp }}/observation_coupling"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: observation-coupling-aggregate
+          path: ${{ runner.temp }}/observation_coupling/
+          retention-days: 90
