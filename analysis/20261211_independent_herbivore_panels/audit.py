@@ -13,7 +13,7 @@ def need(x,msg):
 def sha(b):return hashlib.sha256(b).hexdigest()
 def get(url,cap):
     p=urllib.parse.urlsplit(url);h=p.hostname or ""
-    need(p.scheme=="https" and not p.username and not p.password and (h=="figshare.com" or h.endswith(".figshare.com") or h.endswith(".figshareusercontent.com")),"non-Figshare source URL")
+    need(p.scheme=="https" and not p.username and not p.password and (h=="figshare.com" or h.endswith(".figshare.com") or h.endswith(".figshareusercontent.com") or h=="api.datacite.org"),"non-Figshare source URL")
     with urllib.request.urlopen(urllib.request.Request(url,headers={"User-Agent":UA,"Accept-Encoding":"identity"}),timeout=90) as r:
         b=r.read(cap+1);need(len(b)<=cap,"response byte cap")
         return b
@@ -71,7 +71,25 @@ def one(i,expected):
         lurl=(lic.get("url") or "") if isinstance(lic,dict) else ""
         print("METADATA_CHECK",json.dumps({"id":i,"version":version,"title":title,"latest_license":j.get("license"),"version_license":lic,"version_file_count":len(v.get("files") or []),"version_doi":v.get("doi")}),flush=True)
         if not lname and lurl:lname=lurl
-        need("cc by" in lname.lower() or "cc0" in lname.lower() or "https://creativecommons.org/licenses/by/" in lname.lower() or "https://creativecommons.org/publicdomain/zero/" in lname.lower() or "http://creativecommons.org/licenses/by/" in lname.lower(),"reuse license review")
+        def license_ok(s):
+            s=s.lower().strip()
+            return "cc by" in s or s in {"cc-by-4.0","cc0-1.0"} or "https://creativecommons.org/licenses/by/" in s or "https://creativecommons.org/publicdomain/zero/" in s or "http://creativecommons.org/licenses/by/" in s
+        if not license_ok(lname):
+            # Official DOI metadata fallback. Require the exact version and a matching rights URI.
+            dc={}
+            try:
+                d=get("https://api.datacite.org/dois/"+v["doi"],4*1024**2)
+                dj=json.loads(d)["data"]["attributes"]
+                need(dj.get("doi","").lower()==v["doi"].lower(),"DataCite version DOI mismatch")
+                dc={"doi":dj["doi"],"sha256":sha(d),"rightsList":dj.get("rightsList",[])}
+            except Exception as e:dc={"status":"DATACITE_HOLD","type":type(e).__name__,"reason":str(e)[:180]}
+            print("DATACITE_CHECK",json.dumps({"id":i,**dc},ensure_ascii=True),flush=True)
+            rights=[x.get("rightsUri") or x.get("rightsIdentifier") or "" for x in dc.get("rightsList",[])]
+            good=[x for x in rights if license_ok(x)]
+            if good:lname=good[0]
+        # Names and file sizes are public catalogue metadata; record even when rights are unresolved.
+        print("FILE_METADATA",json.dumps({"id":i,"files":[{"id":f.get("id"),"name":f.get("name"),"size":f.get("size"),"md5":f.get("computed_md5") or f.get("supplied_md5")} for f in v.get("files") or []]}),flush=True)
+        need(license_ok(lname),"reuse license review")
         need(not v.get("is_embargoed") and not v.get("is_confidential") and not v.get("is_metadata_record"),"public file gate")
         files=v.get("files",[]);need(files and sum(f["size"] for f in files)<=MAX,"file inventory cap")
         out={"status":"METADATA_PASS","id":i,"title":title,"doi":v.get("doi"),"version":version,"license":lname,"metadata_sha256":sha(ver),"files":[]}
