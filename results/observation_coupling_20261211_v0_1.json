@@ -1,0 +1,159 @@
+{
+  "run_id": 48703544891,
+  "job_id": 149708842095,
+  "source_commit": "f15b59e4991936eea548f63e3812661216c5f4ca",
+  "artifact_id": 16482456049,
+  "reported_artifact_sha256": "7078235bcb62d3ee213297ba9baa7e314c9a6e39cf3dfae8d1596f4e2a0c06dd",
+  "result": {
+    "status": "COMPLETE",
+    "receipt": {
+      "source_pins": {
+        "Interaction_data.csv.gz": [
+          2373239,
+          "876db2c6fc2aec465be0b69f735922800f202bb2",
+          "6e4e5399338d530462d8683b53a5e564d48e287e423be420c07d8046815ef38a"
+        ],
+        "Metadata.csv": [
+          28483,
+          "f9708e2f2b142ab2437a8be9d16e33aaefdef0ed",
+          "adb396f31e7e7e3257425872b92d56c1051ca05849c6228a39675a71364d4833"
+        ]
+      },
+      "source_counts": {
+        "raw_rows": 623476,
+        "method_excluded": 66085,
+        "unresolved_source": 441009,
+        "not_species_pair": 15187,
+        "species_pair_rows": 90707,
+        "first_day_excluded": 10480,
+        "corrupt_rows": 8
+      },
+      "invalid_utf8_bytes": 10,
+      "quarantined_studies": [
+        "14_Dupont",
+        "30_Smith"
+      ],
+      "rank_pairs": {
+        "species|genus": 8786,
+        "species|species": 90707,
+        "genus|species": 1853,
+        "species|family": 3553,
+        "genus|genus": 173,
+        "genus|family": 32,
+        "species|order": 726,
+        "genus|order": 13,
+        "family|genus": 3,
+        "species|superfamily": 26,
+        "variety|species": 15,
+        "species|subfamily": 1,
+        "family|species": 6
+      },
+      "candidate_site_years": 674,
+      "published_identifier_groups": 36
+    },
+    "panels": {
+      "annual": {
+        "source_gate_counts": {
+          "candidate_pairs": 91,
+          "taxon_coverage_HOLD": 37,
+          "consumer_below_fixed_draw": 135,
+          "qualified_pairs": 7,
+          "pair_below_two_consumers": 16,
+          "fewer_than_two_common_months": 49,
+          "fewer_than_three_observed_dates_each": 31,
+          "single_pooled_partner": 1
+        },
+        "result": {
+          "status": "SOURCE_SUPPORT_HOLD",
+          "support": {
+            "rows": 26,
+            "source_groups": 1,
+            "sites": 5,
+            "coordinate_pairs": 5,
+            "cells": 7,
+            "consumer_labels": 5,
+            "informative_rows": 25,
+            "rows_by_group": {
+              "22_Kallnik": 26
+            }
+          }
+        }
+      },
+      "within_year_interleaved": {
+        "source_gate_counts": {
+          "candidate_pairs": 674,
+          "fewer_than_three_observed_dates_each": 592,
+          "consumer_below_fixed_draw": 640,
+          "pair_below_two_consumers": 18,
+          "qualified_pairs": 29,
+          "taxon_coverage_HOLD": 35,
+          "single_pooled_partner": 1
+        },
+        "result": {
+          "status": "COMPLETE",
+          "support": {
+            "rows": 144,
+            "source_groups": 5,
+            "sites": 23,
+            "coordinate_pairs": 23,
+            "cells": 29,
+            "consumer_labels": 46,
+            "informative_rows": 142,
+            "rows_by_group": {
+              "20_Hoiss": 8,
+              "22_Kallnik": 58,
+              "47_Benadi": 53,
+              "48_Lara-Romero": 18,
+              "54_Lazaro": 7
+            }
+          },
+          "observed_MSE": [
+            0.18792622367735318,
+            0.1756382522244731,
+            0.20068436630020892
+          ],
+          "contrasts": {
+            "raw_link_count": {
+              "observed_gain": 0.06538721000416126,
+              "observed_group_bootstrap95": [
+                -0.018132892680053025,
+                0.15922637264501727
+              ],
+              "reference_gain_median": 0.22994769345584265,
+              "reference_gain_95_range": [
+                0.05490982972599807,
+                0.3646387811798433
+              ],
+              "reference_fraction_at_or_above_observed": 0.9698492462311558,
+              "observed_minus_reference_median": -0.1645604834516814,
+              "observed_groups_improved": 4
+            },
+            "fixed_10_visit_link_expectation": {
+              "observed_gain": -0.06788910229346135,
+              "observed_group_bootstrap95": [
+                -0.1522728275875893,
+                0.011866533752067254
+              ],
+              "reference_gain_median": -0.034676501444491636,
+              "reference_gain_95_range": [
+                -0.1309970722271965,
+                0.06218589472062905
+              ],
+              "reference_fraction_at_or_above_observed": 0.7638190954773869,
+              "observed_minus_reference_median": -0.03321260084896971,
+              "observed_groups_improved": 1
+            }
+          },
+          "raw_minus_fixed_observed_gain": 0.1332763122976226,
+          "raw_minus_fixed_group_bootstrap95": [
+            0.06461652754327396,
+            0.23481184323559778
+          ],
+          "reference_draws": 199,
+          "reference_is_conditional_not_p_value": true
+        }
+      }
+    },
+    "limits": "Conditional recorded visit-count variation, not effort-adjusted population abundance. Reference preserves every consumer/month period count and pooled monthly plant profile, so it can reproduce sampling coupling with no changed within-month partner distribution. Not an exchangeability test, causal fraction or an exact Spain null. Fixed-m expectation uses all recorded events to estimate rarefied diversity; not independently measured traits. Source identifiers may not certify field independence. Same-cell response means are part of target definition. No nutrient, adaptive choice or persistence inference. Prior long-term resource gate and all Spain results unchanged."
+  }
+}
