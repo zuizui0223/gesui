@@ -1,0 +1,69 @@
+name: Dated Sandre treatment-system registry and EEA retry
+on:
+  pull_request:
+    branches: ["analysis/gesui-aesn-historical-outfall-source-20261207"]
+    paths:
+      - "analysis/20261211_aesn_sandre_yearly_outfall_audit/**"
+      - ".github/workflows/gesui-aesn-sandre-yearly-outfall-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  sandre:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.5"
+      - run: pip install -q requests==2.32.5
+      - name: Restore signed prior receipts and capture dated French source schema
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/sandre_inputs"
+          mkdir -p "$root"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16026307564/zip > "$root/prior233.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16031188704/zip > "$root/prior234.zip"
+          python -m py_compile analysis/20261211_aesn_sandre_yearly_outfall_audit/fit.py
+          python -u analysis/20261211_aesn_sandre_yearly_outfall_audit/fit.py --work "$root" --out "$RUNNER_TEMP/sandre_audit"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-aesn-dated-sandre-audit
+          path: ${{ runner.temp }}/sandre_audit/
+          if-no-files-found: warn
+          retention-days: 90
+  eea_retry:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.5"
+      - run: pip install -q pandas==2.2.3 requests==2.32.5
+      - name: Repeat unchanged PR234 source-only gate
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/eea_inputs"
+          mkdir -p "$root"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16026307564/zip > "$root/prior233.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/13600769381/zip > "$root/inventory.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/13601649443/zip > "$root/qc2018.zip"
+          test "$(git hash-object analysis/20261207_aesn_historical_outfall_source/fit.py)" = "5c04984846014aa5aeb14b75faecc9570664c9ca"
+          python -u analysis/20261207_aesn_historical_outfall_source/fit.py --work "$root" --out "$RUNNER_TEMP/eea_audit"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-aesn-eea-source-retry
+          path: ${{ runner.temp }}/eea_audit/
+          if-no-files-found: warn
+          retention-days: 90
