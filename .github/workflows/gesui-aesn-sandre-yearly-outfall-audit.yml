@@ -58,7 +58,7 @@ jobs:
           gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16026307564/zip > "$root/prior233.zip"
           gh api repos/$GITHUB_REPOSITORY/actions/artifacts/13600769381/zip > "$root/inventory.zip"
           gh api repos/$GITHUB_REPOSITORY/actions/artifacts/13601649443/zip > "$root/qc2018.zip"
-          git hash-object analysis/20261207_aesn_historical_outfall_source/fit.py
+          test "$(git hash-object analysis/20261207_aesn_historical_outfall_source/fit.py)" = "5c04984846014aa5aeb14b75faecc9570664c9ca"
           python -u analysis/20261207_aesn_historical_outfall_source/fit.py --work "$root" --out "$RUNNER_TEMP/eea_audit"
       - uses: actions/upload-artifact@v4
         if: always()
