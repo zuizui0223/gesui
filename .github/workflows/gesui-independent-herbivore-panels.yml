@@ -1,0 +1,27 @@
+name: Independent herbivore resource panels source audit
+on:
+  push:
+    branches: [source/gesui-turnover-independent-herbivore-panels-20261211]
+    paths:
+      - 'analysis/20261211_independent_herbivore_panels/**'
+      - '.github/workflows/gesui-independent-herbivore-panels.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q openpyxl==3.1.5
+      - run: python -u analysis/20261211_independent_herbivore_panels/audit.py "${{ runner.temp }}/herbivore_panels"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: independent-herbivore-panels-audit
+          path: ${{ runner.temp }}/herbivore_panels/
+          retention-days: 90
