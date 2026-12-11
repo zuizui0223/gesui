@@ -62,13 +62,16 @@ def one(i,expected):
     try:
         raw=get(base,4*1024**2);j=json.loads(raw)
         need(j["id"]==i and (j.get("doi") or "").lower().startswith(expected["doi"]),"record identity")
-        title=j.get("title","");need(all(t in title.lower() for t in expected["title_tokens"]),"source title review")
+        title=j.get("title") or "";need(all(t in title.lower() for t in expected["title_tokens"]),"source title review")
         version=int(j["version"]);need(version>=1,"version")
         # Bind exact published version before opening files.
         ver=get(base+f"/versions/{version}",4*1024**2);v=json.loads(ver)
         need(v["id"]==i and int(v["version"])==version and (v.get("doi") or "").lower().startswith(expected["doi"]),"version identity")
-        lic=v.get("license") or {};lname=lic.get("name","") if isinstance(lic,dict) else str(lic)
-        need("cc by" in lname.lower() or "cc0" in lname.lower(),"reuse license review")
+        lic=v.get("license") or {};lname=(lic.get("name") or "") if isinstance(lic,dict) else str(lic)
+        lurl=(lic.get("url") or "") if isinstance(lic,dict) else ""
+        print("METADATA_CHECK",json.dumps({"id":i,"version":version,"title":title,"latest_license":j.get("license"),"version_license":lic,"version_file_count":len(v.get("files") or []),"version_doi":v.get("doi")}),flush=True)
+        if not lname and lurl:lname=lurl
+        need("cc by" in lname.lower() or "cc0" in lname.lower() or "https://creativecommons.org/licenses/by/" in lname.lower() or "https://creativecommons.org/publicdomain/zero/" in lname.lower() or "http://creativecommons.org/licenses/by/" in lname.lower(),"reuse license review")
         need(not v.get("is_embargoed") and not v.get("is_confidential") and not v.get("is_metadata_record"),"public file gate")
         files=v.get("files",[]);need(files and sum(f["size"] for f in files)<=MAX,"file inventory cap")
         out={"status":"METADATA_PASS","id":i,"title":title,"doi":v.get("doi"),"version":version,"license":lname,"metadata_sha256":sha(ver),"files":[]}
