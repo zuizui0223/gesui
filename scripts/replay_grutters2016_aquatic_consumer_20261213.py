@@ -16,7 +16,13 @@ def num(v):
 def read(z,name):
     raw=z.read(next(n for n in z.namelist() if Path(n).name==name))
     if hashlib.sha256(raw).hexdigest()!=PINS[name]:raise ValueError("SHA mismatch")
-    return list(csv.DictReader(io.StringIO(raw.decode("utf-8-sig")),delimiter="\t"))
+    s=raw.decode("utf-8-sig")
+    dialect=csv.Sniffer().sniff(s[:8192],delimiters=",;\t")
+    reader=csv.reader(io.StringIO(s),dialect=dialect)
+    h=next(reader); rr=[row for row in reader if any(row)]
+    if any(len(row)!=len(h) for row in rr):raise ValueError("Nonrectangular "+name)
+    print("SOURCE_SCHEMA",name,len(rr),repr(h),flush=True)
+    return [dict(zip(h,row)) for row in rr]
 def corr(x,y):
     return float(spearmanr(x,y).statistic)
 def stat(rows,a,b):
@@ -47,7 +53,7 @@ def prediction(rows):
 def main():
     p=argparse.ArgumentParser();p.add_argument("--zip",type=Path,required=True);p.add_argument("--out",type=Path,required=True);a=p.parse_args()
     with zipfile.ZipFile(a.zip) as z:r=read(z,"caterpillar.txt");p=read(z,"plantCNP.txt")
-    if (len(r),len(p))!=(92,33):raise ValueError("source row counts")
+    if (len(r),len(p))!=(92,33):raise ValueError("source row counts "+str((len(r),len(p))))
     C=defaultdict(list);T=defaultdict(list)
     for x in p:
         vals=[num(x[k]) for k in ("N%","P%","C%")]
