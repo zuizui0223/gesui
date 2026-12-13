@@ -1,0 +1,2418 @@
+{
+  "source": "10.5061/dryad.6djh9w10m",
+  "article": "10.1111/1365-2664.13833",
+  "pins": {
+    "Fertilizer_Experiment_1.xlsx": "5b6e5608fd8e7b2365f5ed52145300543ef2b8a28fd4c95271fd96d29b1a76f6",
+    "Fertilizer_Experiment_2.xlsx": "4367b71df7d4ba438e392376c2c82cb2fe84f142d82702cff9f0c47200b7b43b"
+  },
+  "identity_audit": {
+    "Fertilizer_Experiment_1.xlsx": {
+      "raw_n": 137,
+      "duplicate_or_missing_id_groups": {
+        "148": {
+          "n": 2,
+          "rows": [
+            {
+              "Number.1": 148,
+              "Myco": "No Mycorrhizae",
+              "Fertilizer": "High",
+              "Percent.Inhibition2": "NA",
+              "damage..mm2.": 0.5,
+              "damage2": 0.5,
+              "Atesome": 1,
+              "log_cat": "NA",
+              "Biomass": 0.86665,
+              "N_Percent1": 1.123205423,
+              "C_Percent2": 37.47323608,
+              "S_Percent3": 1.151477933,
+              "CNRatio": 33.36276245
+            },
+            {
+              "Number.1": 148,
+              "Myco": "No Mycorrhizae",
+              "Fertilizer": "High",
+              "Percent.Inhibition2": "NA",
+              "damage..mm2.": 0.5,
+              "damage2": 0.5,
+              "Atesome": 1,
+              "log_cat": "NA",
+              "Biomass": 0.86665,
+              "N_Percent1": 1.658950567,
+              "C_Percent2": 37.46557236,
+              "S_Percent3": 0.417448729,
+              "CNRatio": 22.58389854
+            }
+          ]
+        }
+      },
+      "unique_nonmissing_id_rows": 135,
+      "excluded_n": 2,
+      "selection": "post-HOLD strict singleton IDs only; no arbitrary de-duplication"
+    },
+    "Fertilizer_Experiment_2.xlsx": {
+      "raw_n": 81,
+      "duplicate_or_missing_id_groups": {},
+      "unique_nonmissing_id_rows": 81,
+      "excluded_n": 0,
+      "selection": "post-HOLD strict singleton IDs only; no arbitrary de-duplication"
+    }
+  },
+  "status": "POST_HOLD_SINGLETON_ID_SENSITIVITY_NOT_FULL_COHORT",
+  "overlap": {
+    "shared_pot_ids": 48,
+    "exact_shared_field_matches": 44,
+    "matching_ids": [
+      1,
+      3,
+      18,
+      22,
+      32,
+      35,
+      38,
+      42,
+      44,
+      47,
+      50,
+      53,
+      55,
+      60,
+      61,
+      69,
+      77,
+      78,
+      90,
+      94,
+      105,
+      109,
+      111,
+      119,
+      121,
+      122,
+      124,
+      125,
+      127,
+      128,
+      130,
+      132,
+      136,
+      137,
+      139,
+      146,
+      150,
+      156,
+      158,
+      160,
+      163,
+      198,
+      204,
+      212
+    ],
+    "conflicts": [
+      {
+        "pot": 89,
+        "different_fields": [
+          "Biomass"
+        ]
+      },
+      {
+        "pot": 96,
+        "different_fields": [
+          "Biomass"
+        ]
+      },
+      {
+        "pot": 114,
+        "different_fields": [
+          "Biomass"
+        ]
+      },
+      {
+        "pot": 171,
+        "different_fields": [
+          "Fertilizer",
+          "Biomass",
+          "N_Percent1",
+          "C_Percent2",
+          "S_Percent3",
+          "CNRatio",
+          "damage..mm2."
+        ]
+      }
+    ],
+    "total_unique_id_labels": 168
+  },
+  "tables": {
+    "Fertilizer_Experiment_1.xlsx": {
+      "cell_summary": {
+        "Mycorrhizae|High": {
+          "plant_biomass": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 0.6869010416666667
+          },
+          "leaf_N_percent": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 1.6528180432916666
+          },
+          "leaf_CN": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 25.236377330833335
+          },
+          "recorded_damage": {
+            "n_total": 24,
+            "n_observed": 13,
+            "n_missing": 11,
+            "mean": 2.8846153846153846
+          },
+          "protease_inhibition": {
+            "n_total": 24,
+            "n_observed": 20,
+            "n_missing": 4,
+            "mean": 14.8547932
+          },
+          "recorded_feeding_indicator": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 0.5416666666666666
+          },
+          "zero_filled_damage_sensitivity": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 1.5625
+          }
+        },
+        "Mycorrhizae|Low": {
+          "plant_biomass": {
+            "n_total": 21,
+            "n_observed": 21,
+            "n_missing": 0,
+            "mean": 0.40961638095238095
+          },
+          "leaf_N_percent": {
+            "n_total": 21,
+            "n_observed": 21,
+            "n_missing": 0,
+            "mean": 1.2510342656190476
+          },
+          "leaf_CN": {
+            "n_total": 21,
+            "n_observed": 21,
+            "n_missing": 0,
+            "mean": 32.52584957
+          },
+          "recorded_damage": {
+            "n_total": 21,
+            "n_observed": 8,
+            "n_missing": 13,
+            "mean": 2.6875
+          },
+          "protease_inhibition": {
+            "n_total": 21,
+            "n_observed": 14,
+            "n_missing": 7,
+            "mean": 12.242648142857142
+          },
+          "recorded_feeding_indicator": {
+            "n_total": 21,
+            "n_observed": 21,
+            "n_missing": 0,
+            "mean": 0.38095238095238093
+          },
+          "zero_filled_damage_sensitivity": {
+            "n_total": 21,
+            "n_observed": 21,
+            "n_missing": 0,
+            "mean": 1.0238095238095237
+          }
+        },
+        "Mycorrhizae|Medium": {
+          "plant_biomass": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 0.5769366666666667
+          },
+          "leaf_N_percent": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 1.1828352015
+          },
+          "leaf_CN": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 34.97334233791667
+          },
+          "recorded_damage": {
+            "n_total": 24,
+            "n_observed": 11,
+            "n_missing": 13,
+            "mean": 1.5
+          },
+          "protease_inhibition": {
+            "n_total": 24,
+            "n_observed": 14,
+            "n_missing": 10,
+            "mean": 19.714818392857143
+          },
+          "recorded_feeding_indicator": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 0.4583333333333333
+          },
+          "zero_filled_damage_sensitivity": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 0.6875
+          }
+        },
+        "No Mycorrhizae|High": {
+          "plant_biomass": {
+            "n_total": 23,
+            "n_observed": 23,
+            "n_missing": 0,
+            "mean": 0.9320993043478261
+          },
+          "leaf_N_percent": {
+            "n_total": 23,
+            "n_observed": 23,
+            "n_missing": 0,
+            "mean": 1.7454567551304347
+          },
+          "leaf_CN": {
+            "n_total": 23,
+            "n_observed": 23,
+            "n_missing": 0,
+            "mean": 24.029166016086958
+          },
+          "recorded_damage": {
+            "n_total": 23,
+            "n_observed": 16,
+            "n_missing": 7,
+            "mean": 4.875
+          },
+          "protease_inhibition": {
+            "n_total": 23,
+            "n_observed": 17,
+            "n_missing": 6,
+            "mean": 11.659218823529411
+          },
+          "recorded_feeding_indicator": {
+            "n_total": 23,
+            "n_observed": 23,
+            "n_missing": 0,
+            "mean": 0.6956521739130435
+          },
+          "zero_filled_damage_sensitivity": {
+            "n_total": 23,
+            "n_observed": 23,
+            "n_missing": 0,
+            "mean": 3.391304347826087
+          }
+        },
+        "No Mycorrhizae|Low": {
+          "plant_biomass": {
+            "n_total": 22,
+            "n_observed": 22,
+            "n_missing": 0,
+            "mean": 0.2198709090909091
+          },
+          "leaf_N_percent": {
+            "n_total": 22,
+            "n_observed": 22,
+            "n_missing": 0,
+            "mean": 1.4068630757272726
+          },
+          "leaf_CN": {
+            "n_total": 22,
+            "n_observed": 22,
+            "n_missing": 0,
+            "mean": 29.253018293181817
+          },
+          "recorded_damage": {
+            "n_total": 22,
+            "n_observed": 17,
+            "n_missing": 5,
+            "mean": 3.264705882352941
+          },
+          "protease_inhibition": {
+            "n_total": 22,
+            "n_observed": 12,
+            "n_missing": 10,
+            "mean": 12.152726833333332
+          },
+          "recorded_feeding_indicator": {
+            "n_total": 22,
+            "n_observed": 22,
+            "n_missing": 0,
+            "mean": 0.7727272727272727
+          },
+          "zero_filled_damage_sensitivity": {
+            "n_total": 22,
+            "n_observed": 22,
+            "n_missing": 0,
+            "mean": 2.522727272727273
+          }
+        },
+        "No Mycorrhizae|Medium": {
+          "plant_biomass": {
+            "n_total": 21,
+            "n_observed": 21,
+            "n_missing": 0,
+            "mean": 0.5893942857142858
+          },
+          "leaf_N_percent": {
+            "n_total": 21,
+            "n_observed": 21,
+            "n_missing": 0,
+            "mean": 1.3195980484761904
+          },
+          "leaf_CN": {
+            "n_total": 21,
+            "n_observed": 21,
+            "n_missing": 0,
+            "mean": 31.327972307142858
+          },
+          "recorded_damage": {
+            "n_total": 21,
+            "n_observed": 13,
+            "n_missing": 8,
+            "mean": 5.5
+          },
+          "protease_inhibition": {
+            "n_total": 21,
+            "n_observed": 15,
+            "n_missing": 6,
+            "mean": 14.078538333333334
+          },
+          "recorded_feeding_indicator": {
+            "n_total": 21,
+            "n_observed": 21,
+            "n_missing": 0,
+            "mean": 0.6190476190476191
+          },
+          "zero_filled_damage_sensitivity": {
+            "n_total": 21,
+            "n_observed": 21,
+            "n_missing": 0,
+            "mean": 3.4047619047619047
+          }
+        }
+      },
+      "contrasts": {
+        "plant_biomass": {
+          "myco_vs_no_myco": {
+            "High": {
+              "n": [
+                24,
+                23
+              ],
+              "means": [
+                0.6869010416666667,
+                0.9320993043478261
+              ],
+              "difference": -0.2451982626811594,
+              "pot_bootstrap_descriptive_95": [
+                -0.37426805253623197,
+                -0.11374601449275368
+              ],
+              "log_response_ratio": -0.3052491210453287,
+              "logRR_bootstrap_descriptive_95": [
+                -0.4724713710596488,
+                -0.1411302524577314
+              ]
+            },
+            "Low": {
+              "n": [
+                21,
+                22
+              ],
+              "means": [
+                0.40961638095238095,
+                0.2198709090909091
+              ],
+              "difference": 0.18974547186147186,
+              "pot_bootstrap_descriptive_95": [
+                0.08815449783549786,
+                0.29356796103896104
+              ],
+              "log_response_ratio": 0.6221804682131982,
+              "logRR_bootstrap_descriptive_95": [
+                0.31296664398915747,
+                0.9076248136230451
+              ]
+            },
+            "Medium": {
+              "n": [
+                24,
+                21
+              ],
+              "means": [
+                0.5769366666666667,
+                0.5893942857142858
+              ],
+              "difference": -0.012457619047619106,
+              "pot_bootstrap_descriptive_95": [
+                -0.11119470238095241,
+                0.08810047619047612
+              ],
+              "log_response_ratio": -0.02136287782616664,
+              "logRR_bootstrap_descriptive_95": [
+                -0.19342715484420145,
+                0.15266033491342357
+              ]
+            }
+          },
+          "fertilizer_vs_high_within_myco": {
+            "Mycorrhizae": {
+              "Low": {
+                "n": [
+                  21,
+                  24
+                ],
+                "means": [
+                  0.40961638095238095,
+                  0.6869010416666667
+                ],
+                "difference": -0.2772846607142857,
+                "pot_bootstrap_descriptive_95": [
+                  -0.4016088154761905,
+                  -0.15061247023809526
+                ],
+                "log_response_ratio": -0.5169691722085296,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.782783895075888,
+                  -0.26957836342828784
+                ]
+              },
+              "Medium": {
+                "n": [
+                  24,
+                  24
+                ],
+                "means": [
+                  0.5769366666666667,
+                  0.6869010416666667
+                ],
+                "difference": -0.109964375,
+                "pot_bootstrap_descriptive_95": [
+                  -0.22206458333333334,
+                  -0.0018124999999999947
+                ],
+                "log_response_ratio": -0.17445774035267742,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.3536145366554609,
+                  -0.002705878442151623
+                ]
+              }
+            },
+            "No Mycorrhizae": {
+              "Low": {
+                "n": [
+                  22,
+                  23
+                ],
+                "means": [
+                  0.2198709090909091,
+                  0.9320993043478261
+                ],
+                "difference": -0.712228395256917,
+                "pot_bootstrap_descriptive_95": [
+                  -0.8166445375494071,
+                  -0.6078316363636365
+                ],
+                "log_response_ratio": -1.4443987614670566,
+                "logRR_bootstrap_descriptive_95": [
+                  -1.6786023990482561,
+                  -1.2262162088533604
+                ]
+              },
+              "Medium": {
+                "n": [
+                  21,
+                  23
+                ],
+                "means": [
+                  0.5893942857142858,
+                  0.9320993043478261
+                ],
+                "difference": -0.3427050186335403,
+                "pot_bootstrap_descriptive_95": [
+                  -0.4596469233954452,
+                  -0.22463997929606616
+                ],
+                "log_response_ratio": -0.4583439835718395,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.614490332790976,
+                  -0.3017145564132573
+                ]
+              }
+            }
+          }
+        },
+        "leaf_N_percent": {
+          "myco_vs_no_myco": {
+            "High": {
+              "n": [
+                24,
+                23
+              ],
+              "means": [
+                1.6528180432916666,
+                1.7454567551304347
+              ],
+              "difference": -0.09263871183876815,
+              "pot_bootstrap_descriptive_95": [
+                -0.3172410937101451,
+                0.12053105589855062
+              ],
+              "log_response_ratio": -0.054534536068260496,
+              "logRR_bootstrap_descriptive_95": [
+                -0.18616816291884905,
+                0.07067699400689646
+              ]
+            },
+            "Low": {
+              "n": [
+                21,
+                22
+              ],
+              "means": [
+                1.2510342656190476,
+                1.4068630757272726
+              ],
+              "difference": -0.15582881010822502,
+              "pot_bootstrap_descriptive_95": [
+                -0.36296963019047634,
+                0.03538586492640694
+              ],
+              "log_response_ratio": -0.1173918352346662,
+              "logRR_bootstrap_descriptive_95": [
+                -0.26193622912567854,
+                0.0271800395662061
+              ]
+            },
+            "Medium": {
+              "n": [
+                24,
+                21
+              ],
+              "means": [
+                1.1828352015,
+                1.3195980484761904
+              ],
+              "difference": -0.13676284697619034,
+              "pot_bootstrap_descriptive_95": [
+                -0.26886662083333346,
+                -0.00916643627380953
+              ],
+              "log_response_ratio": -0.10941291178263321,
+              "logRR_bootstrap_descriptive_95": [
+                -0.21562855803200773,
+                -0.007198692090843979
+              ]
+            }
+          },
+          "fertilizer_vs_high_within_myco": {
+            "Mycorrhizae": {
+              "Low": {
+                "n": [
+                  21,
+                  24
+                ],
+                "means": [
+                  1.2510342656190476,
+                  1.6528180432916666
+                ],
+                "difference": -0.40178377767261897,
+                "pot_bootstrap_descriptive_95": [
+                  -0.5748303278214286,
+                  -0.21763128336309512
+                ],
+                "log_response_ratio": -0.27851111443401766,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.3934969423543388,
+                  -0.15459400649111646
+                ]
+              },
+              "Medium": {
+                "n": [
+                  24,
+                  24
+                ],
+                "means": [
+                  1.1828352015,
+                  1.6528180432916666
+                ],
+                "difference": -0.4699828417916665,
+                "pot_bootstrap_descriptive_95": [
+                  -0.6498317006249998,
+                  -0.2885685438750001
+                ],
+                "log_response_ratio": -0.33456746641315843,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.4573345214076869,
+                  -0.2073461574751452
+                ]
+              }
+            },
+            "No Mycorrhizae": {
+              "Low": {
+                "n": [
+                  22,
+                  23
+                ],
+                "means": [
+                  1.4068630757272726,
+                  1.7454567551304347
+                ],
+                "difference": -0.3385936794031621,
+                "pot_bootstrap_descriptive_95": [
+                  -0.5702226322786563,
+                  -0.1019805734980237
+                ],
+                "log_response_ratio": -0.21565381526761185,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.36621228140430506,
+                  -0.06411839242526081
+                ]
+              },
+              "Medium": {
+                "n": [
+                  21,
+                  23
+                ],
+                "means": [
+                  1.3195980484761904,
+                  1.7454567551304347
+                ],
+                "difference": -0.4258587066542443,
+                "pot_bootstrap_descriptive_95": [
+                  -0.6079606350103519,
+                  -0.24864347895859207
+                ],
+                "log_response_ratio": -0.27968909069878567,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.3941170935526907,
+                  -0.1663015781515188
+                ]
+              }
+            }
+          }
+        },
+        "leaf_CN": {
+          "myco_vs_no_myco": {
+            "High": {
+              "n": [
+                24,
+                23
+              ],
+              "means": [
+                25.236377330833335,
+                24.029166016086958
+              ],
+              "difference": 1.2072113147463774,
+              "pot_bootstrap_descriptive_95": [
+                -2.212113684456522,
+                4.684754927119567
+              ],
+              "log_response_ratio": 0.04901815528359045,
+              "logRR_bootstrap_descriptive_95": [
+                -0.09059812906980579,
+                0.1941645380774029
+              ]
+            },
+            "Low": {
+              "n": [
+                21,
+                22
+              ],
+              "means": [
+                32.52584957,
+                29.253018293181817
+              ],
+              "difference": 3.272831276818181,
+              "pot_bootstrap_descriptive_95": [
+                -0.55643619664502,
+                7.090535821320351
+              ],
+              "log_response_ratio": 0.10605238671542512,
+              "logRR_bootstrap_descriptive_95": [
+                -0.018240537551100104,
+                0.22905435894649762
+              ]
+            },
+            "Medium": {
+              "n": [
+                24,
+                21
+              ],
+              "means": [
+                34.97334233791667,
+                31.327972307142858
+              ],
+              "difference": 3.6453700307738117,
+              "pot_bootstrap_descriptive_95": [
+                -0.22011144517857417,
+                7.891933033452386
+              ],
+              "log_response_ratio": 0.11007474141784984,
+              "logRR_bootstrap_descriptive_95": [
+                -0.006818897256195579,
+                0.2355032778757584
+              ]
+            }
+          },
+          "fertilizer_vs_high_within_myco": {
+            "Mycorrhizae": {
+              "Low": {
+                "n": [
+                  21,
+                  24
+                ],
+                "means": [
+                  32.52584957,
+                  25.236377330833335
+                ],
+                "difference": 7.289472239166663,
+                "pot_bootstrap_descriptive_95": [
+                  3.468819399702383,
+                  11.173649202916671
+                ],
+                "log_response_ratio": 0.25374864609768216,
+                "logRR_bootstrap_descriptive_95": [
+                  0.11987649996967657,
+                  0.3897919304023672
+                ]
+              },
+              "Medium": {
+                "n": [
+                  24,
+                  24
+                ],
+                "means": [
+                  34.97334233791667,
+                  25.236377330833335
+                ],
+                "difference": 9.736965007083334,
+                "pot_bootstrap_descriptive_95": [
+                  5.5852607349999985,
+                  13.972823779166667
+                ],
+                "log_response_ratio": 0.3262996253180806,
+                "logRR_bootstrap_descriptive_95": [
+                  0.1863031309380801,
+                  0.4659636588116486
+                ]
+              }
+            },
+            "No Mycorrhizae": {
+              "Low": {
+                "n": [
+                  22,
+                  23
+                ],
+                "means": [
+                  29.253018293181817,
+                  24.029166016086958
+                ],
+                "difference": 5.22385227709486,
+                "pot_bootstrap_descriptive_95": [
+                  1.8304928897233204,
+                  8.728968992233202
+                ],
+                "log_response_ratio": 0.1967144146658474,
+                "logRR_bootstrap_descriptive_95": [
+                  0.06885103314165683,
+                  0.3306991921845176
+                ]
+              },
+              "Medium": {
+                "n": [
+                  21,
+                  23
+                ],
+                "means": [
+                  31.327972307142858,
+                  24.029166016086958
+                ],
+                "difference": 7.2988062910559,
+                "pot_bootstrap_descriptive_95": [
+                  3.9451770667701886,
+                  10.747619455093172
+                ],
+                "log_response_ratio": 0.26524303918382114,
+                "logRR_bootstrap_descriptive_95": [
+                  0.14443053921345114,
+                  0.3922482943909369
+                ]
+              }
+            }
+          }
+        },
+        "recorded_damage": {
+          "myco_vs_no_myco": {
+            "High": {
+              "n": [
+                13,
+                16
+              ],
+              "means": [
+                2.8846153846153846,
+                4.875
+              ],
+              "difference": -1.9903846153846154,
+              "pot_bootstrap_descriptive_95": [
+                -5.461538461538462,
+                0.9975961538461542
+              ],
+              "log_response_ratio": -0.524728528934982,
+              "logRR_bootstrap_descriptive_95": [
+                -1.2770950691548986,
+                0.3368510962582507
+              ]
+            },
+            "Low": {
+              "n": [
+                8,
+                17
+              ],
+              "means": [
+                2.6875,
+                3.264705882352941
+              ],
+              "difference": -0.5772058823529411,
+              "pot_bootstrap_descriptive_95": [
+                -3.5625,
+                3.25
+              ],
+              "log_response_ratio": -0.1945582832423916,
+              "logRR_bootstrap_descriptive_95": [
+                -1.666596326274049,
+                0.797574425034773
+              ]
+            },
+            "Medium": {
+              "n": [
+                11,
+                13
+              ],
+              "means": [
+                1.5,
+                5.5
+              ],
+              "difference": -4,
+              "pot_bootstrap_descriptive_95": [
+                -7.79020979020979,
+                -1.062937062937063
+              ],
+              "log_response_ratio": -1.2992829841302609,
+              "logRR_bootstrap_descriptive_95": [
+                -2.03413089388915,
+                -0.48787188307658147
+              ]
+            }
+          },
+          "fertilizer_vs_high_within_myco": {
+            "Mycorrhizae": {
+              "Low": {
+                "n": [
+                  8,
+                  13
+                ],
+                "means": [
+                  2.6875,
+                  2.8846153846153846
+                ],
+                "difference": -0.19711538461538458,
+                "pot_bootstrap_descriptive_95": [
+                  -3.168269230769231,
+                  3.5096153846153846
+                ],
+                "log_response_ratio": -0.07078018206104723,
+                "logRR_bootstrap_descriptive_95": [
+                  -1.5834624260308396,
+                  0.9335325383086612
+                ]
+              },
+              "Medium": {
+                "n": [
+                  11,
+                  13
+                ],
+                "means": [
+                  1.5,
+                  2.8846153846153846
+                ],
+                "difference": -1.3846153846153846,
+                "pot_bootstrap_descriptive_95": [
+                  -3.2272727272727275,
+                  0.03146853146853146
+                ],
+                "log_response_ratio": -0.6539264674066639,
+                "logRR_bootstrap_descriptive_95": [
+                  -1.3258500115149825,
+                  0.02045061047129084
+                ]
+              }
+            },
+            "No Mycorrhizae": {
+              "Low": {
+                "n": [
+                  17,
+                  16
+                ],
+                "means": [
+                  3.264705882352941,
+                  4.875
+                ],
+                "difference": -1.6102941176470589,
+                "pot_bootstrap_descriptive_95": [
+                  -5.080882352941177,
+                  1.7077205882352944
+                ],
+                "log_response_ratio": -0.4009504277536378,
+                "logRR_bootstrap_descriptive_95": [
+                  -1.1412184049818663,
+                  0.4874967866932527
+                ]
+              },
+              "Medium": {
+                "n": [
+                  13,
+                  16
+                ],
+                "means": [
+                  5.5,
+                  4.875
+                ],
+                "difference": 0.625,
+                "pot_bootstrap_descriptive_95": [
+                  -3.6538461538461537,
+                  5.20673076923077
+                ],
+                "log_response_ratio": 0.12062798778861472,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.7791246237532963,
+                  1.0385702477012426
+                ]
+              }
+            }
+          }
+        },
+        "protease_inhibition": {
+          "myco_vs_no_myco": {
+            "High": {
+              "n": [
+                20,
+                17
+              ],
+              "means": [
+                14.8547932,
+                11.659218823529411
+              ],
+              "difference": 3.1955743764705886,
+              "pot_bootstrap_descriptive_95": [
+                -3.501707961764705,
+                11.221342423529412
+              ],
+              "log_response_ratio": 0.2422254051678075,
+              "logRR_bootstrap_descriptive_95": [
+                -0.2876585580784631,
+                0.7819906726883021
+              ]
+            },
+            "Low": {
+              "n": [
+                14,
+                12
+              ],
+              "means": [
+                12.242648142857142,
+                12.152726833333332
+              ],
+              "difference": 0.08992130952380961,
+              "pot_bootstrap_descriptive_95": [
+                -12.310640047619046,
+                11.17953225
+              ],
+              "log_response_ratio": 0.00737202989140407,
+              "logRR_bootstrap_descriptive_95": [
+                -1.0018485591594222,
+                0.9491874467338706
+              ]
+            },
+            "Medium": {
+              "n": [
+                14,
+                15
+              ],
+              "means": [
+                19.714818392857143,
+                14.078538333333334
+              ],
+              "difference": 5.636280059523809,
+              "pot_bootstrap_descriptive_95": [
+                -3.047332157142856,
+                13.856829957142855
+              ],
+              "log_response_ratio": 0.3367190218763221,
+              "logRR_bootstrap_descriptive_95": [
+                -0.18562692585190246,
+                0.9026227297095619
+              ]
+            }
+          },
+          "fertilizer_vs_high_within_myco": {
+            "Mycorrhizae": {
+              "Low": {
+                "n": [
+                  14,
+                  20
+                ],
+                "means": [
+                  12.242648142857142,
+                  14.8547932
+                ],
+                "difference": -2.6121450571428575,
+                "pot_bootstrap_descriptive_95": [
+                  -12.90858637142857,
+                  7.914530885714285
+                ],
+                "log_response_ratio": -0.19339698235485267,
+                "logRR_bootstrap_descriptive_95": [
+                  -1.0589818016653894,
+                  0.528731845547826
+                ]
+              },
+              "Medium": {
+                "n": [
+                  14,
+                  20
+                ],
+                "means": [
+                  19.714818392857143,
+                  14.8547932
+                ],
+                "difference": 4.860025192857144,
+                "pot_bootstrap_descriptive_95": [
+                  -4.532715899999998,
+                  13.785635257142857
+                ],
+                "log_response_ratio": 0.28304796808536664,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.2560195940821229,
+                  0.8428366942026921
+                ]
+              }
+            },
+            "No Mycorrhizae": {
+              "Low": {
+                "n": [
+                  12,
+                  17
+                ],
+                "means": [
+                  12.152726833333332,
+                  11.659218823529411
+                ],
+                "difference": 0.4935080098039215,
+                "pot_bootstrap_descriptive_95": [
+                  -7.2927919264705885,
+                  11.166463161764705
+                ],
+                "log_response_ratio": 0.04145639292155081,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.7536659635780735,
+                  0.7346973122263293
+                ]
+              },
+              "Medium": {
+                "n": [
+                  15,
+                  17
+                ],
+                "means": [
+                  14.078538333333334,
+                  11.659218823529411
+                ],
+                "difference": 2.4193195098039233,
+                "pot_bootstrap_descriptive_95": [
+                  -4.314275847058823,
+                  9.600182274509804
+                ],
+                "log_response_ratio": 0.1885543513768521,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.38458274171173096,
+                  0.7105547597102546
+                ]
+              }
+            }
+          }
+        },
+        "recorded_feeding_indicator": {
+          "myco_vs_no_myco": {
+            "High": {
+              "n": [
+                24,
+                23
+              ],
+              "means": [
+                0.5416666666666666,
+                0.6956521739130435
+              ],
+              "difference": -0.15398550724637683,
+              "pot_bootstrap_descriptive_95": [
+                -0.411231884057971,
+                0.14130434782608692
+              ],
+              "log_response_ratio": -0.25019897919704054,
+              "logRR_bootstrap_descriptive_95": [
+                -0.789774016249017,
+                0.20875481386211003
+              ]
+            },
+            "Low": {
+              "n": [
+                21,
+                22
+              ],
+              "means": [
+                0.38095238095238093,
+                0.7727272727272727
+              ],
+              "difference": -0.3917748917748918,
+              "pot_bootstrap_descriptive_95": [
+                -0.670995670995671,
+                -0.11255411255411252
+              ],
+              "log_response_ratio": -0.7072517867414874,
+              "logRR_bootstrap_descriptive_95": [
+                -1.511624602411657,
+                -0.19464204118199518
+              ]
+            },
+            "Medium": {
+              "n": [
+                24,
+                21
+              ],
+              "means": [
+                0.4583333333333333,
+                0.6190476190476191
+              ],
+              "difference": -0.16071428571428575,
+              "pot_bootstrap_descriptive_95": [
+                -0.4404761904761904,
+                0.13690476190476197
+              ],
+              "log_response_ratio": -0.3005854772876889,
+              "logRR_bootstrap_descriptive_95": [
+                -0.9602099658089904,
+                0.24116205681688788
+              ]
+            }
+          },
+          "fertilizer_vs_high_within_myco": {
+            "Mycorrhizae": {
+              "Low": {
+                "n": [
+                  21,
+                  24
+                ],
+                "means": [
+                  0.38095238095238093,
+                  0.5416666666666666
+                ],
+                "difference": -0.1607142857142857,
+                "pot_bootstrap_descriptive_95": [
+                  -0.4404761904761905,
+                  0.13095238095238093
+                ],
+                "log_response_ratio": -0.3519764231571781,
+                "logRR_bootstrap_descriptive_95": [
+                  -1.1657515915057381,
+                  0.28768207245178085
+                ]
+              },
+              "Medium": {
+                "n": [
+                  24,
+                  24
+                ],
+                "means": [
+                  0.4583333333333333,
+                  0.5416666666666666
+                ],
+                "difference": -0.08333333333333331,
+                "pot_bootstrap_descriptive_95": [
+                  -0.37499999999999994,
+                  0.20833333333333331
+                ],
+                "log_response_ratio": -0.1670540846631662,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.78845736036427,
+                  0.4054651081081644
+                ]
+              }
+            },
+            "No Mycorrhizae": {
+              "Low": {
+                "n": [
+                  22,
+                  23
+                ],
+                "means": [
+                  0.7727272727272727,
+                  0.6956521739130435
+                ],
+                "difference": 0.07707509881422925,
+                "pot_bootstrap_descriptive_95": [
+                  -0.18972332015810278,
+                  0.3399209486166008
+                ],
+                "log_response_ratio": 0.10507638438726871,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.26092988698034797,
+                  0.47976983382867927
+                ]
+              },
+              "Medium": {
+                "n": [
+                  21,
+                  23
+                ],
+                "means": [
+                  0.6190476190476191,
+                  0.6956521739130435
+                ],
+                "difference": -0.07660455486542439,
+                "pot_bootstrap_descriptive_95": [
+                  -0.34989648033126297,
+                  0.20082815734989645
+                ],
+                "log_response_ratio": -0.11666758657251775,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.6021754023542187,
+                  0.3141153295199365
+                ]
+              }
+            }
+          }
+        },
+        "zero_filled_damage_sensitivity": {
+          "myco_vs_no_myco": {
+            "High": {
+              "n": [
+                24,
+                23
+              ],
+              "means": [
+                1.5625,
+                3.391304347826087
+              ],
+              "difference": -1.828804347826087,
+              "pot_bootstrap_descriptive_95": [
+                -4.390398550724638,
+                0.4755434782608696
+              ],
+              "log_response_ratio": -0.7749275081320225,
+              "logRR_bootstrap_descriptive_95": [
+                -1.7332229667754822,
+                0.2643538199608724
+              ]
+            },
+            "Low": {
+              "n": [
+                21,
+                22
+              ],
+              "means": [
+                1.0238095238095237,
+                2.522727272727273
+              ],
+              "difference": -1.4989177489177492,
+              "pot_bootstrap_descriptive_95": [
+                -3.420995670995671,
+                0.3755411255411254
+              ],
+              "log_response_ratio": -0.901810069983879,
+              "logRR_bootstrap_descriptive_95": [
+                -2.7568403652716422,
+                0.20636871657678887
+              ]
+            },
+            "Medium": {
+              "n": [
+                24,
+                21
+              ],
+              "means": [
+                0.6875,
+                3.4047619047619047
+              ],
+              "difference": -2.7172619047619047,
+              "pot_bootstrap_descriptive_95": [
+                -5.398809523809524,
+                -0.5565476190476191
+              ],
+              "log_response_ratio": -1.5998684614179497,
+              "logRR_bootstrap_descriptive_95": [
+                -2.55284075992671,
+                -0.5179430915348547
+              ]
+            }
+          },
+          "fertilizer_vs_high_within_myco": {
+            "Mycorrhizae": {
+              "Low": {
+                "n": [
+                  21,
+                  24
+                ],
+                "means": [
+                  1.0238095238095237,
+                  1.5625
+                ],
+                "difference": -0.5386904761904763,
+                "pot_bootstrap_descriptive_95": [
+                  -2.0386904761904763,
+                  1.2232142857142856
+                ],
+                "log_response_ratio": -0.4227566052182255,
+                "logRR_bootstrap_descriptive_95": [
+                  -2.2900063107871858,
+                  0.7792763342898841
+                ]
+              },
+              "Medium": {
+                "n": [
+                  24,
+                  24
+                ],
+                "means": [
+                  0.6875,
+                  1.5625
+                ],
+                "difference": -0.875,
+                "pot_bootstrap_descriptive_95": [
+                  -2.0625,
+                  0.10416666666666663
+                ],
+                "log_response_ratio": -0.8209805520698302,
+                "logRR_bootstrap_descriptive_95": [
+                  -1.7805861686299298,
+                  0.13353139262452257
+                ]
+              }
+            },
+            "No Mycorrhizae": {
+              "Low": {
+                "n": [
+                  22,
+                  23
+                ],
+                "means": [
+                  2.522727272727273,
+                  3.391304347826087
+                ],
+                "difference": -0.868577075098814,
+                "pot_bootstrap_descriptive_95": [
+                  -3.6324110671936762,
+                  1.6452569169960474
+                ],
+                "log_response_ratio": -0.29587404336636897,
+                "logRR_bootstrap_descriptive_95": [
+                  -1.1225976876505044,
+                  0.6920214346344601
+                ]
+              },
+              "Medium": {
+                "n": [
+                  21,
+                  23
+                ],
+                "means": [
+                  3.4047619047619047,
+                  3.391304347826087
+                ],
+                "difference": 0.013457556935817738,
+                "pot_bootstrap_descriptive_95": [
+                  -3.2774327122153215,
+                  3.2898550724637676
+                ],
+                "log_response_ratio": 0.003960401216096914,
+                "logRR_bootstrap_descriptive_95": [
+                  -1.0541605260972757,
+                  1.0183123462664665
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "Fertilizer_Experiment_2.xlsx": {
+      "cell_summary": {
+        "Mycorrhizae|Fish Emulsion": {
+          "plant_biomass": {
+            "n_total": 8,
+            "n_observed": 8,
+            "n_missing": 0,
+            "mean": 0.69491625
+          },
+          "leaf_N_percent": {
+            "n_total": 8,
+            "n_observed": 8,
+            "n_missing": 0,
+            "mean": 2.209470488
+          },
+          "leaf_CN": {
+            "n_total": 8,
+            "n_observed": 8,
+            "n_missing": 0,
+            "mean": 17.63314104
+          },
+          "recorded_damage": {
+            "n_total": 8,
+            "n_observed": 3,
+            "n_missing": 5,
+            "mean": 1.8333333333333333
+          },
+          "protease_inhibition": {
+            "n_total": 8,
+            "n_observed": 7,
+            "n_missing": 1,
+            "mean": 26.371865857142858
+          }
+        },
+        "Mycorrhizae|Fox Farm": {
+          "plant_biomass": {
+            "n_total": 9,
+            "n_observed": 9,
+            "n_missing": 0,
+            "mean": 0.54907
+          },
+          "leaf_N_percent": {
+            "n_total": 9,
+            "n_observed": 9,
+            "n_missing": 0,
+            "mean": 1.9317397973333332
+          },
+          "leaf_CN": {
+            "n_total": 9,
+            "n_observed": 9,
+            "n_missing": 0,
+            "mean": 27.428007655555554
+          },
+          "recorded_damage": {
+            "n_total": 9,
+            "n_observed": 4,
+            "n_missing": 5,
+            "mean": 3.75
+          },
+          "protease_inhibition": {
+            "n_total": 9,
+            "n_observed": 7,
+            "n_missing": 2,
+            "mean": 10.078337142857142
+          }
+        },
+        "Mycorrhizae|High": {
+          "plant_biomass": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 0.687458125
+          },
+          "leaf_N_percent": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 1.6528180432916666
+          },
+          "leaf_CN": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 25.236377330833335
+          },
+          "recorded_damage": {
+            "n_total": 24,
+            "n_observed": 13,
+            "n_missing": 11,
+            "mean": 2.8846153846153846
+          },
+          "protease_inhibition": {
+            "n_total": 24,
+            "n_observed": 20,
+            "n_missing": 4,
+            "mean": 14.8547932
+          }
+        },
+        "No Mycorrhizae|Fish Emulsion": {
+          "plant_biomass": {
+            "n_total": 8,
+            "n_observed": 8,
+            "n_missing": 0,
+            "mean": 0.78102725
+          },
+          "leaf_N_percent": {
+            "n_total": 8,
+            "n_observed": 8,
+            "n_missing": 0,
+            "mean": 2.1792030185
+          },
+          "leaf_CN": {
+            "n_total": 8,
+            "n_observed": 8,
+            "n_missing": 0,
+            "mean": 18.226703405
+          },
+          "recorded_damage": {
+            "n_total": 8,
+            "n_observed": 4,
+            "n_missing": 4,
+            "mean": 4.125
+          },
+          "protease_inhibition": {
+            "n_total": 8,
+            "n_observed": 7,
+            "n_missing": 1,
+            "mean": 44.20732042857143
+          }
+        },
+        "No Mycorrhizae|Fox Farm": {
+          "plant_biomass": {
+            "n_total": 8,
+            "n_observed": 8,
+            "n_missing": 0,
+            "mean": 0.51682125
+          },
+          "leaf_N_percent": {
+            "n_total": 8,
+            "n_observed": 8,
+            "n_missing": 0,
+            "mean": 3.26581896825
+          },
+          "leaf_CN": {
+            "n_total": 8,
+            "n_observed": 8,
+            "n_missing": 0,
+            "mean": 13.352342605625001
+          },
+          "recorded_damage": {
+            "n_total": 8,
+            "n_observed": 6,
+            "n_missing": 2,
+            "mean": 16.333333333333332
+          },
+          "protease_inhibition": {
+            "n_total": 8,
+            "n_observed": 5,
+            "n_missing": 3,
+            "mean": 25.88284
+          }
+        },
+        "No Mycorrhizae|High": {
+          "plant_biomass": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 0.9319795416666666
+          },
+          "leaf_N_percent": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 1.7306909734583333
+          },
+          "leaf_CN": {
+            "n_total": 24,
+            "n_observed": 24,
+            "n_missing": 0,
+            "mean": 24.193506202916666
+          },
+          "recorded_damage": {
+            "n_total": 24,
+            "n_observed": 17,
+            "n_missing": 7,
+            "mean": 4.617647058823529
+          },
+          "protease_inhibition": {
+            "n_total": 24,
+            "n_observed": 17,
+            "n_missing": 7,
+            "mean": 11.659218823529411
+          }
+        }
+      },
+      "contrasts": {
+        "plant_biomass": {
+          "myco_vs_no_myco": {
+            "Fish Emulsion": {
+              "n": [
+                8,
+                8
+              ],
+              "means": [
+                0.69491625,
+                0.78102725
+              ],
+              "difference": -0.08611099999999994,
+              "pot_bootstrap_descriptive_95": [
+                -0.3114674999999999,
+                0.14714074999999993
+              ],
+              "log_response_ratio": -0.1168187056896481,
+              "logRR_bootstrap_descriptive_95": [
+                -0.42024543082795757,
+                0.21298149221093185
+              ]
+            },
+            "Fox Farm": {
+              "n": [
+                9,
+                8
+              ],
+              "means": [
+                0.54907,
+                0.51682125
+              ],
+              "difference": 0.03224874999999994,
+              "pot_bootstrap_descriptive_95": [
+                -0.18165486111111112,
+                0.2790258333333333
+              ],
+              "log_response_ratio": 0.060528867891144304,
+              "logRR_bootstrap_descriptive_95": [
+                -0.39927581099793996,
+                0.46500237340758455
+              ]
+            },
+            "High": {
+              "n": [
+                24,
+                24
+              ],
+              "means": [
+                0.687458125,
+                0.9319795416666666
+              ],
+              "difference": -0.2445214166666666,
+              "pot_bootstrap_descriptive_95": [
+                -0.37094204166666667,
+                -0.1209902083333333
+              ],
+              "log_response_ratio": -0.3043099448484505,
+              "logRR_bootstrap_descriptive_95": [
+                -0.465771420079354,
+                -0.15029189433439405
+              ]
+            }
+          },
+          "fertilizer_vs_high_within_myco": {
+            "Mycorrhizae": {
+              "Fish Emulsion": {
+                "n": [
+                  8,
+                  24
+                ],
+                "means": [
+                  0.69491625,
+                  0.687458125
+                ],
+                "difference": 0.007458124999999982,
+                "pot_bootstrap_descriptive_95": [
+                  -0.15461541666666667,
+                  0.168736875
+                ],
+                "log_response_ratio": 0.010790416111744765,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.2374277641104028,
+                  0.23650501517447844
+                ]
+              },
+              "Fox Farm": {
+                "n": [
+                  9,
+                  24
+                ],
+                "means": [
+                  0.54907,
+                  0.687458125
+                ],
+                "difference": -0.13838812500000008,
+                "pot_bootstrap_descriptive_95": [
+                  -0.33268444444444445,
+                  0.11273944444444439
+                ],
+                "log_response_ratio": -0.22477498065953347,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.6270794181613815,
+                  0.15834266854795878
+                ]
+              }
+            },
+            "No Mycorrhizae": {
+              "Fish Emulsion": {
+                "n": [
+                  8,
+                  24
+                ],
+                "means": [
+                  0.78102725,
+                  0.9319795416666666
+                ],
+                "difference": -0.15095229166666668,
+                "pot_bootstrap_descriptive_95": [
+                  -0.35770570833333337,
+                  0.05566091666666673
+                ],
+                "log_response_ratio": -0.17670082304705761,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.46930791026709895,
+                  0.058418900080935136
+                ]
+              },
+              "Fox Farm": {
+                "n": [
+                  8,
+                  24
+                ],
+                "means": [
+                  0.51682125,
+                  0.9319795416666666
+                ],
+                "difference": -0.4151582916666666,
+                "pot_bootstrap_descriptive_95": [
+                  -0.5512162083333334,
+                  -0.281976625
+                ],
+                "log_response_ratio": -0.5896137933991282,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.8289120133998521,
+                  -0.3816379619890395
+                ]
+              }
+            }
+          }
+        },
+        "leaf_N_percent": {
+          "myco_vs_no_myco": {
+            "Fish Emulsion": {
+              "n": [
+                8,
+                8
+              ],
+              "means": [
+                2.209470488,
+                2.1792030185
+              ],
+              "difference": 0.030267469500000033,
+              "pot_bootstrap_descriptive_95": [
+                -0.3610830008749999,
+                0.4041646419999996
+              ],
+              "log_response_ratio": 0.013793666517951076,
+              "logRR_bootstrap_descriptive_95": [
+                -0.16317355502426148,
+                0.19163253338112993
+              ]
+            },
+            "Fox Farm": {
+              "n": [
+                9,
+                8
+              ],
+              "means": [
+                1.9317397973333332,
+                3.26581896825
+              ],
+              "difference": -1.3340791709166668,
+              "pot_bootstrap_descriptive_95": [
+                -2.165999339180556,
+                -0.38667803654166644
+              ],
+              "log_response_ratio": -0.5250895175664769,
+              "logRR_bootstrap_descriptive_95": [
+                -0.9300661507960882,
+                -0.1562903882785162
+              ]
+            },
+            "High": {
+              "n": [
+                24,
+                24
+              ],
+              "means": [
+                1.6528180432916666,
+                1.7306909734583333
+              ],
+              "difference": -0.07787293016666674,
+              "pot_bootstrap_descriptive_95": [
+                -0.2990085703333334,
+                0.1366013513333333
+              ],
+              "log_response_ratio": -0.04603899926496002,
+              "logRR_bootstrap_descriptive_95": [
+                -0.17631890707559034,
+                0.08026132212478167
+              ]
+            }
+          },
+          "fertilizer_vs_high_within_myco": {
+            "Mycorrhizae": {
+              "Fish Emulsion": {
+                "n": [
+                  8,
+                  24
+                ],
+                "means": [
+                  2.209470488,
+                  1.6528180432916666
+                ],
+                "difference": 0.5566524447083334,
+                "pot_bootstrap_descriptive_95": [
+                  0.28642278325000015,
+                  0.8210729781666668
+                ],
+                "log_response_ratio": 0.2902711525049357,
+                "logRR_bootstrap_descriptive_95": [
+                  0.1519737265699765,
+                  0.42603992769907784
+                ]
+              },
+              "Fox Farm": {
+                "n": [
+                  9,
+                  24
+                ],
+                "means": [
+                  1.9317397973333332,
+                  1.6528180432916666
+                ],
+                "difference": 0.27892175404166664,
+                "pot_bootstrap_descriptive_95": [
+                  -0.3468050310277777,
+                  0.9438094205694445
+                ],
+                "log_response_ratio": 0.15593931012435983,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.2318529859192109,
+                  0.4615458082669221
+                ]
+              }
+            },
+            "No Mycorrhizae": {
+              "Fish Emulsion": {
+                "n": [
+                  8,
+                  24
+                ],
+                "means": [
+                  2.1792030185,
+                  1.7306909734583333
+                ],
+                "difference": 0.44851204504166664,
+                "pot_bootstrap_descriptive_95": [
+                  0.10772856087500005,
+                  0.7923007308749999
+                ],
+                "log_response_ratio": 0.23043848672202477,
+                "logRR_bootstrap_descriptive_95": [
+                  0.0577558053968984,
+                  0.3907106908051906
+                ]
+              },
+              "Fox Farm": {
+                "n": [
+                  8,
+                  24
+                ],
+                "means": [
+                  3.26581896825,
+                  1.7306909734583333
+                ],
+                "difference": 1.5351279947916667,
+                "pot_bootstrap_descriptive_95": [
+                  0.7963470020833332,
+                  2.0625476513333334
+                ],
+                "log_response_ratio": 0.6349898284258768,
+                "logRR_bootstrap_descriptive_95": [
+                  0.3750966437764528,
+                  0.8106690116303733
+                ]
+              }
+            }
+          }
+        },
+        "leaf_CN": {
+          "myco_vs_no_myco": {
+            "Fish Emulsion": {
+              "n": [
+                8,
+                8
+              ],
+              "means": [
+                17.63314104,
+                18.226703405
+              ],
+              "difference": -0.5935623649999968,
+              "pot_bootstrap_descriptive_95": [
+                -4.3226736825,
+                2.8358578687500007
+              ],
+              "log_response_ratio": -0.03310759378932456,
+              "logRR_bootstrap_descriptive_95": [
+                -0.23135871375218955,
+                0.16152725709648783
+              ]
+            },
+            "Fox Farm": {
+              "n": [
+                9,
+                8
+              ],
+              "means": [
+                27.428007655555554,
+                13.352342605625001
+              ],
+              "difference": 14.075665049930553,
+              "pot_bootstrap_descriptive_95": [
+                2.705085461416669,
+                25.561337668027775
+              ],
+              "log_response_ratio": 0.7198728230077784,
+              "logRR_bootstrap_descriptive_95": [
+                0.14105062883751932,
+                1.2393779882096039
+              ]
+            },
+            "High": {
+              "n": [
+                24,
+                24
+              ],
+              "means": [
+                25.236377330833335,
+                24.193506202916666
+              ],
+              "difference": 1.0428711279166691,
+              "pot_bootstrap_descriptive_95": [
+                -2.4124649670833342,
+                4.537335791666667
+              ],
+              "log_response_ratio": 0.042202240051514746,
+              "logRR_bootstrap_descriptive_95": [
+                -0.09796458707789249,
+                0.18214201856054044
+              ]
+            }
+          },
+          "fertilizer_vs_high_within_myco": {
+            "Mycorrhizae": {
+              "Fish Emulsion": {
+                "n": [
+                  8,
+                  24
+                ],
+                "means": [
+                  17.63314104,
+                  25.236377330833335
+                ],
+                "difference": -7.603236290833333,
+                "pot_bootstrap_descriptive_95": [
+                  -10.928884929583337,
+                  -4.3497263175
+                ],
+                "log_response_ratio": -0.3585063534497133,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.5143040617114748,
+                  -0.2040853013174688
+                ]
+              },
+              "Fox Farm": {
+                "n": [
+                  9,
+                  24
+                ],
+                "means": [
+                  27.428007655555554,
+                  25.236377330833335
+                ],
+                "difference": 2.191630324722219,
+                "pot_bootstrap_descriptive_95": [
+                  -7.507398364166669,
+                  12.965560951666664
+                ],
+                "log_response_ratio": 0.08327817005426348,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.33717598770618074,
+                  0.42373764468656233
+                ]
+              }
+            },
+            "No Mycorrhizae": {
+              "Fish Emulsion": {
+                "n": [
+                  8,
+                  24
+                ],
+                "means": [
+                  18.226703405,
+                  24.193506202916666
+                ],
+                "difference": -5.966802797916667,
+                "pot_bootstrap_descriptive_95": [
+                  -9.54031888916667,
+                  -2.2272902741666663
+                ],
+                "log_response_ratio": -0.2831965196088742,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.46659746282543874,
+                  -0.10254391172347029
+                ]
+              },
+              "Fox Farm": {
+                "n": [
+                  8,
+                  24
+                ],
+                "means": [
+                  13.352342605625001,
+                  24.193506202916666
+                ],
+                "difference": -10.841163597291665,
+                "pot_bootstrap_descriptive_95": [
+                  -15.780692975583333,
+                  -3.940193931083332
+                ],
+                "log_response_ratio": -0.5943924129020004,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.9574870542647697,
+                  -0.18267864168078124
+                ]
+              }
+            }
+          }
+        },
+        "recorded_damage": {
+          "myco_vs_no_myco": {
+            "Fish Emulsion": {
+              "n": [
+                3,
+                4
+              ],
+              "means": [
+                1.8333333333333333,
+                4.125
+              ],
+              "difference": -2.291666666666667,
+              "pot_bootstrap_descriptive_95": [
+                -6.916666666666667,
+                1.0833333333333335
+              ],
+              "log_response_ratio": -0.8109302162163288,
+              "logRR_bootstrap_descriptive_95": [
+                -1.75539182505718,
+                0.6931471805599453
+              ]
+            },
+            "Fox Farm": {
+              "n": [
+                4,
+                6
+              ],
+              "means": [
+                3.75,
+                16.333333333333332
+              ],
+              "difference": -12.583333333333332,
+              "pot_bootstrap_descriptive_95": [
+                -19.25,
+                -5.083333333333333
+              ],
+              "log_response_ratio": -1.4714521694601974,
+              "logRR_bootstrap_descriptive_95": [
+                -2.4756042571256867,
+                -0.6567795363890705
+              ]
+            },
+            "High": {
+              "n": [
+                13,
+                17
+              ],
+              "means": [
+                2.8846153846153846,
+                4.617647058823529
+              ],
+              "difference": -1.7330316742081444,
+              "pot_bootstrap_descriptive_95": [
+                -4.920814479638009,
+                1.0837104072398192
+              ],
+              "log_response_ratio": -0.4704937052173182,
+              "logRR_bootstrap_descriptive_95": [
+                -1.2278452405324178,
+                0.3647242527822415
+              ]
+            }
+          },
+          "fertilizer_vs_high_within_myco": {
+            "Mycorrhizae": {
+              "Fish Emulsion": {
+                "n": [
+                  3,
+                  13
+                ],
+                "means": [
+                  1.8333333333333333,
+                  2.8846153846153846
+                ],
+                "difference": -1.0512820512820513,
+                "pot_bootstrap_descriptive_95": [
+                  -2.974358974358974,
+                  0.6025641025641024
+                ],
+                "log_response_ratio": -0.4532557719445129,
+                "logRR_bootstrap_descriptive_95": [
+                  -1.2163953243244932,
+                  0.29873190863836585
+                ]
+              },
+              "Fox Farm": {
+                "n": [
+                  4,
+                  13
+                ],
+                "means": [
+                  3.75,
+                  2.8846153846153846
+                ],
+                "difference": 0.8653846153846154,
+                "pot_bootstrap_descriptive_95": [
+                  -2.019230769230769,
+                  4.153846153846153
+                ],
+                "log_response_ratio": 0.26236426446749106,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.7814397877056236,
+                  1.0868474470885232
+                ]
+              }
+            },
+            "No Mycorrhizae": {
+              "Fish Emulsion": {
+                "n": [
+                  4,
+                  17
+                ],
+                "means": [
+                  4.125,
+                  4.617647058823529
+                ],
+                "difference": -0.492647058823529,
+                "pot_bootstrap_descriptive_95": [
+                  -5.036764705882353,
+                  4.632352941176471
+                ],
+                "log_response_ratio": -0.11281926094550228,
+                "logRR_bootstrap_descriptive_95": [
+                  -1.5206424136509693,
+                  0.9511312365348752
+                ]
+              },
+              "Fox Farm": {
+                "n": [
+                  6,
+                  17
+                ],
+                "means": [
+                  16.333333333333332,
+                  4.617647058823529
+                ],
+                "difference": 11.715686274509803,
+                "pot_bootstrap_descriptive_95": [
+                  4.215686274509805,
+                  18.88235294117647
+                ],
+                "log_response_ratio": 1.2633227287103703,
+                "logRR_bootstrap_descriptive_95": [
+                  0.5264702409135067,
+                  2.1075807083517826
+                ]
+              }
+            }
+          }
+        },
+        "protease_inhibition": {
+          "myco_vs_no_myco": {
+            "Fish Emulsion": {
+              "n": [
+                7,
+                7
+              ],
+              "means": [
+                26.371865857142858,
+                44.20732042857143
+              ],
+              "difference": -17.83545457142857,
+              "pot_bootstrap_descriptive_95": [
+                -42.875249999999994,
+                5.53964214285714
+              ],
+              "log_response_ratio": -0.5165926412515518,
+              "logRR_bootstrap_descriptive_95": [
+                -1.099402460964018,
+                0.21272060542398186
+              ]
+            },
+            "Fox Farm": {
+              "n": [
+                7,
+                5
+              ],
+              "means": [
+                10.078337142857142,
+                25.88284
+              ],
+              "difference": -15.80450285714286,
+              "pot_bootstrap_descriptive_95": [
+                -30.382955714285714,
+                -2.0643651428571417
+              ]
+            },
+            "High": {
+              "n": [
+                20,
+                17
+              ],
+              "means": [
+                14.8547932,
+                11.659218823529411
+              ],
+              "difference": 3.1955743764705886,
+              "pot_bootstrap_descriptive_95": [
+                -3.501707961764705,
+                11.221342423529412
+              ],
+              "log_response_ratio": 0.2422254051678075,
+              "logRR_bootstrap_descriptive_95": [
+                -0.2876585580784631,
+                0.7819906726883021
+              ]
+            }
+          },
+          "fertilizer_vs_high_within_myco": {
+            "Mycorrhizae": {
+              "Fish Emulsion": {
+                "n": [
+                  7,
+                  20
+                ],
+                "means": [
+                  26.371865857142858,
+                  14.8547932
+                ],
+                "difference": 11.517072657142858,
+                "pot_bootstrap_descriptive_95": [
+                  -0.10987573571428655,
+                  22.055394428571432
+                ],
+                "log_response_ratio": 0.5739751670954159,
+                "logRR_bootstrap_descriptive_95": [
+                  -0.005323682399630362,
+                  1.09235102501515
+                ]
+              },
+              "Fox Farm": {
+                "n": [
+                  7,
+                  20
+                ],
+                "means": [
+                  10.078337142857142,
+                  14.8547932
+                ],
+                "difference": -4.776456057142857,
+                "pot_bootstrap_descriptive_95": [
+                  -16.017152535714285,
+                  5.785184457142858
+                ]
+              }
+            },
+            "No Mycorrhizae": {
+              "Fish Emulsion": {
+                "n": [
+                  7,
+                  17
+                ],
+                "means": [
+                  44.20732042857143,
+                  11.659218823529411
+                ],
+                "difference": 32.54810160504202,
+                "pot_bootstrap_descriptive_95": [
+                  10.493632168067226,
+                  55.35756998319328
+                ],
+                "log_response_ratio": 1.332793213514775,
+                "logRR_bootstrap_descriptive_95": [
+                  0.5988600180117767,
+                  1.8924783525046294
+                ]
+              },
+              "Fox Farm": {
+                "n": [
+                  5,
+                  17
+                ],
+                "means": [
+                  25.88284,
+                  11.659218823529411
+                ],
+                "difference": 14.22362117647059,
+                "pot_bootstrap_descriptive_95": [
+                  2.969012470588238,
+                  26.67347294117647
+                ],
+                "log_response_ratio": 0.7974830184496273,
+                "logRR_bootstrap_descriptive_95": [
+                  0.20729954488312197,
+                  1.316150163682257
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "unresolved_fields": [
+    "log_cat/logs lack original codebook definition; no weight back-transformation or larval growth inference",
+    "Atesome denotes visible feeding, or death before visible feeding; handling mortality cannot be separated",
+    "damage2 zero fill is source-coded sensitivity, not confirmed zero consumption",
+    "No individual survival counts per dish; cannot calculate survival or unconditional larval biomass"
+  ],
+  "boundary": [
+    "Original pot experimental unit, two caterpillars on one excised leaf",
+    "Separate tables, no cross-table pooling or independence claim",
+    "Conditional recorded damage with missingness; contrast intervals are descriptive pot resamples, not multiplicity-adjusted or blocked original analyses",
+    "Fertilizer quantity simultaneously changes N P K; no isolated N causal contrast",
+    "Plant biomass is not measured food available to each assay larva; no conversion efficiency or wastewater exposure"
+  ],
+  "verified_run": 49091031541
+}
