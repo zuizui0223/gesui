@@ -1,0 +1,33 @@
+name: Fertilizer mycorrhiza pot endpoint replay
+on:
+  push:
+    branches: [analysis/consumer-nutrient-cross-study-20261213]
+    paths:
+      - scripts/replay_getman_pickering2021_pot_endpoints_20261213.py
+      - .github/workflows/gesui-getman-pickering2021-replay.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  pot-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl==3.1.5
+      - uses: actions/download-artifact@v4
+        with:
+          name: consumer-nutrient-source-audit
+          github-token: ${{ github.token }}
+          run-id: 49089460449
+          path: work/pinned_consumer_sources
+      - run: python scripts/replay_getman_pickering2021_pot_endpoints_20261213.py --zip work/pinned_consumer_sources/fertilizer_mycorrhiza/source.zip --out work/mycorrhiza_replay/result.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fertilizer-mycorrhiza-pot-replay
+          path: work/mycorrhiza_replay/
+          retention-days: 90
