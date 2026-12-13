@@ -1,0 +1,27 @@
+name: Swiss taxon-constrained morphology partition
+on:
+  push:
+    branches: [analysis/gesui-turnover-swiss-morphology-partition-20261213]
+    paths:
+      - 'analysis/20261213_swiss_lakes/morphology_partition.py'
+      - '.github/workflows/gesui-swiss-morphology-partition.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  partition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q openpyxl==3.1.5 numpy==1.26.4
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/20261213_swiss_lakes/morphology_partition.py "${{ runner.temp }}/morphology_partition"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: swiss-morphology-partition
+          path: ${{ runner.temp }}/morphology_partition/
+          retention-days: 90
