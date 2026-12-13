@@ -1,0 +1,837 @@
+{
+  "run_id": 49059292317,
+  "job_id": 150906798665,
+  "source_commit": "fc5956405e0852ebfc74908fc7664d3f2e71d623",
+  "artifact_id": 16652609736,
+  "reported_artifact_digest": "sha256:b1669ee18b90f4cf2e96c1e3a89c2cb54dc2359254d246e03ecf830a0f0563d5",
+  "original_source_sha256": "24eb1c1395f8c8c5ccbb4d1a39df61be69f42ceff0b44f0b9ab468507cd68dfc",
+  "result": {
+    "status": "COMPLETE",
+    "source": {
+      "columns": {
+        "year": "Year",
+        "month": "Month",
+        "temp": "Temp",
+        "tp": "TP",
+        "daphnia": "Daphnia",
+        "diatom": "Diatoms",
+        "green": "Greens",
+        "crypto": "Cryptomonas",
+        "unicells": "Unicells",
+        "other_algae": "Other.algae",
+        "cyano": "Bluegreens"
+      },
+      "header": [
+        "Year",
+        "Month",
+        "Temp",
+        "TP",
+        "pH",
+        "Cryptomonas",
+        "Diatoms",
+        "Greens",
+        "Bluegreens",
+        "Unicells",
+        "Other.algae",
+        "Conochilus",
+        "Cyclops",
+        "Daphnia",
+        "Diaptomus",
+        "Epischura",
+        "Leptodora",
+        "Neomysis",
+        "Non.daphnid.cladocerans",
+        "Non.colonial.rotifers"
+      ],
+      "months": 396,
+      "missing": {
+        "year": 0,
+        "month": 0,
+        "temp": 1,
+        "tp": 4,
+        "daphnia": 8,
+        "diatom": 3,
+        "green": 3,
+        "crypto": 3,
+        "unicells": 3,
+        "other_algae": 3,
+        "cyano": 3
+      },
+      "recorded_zeros": {
+        "year": 0,
+        "month": 0,
+        "temp": 0,
+        "tp": 0,
+        "daphnia": 117,
+        "diatom": 0,
+        "green": 37,
+        "crypto": 119,
+        "unicells": 0,
+        "other_algae": 1,
+        "cyano": 182
+      }
+    },
+    "panels": {
+      "strict_diatom_green": {
+        "native_food_groups": [
+          "diatom",
+          "green"
+        ],
+        "state_summary": {
+          "diversion_1962_1968": {
+            "months": 77,
+            "median_tp_native": 61.66666667,
+            "median_algal_quantity_native": 2185510.7466,
+            "median_food_fraction": 0.011718925343379889,
+            "median_daphnia_native": 0
+          },
+          "transition_1969_1975": {
+            "months": 80,
+            "median_tp_native": 19.791923075,
+            "median_algal_quantity_native": 432635.197752,
+            "median_food_fraction": 0.07685695635572203,
+            "median_daphnia_native": 0
+          },
+          "later_1976_1994": {
+            "months": 227,
+            "median_tp_native": 18.24583333,
+            "median_algal_quantity_native": 385472.96907800005,
+            "median_food_fraction": 0.12731865114012755,
+            "median_daphnia_native": 1.945375
+          }
+        },
+        "annual_same_month_accounting": {
+          "all": {
+            "n": 379,
+            "years": 32,
+            "year_equal_mean": {
+              "total": 0.2869364313808167,
+              "within_food_class": 0.19236368539941948,
+              "between_food_classes": 0.09457274598139719
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.25422477953744343,
+                0.31982937285727336
+              ],
+              "within_food_class": [
+                0.16224599800783723,
+                0.22353796260727626
+              ],
+              "between_food_classes": [
+                0.07796775562975863,
+                0.1127665740787929
+              ]
+            },
+            "food_and_total_opposite_n": 145,
+            "food_decline_total_gain_n": 68
+          },
+          "diversion_1962_1968": {
+            "n": 67,
+            "years": 6,
+            "year_equal_mean": {
+              "total": 0.3171945793461578,
+              "within_food_class": 0.2578229187252834,
+              "between_food_classes": 0.05937166062087443
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.26492377110367343,
+                0.37389292286934755
+              ],
+              "within_food_class": [
+                0.18094076321006977,
+                0.33470507424049706
+              ],
+              "between_food_classes": [
+                0.03224573983032322,
+                0.09351723360125852
+              ]
+            },
+            "food_and_total_opposite_n": 37,
+            "food_decline_total_gain_n": 19
+          },
+          "transition_1969_1975": {
+            "n": 72,
+            "years": 6,
+            "year_equal_mean": {
+              "total": 0.25105919687797795,
+              "within_food_class": 0.15890630618597643,
+              "between_food_classes": 0.09215289069200154
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.1535204033035372,
+                0.3535374312623923
+              ],
+              "within_food_class": [
+                0.09197398181003706,
+                0.22745200672514862
+              ],
+              "between_food_classes": [
+                0.04787381095910433,
+                0.13988792391704277
+              ]
+            },
+            "food_and_total_opposite_n": 24,
+            "food_decline_total_gain_n": 9
+          },
+          "later_1976_1994": {
+            "n": 216,
+            "years": 18,
+            "year_equal_mean": {
+              "total": 0.29240244265434245,
+              "within_food_class": 0.18959849619961722,
+              "between_food_classes": 0.1028039464547252
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.2571452601581963,
+                0.3281395513835286
+              ],
+              "within_food_class": [
+                0.15700140652266467,
+                0.22465235456403934
+              ],
+              "between_food_classes": [
+                0.08577759487774202,
+                0.1218146048767134
+              ]
+            },
+            "food_and_total_opposite_n": 77,
+            "food_decline_total_gain_n": 38
+          }
+        },
+        "adjacent_month_accounting": {
+          "all": {
+            "n": 389,
+            "years": 33,
+            "year_equal_mean": {
+              "total": 0.26931976300618615,
+              "within_food_class": 0.18137105305069287,
+              "between_food_classes": 0.08794870995549327
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.24259444405232622,
+                0.2949920946654535
+              ],
+              "within_food_class": [
+                0.15786213319574077,
+                0.20547772546766066
+              ],
+              "between_food_classes": [
+                0.06911634440372598,
+                0.1078903073269777
+              ]
+            },
+            "food_and_total_opposite_n": 150,
+            "food_decline_total_gain_n": 69
+          },
+          "diversion_1962_1968": {
+            "n": 77,
+            "years": 7,
+            "year_equal_mean": {
+              "total": 0.21885982222277237,
+              "within_food_class": 0.17632892270963893,
+              "between_food_classes": 0.042530899513133415
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.15916042352262524,
+                0.2772407504404842
+              ],
+              "within_food_class": [
+                0.12601454895369155,
+                0.22568657984562956
+              ],
+              "between_food_classes": [
+                0.018245495597719746,
+                0.07119302299193978
+              ]
+            },
+            "food_and_total_opposite_n": 33,
+            "food_decline_total_gain_n": 16
+          },
+          "transition_1969_1975": {
+            "n": 83,
+            "years": 7,
+            "year_equal_mean": {
+              "total": 0.2903044471827879,
+              "within_food_class": 0.17208050219487972,
+              "between_food_classes": 0.11822394498790822
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.22752230175777066,
+                0.34385460479943025
+              ],
+              "within_food_class": [
+                0.13620738351517708,
+                0.2086820273261631
+              ],
+              "between_food_classes": [
+                0.0733473629121258,
+                0.1625758659628959
+              ]
+            },
+            "food_and_total_opposite_n": 30,
+            "food_decline_total_gain_n": 13
+          },
+          "later_1976_1994": {
+            "n": 227,
+            "years": 19,
+            "year_equal_mean": {
+              "total": 0.28081227837003264,
+              "within_food_class": 0.18820847300858332,
+              "between_food_classes": 0.09260380536144933
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.2516786002694676,
+                0.3099166507140007
+              ],
+              "within_food_class": [
+                0.15403338910467224,
+                0.22250695711422191
+              ],
+              "between_food_classes": [
+                0.07041985976410366,
+                0.11593028294734976
+              ]
+            },
+            "food_and_total_opposite_n": 85,
+            "food_decline_total_gain_n": 40
+          }
+        },
+        "next_month": {
+          "status": "COMPLETE",
+          "held_months": 178,
+          "held_years": 15,
+          "MSE": {
+            "base": 0.8041514386155825,
+            "total": 0.8078991030971778,
+            "food": 0.83265573989942
+          },
+          "folds": [
+            {
+              "years": [
+                1980,
+                1984
+              ],
+              "n": 60,
+              "train": 185,
+              "MSE": [
+                0.8272523353978231,
+                0.8525009597890261,
+                0.866303173026128
+              ],
+              "food_over_total": -0.016190261229169334
+            },
+            {
+              "years": [
+                1985,
+                1989
+              ],
+              "n": 60,
+              "train": 245,
+              "MSE": [
+                0.7523656330026988,
+                0.7620618767912835,
+                0.8217906346056708
+              ],
+              "food_over_total": -0.0783778320808799
+            },
+            {
+              "years": [
+                1990,
+                1994
+              ],
+              "n": 58,
+              "train": 305,
+              "MSE": [
+                0.824309856558158,
+                0.8022165110301466,
+                0.8035724650217553
+              ],
+              "food_over_total": -0.0016902593912802022
+            }
+          ],
+          "contrasts": {
+            "total_over_base": {
+              "gain": -0.00466039641494298,
+              "block_bootstrap95_descriptive": [
+                -0.03215195924850004,
+                0.017454926459431717
+              ],
+              "years_improved": 7
+            },
+            "food_over_total": {
+              "gain": -0.030643228476594064,
+              "block_bootstrap95_descriptive": [
+                -0.07361160014451996,
+                -0.00972262343606835
+              ],
+              "years_improved": 4
+            }
+          },
+          "primary_consistent_positive": false
+        },
+        "three_month_sensitivity": {
+          "status": "COMPLETE",
+          "held_months": 178,
+          "held_years": 15,
+          "MSE": {
+            "base": 1.483243159153156,
+            "total": 1.6075236950494154,
+            "food": 1.5902186557174744
+          },
+          "folds": [
+            {
+              "years": [
+                1980,
+                1984
+              ],
+              "n": 60,
+              "train": 180,
+              "MSE": [
+                1.7280505560583201,
+                2.0864175835884295,
+                2.118923247204969
+              ],
+              "food_over_total": -0.015579653791372383
+            },
+            {
+              "years": [
+                1985,
+                1989
+              ],
+              "n": 60,
+              "train": 240,
+              "MSE": [
+                1.1930988622605982,
+                1.2362730279597924,
+                1.2108298191457605
+              ],
+              "food_over_total": 0.02058057422478965
+            },
+            {
+              "years": [
+                1990,
+                1994
+              ],
+              "n": 58,
+              "train": 300,
+              "MSE": [
+                1.536788357557253,
+                1.5138711802736133,
+                1.4553620558120237
+              ],
+              "food_over_total": 0.038648681092545045
+            }
+          ],
+          "contrasts": {
+            "total_over_base": {
+              "gain": -0.08378972465122714,
+              "block_bootstrap95_descriptive": [
+                -0.1803796234521557,
+                -0.004400838700920362
+              ],
+              "years_improved": 4
+            },
+            "food_over_total": {
+              "gain": 0.010765029084942368,
+              "block_bootstrap95_descriptive": [
+                -0.00892386321370076,
+                0.03304398422618784
+              ],
+              "years_improved": 12
+            }
+          },
+          "primary_consistent_positive": false
+        }
+      },
+      "broader_plus_cryptomonads": {
+        "native_food_groups": [
+          "crypto",
+          "diatom",
+          "green"
+        ],
+        "state_summary": {
+          "diversion_1962_1968": {
+            "months": 77,
+            "median_tp_native": 61.66666667,
+            "median_algal_quantity_native": 2185510.7466,
+            "median_food_fraction": 0.01608698276714323,
+            "median_daphnia_native": 0
+          },
+          "transition_1969_1975": {
+            "months": 80,
+            "median_tp_native": 19.791923075,
+            "median_algal_quantity_native": 432635.197752,
+            "median_food_fraction": 0.08999004584200149,
+            "median_daphnia_native": 0
+          },
+          "later_1976_1994": {
+            "months": 227,
+            "median_tp_native": 18.24583333,
+            "median_algal_quantity_native": 385472.96907800005,
+            "median_food_fraction": 0.46149926875872943,
+            "median_daphnia_native": 1.945375
+          }
+        },
+        "annual_same_month_accounting": {
+          "all": {
+            "n": 379,
+            "years": 32,
+            "year_equal_mean": {
+              "total": 0.28693643138081665,
+              "within_food_class": 0.1626145500736902,
+              "between_food_classes": 0.12432188130712647
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.2542247795374435,
+                0.31982937285727336
+              ],
+              "within_food_class": [
+                0.13446064039330688,
+                0.19277573222655753
+              ],
+              "between_food_classes": [
+                0.09956876572163999,
+                0.15163509241527254
+              ]
+            },
+            "food_and_total_opposite_n": 128,
+            "food_decline_total_gain_n": 62
+          },
+          "diversion_1962_1968": {
+            "n": 67,
+            "years": 6,
+            "year_equal_mean": {
+              "total": 0.31719457934615786,
+              "within_food_class": 0.24946144483948218,
+              "between_food_classes": 0.06773313450667569
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.26492377110367343,
+                0.37389292286934755
+              ],
+              "within_food_class": [
+                0.171256209738855,
+                0.32766667994010934
+              ],
+              "between_food_classes": [
+                0.03838365632751603,
+                0.1023951491044343
+              ]
+            },
+            "food_and_total_opposite_n": 40,
+            "food_decline_total_gain_n": 21
+          },
+          "transition_1969_1975": {
+            "n": 72,
+            "years": 6,
+            "year_equal_mean": {
+              "total": 0.25105919687797795,
+              "within_food_class": 0.13923302835783702,
+              "between_food_classes": 0.11182616852014095
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.1535204033035372,
+                0.3535374312623923
+              ],
+              "within_food_class": [
+                0.0824803394350586,
+                0.19970095299057192
+              ],
+              "between_food_classes": [
+                0.060345360748149356,
+                0.1686522601894517
+              ]
+            },
+            "food_and_total_opposite_n": 24,
+            "food_decline_total_gain_n": 10
+          },
+          "later_1976_1994": {
+            "n": 216,
+            "years": 18,
+            "year_equal_mean": {
+              "total": 0.29240244265434245,
+              "within_food_class": 0.15008759612807543,
+              "between_food_classes": 0.14231484652626702
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.2571452601581962,
+                0.3281395513835286
+              ],
+              "within_food_class": [
+                0.12366327453371287,
+                0.1790846529965117
+              ],
+              "between_food_classes": [
+                0.11103690919192967,
+                0.17620825546436408
+              ]
+            },
+            "food_and_total_opposite_n": 54,
+            "food_decline_total_gain_n": 28
+          }
+        },
+        "adjacent_month_accounting": {
+          "all": {
+            "n": 389,
+            "years": 33,
+            "year_equal_mean": {
+              "total": 0.26931976300618615,
+              "within_food_class": 0.1667628275390455,
+              "between_food_classes": 0.1025569354671407
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.24259444405232622,
+                0.2949920946654535
+              ],
+              "within_food_class": [
+                0.14842541912272741,
+                0.18564752370541882
+              ],
+              "between_food_classes": [
+                0.08378723468502422,
+                0.12172526987460208
+              ]
+            },
+            "food_and_total_opposite_n": 121,
+            "food_decline_total_gain_n": 60
+          },
+          "diversion_1962_1968": {
+            "n": 77,
+            "years": 7,
+            "year_equal_mean": {
+              "total": 0.21885982222277237,
+              "within_food_class": 0.17376023089727305,
+              "between_food_classes": 0.0450995913254993
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.15916042352262524,
+                0.27724075044048413
+              ],
+              "within_food_class": [
+                0.12405682556014966,
+                0.22240918553196284
+              ],
+              "between_food_classes": [
+                0.025308899096370734,
+                0.07133404718717468
+              ]
+            },
+            "food_and_total_opposite_n": 30,
+            "food_decline_total_gain_n": 15
+          },
+          "transition_1969_1975": {
+            "n": 83,
+            "years": 7,
+            "year_equal_mean": {
+              "total": 0.2903044471827879,
+              "within_food_class": 0.16376171132992215,
+              "between_food_classes": 0.12654273585286582
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.22752230175777066,
+                0.34385460479943025
+              ],
+              "within_food_class": [
+                0.1291312485860453,
+                0.19839217407379897
+              ],
+              "between_food_classes": [
+                0.08361146562216451,
+                0.17045178402883002
+              ]
+            },
+            "food_and_total_opposite_n": 32,
+            "food_decline_total_gain_n": 14
+          },
+          "later_1976_1994": {
+            "n": 227,
+            "years": 19,
+            "year_equal_mean": {
+              "total": 0.28081227837003264,
+              "within_food_class": 0.16680375728606175,
+              "between_food_classes": 0.11400852108397092
+            },
+            "year_bootstrap95_descriptive": {
+              "total": [
+                0.25167860026946764,
+                0.3099166507140007
+              ],
+              "within_food_class": [
+                0.14329830740243152,
+                0.19116908952808787
+              ],
+              "between_food_classes": [
+                0.09378285583036676,
+                0.13576478374593923
+              ]
+            },
+            "food_and_total_opposite_n": 57,
+            "food_decline_total_gain_n": 31
+          }
+        },
+        "next_month": {
+          "status": "COMPLETE",
+          "held_months": 178,
+          "held_years": 15,
+          "MSE": {
+            "base": 0.8041514386155825,
+            "total": 0.8078991030971778,
+            "food": 0.8308540299576898
+          },
+          "folds": [
+            {
+              "years": [
+                1980,
+                1984
+              ],
+              "n": 60,
+              "train": 185,
+              "MSE": [
+                0.8272523353978231,
+                0.8525009597890261,
+                0.868662623838224
+              ],
+              "food_over_total": -0.018957942350232182
+            },
+            {
+              "years": [
+                1985,
+                1989
+              ],
+              "n": 60,
+              "train": 245,
+              "MSE": [
+                0.7523656330026988,
+                0.7620618767912835,
+                0.8219380595650907
+              ],
+              "food_over_total": -0.07857128744705122
+            },
+            {
+              "years": [
+                1990,
+                1994
+              ],
+              "n": 58,
+              "train": 305,
+              "MSE": [
+                0.824309856558158,
+                0.8022165110301466,
+                0.7940791418337767
+              ],
+              "food_over_total": 0.01014360722384089
+            }
+          ],
+          "contrasts": {
+            "total_over_base": {
+              "gain": -0.00466039641494298,
+              "block_bootstrap95_descriptive": [
+                -0.03215195924850004,
+                0.017454926459431717
+              ],
+              "years_improved": 7
+            },
+            "food_over_total": {
+              "gain": -0.02841311095966259,
+              "block_bootstrap95_descriptive": [
+                -0.06655074720468379,
+                -0.004562240421802243
+              ],
+              "years_improved": 5
+            }
+          },
+          "primary_consistent_positive": false
+        },
+        "three_month_sensitivity": {
+          "status": "COMPLETE",
+          "held_months": 178,
+          "held_years": 15,
+          "MSE": {
+            "base": 1.483243159153156,
+            "total": 1.6075236950494154,
+            "food": 1.4708447167200462
+          },
+          "folds": [
+            {
+              "years": [
+                1980,
+                1984
+              ],
+              "n": 60,
+              "train": 180,
+              "MSE": [
+                1.7280505560583201,
+                2.0864175835884295,
+                2.054274159069917
+              ],
+              "food_over_total": 0.015406036054982253
+            },
+            {
+              "years": [
+                1985,
+                1989
+              ],
+              "n": 60,
+              "train": 240,
+              "MSE": [
+                1.1930988622605982,
+                1.2362730279597924,
+                1.0811922595870818
+              ],
+              "food_over_total": 0.12544216760001525
+            },
+            {
+              "years": [
+                1990,
+                1994
+              ],
+              "n": 58,
+              "train": 300,
+              "MSE": [
+                1.536788357557253,
+                1.5138711802736133,
+                1.2890200330698953
+              ],
+              "food_over_total": 0.1485272658160247
+            }
+          ],
+          "contrasts": {
+            "total_over_base": {
+              "gain": -0.08378972465122714,
+              "block_bootstrap95_descriptive": [
+                -0.1803796234521557,
+                -0.004400838700920362
+              ],
+              "years_improved": 4
+            },
+            "food_over_total": {
+              "gain": 0.08502454971599505,
+              "block_bootstrap95_descriptive": [
+                0.021744450472819588,
+                0.16489166343131334
+              ],
+              "years_improved": 14
+            }
+          },
+          "primary_consistent_positive": true
+        }
+      }
+    },
+    "limits": "One lake, native quantitative phytoplankton categories in package documentation; original literature describes biovolume while package documentation says counts, so use native common-unit composition ratios only and do not label biomass/cells. Strict food proxy follows Francis et al. 2014 DG; broader includes cryptomonads per Hampton et al. 2006. Not measured ingestion or exact host graph; native Bluegreens, Unicells and Other.algae retained separately, not asserted inedible or relabelled as particular taxa. Calendar-era summaries descriptive, no before-diversion counterfactual, no sewage causal effect. Forecast association may reflect autocorrelation, seasonal feedbacks and omitted covariates. Prior terrestrial gates unchanged."
+  }
+}
