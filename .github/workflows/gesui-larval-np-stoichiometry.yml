@@ -1,0 +1,26 @@
+name: Larval N and P published calibration
+on:
+  push:
+    branches:
+      - analysis/larval-np-stoichiometry-20261213
+    paths:
+      - scripts/audit_larval_np_stoichiometry_20261213.py
+      - .github/workflows/gesui-larval-np-stoichiometry.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source-and-table:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Published contrasts and public source metadata
+        run: python scripts/audit_larval_np_stoichiometry_20261213.py --out work/larval_np --metadata
+      - uses: actions/upload-artifact@v4
+        with:
+          name: larval-np-published-calibration
+          path: work/larval_np/
