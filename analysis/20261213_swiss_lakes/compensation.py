@@ -69,18 +69,24 @@ def source():
         coverage=np.array([1-x[:,-1]/x.sum(1) for x in samples.values()])
         audit[lake]={"raw_rows":len(raw),"dates":len(samples),"duplicated_date_taxon_extra_rows":sum(v-1 for v in keys.values()),"RF_exact_date_matches":len(errors),"RF_count_relative_error_quantiles":np.quantile(errors,[0,.5,.95,1]).tolist() if errors else None,"RF_replay_fraction_1e_5":float(np.mean(np.array(errors)<=1e-5)) if errors else None,"unit_replay_gate":bool(gate),"mapped_phylum_rows":int(len(raw)-sum(missing.values())),"unknown_native_taxon_labels":len(missing),"native_phylum_rows":dict(lab),"count_coverage_median":float(np.median(coverage[:,0])),"derived_volume_coverage_median":float(np.median(coverage[:,1]))}
         if gate:panels[lake]=samples
+    print("NATIVE_REPLAY",json.dumps(audit,ensure_ascii=True),flush=True)
     chem=read(z,*CHEM);zoo=read(z,*ZOO)
     # Source measured tables are independently aggregated by calendar month.
     # Do not use author RF's nearest-date assignments or interpolate.
     def env(rows,cols):
-        out=C.defaultdict(list);seen=set()
+        by=C.defaultdict(list)
         for r in rows:
-            k=(r["lake"],date(r["date"]))
-            need(k not in seen,"duplicate original environment lake-date")
-            seen.add(k)
-            x=[num(r[c]) for c in cols]
-            if np.isfinite(x).all():out[k[0],month(k[1])].append(x)
-        return {k:np.mean(v,axis=0) for k,v in out.items()}
+            k=(r["lake"],date(r["date"]));by[k].append(tuple(r[c] for c in cols))
+        out=C.defaultdict(list);bad=set();duplicates=conflicts=0
+        for (lake,d),rr in sorted(by.items()):
+            duplicates+=len(rr)-1
+            if len(set(rr))>1:
+                conflicts+=1;bad.add((lake,month(d)));continue
+            x=[num(v) for v in rr[0]]
+            if np.isfinite(x).all():out[lake,month(d)].append(x)
+        audit_key="environment_"+cols[0]
+        audit[audit_key]={"extra_duplicate_rows":duplicates,"conflicting_date_keys":conflicts,"quarantined_months":len(bad),"available_months":len(set(out)-bad)}
+        return {k:np.mean(v,axis=0) for k,v in out.items() if k not in bad}
     for r in zoo:
         d,c,t=(num(r[x]) for x in ("ab.daph","ab.cope","total.ab"))
         need(min(d,c)>0 and abs(d+c-t)<=1e-6*max(1,t),"zoo independent total replay")
