@@ -1,0 +1,2727 @@
+{
+  "run_id": 49066951348,
+  "job_id": 150931399123,
+  "source_commit": "0a13973e360a25b683405ede1b5c0275226612c6",
+  "artifact_id": 16656820252,
+  "reported_artifact_sha256": "d8ba2db707928a702bc59b7ba9d9f503112dc7f594cc2d6e26c9d61e347bf9b0",
+  "source_audit": {
+    "status": "AUDIT_COMPLETE",
+    "french": {
+      "status": "FRENCH_SOURCE_VERIFIED",
+      "doi": "10.15454/GJGIAH",
+      "version": "2.0",
+      "host": "entrepot.recherche.data.gouv.fr",
+      "file_id": 102951,
+      "bytes": 253199,
+      "md5": "e086eb6b112f37fd71b28c4d5bcae46c",
+      "sha256": "8c620d351b4a840961060e924dcaf9fd5d3c2679f9173365571616acbafed6b9",
+      "license": "{\"name\": \"etalab 2.0\", \"uri\": \"https://spdx.org/licenses/etalab-2.0.html\", \"iconUri\": \"https://entrepot.recherche.data.gouv.fr/assets/licence-ouverte.png\"}",
+      "metadata_sha256": "7ed451341be84f3c368c0ae58555c9bb8b87412c9a563db1ca11db66b42c45ef",
+      "encoding": "utf-8-sig",
+      "rows": 636,
+      "header": [
+        "Taxa_Name",
+        "Author",
+        "Phytobs_Taxa_Code",
+        "Phytoplankton_Group",
+        "Phylum",
+        "Class",
+        "Order",
+        "Family",
+        "Genus",
+        "Species",
+        "Life_Form",
+        "Life_Form2",
+        "Phytobs_Cell_Form",
+        "Phytobs_Ind_Form",
+        "Min_Width",
+        "Max_Width",
+        "Min_Length",
+        "max_Lenght",
+        "Cell_Biovolume",
+        "Ind_Biovolume",
+        "Carbon",
+        "Min_Size_Ind",
+        "Max_Size_Ind",
+        "Ignatiades_Size_Class",
+        "Motility",
+        "Flagellum",
+        "Nb_Flagellum",
+        "Aerotope",
+        "Contractile_Vacuole",
+        "Mucilage",
+        "Akinete",
+        "Heterocyte",
+        "Cyst",
+        "Plast",
+        "Nb_Plast",
+        "Sheath",
+        "Tractus",
+        "Siciliceous_Skeleton",
+        "Lorica",
+        "Plate",
+        "Scale",
+        "Ornamentation",
+        "Protuberance",
+        "Protuberance_Type",
+        "Protuberance_Size",
+        "Nb_Protuberance",
+        "Chlo_B",
+        "Chlo_C",
+        "Xanthophyll",
+        "Phycobilin",
+        "Toxin",
+        "Microcystin",
+        "Anatoxin-a",
+        "Anatoxin-a(S)",
+        "Cylindrospermopsin",
+        "Saxitoxin",
+        "BMAA",
+        "Nutrition",
+        "Reproduction",
+        "Water_Type",
+        "Water_Trophy",
+        "Tolerance",
+        "Reynolds_Group"
+      ],
+      "examples": [
+        {
+          "Taxa_Name": "Actinastrum hantzschii",
+          "Author": "Lagerheim",
+          "Phytobs_Taxa_Code": "ACSHAN",
+          "Phytoplankton_Group": "Chlorophytes",
+          "Phylum": "CHLOROPHYTA",
+          "Class": "TREBOUXIOPHYCEAE",
+          "Order": "Chlorellales",
+          "Family": "Chlorellaceae",
+          "Genus": "Actinastrum",
+          "Species": "Actinastrum hantzschii",
+          "Life_Form": "Col.",
+          "Life_Form2": "Cel.",
+          "Phytobs_Cell_Form": "Cylinder",
+          "Phytobs_Ind_Form": "#NA",
+          "Min_Width": "1.5",
+          "Max_Width": "6",
+          "Min_Length": "7",
+          "max_Lenght": "25",
+          "Cell_Biovolume": "129",
+          "Ind_Biovolume": "1032",
+          "Carbon": "20.72",
+          "Min_Size_Ind": "Nanophytoplankton",
+          "Max_Size_Ind": "Microphytoplankton",
+          "Ignatiades_Size_Class": "Microplankton",
+          "Motility": "0",
+          "Flagellum": "0",
+          "Nb_Flagellum": "0",
+          "Aerotope": "0",
+          "Contractile_Vacuole": "0",
+          "Mucilage": "1",
+          "Akinete": "0",
+          "Heterocyte": "0",
+          "Cyst": "0",
+          "Plast": "1",
+          "Nb_Plast": "1",
+          "Sheath": "0",
+          "Tractus": "0",
+          "Siciliceous_Skeleton": "0",
+          "Lorica": "0",
+          "Plate": "0",
+          "Scale": "0",
+          "Ornamentation": "1",
+          "Protuberance": "0",
+          "Protuberance_Type": "None",
+          "Protuberance_Size": "None",
+          "Nb_Protuberance": "0",
+          "Chlo_B": "1",
+          "Chlo_C": "0",
+          "Xanthophyll": "1",
+          "Phycobilin": "0",
+          "Toxin": "0",
+          "Microcystin": "0",
+          "Anatoxin-a": "0",
+          "Anatoxin-a(S)": "0",
+          "Cylindrospermopsin": "0",
+          "Saxitoxin": "0",
+          "BMAA": "0",
+          "Nutrition": "Autotrophic",
+          "Reproduction": "Asexual",
+          "Water_Type": "Freshwater",
+          "Water_Trophy": "Eutrophic",
+          "Tolerance": "High nutrient content",
+          "Reynolds_Group": "J"
+        },
+        {
+          "Taxa_Name": "Ankistrodesmus",
+          "Author": "Corda",
+          "Phytobs_Taxa_Code": "ANKSPX",
+          "Phytoplankton_Group": "Chlorophytes",
+          "Phylum": "CHLOROPHYTA",
+          "Class": "CHLOROPHYCEAE",
+          "Order": "Sphaeropleales",
+          "Family": "Selenastraceae",
+          "Genus": "Ankistrodesmus",
+          "Species": "",
+          "Life_Form": "Col.",
+          "Life_Form2": "Cel.",
+          "Phytobs_Cell_Form": "Double Cone ",
+          "Phytobs_Ind_Form": "#NA",
+          "Min_Width": "1",
+          "Max_Width": "7",
+          "Min_Length": "4",
+          "max_Lenght": "165",
+          "Cell_Biovolume": "229",
+          "Ind_Biovolume": "916",
+          "Carbon": "35.51",
+          "Min_Size_Ind": "Nanophytoplankton",
+          "Max_Size_Ind": "Microphytoplankton",
+          "Ignatiades_Size_Class": "Nanoplankton",
+          "Motility": "0",
+          "Flagellum": "0",
+          "Nb_Flagellum": "0",
+          "Aerotope": "0",
+          "Contractile_Vacuole": "0",
+          "Mucilage": "1",
+          "Akinete": "0",
+          "Heterocyte": "0",
+          "Cyst": "0",
+          "Plast": "1",
+          "Nb_Plast": "1",
+          "Sheath": "0",
+          "Tractus": "0",
+          "Siciliceous_Skeleton": "0",
+          "Lorica": "0",
+          "Plate": "0",
+          "Scale": "0",
+          "Ornamentation": "0",
+          "Protuberance": "0",
+          "Protuberance_Type": "None",
+          "Protuberance_Size": "None",
+          "Nb_Protuberance": "0",
+          "Chlo_B": "1",
+          "Chlo_C": "0",
+          "Xanthophyll": "1",
+          "Phycobilin": "0",
+          "Toxin": "0",
+          "Microcystin": "0",
+          "Anatoxin-a": "0",
+          "Anatoxin-a(S)": "0",
+          "Cylindrospermopsin": "0",
+          "Saxitoxin": "0",
+          "BMAA": "0",
+          "Nutrition": "Autotrophic",
+          "Reproduction": "Asexual",
+          "Water_Type": "Freshwater",
+          "Water_Trophy": "Hypereutrophic",
+          "Tolerance": "Stratification",
+          "Reynolds_Group": "X1"
+        },
+        {
+          "Taxa_Name": "Ankistrodesmus arcuatus",
+          "Author": "Korshikov",
+          "Phytobs_Taxa_Code": "ANKARC",
+          "Phytoplankton_Group": "Chlorophytes",
+          "Phylum": "CHLOROPHYTA",
+          "Class": "CHLOROPHYCEAE",
+          "Order": "Sphaeropleales",
+          "Family": "Selenastraceae",
+          "Genus": "Ankistrodesmus",
+          "Species": "Ankistrodesmus arcuatus",
+          "Life_Form": "Cel.",
+          "Life_Form2": "None",
+          "Phytobs_Cell_Form": "Double Cone ",
+          "Phytobs_Ind_Form": "Double Cone ",
+          "Min_Width": "0.8",
+          "Max_Width": "4.5",
+          "Min_Length": "18",
+          "max_Lenght": "90",
+          "Cell_Biovolume": "34",
+          "Ind_Biovolume": "34",
+          "Carbon": "5.92",
+          "Min_Size_Ind": "Nanophytoplankton",
+          "Max_Size_Ind": "Microphytoplankton",
+          "Ignatiades_Size_Class": "Nanoplankton",
+          "Motility": "0",
+          "Flagellum": "0",
+          "Nb_Flagellum": "0",
+          "Aerotope": "0",
+          "Contractile_Vacuole": "0",
+          "Mucilage": "0",
+          "Akinete": "0",
+          "Heterocyte": "0",
+          "Cyst": "0",
+          "Plast": "1",
+          "Nb_Plast": "1",
+          "Sheath": "0",
+          "Tractus": "0",
+          "Siciliceous_Skeleton": "0",
+          "Lorica": "0",
+          "Plate": "0",
+          "Scale": "0",
+          "Ornamentation": "0",
+          "Protuberance": "0",
+          "Protuberance_Type": "None",
+          "Protuberance_Size": "None",
+          "Nb_Protuberance": "0",
+          "Chlo_B": "1",
+          "Chlo_C": "0",
+          "Xanthophyll": "1",
+          "Phycobilin": "0",
+          "Toxin": "0",
+          "Microcystin": "0",
+          "Anatoxin-a": "0",
+          "Anatoxin-a(S)": "0",
+          "Cylindrospermopsin": "0",
+          "Saxitoxin": "0",
+          "BMAA": "0",
+          "Nutrition": "Autotrophic",
+          "Reproduction": "Sexual and asexual",
+          "Water_Type": "Freshwater",
+          "Water_Trophy": "Hypereutrophic",
+          "Tolerance": "Stratification",
+          "Reynolds_Group": "X1"
+        }
+      ],
+      "category_values": {
+        "Phytoplankton_Group": [
+          "Chlorophytes",
+          "Chrysophytes",
+          "Cryptophytes",
+          "Cyanobacteria",
+          "Desmids",
+          "Diatoms",
+          "Dinophytes",
+          "Euglenophytes",
+          "Xanthophytes"
+        ],
+        "Phylum": [
+          "#NA",
+          "BACILLARIOPHYTA",
+          "BIGYRA",
+          "CHAROPHYTA",
+          "CHLOROPHYTA",
+          "CHOANOZOA",
+          "CRYPTOPHYTA",
+          "CYANOBACTERIA",
+          "EUGLENOZOA",
+          "HAPTOPHYTA",
+          "MIOZOA",
+          "OCHROPHYTA"
+        ],
+        "Class": [
+          "#NA",
+          "BACILLARIOPHYCEAE",
+          "BIKOSEA",
+          "CHLORODENDROPHYCEAE",
+          "CHLOROPHYCEAE",
+          "CHOANOFLAGELLATEA",
+          "CHRYSOPHYCEAE",
+          "COCCOLITHOPHYCEAE",
+          "COSCINODISCOPHYCEAE",
+          "CRYPTOPHYCEAE",
+          "CYANOPHYCEAE",
+          "DICTYOCHOPHYCEAE",
+          "DINOPHYCEAE",
+          "EUGLENOPHYCEAE",
+          "EUSTIGMATOPHYCEAE",
+          "FRAGILARIOPHYCEAE",
+          "KLEBSORMIDIOPHYCEAE",
+          "MEDIOPHYCEAE",
+          "NEPHROPHYCEAE",
+          "RAPHIDOPHYCEAE",
+          "SYNUROPHYCEAE",
+          "TREBOUXIOPHYCEAE",
+          "XANTHOPHYCEAE",
+          "ZYGNEMATOPHYCEAE"
+        ],
+        "Life_Form": [
+          "Cel.",
+          "Col.",
+          "Fil."
+        ],
+        "Life_Form2": [
+          "Cel.",
+          "Col.",
+          "Fil.",
+          "None"
+        ],
+        "Ignatiades_Size_Class": [
+          "Microplankton",
+          "Nanoplankton",
+          "Picoplankton"
+        ],
+        "Toxin": [
+          "0",
+          "1"
+        ],
+        "Anatoxin-a": [
+          "0",
+          "1"
+        ],
+        "Anatoxin-a(S)": [
+          "0",
+          "1"
+        ],
+        "Saxitoxin": [
+          "0",
+          "1"
+        ],
+        "Nutrition": [
+          "Autotrophic",
+          "Heterotrophic",
+          "Mixotrophic"
+        ],
+        "Water_Trophy": [
+          "#NA",
+          "Eutrophic",
+          "Hypereutrophic",
+          "Meso-eutrophic",
+          "Mesotrophic",
+          "Oligo-mesotrophic",
+          "Oligotrophic"
+        ],
+        "Reynolds_Group": [
+          "#NA",
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F",
+          "G",
+          "H1",
+          "J",
+          "K",
+          "Lm",
+          "Lo",
+          "M",
+          "MP",
+          "N",
+          "P",
+          "Q",
+          "R",
+          "S1",
+          "T",
+          "Tb",
+          "Tc",
+          "U",
+          "W1",
+          "W2",
+          "Ws",
+          "X1",
+          "X2",
+          "X3"
+        ]
+      }
+    },
+    "swiss_synonyms": {
+      "old_species": 125,
+      "new_species": 136,
+      "disposition": {
+        "native_qualification_hold": 277,
+        "no_unambiguous_author_synonym": 137,
+        "source_synonym_added": 11
+      },
+      "source_synonym_links": [
+        {
+          "native_id": "1233",
+          "native_name": "fragilariforma virescens",
+          "reference_name": "fragilaria virescens",
+          "evidence": "original Swiss synonyms column; direct literal same-phylum link"
+        },
+        {
+          "native_id": "1321",
+          "native_name": "urosolenia eriensis",
+          "reference_name": "rhizosolenia eriensis",
+          "evidence": "original Swiss synonyms column; direct literal same-phylum link"
+        },
+        {
+          "native_id": "2312",
+          "native_name": "lepocinclis globulus",
+          "reference_name": "lepocinclis ovum",
+          "evidence": "original Swiss synonyms column; direct literal same-phylum link"
+        },
+        {
+          "native_id": "2910",
+          "native_name": "lanceola spatulifera",
+          "reference_name": "ankyra lanceolata",
+          "evidence": "original Swiss synonyms column; direct literal same-phylum link"
+        },
+        {
+          "native_id": "2986",
+          "native_name": "stauridium tetras",
+          "reference_name": "pediastrum tetras",
+          "evidence": "original Swiss synonyms column; direct literal same-phylum link"
+        },
+        {
+          "native_id": "2987",
+          "native_name": "pseudopediastrum boryanum",
+          "reference_name": "pediastrum boryanum",
+          "evidence": "original Swiss synonyms column; direct literal same-phylum link"
+        },
+        {
+          "native_id": "2997",
+          "native_name": "desmodesmus armatus",
+          "reference_name": "scenedesmus armatus",
+          "evidence": "original Swiss synonyms column; direct literal same-phylum link"
+        },
+        {
+          "native_id": "2998",
+          "native_name": "acutodesmus acuminatus",
+          "reference_name": "scenedesmus acuminatus",
+          "evidence": "original Swiss synonyms column; direct literal same-phylum link"
+        },
+        {
+          "native_id": "3025",
+          "native_name": "scenedesmus ellipticus",
+          "reference_name": "scenedesmus linearis",
+          "evidence": "original Swiss synonyms column; direct literal same-phylum link"
+        },
+        {
+          "native_id": "303",
+          "native_name": "dolichospermum flosaquae",
+          "reference_name": "anabaena flos-aquae",
+          "evidence": "original Swiss synonyms column; direct literal same-phylum link"
+        },
+        {
+          "native_id": "306",
+          "native_name": "dolichospermum solitarium",
+          "reference_name": "anabaena solitaria",
+          "evidence": "original Swiss synonyms column; direct literal same-phylum link"
+        }
+      ],
+      "by_lake": {
+        "BA": {
+          "old_labels": 75,
+          "new_labels": 83,
+          "median_old_count_volume": [
+            0.44185535282479665,
+            0.352657204900907
+          ],
+          "median_new_count_volume": [
+            0.45308510018599873,
+            0.35854496070740155
+          ],
+          "eligible_months": 104,
+          "annual_pairs": 47,
+          "chemistry_pairs": 6,
+          "years": 13
+        },
+        "GR": {
+          "old_labels": 94,
+          "new_labels": 104,
+          "median_old_count_volume": [
+            0.23696530693382456,
+            0.21563794937669045
+          ],
+          "median_new_count_volume": [
+            0.26236363735630785,
+            0.2450781546016098
+          ],
+          "eligible_months": 5,
+          "annual_pairs": 0,
+          "chemistry_pairs": 0,
+          "years": 0
+        },
+        "HA": {
+          "old_labels": 72,
+          "new_labels": 82,
+          "median_old_count_volume": [
+            0.5624216420453724,
+            0.33530155956845376
+          ],
+          "median_new_count_volume": [
+            0.5730954701973009,
+            0.3692792830173022
+          ],
+          "eligible_months": 108,
+          "annual_pairs": 76,
+          "chemistry_pairs": 0,
+          "years": 11
+        },
+        "LU": {
+          "old_labels": 89,
+          "new_labels": 96,
+          "median_old_count_volume": [
+            0.43438295736445465,
+            0.415537337960926
+          ],
+          "median_new_count_volume": [
+            0.44138193648599305,
+            0.4184188419807219
+          ],
+          "eligible_months": 49,
+          "annual_pairs": 14,
+          "chemistry_pairs": 14,
+          "years": 9
+        },
+        "LZ": {
+          "old_labels": 52,
+          "new_labels": 56,
+          "median_old_count_volume": [
+            0.8234965297168311,
+            0.7064422520940408
+          ],
+          "median_new_count_volume": [
+            0.8243798964418111,
+            0.7064422520940408
+          ],
+          "eligible_months": 77,
+          "annual_pairs": 48,
+          "chemistry_pairs": 43,
+          "years": 16
+        },
+        "SE": {
+          "old_labels": 67,
+          "new_labels": 74,
+          "median_old_count_volume": [
+            0.22051086380086465,
+            0.17807508404946737
+          ],
+          "median_new_count_volume": [
+            0.22199308452659788,
+            0.1846674793151758
+          ],
+          "eligible_months": 38,
+          "annual_pairs": 10,
+          "chemistry_pairs": 10,
+          "years": 5
+        }
+      },
+      "unmatched_species": [
+        {
+          "id": "1001",
+          "name": "acanthoceras zachariasii",
+          "phylum": "bacillariophyta",
+          "source_literal_synonyms": [
+            "attheya zachariasii"
+          ]
+        },
+        {
+          "id": "1005",
+          "name": "cyclotella bodanica",
+          "phylum": "bacillariophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1011",
+          "name": "cyclotella glomerata",
+          "phylum": "bacillariophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "102",
+          "name": "anathece clathrata",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": [
+            "aphanothece clathrata"
+          ]
+        },
+        {
+          "id": "1020",
+          "name": "aulacoseira islandica",
+          "phylum": "bacillariophyta",
+          "source_literal_synonyms": [
+            "melosira islandica"
+          ]
+        },
+        {
+          "id": "103",
+          "name": "anathece bachmannii",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1031",
+          "name": "stephanodiscus astraea",
+          "phylum": "bacillariophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "104",
+          "name": "aphanothece nidulans",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1043",
+          "name": "stephanocostis chantaicus",
+          "phylum": "bacillariophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "105",
+          "name": "aphanothece stagnina",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "109",
+          "name": "chroococcus dispersus",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "112",
+          "name": "coelosphaerium kuetzingianum",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "113",
+          "name": "coelosphaerium minutissimum",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "118",
+          "name": "gomphosphaeria aponina",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "119",
+          "name": "woronichinia naegeliana",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": [
+            "coelosphaerium naegelianum"
+          ]
+        },
+        {
+          "id": "1212",
+          "name": "hannaea arcus",
+          "phylum": "bacillariophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1276",
+          "name": "fragilaria acus",
+          "phylum": "bacillariophyta",
+          "source_literal_synonyms": [
+            "synedra acus"
+          ]
+        },
+        {
+          "id": "1280",
+          "name": "ulnaria danica",
+          "phylum": "bacillariophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1283",
+          "name": "synedra cyclopum",
+          "phylum": "bacillariophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1284",
+          "name": "belonastrum berolinensis",
+          "phylum": "bacillariophyta",
+          "source_literal_synonyms": [
+            "synedra berolinensis"
+          ]
+        },
+        {
+          "id": "1297",
+          "name": "synedra osterfeldii",
+          "phylum": "bacillariophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1316",
+          "name": "fragilaria nitzschioides",
+          "phylum": "bacillariophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "137",
+          "name": "microcystis viridis",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "149",
+          "name": "synechocystis sallensis",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "151",
+          "name": "anathece minutissima",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "152",
+          "name": "rhabdogloea linearis",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "154",
+          "name": "rhabdogloea smithii",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": [
+            "dactylococcopsis smithii"
+          ]
+        },
+        {
+          "id": "1543",
+          "name": "tribonema angustissimum",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1600",
+          "name": "bumilleriopsis brevis",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1704",
+          "name": "gymnodinium cnecoides",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1705",
+          "name": "gymnodinium lantzschii",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1706",
+          "name": "gymnodinium helveticum",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1707",
+          "name": "gymnodinium mirabile",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1708",
+          "name": "gymnodinium uberrimum",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1713",
+          "name": "tyrannodinium edax",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": [
+            "glenodinium edax"
+          ]
+        },
+        {
+          "id": "1719",
+          "name": "peridinium cinctum",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1721",
+          "name": "peridinium aciculiferum",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1722",
+          "name": "peridinium willei",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1724",
+          "name": "peridinium umbonatum",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": [
+            "peridinium inconspicuum"
+          ]
+        },
+        {
+          "id": "1725",
+          "name": "peridinium umbonatum",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": [
+            "peridinium pusillum"
+          ]
+        },
+        {
+          "id": "1727",
+          "name": "naiadinium polonicum",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1728",
+          "name": "peridiniopsis elpatiewskyi",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1733",
+          "name": "ceratium hirundinella",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1735",
+          "name": "ceratium furcoides",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "1741",
+          "name": "gymnodinium wawrikae",
+          "phylum": "dinophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2002",
+          "name": "cryptomonas erosa",
+          "phylum": "cryptophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2004",
+          "name": "cryptomonas marssonii",
+          "phylum": "cryptophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2006",
+          "name": "cryptomonas tetrapyrenoidosa",
+          "phylum": "cryptophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2009",
+          "name": "rhodomonas pusilla",
+          "phylum": "cryptophyta",
+          "source_literal_synonyms": [
+            "cryptomonas pusilla"
+          ]
+        },
+        {
+          "id": "2013",
+          "name": "goniomonas truncata",
+          "phylum": "cryptophyta",
+          "source_literal_synonyms": [
+            "cyathomonas truncata"
+          ]
+        },
+        {
+          "id": "2015",
+          "name": "katablepharis ovalis",
+          "phylum": "katablepharidophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2022",
+          "name": "rhodomonas lens",
+          "phylum": "cryptophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2023",
+          "name": "rhodomonas lacustris",
+          "phylum": "cryptophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2025",
+          "name": "plagioselmis nannoplanctica",
+          "phylum": "cryptophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "208",
+          "name": "pleurocapsa minor",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "212",
+          "name": "microcystis flos-aquae",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "216",
+          "name": "leptolyngbya foveolara",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": [
+            "phormidium foveolarum"
+          ]
+        },
+        {
+          "id": "217",
+          "name": "leptolyngbya fragilis",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": [
+            "phormidium fragile"
+          ]
+        },
+        {
+          "id": "2204",
+          "name": "vacuolaria virescens",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2309",
+          "name": "euglena gracilis",
+          "phylum": "euglenozoa",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2505",
+          "name": "paramastix conifera",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2605",
+          "name": "chlamydomonas gloeophila",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2606",
+          "name": "chlamydomonas stellata",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2627",
+          "name": "eudorina unicocca",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2635",
+          "name": "chlamydomonas tremula",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2802",
+          "name": "asterococcus superbus",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2810",
+          "name": "chlamydocapsa planctonica",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2813",
+          "name": "pseudosphaerocystis lacustris",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2906",
+          "name": "selenastrum bibraianum",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": [
+            "ankistrodesmus bibraianus"
+          ]
+        },
+        {
+          "id": "2908",
+          "name": "ankyra ancora",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2915",
+          "name": "characium ornithocephalum",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2917",
+          "name": "chlorella oocystoides",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2936",
+          "name": "coronastrum ellipsoideum",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2939",
+          "name": "crucigenia tetrapedia",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2952",
+          "name": "eutetramorus fottii",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "2953",
+          "name": "radiococcus polycoccus",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": [
+            "eutetramorus polycoccus"
+          ]
+        },
+        {
+          "id": "2954",
+          "name": "coenococcus planctonicus",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": [
+            "eutetramorus planctonicus"
+          ]
+        },
+        {
+          "id": "2981",
+          "name": "oocystis marssonii",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3001",
+          "name": "acutodesmus obliquus",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3020",
+          "name": "paradoxia multiseta",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3021",
+          "name": "chloroidium ellipsoideum",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": [
+            "chlorella ellipsoidea"
+          ]
+        },
+        {
+          "id": "3031",
+          "name": "willea rectangularis",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3038",
+          "name": "fotterella tetrachlorelloides",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3046",
+          "name": "scenedesmus subspicatus",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "305",
+          "name": "anabaena planctonica",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3058",
+          "name": "coelastrum polychordum",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3061",
+          "name": "actinastrum rhaphidioides",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3064",
+          "name": "nephrocytium varium",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3068",
+          "name": "koliella planctonica",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3069",
+          "name": "koliella spiculiformis",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3102",
+          "name": "elakatothrix gelatinosa",
+          "phylum": "charophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3106",
+          "name": "koliella longiseta",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3107",
+          "name": "koliella spirotaenia",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3109",
+          "name": "geminella minor",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": [
+            "hormospora minor"
+          ]
+        },
+        {
+          "id": "311",
+          "name": "aphanizomenon flos-aquae",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "312",
+          "name": "aphanizomenon gracile",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "334",
+          "name": "phormidium breve",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": [
+            "oscillatoria brevis"
+          ]
+        },
+        {
+          "id": "338",
+          "name": "oscillatoria limosa",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "339",
+          "name": "oscillatoria princeps",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "340",
+          "name": "planktothrix prolifica",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": [
+            "oscillatoria prolifica"
+          ]
+        },
+        {
+          "id": "3420",
+          "name": "closterium leibleinii",
+          "phylum": "charophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "343",
+          "name": "limnothrix redekei",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": [
+            "oscillatoria redeckei"
+          ]
+        },
+        {
+          "id": "3437",
+          "name": "cosmarium subcostatum",
+          "phylum": "charophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "344",
+          "name": "geitlerinema splendidum",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3440",
+          "name": "cosmarium difficile",
+          "phylum": "charophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "345",
+          "name": "leptolyngbya tenuis",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": [
+            "phormidium tenue"
+          ]
+        },
+        {
+          "id": "3453",
+          "name": "staurodesmus incus",
+          "phylum": "charophyta",
+          "source_literal_synonyms": [
+            "arthrodesmus incus"
+          ]
+        },
+        {
+          "id": "3462",
+          "name": "spondylosium planum",
+          "phylum": "charophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3465",
+          "name": "cosmarium bioculatum",
+          "phylum": "charophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "351",
+          "name": "pseudanabaena catenata",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "352",
+          "name": "johanseninema constrictum",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3606",
+          "name": "mougeotia thylespora",
+          "phylum": "charophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "378",
+          "name": "pseudanabaena galeata",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "385",
+          "name": "anabaena cylindrica",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "386",
+          "name": "anabaena sphaerica",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "3904",
+          "name": "cladophora fracta",
+          "phylum": "chlorophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "391",
+          "name": "phormidium inundatum",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "392",
+          "name": "phormidium retzii",
+          "phylum": "cyanobacteria",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "604",
+          "name": "chromulina crassa",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "608",
+          "name": "kephyrion ovum",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "611",
+          "name": "pseudopedinella erkensis",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "623",
+          "name": "dinobryon sociale",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "631",
+          "name": "dinobryon marssonii",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "638",
+          "name": "mallomonas akrokomos",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "639",
+          "name": "mallomonas tonsurata",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "645",
+          "name": "synura uvella",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "648",
+          "name": "paraphysomonas bourrellyi",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": [
+            "spiniferomonas bourrellyi"
+          ]
+        },
+        {
+          "id": "650",
+          "name": "amphirhiza epizootica",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "653",
+          "name": "dinobryon stipitatum",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "676",
+          "name": "chrysolykos calceatus",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "780",
+          "name": "chrysidiastrum catenatum",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "781",
+          "name": "bitrichia ollula",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "783",
+          "name": "erkenia subaequiciliata",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "803",
+          "name": "phaeoplaca thallosa",
+          "phylum": "ochrophyta",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "861",
+          "name": "astrosiga radiata",
+          "phylum": "choanozoa",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "862",
+          "name": "monosiga ovata",
+          "phylum": "choanozoa",
+          "source_literal_synonyms": []
+        },
+        {
+          "id": "864",
+          "name": "salpingoeca ruttneri",
+          "phylum": "choanozoa",
+          "source_literal_synonyms": []
+        }
+      ],
+      "note": "Author-recorded synonym evidence only, not current accepted-name authority. No trait effects fitted."
+    },
+    "model_fitted": false
+  },
+  "result": {
+    "status": "COMPLETE",
+    "french_receipt": {
+      "native_rows": 636,
+      "unique_complete_species_keys": 354,
+      "exclusions": {
+        "not_literal_species": 170,
+        "trait_missing": 98,
+        "threshold_boundary_hold": 14,
+        "duplicate_keys_held": 0
+      },
+      "data_sha256": "8c620d351b4a840961060e924dcaf9fd5d3c2679f9173365571616acbafed6b9",
+      "definitions": "French derived nano proxy uses max_Lenght and Ind_Biovolume under Rimet thresholds; life form 1 or 2 denotes presence; nutrition is main mode. These are reference classifications, not identical measurement protocols."
+    },
+    "mapping": {
+      "french_matches": {
+        "direct": 109,
+        "explicit_dinophyceae_bridge": 6,
+        "source_synonym": 1
+      },
+      "french_match_log": [
+        {
+          "native_id": "1001",
+          "source_name": "acanthoceras zachariasii",
+          "French_name": "acanthoceras zachariasii",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1004",
+          "source_name": "cyclotella atomus",
+          "French_name": "cyclotella atomus",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1007",
+          "source_name": "cyclotella radiosa",
+          "French_name": "cyclotella radiosa",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1016",
+          "source_name": "melosira varians",
+          "French_name": "melosira varians",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1018",
+          "source_name": "aulacoseira granulata",
+          "French_name": "aulacoseira granulata",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "102",
+          "source_name": "anathece clathrata",
+          "French_name": "anathece clathrata",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1029",
+          "source_name": "stephanodiscus alpinus",
+          "French_name": "stephanodiscus alpinus",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1030",
+          "source_name": "stephanodiscus hantzschii",
+          "French_name": "stephanodiscus hantzschii",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1035",
+          "source_name": "stephanodiscus minutulus",
+          "French_name": "stephanodiscus minutulus",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1038",
+          "source_name": "stephanodiscus neoastraea",
+          "French_name": "stephanodiscus neoastraea",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1039",
+          "source_name": "stephanodiscus parvus",
+          "French_name": "stephanodiscus parvus",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "112",
+          "source_name": "coelosphaerium kuetzingianum",
+          "French_name": "coelosphaerium kuetzingianum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "117",
+          "source_name": "snowella lacustris",
+          "French_name": "snowella lacustris",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "119",
+          "source_name": "woronichinia naegeliana",
+          "French_name": "woronichinia naegeliana",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1207",
+          "source_name": "asterionella formosa",
+          "French_name": "asterionella formosa",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1222",
+          "source_name": "diatoma tenuis",
+          "French_name": "diatoma tenuis",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1231",
+          "source_name": "staurosira construens",
+          "French_name": "staurosira construens",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1232",
+          "source_name": "fragilaria capucina",
+          "French_name": "fragilaria capucina",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1253",
+          "source_name": "nitzschia acicularis",
+          "French_name": "nitzschia acicularis",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1258",
+          "source_name": "nitzschia palea",
+          "French_name": "nitzschia palea",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1279",
+          "source_name": "fragilaria radians",
+          "French_name": "fragilaria radians",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "129",
+          "source_name": "merismopedia tenuissima",
+          "French_name": "merismopedia tenuissima",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1315",
+          "source_name": "diatoma vulgaris",
+          "French_name": "diatoma vulgaris",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1317",
+          "source_name": "ulnaria ulna",
+          "French_name": "ulnaria ulna",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "135",
+          "source_name": "aphanocapsa elachista",
+          "French_name": "aphanocapsa elachista",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "136",
+          "source_name": "microcystis aeruginosa",
+          "French_name": "microcystis aeruginosa",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "148",
+          "source_name": "aphanocapsa delicatissima",
+          "French_name": "aphanocapsa delicatissima",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "153",
+          "source_name": "monoraphidium irregulare",
+          "French_name": "monoraphidium irregulare",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "155",
+          "source_name": "monoraphidium griffithii",
+          "French_name": "monoraphidium griffithii",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "1704",
+          "source_name": "gymnodinium cnecoides",
+          "French_name": "gymnodinium cnecoides",
+          "method": "direct",
+          "class_bridge": true
+        },
+        {
+          "native_id": "1705",
+          "source_name": "gymnodinium lantzschii",
+          "French_name": "gymnodinium lantzschii",
+          "method": "direct",
+          "class_bridge": true
+        },
+        {
+          "native_id": "1719",
+          "source_name": "peridinium cinctum",
+          "French_name": "peridinium cinctum",
+          "method": "direct",
+          "class_bridge": true
+        },
+        {
+          "native_id": "1722",
+          "source_name": "peridinium willei",
+          "French_name": "peridinium willei",
+          "method": "direct",
+          "class_bridge": true
+        },
+        {
+          "native_id": "1733",
+          "source_name": "ceratium hirundinella",
+          "French_name": "ceratium hirundinella",
+          "method": "direct",
+          "class_bridge": true
+        },
+        {
+          "native_id": "1735",
+          "source_name": "ceratium furcoides",
+          "French_name": "ceratium furcoides",
+          "method": "direct",
+          "class_bridge": true
+        },
+        {
+          "native_id": "2002",
+          "source_name": "cryptomonas erosa",
+          "French_name": "cryptomonas erosa",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2004",
+          "source_name": "cryptomonas marssonii",
+          "French_name": "cryptomonas marssonii",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2007",
+          "source_name": "cryptomonas ovata",
+          "French_name": "cryptomonas ovata",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2013",
+          "source_name": "goniomonas truncata",
+          "French_name": "goniomonas truncata",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2025",
+          "source_name": "plagioselmis nannoplanctica",
+          "French_name": "plagioselmis nannoplanctica",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "212",
+          "source_name": "microcystis flos-aquae",
+          "French_name": "microcystis flos-aquae",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2320",
+          "source_name": "trachelomonas volvocina",
+          "French_name": "trachelomonas volvocina",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2323",
+          "source_name": "trachelomonas hispida",
+          "French_name": "trachelomonas hispida",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2622",
+          "source_name": "pandorina morum",
+          "French_name": "pandorina morum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2626",
+          "source_name": "eudorina elegans",
+          "French_name": "eudorina elegans",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2904",
+          "source_name": "ankistrodesmus fusiformis",
+          "French_name": "ankistrodesmus fusiformis",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2908",
+          "source_name": "ankyra ancora",
+          "French_name": "ankyra ancora",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2909",
+          "source_name": "ankyra judayi",
+          "French_name": "ankyra judayi",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2910",
+          "source_name": "lanceola spatulifera",
+          "French_name": "lanceola spatulifera",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2912",
+          "source_name": "botryococcus braunii",
+          "French_name": "botryococcus braunii",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2918",
+          "source_name": "chlorella vulgaris",
+          "French_name": "chlorella vulgaris",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2926",
+          "source_name": "coelastrum microporum",
+          "French_name": "coelastrum microporum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2930",
+          "source_name": "coelastrum sphaericum",
+          "French_name": "coelastrum sphaericum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2961",
+          "source_name": "kirchneriella obesa",
+          "French_name": "kirchneriella obesa",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2962",
+          "source_name": "kirchneriella lunaris",
+          "French_name": "kirchneriella lunaris",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2967",
+          "source_name": "lagerheimia ciliata",
+          "French_name": "lagerheimia ciliata",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2970",
+          "source_name": "micractinium pusillum",
+          "French_name": "micractinium pusillum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2972",
+          "source_name": "monoraphidium contortum",
+          "French_name": "monoraphidium contortum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2973",
+          "source_name": "monoraphidium griffithii",
+          "French_name": "monoraphidium griffithii",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2977",
+          "source_name": "nephrocytium agardhianum",
+          "French_name": "nephrocytium agardhianum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2980",
+          "source_name": "oocystis lacustris",
+          "French_name": "oocystis lacustris",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2982",
+          "source_name": "oocystis solitaria",
+          "French_name": "oocystis solitaria",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2986",
+          "source_name": "stauridium tetras",
+          "French_name": "stauridium tetras",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2987",
+          "source_name": "pseudopediastrum boryanum",
+          "French_name": "pseudopediastrum boryanum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2989",
+          "source_name": "pediastrum duplex",
+          "French_name": "pediastrum duplex",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "2999",
+          "source_name": "scenedesmus ecornis",
+          "French_name": "scenedesmus ecornis",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3000",
+          "source_name": "scenedesmus obtusus",
+          "French_name": "scenedesmus obtusus",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3004",
+          "source_name": "schroederia setigera",
+          "French_name": "schroederia setigera",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3006",
+          "source_name": "sphaerocystis schroeteri",
+          "French_name": "sphaerocystis schroeteri",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3008",
+          "source_name": "tetrachlorella alternans",
+          "French_name": "tetrachlorella alternans",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3010",
+          "source_name": "tetraedron caudatum",
+          "French_name": "tetraedron caudatum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3011",
+          "source_name": "tetraedron minimum",
+          "French_name": "tetraedron minimum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3014",
+          "source_name": "treubaria triappendiculata",
+          "French_name": "treubaria triappendiculata",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3021",
+          "source_name": "chloroidium ellipsoideum",
+          "French_name": "chlorella ellipsoidea",
+          "method": "source_synonym",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3025",
+          "source_name": "scenedesmus ellipticus",
+          "French_name": "scenedesmus ellipticus",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3031",
+          "source_name": "willea rectangularis",
+          "French_name": "willea rectangularis",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3033",
+          "source_name": "westella botryoides",
+          "French_name": "westella botryoides",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3039",
+          "source_name": "monoraphidium komarkovae",
+          "French_name": "monoraphidium komarkovae",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3054",
+          "source_name": "golenkinia radiata",
+          "French_name": "golenkinia radiata",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3060",
+          "source_name": "actinastrum hantzschii",
+          "French_name": "actinastrum hantzschii",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3068",
+          "source_name": "koliella planctonica",
+          "French_name": "koliella planctonica",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3102",
+          "source_name": "elakatothrix gelatinosa",
+          "French_name": "elakatothrix gelatinosa",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3106",
+          "source_name": "koliella longiseta",
+          "French_name": "koliella longiseta",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "311",
+          "source_name": "aphanizomenon flos-aquae",
+          "French_name": "aphanizomenon flos-aquae",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "312",
+          "source_name": "aphanizomenon gracile",
+          "French_name": "aphanizomenon gracile",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "327",
+          "source_name": "planktolyngbya limnetica",
+          "French_name": "planktolyngbya limnetica",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "333",
+          "source_name": "planktothrix agardhii",
+          "French_name": "planktothrix agardhii",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "337",
+          "source_name": "pseudanabaena limnetica",
+          "French_name": "pseudanabaena limnetica",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3409",
+          "source_name": "closterium acutum",
+          "French_name": "closterium acutum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "341",
+          "source_name": "planktothrix rubescens",
+          "French_name": "planktothrix rubescens",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3413",
+          "source_name": "closterium limneticum",
+          "French_name": "closterium limneticum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3414",
+          "source_name": "closterium pronum",
+          "French_name": "closterium pronum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3415",
+          "source_name": "closterium gracile",
+          "French_name": "closterium gracile",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3418",
+          "source_name": "closterium aciculare",
+          "French_name": "closterium aciculare",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "343",
+          "source_name": "limnothrix redekei",
+          "French_name": "limnothrix redekei",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3442",
+          "source_name": "staurastrum pingue",
+          "French_name": "staurastrum pingue",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3443",
+          "source_name": "staurastrum cingulum",
+          "French_name": "staurastrum cingulum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3453",
+          "source_name": "staurodesmus incus",
+          "French_name": "staurodesmus incus",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "3465",
+          "source_name": "cosmarium bioculatum",
+          "French_name": "cosmarium bioculatum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "347",
+          "source_name": "pseudanabaena mucicola",
+          "French_name": "pseudanabaena mucicola",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "351",
+          "source_name": "pseudanabaena catenata",
+          "French_name": "pseudanabaena catenata",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "378",
+          "source_name": "pseudanabaena galeata",
+          "French_name": "pseudanabaena galeata",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "394",
+          "source_name": "planktolyngbya limnetica",
+          "French_name": "planktolyngbya limnetica",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "608",
+          "source_name": "kephyrion ovum",
+          "French_name": "kephyrion ovum",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "638",
+          "source_name": "mallomonas akrokomos",
+          "French_name": "mallomonas akrokomos",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "639",
+          "source_name": "mallomonas tonsurata",
+          "French_name": "mallomonas tonsurata",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "640",
+          "source_name": "mallomonas acaroides",
+          "French_name": "mallomonas acaroides",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "648",
+          "source_name": "paraphysomonas bourrellyi",
+          "French_name": "paraphysomonas bourrellyi",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "772",
+          "source_name": "bitrichia chodatii",
+          "French_name": "bitrichia chodatii",
+          "method": "direct",
+          "class_bridge": false
+        },
+        {
+          "native_id": "858",
+          "source_name": "salpingoeca frequentissima",
+          "French_name": "salpingoeca frequentissima",
+          "method": "direct",
+          "class_bridge": false
+        }
+      ]
+    },
+    "agreement": {
+      "Rimet": 136,
+      "French": 110,
+      "both": 78,
+      "complete_profile_agree": 33,
+      "complete_profile_conflict_held": 45,
+      "conservative_union": 123,
+      "trait_agreement": {
+        "nano": {
+          "agree": 53,
+          "disagree": 25
+        },
+        "colonial": {
+          "agree": 65,
+          "disagree": 13
+        },
+        "filament": {
+          "agree": 77,
+          "disagree": 1
+        },
+        "mixotrophic": {
+          "agree": 58,
+          "disagree": 20
+        },
+        "autotrophic": {
+          "agree": 57,
+          "disagree": 21
+        },
+        "heterotrophic": {
+          "agree": 77,
+          "disagree": 1
+        }
+      }
+    },
+    "panels": {
+      "rimet_author_synonyms": {
+        "by_lake": {
+          "BA": {
+            "matched_labels": 83,
+            "native_labels": 286,
+            "months_before": 347,
+            "median_coverage_count_volume": [
+              0.45308510018599873,
+              0.35854496070740155
+            ],
+            "qualified_months": 104,
+            "paired_months": 47,
+            "paired_years": 13,
+            "status": "ACCOUNTING_COMPLETE",
+            "accounting": {
+              "nano_count_between": 0.01117621220908054,
+              "nano_volume_between": 0.015408194921961809,
+              "colonial_count_between": 0.026630129253999657,
+              "colonial_volume_between": 0.04161690726368871,
+              "filament_count_between": 0.04621382725584514,
+              "filament_volume_between": 0.10033487383314775,
+              "mixotrophic_count_between": 0.03322520185154672,
+              "mixotrophic_volume_between": 0.15227086628466965,
+              "autotrophic_count_between": 0.03322520185154672,
+              "autotrophic_volume_between": 0.15227086628466965,
+              "heterotrophic_count_between": 0,
+              "heterotrophic_volume_between": 0,
+              "broad_phylum_count_between": 0.04639229583096029,
+              "broad_phylum_volume_between": 0.1430503253102442
+            },
+            "association": {
+              "status": "SUPPORT_HOLD",
+              "pairs": 6,
+              "years": 3
+            }
+          },
+          "GR": {
+            "matched_labels": 104,
+            "native_labels": 362,
+            "months_before": 346,
+            "median_coverage_count_volume": [
+              0.26236363735630785,
+              0.2450781546016098
+            ],
+            "qualified_months": 5,
+            "paired_months": 0,
+            "paired_years": 0,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 0
+          },
+          "HA": {
+            "matched_labels": 82,
+            "native_labels": 300,
+            "months_before": 347,
+            "median_coverage_count_volume": [
+              0.5730954701973009,
+              0.3692792830173022
+            ],
+            "qualified_months": 108,
+            "paired_months": 76,
+            "paired_years": 11,
+            "status": "ACCOUNTING_COMPLETE",
+            "accounting": {
+              "nano_count_between": 0.01964956314106861,
+              "nano_volume_between": 0.016135857363931083,
+              "colonial_count_between": 0.005114920959978579,
+              "colonial_volume_between": 0.026710787621134924,
+              "filament_count_between": 0.02734703496306147,
+              "filament_volume_between": 0.05270521060967295,
+              "mixotrophic_count_between": 0.012823243234955472,
+              "mixotrophic_volume_between": 0.07048577111859629,
+              "autotrophic_count_between": 0.012823243234955472,
+              "autotrophic_volume_between": 0.07048577111859629,
+              "heterotrophic_count_between": 0,
+              "heterotrophic_volume_between": 0,
+              "broad_phylum_count_between": 0.011801283768279092,
+              "broad_phylum_volume_between": 0.06683454209523818
+            },
+            "association": {
+              "status": "SUPPORT_HOLD",
+              "pairs": 0,
+              "years": 0
+            }
+          },
+          "LU": {
+            "matched_labels": 96,
+            "native_labels": 343,
+            "months_before": 508,
+            "median_coverage_count_volume": [
+              0.44138193648599305,
+              0.4184188419807219
+            ],
+            "qualified_months": 49,
+            "paired_months": 14,
+            "paired_years": 9,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 14
+          },
+          "LZ": {
+            "matched_labels": 56,
+            "native_labels": 254,
+            "months_before": 159,
+            "median_coverage_count_volume": [
+              0.8243798964418111,
+              0.7064422520940408
+            ],
+            "qualified_months": 77,
+            "paired_months": 48,
+            "paired_years": 16,
+            "status": "ACCOUNTING_COMPLETE",
+            "accounting": {
+              "nano_count_between": 0.001210137193383829,
+              "nano_volume_between": 0.003508393176430338,
+              "colonial_count_between": 0.0011231145327456442,
+              "colonial_volume_between": 0.0052951274908003545,
+              "filament_count_between": 0.06381452825217969,
+              "filament_volume_between": 0.08915192570490245,
+              "mixotrophic_count_between": 0.015831361931911328,
+              "mixotrophic_volume_between": 0.09721024192177374,
+              "autotrophic_count_between": 0.015831361931911328,
+              "autotrophic_volume_between": 0.09721024192177374,
+              "heterotrophic_count_between": 0,
+              "heterotrophic_volume_between": 0,
+              "broad_phylum_count_between": 0.0181506237984416,
+              "broad_phylum_volume_between": 0.11105862731263073
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 43,
+              "years": 15,
+              "coefficients": {
+                "nano_count_share_pp": 0.01611154506128638,
+                "nano_volume_share_pp": 0.05792511912982243,
+                "colonial_count_share_pp": -0.024512524698158577,
+                "colonial_volume_share_pp": -0.2500684454961933,
+                "filament_count_share_pp": -0.9970767798555631,
+                "filament_volume_share_pp": -1.6425966482772154,
+                "mixotrophic_count_share_pp": 0.2904054134887074,
+                "mixotrophic_volume_share_pp": 2.0940969589409657,
+                "autotrophic_count_share_pp": -0.29040541348870497,
+                "autotrophic_volume_share_pp": -2.094096958940978,
+                "heterotrophic_count_share_pp": 0,
+                "heterotrophic_volume_share_pp": 0,
+                "broad_phylum_count_share_pp": 0.3496447731774307,
+                "broad_phylum_volume_share_pp": 2.447888407856424
+              }
+            }
+          },
+          "SE": {
+            "matched_labels": 74,
+            "native_labels": 272,
+            "months_before": 342,
+            "median_coverage_count_volume": [
+              0.22199308452659788,
+              0.1846674793151758
+            ],
+            "qualified_months": 38,
+            "paired_months": 10,
+            "paired_years": 5,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 10
+          }
+        },
+        "accounting_lakes": 3,
+        "association_lakes": 1,
+        "cross_lake_status": "CROSS_LAKE_SUPPORT_HOLD",
+        "equal_lake_coefficients": null
+      },
+      "french_reference": {
+        "by_lake": {
+          "BA": {
+            "matched_labels": 70,
+            "native_labels": 286,
+            "months_before": 347,
+            "median_coverage_count_volume": [
+              0.5447165198285333,
+              0.4425573098216116
+            ],
+            "qualified_months": 111,
+            "paired_months": 47,
+            "paired_years": 11,
+            "status": "ACCOUNTING_COMPLETE",
+            "accounting": {
+              "nano_count_between": 0.010522753281669612,
+              "nano_volume_between": 0.07836242527859918,
+              "colonial_count_between": 0.014943366140316166,
+              "colonial_volume_between": 0.03449762105228474,
+              "filament_count_between": 0.02337266838724479,
+              "filament_volume_between": 0.07156618344370437,
+              "mixotrophic_count_between": 0.0002489236456482262,
+              "mixotrophic_volume_between": 0.045965660221803366,
+              "autotrophic_count_between": 0.0012711175894873068,
+              "autotrophic_volume_between": 0.04557477627101991,
+              "heterotrophic_count_between": 0.0018033455638324244,
+              "heterotrophic_volume_between": 0.008424850915263125,
+              "broad_phylum_count_between": 0.01802331282077094,
+              "broad_phylum_volume_between": 0.036851981712231766
+            },
+            "association": {
+              "status": "SUPPORT_HOLD",
+              "pairs": 5,
+              "years": 1
+            }
+          },
+          "GR": {
+            "matched_labels": 81,
+            "native_labels": 362,
+            "months_before": 346,
+            "median_coverage_count_volume": [
+              0.29845642544626616,
+              0.19474018546354363
+            ],
+            "qualified_months": 2,
+            "paired_months": 0,
+            "paired_years": 0,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 0
+          },
+          "HA": {
+            "matched_labels": 68,
+            "native_labels": 300,
+            "months_before": 347,
+            "median_coverage_count_volume": [
+              0.5574129292948765,
+              0.39719364766811976
+            ],
+            "qualified_months": 119,
+            "paired_months": 81,
+            "paired_years": 11,
+            "status": "ACCOUNTING_COMPLETE",
+            "accounting": {
+              "nano_count_between": 0.01433475212998549,
+              "nano_volume_between": 0.07945267460688347,
+              "colonial_count_between": 0.025602925682883717,
+              "colonial_volume_between": 0.03362536448655444,
+              "filament_count_between": 0.02689185339975636,
+              "filament_volume_between": 0.08170996828398226,
+              "mixotrophic_count_between": 0.00033508230273121184,
+              "mixotrophic_volume_between": 0.05382915696254084,
+              "autotrophic_count_between": 0.0009464797987133317,
+              "autotrophic_volume_between": 0.055750483890576234,
+              "heterotrophic_count_between": 0.0008290906346340613,
+              "heterotrophic_volume_between": 0.005978255000484458,
+              "broad_phylum_count_between": 0.006327961219247405,
+              "broad_phylum_volume_between": 0.033001933249730754
+            },
+            "association": {
+              "status": "SUPPORT_HOLD",
+              "pairs": 0,
+              "years": 0
+            }
+          },
+          "LU": {
+            "matched_labels": 77,
+            "native_labels": 343,
+            "months_before": 508,
+            "median_coverage_count_volume": [
+              0.2955761026097817,
+              0.2060232431828526
+            ],
+            "qualified_months": 16,
+            "paired_months": 1,
+            "paired_years": 1,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 1
+          },
+          "LZ": {
+            "matched_labels": 46,
+            "native_labels": 254,
+            "months_before": 159,
+            "median_coverage_count_volume": [
+              0.8387716697584935,
+              0.7123178141117421
+            ],
+            "qualified_months": 79,
+            "paired_months": 48,
+            "paired_years": 16,
+            "status": "ACCOUNTING_COMPLETE",
+            "accounting": {
+              "nano_count_between": 0.09472327546281198,
+              "nano_volume_between": 0.07826214574920791,
+              "colonial_count_between": 0.095610143427386,
+              "colonial_volume_between": 0.1018954109078959,
+              "filament_count_between": 0.09522509285518042,
+              "filament_volume_between": 0.09273571996092722,
+              "mixotrophic_count_between": 0.004420342771518919,
+              "mixotrophic_volume_between": 0.07104002777813334,
+              "autotrophic_count_between": 0.004420342771518919,
+              "autotrophic_volume_between": 0.07104002777813334,
+              "heterotrophic_count_between": 0,
+              "heterotrophic_volume_between": 0,
+              "broad_phylum_count_between": 0.012796087628426864,
+              "broad_phylum_volume_between": 0.0751195672528794
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 43,
+              "years": 15,
+              "coefficients": {
+                "nano_count_share_pp": -0.7037005072070022,
+                "nano_volume_share_pp": -1.1909838699829218,
+                "colonial_count_share_pp": 0.7184654196196538,
+                "colonial_volume_share_pp": 1.248908675876009,
+                "filament_count_share_pp": -0.7327446749193438,
+                "filament_volume_share_pp": -1.2309072545784145,
+                "mixotrophic_count_share_pp": 0.06405728810850618,
+                "mixotrophic_volume_share_pp": 0.10803830381053803,
+                "autotrophic_count_share_pp": -0.06405728810850296,
+                "autotrophic_volume_share_pp": -0.10803830381053642,
+                "heterotrophic_count_share_pp": 0,
+                "heterotrophic_volume_share_pp": 0,
+                "broad_phylum_count_share_pp": 0.20566609929084628,
+                "broad_phylum_volume_share_pp": 1.2692427320813087
+              }
+            }
+          },
+          "SE": {
+            "matched_labels": 67,
+            "native_labels": 272,
+            "months_before": 342,
+            "median_coverage_count_volume": [
+              0.2535885873019375,
+              0.23973053844646816
+            ],
+            "qualified_months": 41,
+            "paired_months": 10,
+            "paired_years": 5,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 10
+          }
+        },
+        "accounting_lakes": 3,
+        "association_lakes": 1,
+        "cross_lake_status": "CROSS_LAKE_SUPPORT_HOLD",
+        "equal_lake_coefficients": null
+      },
+      "conservative_agreement_union": {
+        "by_lake": {
+          "BA": {
+            "matched_labels": 72,
+            "native_labels": 286,
+            "months_before": 347,
+            "median_coverage_count_volume": [
+              0.018962470619319546,
+              0.07133721670293434
+            ],
+            "qualified_months": 4,
+            "paired_months": 0,
+            "paired_years": 0,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 0
+          },
+          "GR": {
+            "matched_labels": 86,
+            "native_labels": 362,
+            "months_before": 346,
+            "median_coverage_count_volume": [
+              0.20369202096767602,
+              0.15223366018330858
+            ],
+            "qualified_months": 1,
+            "paired_months": 0,
+            "paired_years": 0,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 0
+          },
+          "HA": {
+            "matched_labels": 73,
+            "native_labels": 300,
+            "months_before": 347,
+            "median_coverage_count_volume": [
+              0.017476764184458666,
+              0.08029995389156601
+            ],
+            "qualified_months": 1,
+            "paired_months": 0,
+            "paired_years": 0,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 0
+          },
+          "LU": {
+            "matched_labels": 82,
+            "native_labels": 343,
+            "months_before": 508,
+            "median_coverage_count_volume": [
+              0.09143532247055142,
+              0.2635657543982741
+            ],
+            "qualified_months": 3,
+            "paired_months": 0,
+            "paired_years": 0,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 0
+          },
+          "LZ": {
+            "matched_labels": 49,
+            "native_labels": 254,
+            "months_before": 159,
+            "median_coverage_count_volume": [
+              0.024518743445422604,
+              0.07127675597877926
+            ],
+            "qualified_months": 0,
+            "paired_months": 0,
+            "paired_years": 0,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 0
+          },
+          "SE": {
+            "matched_labels": 64,
+            "native_labels": 272,
+            "months_before": 342,
+            "median_coverage_count_volume": [
+              0.051671130558915083,
+              0.11645593844765592
+            ],
+            "qualified_months": 1,
+            "paired_months": 0,
+            "paired_years": 0,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 0
+          }
+        },
+        "accounting_lakes": 0,
+        "association_lakes": 0,
+        "cross_lake_status": "CROSS_LAKE_SUPPORT_HOLD",
+        "equal_lake_coefficients": null
+      }
+    },
+    "limits": "Post-result coverage extension; French life form (primary or alternate) and main nutrition differ from Rimet trait definitions, and nano proxy is rederived on French max individual length and reference individual volume. Not experimental ingestion. Exact source-author synonym evidence, no independently verified live accepted-name authority. Dinophyta/Miozoa bridge requires exact binomial and explicit common Dinophyceae class. Conflicting complete profiles excluded from union; no rank inheritance or missing-as-zero. Same PR252 >=70% both-scale coverage, 40 pairs, 8 years, four fitted lakes. No effect rescue or causal nutrient inference."
+  }
+}
