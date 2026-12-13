@@ -1,0 +1,487 @@
+{
+  "run_id": 49066410697,
+  "job_id": 150929666478,
+  "source_commit": "bae0b853fff682a95355f8829ce25b13359d6d00",
+  "artifact_id": 16655084904,
+  "reported_artifact_sha256": "03f779ef05c722aaa29f716a3abbcef2985ed11bd254a1fcfd58488abf5cfb79",
+  "result": {
+    "status": "COMPLETE",
+    "trait_receipt": {
+      "source": {
+        "metadata": {
+          "id": 1164834,
+          "doi": "10.5281/zenodo.1164834",
+          "title": "A trait database for Phytoplankton of temperate lakes: numerical file",
+          "license": "cc-by-4.0",
+          "access_right": "open",
+          "metadata_sha256": "69b5855f40d4627539926100e6771d12ad3609915bf80ae08e4d8c0f8058532d",
+          "files": [
+            {
+              "key": "Appendix-1-Phytoplankton metrics database-revised.xlsx",
+              "size": 509206,
+              "checksum": "md5:f71eb3e7c3d498a8ced0ac4c67908df9"
+            }
+          ]
+        },
+        "size": 509206,
+        "md5": "f71eb3e7c3d498a8ced0ac4c67908df9",
+        "sha256": "0b4beb318130d4f2a40e2842819692b3e55e5ff315e393928d6aa085b85e82b7"
+      },
+      "nonblank_named_rows": 1222,
+      "literal_unique_complete_trait_keys": 798,
+      "exclusions": {
+        "nonliteral_rank": 32,
+        "infraspecific_or_uncertain": 342,
+        "name_field_inconsistent": 44,
+        "duplicate_trait_keys": 3
+      },
+      "nano_micro_literals": {
+        "microphytoplankton": 542,
+        "nanophytoplankton": 262
+      },
+      "codebook": {
+        "Genus + species name": [
+          "taxonomy",
+          "text",
+          "Binomial name",
+          "no unit"
+        ],
+        "Phylum": [
+          "taxonomy",
+          "text",
+          "",
+          "no unit"
+        ],
+        "Genus": [
+          "taxonomy",
+          "text",
+          "",
+          "no unit"
+        ],
+        "Species": [
+          "taxonomy",
+          "text",
+          "",
+          "no unit"
+        ],
+        "Determination uncertainty level": [
+          "taxonomy",
+          "text",
+          "Gives the level of determination uncertainty: Class, Family, form, Genus, Order, Species",
+          "no unit"
+        ],
+        "Reference biovolume": [
+          "Taxon property",
+          "numerical",
+          "Biovolume chosen for the nano/microphytoplankton class attribution",
+          "µm3"
+        ],
+        "Maximal length of the algal object": [
+          "Taxon property",
+          "numerical",
+          "Maximal length of the algal object chosen for the nano/microphytoplankton class attribution",
+          "µm"
+        ],
+        "Nano/microphytoplankton": [
+          "Taxon property",
+          "Boolean",
+          "Nanophytoplankton: taxa with a length smaller than 20 μm and a biovolume smaller than 10 000 μm3, microphytoplankton: taxa with a length greater than 20 μm and/or a biovolume greater than 10 000 μm3.",
+          "no unit"
+        ],
+        "Colonial": [
+          "Taxon property",
+          "Boolean",
+          "0 : no, 1 : yes",
+          "no unit"
+        ],
+        "Filament": [
+          "Taxon property",
+          "Boolean",
+          "0 : no, 1 : yes",
+          "no unit"
+        ],
+        "Heterotrophic": [
+          "Taxon property",
+          "Boolean",
+          "0 : no, 1 : yes",
+          "no unit"
+        ],
+        "Mixotrophic": [
+          "Taxon property",
+          "Boolean",
+          "0 : no, 1 : yes",
+          "no unit"
+        ],
+        "Autotrophic": [
+          "Taxon property",
+          "Boolean",
+          "0 : no, 1 : yes",
+          "no unit"
+        ]
+      }
+    },
+    "mapping": {
+      "total_ids": 551,
+      "mapping_status": {
+        "nonliteral_native_rank": 22,
+        "no_unique_same_phylum_literal_trait": 333,
+        "mapped_species": 125,
+        "native_size_qualifier": 70,
+        "mapped_direct_genus_label": 1
+      },
+      "mapped_phyla": {
+        "bacillariophyta": 35,
+        "cyanobacteria": 18,
+        "chlorophyta": 48,
+        "cryptophyta": 3,
+        "euglenozoa": 2,
+        "charophyta": 8,
+        "ochrophyta": 11,
+        "choanozoa": 1
+      }
+    },
+    "panels": {
+      "primary_literal_species": {
+        "by_lake": {
+          "BA": {
+            "matched_labels": 75,
+            "native_labels": 286,
+            "months_before": 347,
+            "median_coverage_count_volume": [
+              0.44185535282479665,
+              0.352657204900907
+            ],
+            "qualified_months": 101,
+            "paired_months": 46,
+            "paired_years": 13,
+            "status": "ACCOUNTING_COMPLETE",
+            "accounting": {
+              "nano_count_between": 0.011176293709859852,
+              "nano_volume_between": 0.01540900084360135,
+              "colonial_count_between": 0.026630802317944215,
+              "colonial_volume_between": 0.0414799600610167,
+              "filament_count_between": 0.03074032965439298,
+              "filament_volume_between": 0.08435283133524168,
+              "mixotrophic_count_between": 0.03337240210314366,
+              "mixotrophic_volume_between": 0.15233254211174688,
+              "autotrophic_count_between": 0.03337240210314366,
+              "autotrophic_volume_between": 0.15233254211174688,
+              "heterotrophic_count_between": 0,
+              "heterotrophic_volume_between": 0,
+              "broad_phylum_count_between": 0.046365538687571366,
+              "broad_phylum_volume_between": 0.14296919853556073
+            },
+            "association": {
+              "status": "SUPPORT_HOLD",
+              "pairs": 5,
+              "years": 3
+            }
+          },
+          "GR": {
+            "matched_labels": 94,
+            "native_labels": 362,
+            "months_before": 346,
+            "median_coverage_count_volume": [
+              0.23696530693382456,
+              0.21563794937669045
+            ],
+            "qualified_months": 5,
+            "paired_months": 0,
+            "paired_years": 0,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 0
+          },
+          "HA": {
+            "matched_labels": 72,
+            "native_labels": 300,
+            "months_before": 347,
+            "median_coverage_count_volume": [
+              0.5624216420453724,
+              0.33530155956845376
+            ],
+            "qualified_months": 107,
+            "paired_months": 76,
+            "paired_years": 11,
+            "status": "ACCOUNTING_COMPLETE",
+            "accounting": {
+              "nano_count_between": 0.019649586206108474,
+              "nano_volume_between": 0.01613630988635496,
+              "colonial_count_between": 0.005114959214458183,
+              "colonial_volume_between": 0.026712372335178668,
+              "filament_count_between": 0.027349900746588215,
+              "filament_volume_between": 0.05271586461913403,
+              "mixotrophic_count_between": 0.012823288954691653,
+              "mixotrophic_volume_between": 0.0704878406338919,
+              "autotrophic_count_between": 0.012823288954691653,
+              "autotrophic_volume_between": 0.0704878406338919,
+              "heterotrophic_count_between": 0,
+              "heterotrophic_volume_between": 0,
+              "broad_phylum_count_between": 0.01180263448314483,
+              "broad_phylum_volume_between": 0.06685423319829567
+            },
+            "association": {
+              "status": "SUPPORT_HOLD",
+              "pairs": 0,
+              "years": 0
+            }
+          },
+          "LU": {
+            "matched_labels": 89,
+            "native_labels": 343,
+            "months_before": 508,
+            "median_coverage_count_volume": [
+              0.43438295736445465,
+              0.415537337960926
+            ],
+            "qualified_months": 48,
+            "paired_months": 14,
+            "paired_years": 9,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 14
+          },
+          "LZ": {
+            "matched_labels": 52,
+            "native_labels": 254,
+            "months_before": 159,
+            "median_coverage_count_volume": [
+              0.8234965297168311,
+              0.7064422520940408
+            ],
+            "qualified_months": 77,
+            "paired_months": 48,
+            "paired_years": 16,
+            "status": "ACCOUNTING_COMPLETE",
+            "accounting": {
+              "nano_count_between": 0.001247058622020976,
+              "nano_volume_between": 0.003590136665671425,
+              "colonial_count_between": 0.0011509777503664741,
+              "colonial_volume_between": 0.00530101979106945,
+              "filament_count_between": 0.06380702573239974,
+              "filament_volume_between": 0.08957188133656269,
+              "mixotrophic_count_between": 0.015820625872370153,
+              "mixotrophic_volume_between": 0.0971781691926937,
+              "autotrophic_count_between": 0.015820625872370153,
+              "autotrophic_volume_between": 0.0971781691926937,
+              "heterotrophic_count_between": 0,
+              "heterotrophic_volume_between": 0,
+              "broad_phylum_count_between": 0.018167845005052176,
+              "broad_phylum_volume_between": 0.11115834498461089
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 43,
+              "years": 15,
+              "coefficients": {
+                "nano_count_share_pp": 0.016213214660310015,
+                "nano_volume_share_pp": 0.058572176758358616,
+                "colonial_count_share_pp": -0.024701113970017084,
+                "colonial_volume_share_pp": -0.25188895240477915,
+                "filament_count_share_pp": -1.0121372011928123,
+                "filament_volume_share_pp": -1.6094480155428503,
+                "mixotrophic_count_share_pp": 0.2926295542822582,
+                "mixotrophic_volume_share_pp": 2.102391200020719,
+                "autotrophic_count_share_pp": -0.29262955428226034,
+                "autotrophic_volume_share_pp": -2.1023912000207305,
+                "heterotrophic_count_share_pp": 0,
+                "heterotrophic_volume_share_pp": 0,
+                "broad_phylum_count_share_pp": 0.3500495947925886,
+                "broad_phylum_volume_share_pp": 2.4477004801036686
+              }
+            }
+          },
+          "SE": {
+            "matched_labels": 67,
+            "native_labels": 272,
+            "months_before": 342,
+            "median_coverage_count_volume": [
+              0.22051086380086465,
+              0.17807508404946737
+            ],
+            "qualified_months": 35,
+            "paired_months": 9,
+            "paired_years": 5,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 9
+          }
+        },
+        "accounting_lakes": 3,
+        "association_lakes": 1,
+        "cross_lake_status": "CROSS_LAKE_SUPPORT_HOLD",
+        "equal_lake_accounting": null,
+        "equal_lake_coefficients": null,
+        "positive_lakes": null
+      },
+      "secondary_direct_genus_label": {
+        "by_lake": {
+          "BA": {
+            "matched_labels": 76,
+            "native_labels": 286,
+            "months_before": 347,
+            "median_coverage_count_volume": [
+              0.4460520793780851,
+              0.3548358159356733
+            ],
+            "qualified_months": 101,
+            "paired_months": 46,
+            "paired_years": 13,
+            "status": "ACCOUNTING_COMPLETE",
+            "accounting": {
+              "nano_count_between": 0.01112295110440459,
+              "nano_volume_between": 0.015178723337673108,
+              "colonial_count_between": 0.026556592455568205,
+              "colonial_volume_between": 0.04138001487090133,
+              "filament_count_between": 0.03072201729695587,
+              "filament_volume_between": 0.08424120326052079,
+              "mixotrophic_count_between": 0.033354075313020606,
+              "mixotrophic_volume_between": 0.1522212133438399,
+              "autotrophic_count_between": 0.033354075313020606,
+              "autotrophic_volume_between": 0.1522212133438399,
+              "heterotrophic_count_between": 0,
+              "heterotrophic_volume_between": 0,
+              "broad_phylum_count_between": 0.046364987800621156,
+              "broad_phylum_volume_between": 0.14295244200265872
+            },
+            "association": {
+              "status": "SUPPORT_HOLD",
+              "pairs": 5,
+              "years": 3
+            }
+          },
+          "GR": {
+            "matched_labels": 95,
+            "native_labels": 362,
+            "months_before": 346,
+            "median_coverage_count_volume": [
+              0.23696530693382456,
+              0.21563794937669045
+            ],
+            "qualified_months": 5,
+            "paired_months": 0,
+            "paired_years": 0,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 0
+          },
+          "HA": {
+            "matched_labels": 73,
+            "native_labels": 300,
+            "months_before": 347,
+            "median_coverage_count_volume": [
+              0.5624216420453724,
+              0.33530155956845376
+            ],
+            "qualified_months": 107,
+            "paired_months": 76,
+            "paired_years": 11,
+            "status": "ACCOUNTING_COMPLETE",
+            "accounting": {
+              "nano_count_between": 0.01972193543785078,
+              "nano_volume_between": 0.01649005772884162,
+              "colonial_count_between": 0.00515132252918426,
+              "colonial_volume_between": 0.026920040231865238,
+              "filament_count_between": 0.02723631058699196,
+              "filament_volume_between": 0.05226163103610329,
+              "mixotrophic_count_between": 0.012719135455919966,
+              "mixotrophic_volume_between": 0.07009456692734109,
+              "autotrophic_count_between": 0.012719135455919966,
+              "autotrophic_volume_between": 0.07009456692734109,
+              "heterotrophic_count_between": 0,
+              "heterotrophic_volume_between": 0,
+              "broad_phylum_count_between": 0.011798808326207676,
+              "broad_phylum_volume_between": 0.06674263596546018
+            },
+            "association": {
+              "status": "SUPPORT_HOLD",
+              "pairs": 0,
+              "years": 0
+            }
+          },
+          "LU": {
+            "matched_labels": 90,
+            "native_labels": 343,
+            "months_before": 508,
+            "median_coverage_count_volume": [
+              0.43438295736445465,
+              0.41847947284296944
+            ],
+            "qualified_months": 48,
+            "paired_months": 14,
+            "paired_years": 9,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 14
+          },
+          "LZ": {
+            "matched_labels": 53,
+            "native_labels": 254,
+            "months_before": 159,
+            "median_coverage_count_volume": [
+              0.8234965297168311,
+              0.7064422520940408
+            ],
+            "qualified_months": 77,
+            "paired_months": 48,
+            "paired_years": 16,
+            "status": "ACCOUNTING_COMPLETE",
+            "accounting": {
+              "nano_count_between": 0.001240622784943495,
+              "nano_volume_between": 0.0035868616731206636,
+              "colonial_count_between": 0.0011445413228102835,
+              "colonial_volume_between": 0.005286564637362602,
+              "filament_count_between": 0.06379917429704704,
+              "filament_volume_between": 0.08957786776200741,
+              "mixotrophic_count_between": 0.015815767813091918,
+              "mixotrophic_volume_between": 0.09715888634004276,
+              "autotrophic_count_between": 0.015815767813091918,
+              "autotrophic_volume_between": 0.09715888634004276,
+              "heterotrophic_count_between": 0,
+              "heterotrophic_volume_between": 0,
+              "broad_phylum_count_between": 0.018167837247374297,
+              "broad_phylum_volume_between": 0.11115828561884036
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 43,
+              "years": 15,
+              "coefficients": {
+                "nano_count_share_pp": 0.016217936506529262,
+                "nano_volume_share_pp": 0.05854435506792867,
+                "colonial_count_share_pp": -0.02472410268897767,
+                "colonial_volume_share_pp": -0.252530040828515,
+                "filament_count_share_pp": -1.0263317434471786,
+                "filament_volume_share_pp": -1.614108648514587,
+                "mixotrophic_count_share_pp": 0.29095055385587754,
+                "mixotrophic_volume_share_pp": 2.089940381993294,
+                "autotrophic_count_share_pp": -0.29095055385587953,
+                "autotrophic_volume_share_pp": -2.0899403819933076,
+                "heterotrophic_count_share_pp": 0,
+                "heterotrophic_volume_share_pp": 0,
+                "broad_phylum_count_share_pp": 0.34879624403214937,
+                "broad_phylum_volume_share_pp": 2.43762972378675
+              }
+            }
+          },
+          "SE": {
+            "matched_labels": 68,
+            "native_labels": 272,
+            "months_before": 342,
+            "median_coverage_count_volume": [
+              0.22190963629146387,
+              0.18181065824068776
+            ],
+            "qualified_months": 35,
+            "paired_months": 9,
+            "paired_years": 5,
+            "status": "TRAIT_PANEL_SUPPORT_HOLD",
+            "chemistry_pairs": 9
+          }
+        },
+        "accounting_lakes": 3,
+        "association_lakes": 1,
+        "cross_lake_status": "CROSS_LAKE_SUPPORT_HOLD",
+        "equal_lake_accounting": null,
+        "equal_lake_coefficients": null,
+        "positive_lakes": null
+      }
+    },
+    "limits": "External literature-based reference traits, possibly shared literature, not independent field experiment or actual ingestion. Nano/micro defined by object dimensions and reference volume; no actual colony length, toxin or mixotrophic feeding measured. Conservative exact same-phylum literal matching, no synonyms, no rank inheritance or missing→zero. Secondary only exact explicit genus-level labels. Primary common ≥70% count and volume coverage within parent mapped roster, ≥40 annual pairs and ≥8 years per lake, ≥4 fitted lakes. Trait shares conditional to matched roster; no whole-community extrapolation, no causal nutrient or sewage, no new grazer forecast. Prior FAIL preserved."
+  }
+}
