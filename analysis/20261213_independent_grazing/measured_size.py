@@ -103,7 +103,7 @@ def fit_association(rows,axis):
         alt=np.linalg.solve(V.T@V,V.T@yr)
         close(bet,alt,"independent regression solver")
         yhat=V@bet;ss=float(np.dot(yr,yr))
-        out[name]={"residual_df":n-np.linalg.matrix_rank(D)-2,"size_coefficient_per_residual_SD":float(bet[0]),"initial_share_coefficient_per_residual_SD":float(bet[1]),"conditional_R2":float(1-np.dot(yr-yhat,yr-yhat)/ss),"correlations_residualized":np.corrcoef(np.column_stack([V,yr]).T).tolist()}
+        out[name]={"residual_df":int(n-np.linalg.matrix_rank(D)-2),"size_coefficient_per_residual_SD":float(bet[0]),"initial_share_coefficient_per_residual_SD":float(bet[1]),"conditional_R2":float(1-np.dot(yr-yhat,yr-yhat)/ss),"correlations_residualized":np.corrcoef(np.column_stack([V,yr]).T).tolist()}
     return out
 def heldout(rows,axis,scheme):
     X=np.array([[math.log(r["length_um"]),math.log(r["initial_nine_species_share"])] for r in rows])
