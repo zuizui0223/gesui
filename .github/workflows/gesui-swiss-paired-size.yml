@@ -1,0 +1,27 @@
+name: Swiss paired count volume and size decomposition
+on:
+  push:
+    branches: [analysis/gesui-turnover-swiss-paired-size-20261213]
+    paths:
+      - 'analysis/20261213_swiss_lakes/paired_size.py'
+      - '.github/workflows/gesui-swiss-paired-size.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  paired:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q openpyxl==3.1.5 numpy==1.26.4
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/20261213_swiss_lakes/paired_size.py "${{ runner.temp }}/paired_size"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: swiss-paired-size-aggregate
+          path: ${{ runner.temp }}/paired_size/
+          retention-days: 90
