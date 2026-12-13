@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Lake Washington native quantity contrasts and strictly time-heldout Daphnia prediction.
-Taxonomic-group proxy, not measured diet, biomass or sewage causal effect.
+Taxonomic-group proxy, not measured diet, biomass or sewage causal effect. Source-schema correction before any outcomes: use native Unicells and Other.algae, no equivalence to picoplankton or Oscillatoria.
 """
 import csv, json, math, pathlib, re, sys, collections as C
 import numpy as np
@@ -17,8 +17,9 @@ ALIASES={
  "diatom":{"diatoms","diatom","bacillariophyceae"},
  "green":{"green","greens","greenalgae","chlorophytes","chlorophyta"},
  "crypto":{"cryptomonas","cryptomonads","cryptomonad","cryptophytes","cryptophyta","crypto"},
- "pico":{"picoplankton","pico"},
- "cyano":{"cyanobacteria","cyano","bluegreen","bluegreens","bluegreenalgae","cyanophyta","oscillatoria","planktothrix"}}
+ "unicells":{"unicells"},
+ "other_algae":{"otheralgae"},
+ "cyano":{"bluegreens"}}
 def parse(path):
     with open(path,newline="") as f:
         rd=csv.DictReader(f);h=rd.fieldnames;rr=list(rd)
@@ -34,11 +35,11 @@ def parse(path):
     idx=np.lexsort((x["month"],x["year"]))
     x={k:v[idx] for k,v in x.items()}
     need(np.array_equal(x["year"],np.repeat(np.arange(1962,1995),12)) and np.array_equal(x["month"],np.tile(np.arange(1,13),33)),"complete calendar grid")
-    for k in ("tp","daphnia","diatom","green","crypto","pico","cyano"):
+    for k in ("tp","daphnia","diatom","green","crypto","unicells","other_algae","cyano"):
         z=x[k][np.isfinite(x[k])];need((z>=0).all(),"negative native quantity: "+k)
     return x,{"columns":cols,"header":h,"months":len(rr),"missing":{k:int((~np.isfinite(v)).sum()) for k,v in x.items()},"recorded_zeros":{k:int((v==0).sum()) for k,v in x.items()}}
 def quantities(x,food):
-    allnames=["diatom","green","crypto","pico","cyano"]
+    allnames=["diatom","green","crypto","unicells","other_algae","cyano"]
     A=np.stack([x[k] for k in allnames],1)
     use=np.array([k in food for k in allnames])
     T=A.sum(1);F=A[:,use].sum(1)
@@ -125,7 +126,7 @@ def main(path):
     for k,food in (("strict_diatom_green",{"diatom","green"}),("broader_plus_cryptomonads",{"diatom","green","crypto"})):
         A,T,F,use=quantities(x,food)
         out[k]={"native_food_groups":sorted(food),"state_summary":state_summary(x,T,F),"annual_same_month_accounting":accounting(A,use,x,12),"adjacent_month_accounting":accounting(A,use,x,1),"next_month":forecast(x,A,T,F,use,1),"three_month_sensitivity":forecast(x,A,T,F,use,3)}
-    return {"status":"COMPLETE","source":receipt,"panels":out,"limits":"One lake, native quantitative phytoplankton categories in package documentation; original literature describes biovolume while package documentation says counts, so use native common-unit composition ratios only and do not label biomass/cells. Strict food proxy follows Francis et al. 2014 DG; broader includes cryptomonads per Hampton et al. 2006. Not measured ingestion or exact host graph; other algae not asserted inedible. Calendar-era summaries descriptive, no before-diversion counterfactual, no sewage causal effect. Forecast association may reflect autocorrelation, seasonal feedbacks and omitted covariates. Prior terrestrial gates unchanged."}
+    return {"status":"COMPLETE","source":receipt,"panels":out,"limits":"One lake, native quantitative phytoplankton categories in package documentation; original literature describes biovolume while package documentation says counts, so use native common-unit composition ratios only and do not label biomass/cells. Strict food proxy follows Francis et al. 2014 DG; broader includes cryptomonads per Hampton et al. 2006. Not measured ingestion or exact host graph; native Bluegreens, Unicells and Other.algae retained separately, not asserted inedible or relabelled as particular taxa. Calendar-era summaries descriptive, no before-diversion counterfactual, no sewage causal effect. Forecast association may reflect autocorrelation, seasonal feedbacks and omitted covariates. Prior terrestrial gates unchanged."}
 if __name__=="__main__":
     out=pathlib.Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
     try:r=main(sys.argv[1])
