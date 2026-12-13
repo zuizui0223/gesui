@@ -135,7 +135,7 @@ def metadata_audit(lakes):
     ids=set(t for monthly,taxa,ph in lakes.values() for t in taxa)
     r=[x for x in rows if x["id_CH"] in ids]
     keys=sorted(rows[0].keys())
-    def coverage(k):return sum(cp.usable(x[k]) for x in r)
+    def coverage(k):return sum(bool(cp.usable(x[k])) for x in r)
     # Unit sizes in original records checked directly, not inferred from regression.
     variable={}
     for l,(name,h,field,n) in cp.PINS.items():
@@ -163,7 +163,9 @@ def main():
 if __name__=="__main__":
     out=pathlib.Path(sys.argv[1]);out.mkdir(parents=True,exist_ok=True)
     try:r=main()
-    except Exception as e:r={"status":"SOURCE_OR_IMPLEMENTATION_HOLD","type":type(e).__name__,"reason":str(e)[:350]}
+    except Exception as e:
+        import traceback;traceback.print_exc()
+        r={"status":"SOURCE_OR_IMPLEMENTATION_HOLD","type":type(e).__name__,"reason":str(e)[:350]}
     (out/"size_taxonomy.json").write_text(json.dumps(r,indent=2,allow_nan=False,ensure_ascii=True)+"\n")
     print("SIZE_TAXONOMY",json.dumps(r,allow_nan=False,ensure_ascii=True),flush=True)
     if r["status"]!="COMPLETE":raise SystemExit(1)
