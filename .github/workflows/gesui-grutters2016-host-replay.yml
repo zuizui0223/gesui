@@ -1,0 +1,34 @@
+name: Aquatic larval host food and consumer mass replay
+on:
+  push:
+    branches: [analysis/consumer-nutrient-cross-study-20261213]
+    paths:
+      - scripts/replay_grutters2016_aquatic_consumer_20261213.py
+      - .github/workflows/gesui-grutters2016-host-replay.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  host-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install numpy scipy
+      - uses: actions/download-artifact@v4
+        with:
+          name: consumer-nutrient-source-audit
+          github-token: ${{ github.token }}
+          run-id: 49089460449
+          path: work/pinned_consumer_sources
+      - name: Replay host species consumption and final pooled consumer mass
+        run: python scripts/replay_grutters2016_aquatic_consumer_20261213.py --zip work/pinned_consumer_sources/grutters2017/source.zip --out work/grutters_replay/result.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: grutters2016-aquatic-host-replay
+          path: work/grutters_replay/
+          retention-days: 90
