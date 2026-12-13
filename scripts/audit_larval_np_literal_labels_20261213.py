@@ -114,6 +114,28 @@ def main():
             d=days[k]; a0,a1=st.mean(d[first]),st.mean(d[last])
             growth.append({"temp":k[0],"label":k[1],"container":k[2],"start_age":first,"end_age":last,"start_g":a0,"end_g":a1,"delta_g_per_day":(a1-a0)/(last-first),"log_growth_per_day":math.log(a1/a0)/(last-first)})
     result["common_age_growth"]={"support":age_support,"rows":growth,"summary":summarize(growth,["start_g","end_g","delta_g_per_day","log_growth_per_day"])}
+    # Post-result diagnostic: use the same chronological ages in both thermal
+    # regimes to separate already attained mass and subsequent relative growth.
+    common_all=sorted(set.intersection(*(set(days[k]) for k in sorted(keys))))
+    aligned=[]
+    if len(common_all)>=2:
+        first,last=common_all[0],common_all[-1]
+        for k in sorted(keys):
+            a0=st.mean(days[k][first]); a1=st.mean(days[k][last])
+            aligned.append({"temp":k[0],"label":k[1],"container":k[2],
+                            "start_age":first,"end_age":last,"start_g":a0,"end_g":a1,
+                            "delta_g_per_day":(a1-a0)/(last-first),"log_growth_per_day":math.log(a1/a0)/(last-first)})
+    result["posthoc_same_age_both_temperatures"]={"common_ages":common_all,"rows":aligned,
+        "summary":summarize(aligned,["start_g","end_g","delta_g_per_day","log_growth_per_day"]),
+        "boundary":"Post-result chronological-age alignment, not equal instar, paired individual trajectories or independent replicated temperature effects."}
+    # Preserve, do not fix, conflicting count and reported-percentage fields.
+    result["crosswalk_diagnostic_only"]={"candidate_from_literal_names":{"control":"np","ratio":"Np","high":"NP"},
+       "table1_valid_cell_agreement":sum(totals[f"{t}_{l}"]==COUNTS[t][{"control":"np","ratio":"Np","high":"NP"}[l]] for t,l in CELLS),
+       "raw_survived_totals_unvalidated":{f"{t}_{l}":sum(x["source_survived_numeric"] for x in v) for (t,l),v in cells.items()},
+       "leaf_C_R_H_means":{k:nmeans.get(k) for k in ("C","R","H")},
+       "leaf_R_minus_C":nmeans["R"]-nmeans["C"] if {"R","C"}<=set(nmeans) else None,
+       "leaf_H_minus_C":nmeans["H"]-nmeans["C"] if {"H","C"}<=set(nmeans) else None,
+       "boundary":"Partial numerical agreement does not independently establish raw-label crosswalk; retain unresolved H contrast and T source sample."}
     massrows=[]
     for x in rows:
         k=(x["temp"],x["label"],x["container"]); m=stage_mass[(k,"pupa")]
