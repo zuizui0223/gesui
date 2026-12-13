@@ -1,0 +1,33 @@
+name: Larval N and P literal-label source audit
+on:
+  push:
+    branches: [analysis/larval-np-stoichiometry-20261213]
+    paths:
+      - scripts/audit_larval_np_literal_labels_20261213.py
+      - .github/workflows/gesui-larval-np-literal-labels.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  literal-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: larval-np-published-calibration
+          github-token: ${{ github.token }}
+          run-id: 49088333410
+          path: work/pinned_larval_np
+      - name: Audit literal treatment codes, pupal counts and matched container weights
+        run: python scripts/audit_larval_np_literal_labels_20261213.py --zip work/pinned_larval_np/source.zip --out work/larval_literal_audit/result.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: larval-np-literal-label-audit
+          path: work/larval_literal_audit/
+          retention-days: 90

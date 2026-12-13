@@ -1,0 +1,34 @@
+name: Larval N and P raw stage replay
+on:
+  push:
+    branches: [analysis/larval-np-stoichiometry-20261213]
+    paths:
+      - scripts/replay_larval_np_stage_conversion_20261213.py
+      - .github/workflows/gesui-larval-np-stage-replay.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  stage-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Retrieve original verified Dryad archive from the pinned run
+        uses: actions/download-artifact@v4
+        with:
+          name: larval-np-published-calibration
+          github-token: ${{ github.token }}
+          run-id: 49088333410
+          path: work/pinned_larval_np
+      - name: Execute raw stage and common-age growth replay
+        run: python scripts/replay_larval_np_stage_conversion_20261213.py --zip work/pinned_larval_np/source.zip --out work/larval_np_replay/stage_replay.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: larval-np-raw-stage-replay
+          path: work/larval_np_replay/
+          retention-days: 90
