@@ -1,0 +1,478 @@
+{
+  "run_id": 49085186449,
+  "job_id": 150988878658,
+  "source_commit": "704fdacba745c87169bab86d7ac892d14e33ac9e",
+  "artifact_id": 16664410280,
+  "reported_artifact_sha256": "8f87c3214046974c23c01a563f6fde02123b31c3cc318e4bfaa038dc7b666e6e",
+  "result": {
+    "status": "COMPLETE",
+    "support": {
+      "BA": {
+        "pairs": 147,
+        "years": 14,
+        "joint_months": 347
+      },
+      "GR": {
+        "pairs": 296,
+        "years": 30,
+        "joint_months": 346
+      },
+      "HA": {
+        "pairs": 74,
+        "years": 16,
+        "joint_months": 347
+      },
+      "LU": {
+        "pairs": 239,
+        "years": 33,
+        "joint_months": 508
+      },
+      "LZ": {
+        "pairs": 97,
+        "years": 21,
+        "joint_months": 159
+      },
+      "SE": {
+        "pairs": 144,
+        "years": 14,
+        "joint_months": 342
+      }
+    },
+    "parent_254_endpoints_replayed": true,
+    "panels": {
+      "filament": {
+        "new_flags": [
+          {
+            "id": "332",
+            "name": "Oscillatoria/Limnothrix/Planktothrix sp",
+            "reference_flag": 1,
+            "reason": "All three candidate genera have trichomes",
+            "urls": [
+              "https://dornsife.usc.edu/cyanobacteria-guide/oscillatoria/",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC6256058/",
+              "https://pmc.ncbi.nlm.nih.gov/articles/PMC4892429/"
+            ],
+            "coefficients_pp": {
+              "count": 1.3045001009555686,
+              "volume": 0.8996511020708211,
+              "volume_minus_count": -0.4048489988847473
+            },
+            "mean_count_volume_share": [
+              0.13045482129744382,
+              0.07081461912546856
+            ]
+          },
+          {
+            "id": "2021",
+            "name": "Rhodomonas sp",
+            "reference_flag": 0,
+            "reason": "Genus diagnosis biflagellate unicells",
+            "urls": [
+              "https://cfb.unh.edu/phycokey/Choices/Cryptophyceae/Photosynthetic%20Cryptomonads/RHODOMONAS/Rhodomonas_key.htm"
+            ],
+            "coefficients_pp": {
+              "count": 0.594847306603755,
+              "volume": 0.13297242519997496,
+              "volume_minus_count": -0.46187488140378
+            },
+            "mean_count_volume_share": [
+              0.050814999580951946,
+              0.03370109248715864
+            ]
+          },
+          {
+            "id": "2022",
+            "name": "Rhodomonas lens",
+            "reference_flag": 0,
+            "reason": "Species morphology, single spindle-shaped flagellate; genus diagnosis",
+            "urls": [
+              "https://www.nies.go.jp/chiiki1/protoz/morpho/flagella/rhodomon.htm",
+              "https://cfb.unh.edu/phycokey/Choices/Cryptophyceae/Photosynthetic%20Cryptomonads/RHODOMONAS/Rhodomonas_key.htm"
+            ],
+            "coefficients_pp": {
+              "count": 0.08792844239315172,
+              "volume": 0.23486441825642093,
+              "volume_minus_count": 0.1469359758632692
+            },
+            "mean_count_volume_share": [
+              0.0019622557402733465,
+              0.004780049713124325
+            ]
+          },
+          {
+            "id": "2097",
+            "name": "Cryptomonas sp",
+            "reference_flag": 0,
+            "reason": "Genus diagnosis biflagellate unicells",
+            "urls": [
+              "https://cfb.unh.edu/phycokey/Choices/Cryptophyceae/Photosynthetic%20Cryptomonads/CRYPTOMONAS/Cryptomonas_key.html"
+            ],
+            "coefficients_pp": {
+              "count": 0.03558317532225968,
+              "volume": 0.23606430998447295,
+              "volume_minus_count": 0.20048113466221326
+            },
+            "mean_count_volume_share": [
+              0.000770974151793276,
+              0.008813927749502667
+            ]
+          },
+          {
+            "id": "2001",
+            "name": "Cryptomonas sp",
+            "reference_flag": 0,
+            "reason": "Genus diagnosis biflagellate unicells",
+            "urls": [
+              "https://cfb.unh.edu/phycokey/Choices/Cryptophyceae/Photosynthetic%20Cryptomonads/CRYPTOMONAS/Cryptomonas_key.html"
+            ],
+            "coefficients_pp": {
+              "count": 0.18078664930581442,
+              "volume": 0.20487849033840624,
+              "volume_minus_count": 0.02409184103259181
+            },
+            "mean_count_volume_share": [
+              0.010304981866429502,
+              0.07729461220565523
+            ]
+          },
+          {
+            "id": "118",
+            "name": "Gomphosphaeria aponina",
+            "reference_flag": 0,
+            "reason": "Spherical colonies of separated cells on radial mucilage stalks, not cellular trichomes",
+            "urls": [
+              "https://www.ebr.or.kr/journal/article.php?Array=&code=95553",
+              "https://cfb.unh.edu/phycokey/Choices/Cyanobacteria/cyano_colonies/GOMPHOSPHAERIA/Gomphosphaeria_key.html"
+            ],
+            "coefficients_pp": {
+              "count": -0.3372767966918196,
+              "volume": -0.40722811600934455,
+              "volume_minus_count": -0.06995131931752496
+            },
+            "mean_count_volume_share": [
+              0.0028614342392829536,
+              0.003711460956741496
+            ]
+          },
+          {
+            "id": "113",
+            "name": "Coelosphaerium minutissimum",
+            "reference_flag": 0,
+            "reason": "Spherical peripheral cell colonies; no filamentous internal structure",
+            "urls": [
+              "https://www.kahaku.go.jp/research/db/botany/microalgae/aoko/database/0-2-10010.html"
+            ],
+            "coefficients_pp": {
+              "count": -0.3064556807683193,
+              "volume": -0.04840678535868568,
+              "volume_minus_count": 0.2580488954096336
+            },
+            "mean_count_volume_share": [
+              0.009069827777942982,
+              0.000387977907162228
+            ]
+          },
+          {
+            "id": "111",
+            "name": "Coelosphaerium sp",
+            "reference_flag": 0,
+            "reason": "Genus description spherical mucilaginous colony without internal filaments",
+            "urls": [
+              "https://www.kahaku.go.jp/research/db/botany/microalgae/dam/taxa/cy1-1.html"
+            ],
+            "coefficients_pp": {
+              "count": 0.21891870737678024,
+              "volume": 0.039934422687989586,
+              "volume_minus_count": -0.17898428468879066
+            },
+            "mean_count_volume_share": [
+              0.007407741497644915,
+              0.0010813174879713199
+            ]
+          },
+          {
+            "id": "614",
+            "name": "Uroglena sp",
+            "reference_flag": 0,
+            "reason": "Taxonomic revision: spherical colonies of peripheral cells, connected by non-cellular threads",
+            "urls": [
+              "https://www.tandfonline.com/doi/full/10.1080/09670262.2021.1892196"
+            ],
+            "coefficients_pp": {
+              "count": -0.2190792720151075,
+              "volume": -0.08141672286954493,
+              "volume_minus_count": 0.13766254914556256
+            },
+            "mean_count_volume_share": [
+              0.0029289485396757926,
+              0.001876871102554547
+            ]
+          }
+        ],
+        "parent_known_ids": 167,
+        "scenario_known_ids": 176,
+        "scenarios": {
+          "parent": {
+            "count": {
+              "lower": -7.584150978283397,
+              "upper": 1.965178978814074,
+              "width": 9.54932995709747,
+              "known_contribution": -4.538520069378805,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "best_case_more_labels_for_negative": 2,
+              "best_case_more_labels_for_positive": 27
+            },
+            "volume": {
+              "lower": -6.598473143285673,
+              "upper": 2.951444564496572,
+              "width": 9.549917707782246,
+              "known_contribution": -3.1496522157046125,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "best_case_more_labels_for_negative": 6,
+              "best_case_more_labels_for_positive": 33
+            },
+            "volume_minus_count": {
+              "lower": -3.7003424762922075,
+              "upper": 5.672285896972429,
+              "width": 9.372628373264636,
+              "known_contribution": 1.388867853674193,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "best_case_more_labels_for_negative": 23,
+              "best_case_more_labels_for_positive": 10
+            }
+          },
+          "morphology_evidence": {
+            "count": {
+              "lower": -5.416839127852583,
+              "upper": 0.8471146978123119,
+              "width": 6.2639538256648954,
+              "known_contribution": -3.234019968423238,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 2,
+              "best_case_more_labels_for_negative": 1,
+              "best_case_more_labels_for_positive": 45
+            },
+            "volume": {
+              "lower": -5.1617704169772765,
+              "upper": 2.1027304980293087,
+              "width": 7.264500915006585,
+              "known_contribution": -2.2500011136337905,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 1,
+              "best_case_more_labels_for_negative": 7,
+              "best_case_more_labels_for_positive": 38
+            },
+            "volume_minus_count": {
+              "lower": -2.9895319908821123,
+              "upper": 4.500216501974412,
+              "width": 7.489748492856524,
+              "known_contribution": 0.9840188547894457,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "best_case_more_labels_for_negative": 23,
+              "best_case_more_labels_for_positive": 9
+            }
+          },
+          "chain_excluded": {
+            "count": {
+              "lower": -5.416839127852583,
+              "upper": -0.5554574843514763,
+              "width": 4.861381643501106,
+              "known_contribution": -3.2340199684232376,
+              "direction": "negative",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 3,
+              "best_case_more_labels_for_negative": 0,
+              "best_case_more_labels_for_positive": null
+            },
+            "volume": {
+              "lower": -5.161770416977278,
+              "upper": 1.3777808490213919,
+              "width": 6.53955126599867,
+              "known_contribution": -2.2500011136337914,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 1,
+              "best_case_more_labels_for_negative": 6,
+              "best_case_more_labels_for_positive": 54
+            },
+            "volume_minus_count": {
+              "lower": -2.3119094577262387,
+              "upper": 4.500216501974412,
+              "width": 6.812125959700651,
+              "known_contribution": 0.9840188547894458,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "best_case_more_labels_for_negative": 32,
+              "best_case_more_labels_for_positive": 8
+            }
+          },
+          "chain_included": {
+            "count": {
+              "lower": -4.014266945688793,
+              "upper": 0.847114697812313,
+              "width": 4.861381643501106,
+              "known_contribution": -1.8314477862594483,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 2,
+              "best_case_more_labels_for_negative": 2,
+              "best_case_more_labels_for_positive": 44
+            },
+            "volume": {
+              "lower": -4.436820767969362,
+              "upper": 2.102730498029308,
+              "width": 6.53955126599867,
+              "known_contribution": -1.5250514646258753,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 1,
+              "best_case_more_labels_for_negative": 10,
+              "best_case_more_labels_for_positive": 37
+            },
+            "volume_minus_count": {
+              "lower": -2.989531990882112,
+              "upper": 3.8225939688185386,
+              "width": 6.8121259597006505,
+              "known_contribution": 0.3063963216335728,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 1,
+              "best_case_more_labels_for_negative": 22,
+              "best_case_more_labels_for_positive": 12
+            }
+          }
+        }
+      },
+      "nano": {
+        "new_flags": [
+          {
+            "id": "341",
+            "name": "Planktothrix rubescens",
+            "reference_flag": 0,
+            "reason": "Lake Zurich filament lengths normally far exceed 20 um; object-level reference size scenario, not every fragment",
+            "urls": [
+              "https://nph.onlinelibrary.wiley.com/doi/10.1111/j.1469-8137.2005.01508.x",
+              "https://pressto.amu.edu.pl/index.php/biorc/article/view/v10119-012-0029-y"
+            ],
+            "coefficients_pp": {
+              "count": -5.18289605254292,
+              "volume": -4.489270056060748,
+              "volume_minus_count": 0.6936259964821705
+            },
+            "mean_count_volume_share": [
+              0.328591660608249,
+              0.22293708589595784
+            ]
+          }
+        ],
+        "parent_known_ids": 143,
+        "scenario_known_ids": 144,
+        "scenarios": {
+          "parent": {
+            "count": {
+              "lower": -8.42341401828565,
+              "upper": 7.588637933742854,
+              "width": 16.012051952028504,
+              "known_contribution": 0.17924620287055693,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "best_case_more_labels_for_negative": 3,
+              "best_case_more_labels_for_positive": 4
+            },
+            "volume": {
+              "lower": -7.861932019372953,
+              "upper": 6.851642574741855,
+              "width": 14.713574594114808,
+              "known_contribution": 0.4199763821426936,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "best_case_more_labels_for_negative": 5,
+              "best_case_more_labels_for_positive": 9
+            },
+            "volume_minus_count": {
+              "lower": -5.60947969050214,
+              "upper": 5.433966330413836,
+              "width": 11.043446020915976,
+              "known_contribution": 0.2407301792721369,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "best_case_more_labels_for_negative": 16,
+              "best_case_more_labels_for_positive": 17
+            }
+          },
+          "morphology_evidence": {
+            "count": {
+              "lower": -3.240517965742731,
+              "upper": 7.588637933742854,
+              "width": 10.829155899485585,
+              "known_contribution": 0.17924620287055693,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "best_case_more_labels_for_negative": 21,
+              "best_case_more_labels_for_positive": 3
+            },
+            "volume": {
+              "lower": -3.3726619633122064,
+              "upper": 6.851642574741855,
+              "width": 10.224304538054062,
+              "known_contribution": 0.4199763821426936,
+              "direction": "unidentified",
+              "positive_lakes_robust": 1,
+              "negative_lakes_robust": 0,
+              "best_case_more_labels_for_negative": 34,
+              "best_case_more_labels_for_positive": 8
+            },
+            "volume_minus_count": {
+              "lower": -5.60947969050214,
+              "upper": 4.740340333931666,
+              "width": 10.349820024433807,
+              "known_contribution": 0.24073017927213694,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "best_case_more_labels_for_negative": 15,
+              "best_case_more_labels_for_positive": 21
+            }
+          }
+        }
+      }
+    },
+    "chain_evidence": [
+      "filament",
+      "1307",
+      "Aulacoseira granulata",
+      "Filamentous chain colonies; retain both coding conventions",
+      [
+        "https://diatoms.org/species/45256/aulacoseira_granulata",
+        "https://www.nature.com/articles/s41597-026-07836-6"
+      ]
+    ],
+    "held": {
+      "199": "unresolved native label",
+      "500": "unresolved native label",
+      "612": "Erkenia sp: exact native species unknown; single culture synonym is insufficient",
+      "1003": "Cyclotella genus includes solitary and filamentous colonies; do not force a flag",
+      "1706": "not included in frozen evidence subset",
+      "1726": "not included in frozen evidence subset",
+      "3441": "Staurastrum usually solitary but not universal",
+      "341_colonial": "filaments versus colonies convention not resolved"
+    },
+    "limits": "Post-result priority evidence sensitivity, not source replacement. Fixed binary reference morphotype conditional on published genus/species diagnosis; not measured in-situ phenotype or diet. Native ambiguous groups resolved only when named alternatives share gross morphology. Chain convention remains uncertain; original Rimet/French disagreement not declared an error. All bounds marginal and finite-sample; prior matched-coverage HOLD preserved. No causal phosphate, wastewater or consumer effect. Best-case additional-label counts assume favorable outcomes, not actual information."
+  },
+  "note": "Console aggregate; full per-lake endpoints in CI artifact."
+}
