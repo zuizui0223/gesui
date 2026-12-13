@@ -31,9 +31,19 @@ def load(path):
         k=r["point"]+"_"+r["parameter"];y=r["year"];sid=r["station"];m=int(r["month"]);v=D(r["value"])
         assert y in YEAR and 1<=m<=12 and v.is_finite() and v>=0 and k in REQ|OPT and r["unit"]==("m3" if k=="A4_1552" else "kg")
         assert m not in months[sid,y,k];months[sid,y,k][m]=v
-    sums={}
+    sums={};precision_audit=[]
     for key,vals in months.items():
-        assert set(vals)==set(range(1,13));sums[key]=sum(vals.values(),D(0))
+        assert set(vals)==set(range(1,13))
+        # PR233 used Python's default Decimal context (28 significant digits,
+        # ROUND_HALF_EVEN) and added months explicitly in calendar order.
+        with decimal.localcontext() as ctx:
+            ctx.prec=28;ctx.rounding=decimal.ROUND_HALF_EVEN
+            sums[key]=sum((vals[m] for m in range(1,13)),D(0))
+        high=sum((vals[m] for m in range(1,13)),D(0))
+        if sums[key]!=high:
+            precision_audit.append(dict(station=key[0],year=key[1],series=key[2],
+                original_decimal28=str(sums[key]),decimal60=str(high),difference=str(high-sums[key])))
+    print("PRECISION_REPLAY",json.dumps(dict(n=len(precision_audit),examples=precision_audit[:8])),flush=True)
     for r in annual:
         i=r["station"]
         for y in YEAR:
@@ -46,7 +56,7 @@ def load(path):
             # Optional completeness must agree with the independently frozen source census.
             optional={tuple(x) for x in roster[i]["optional_complete"][y]}
             assert {tuple(k.split("_")) for k in OPT if r.get(k+"_"+y,"")}==optional
-    return annual,dict(monthly_rows=len(monthly),annual_rows=len(annual),monthly_series=len(months))
+    return annual,dict(monthly_rows=len(monthly),annual_rows=len(annual),monthly_series=len(months),original_decimal28_replay=True,precision_difference_count=len(precision_audit),precision_differences=precision_audit)
 def val(r,k,y):return D(r[k+"_"+y])
 def pair(r,param):
     i=[val(r,"A3_"+param,y) for y in YEAR];l=[val(r,"A4_"+param,y) for y in YEAR];v=[val(r,"A4_1552",y) for y in YEAR]
