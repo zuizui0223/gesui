@@ -10,13 +10,40 @@ import json
 from pathlib import Path
 from urllib.parse import quote
 from urllib.request import Request, urlopen
-from urllib.error import URLError
+from urllib.error import URLError, HTTPError
+import itertools
+import io
+import zipfile
 
 DOI = "10.5061/dryad.jsxksn0r1"
 API = "https://datadryad.org/api/v2/datasets/" + quote("doi:" + DOI, safe="")
 COUNTS = {21: {"np": 24, "Np": 26, "NP": 27},
           24: {"np": 23, "Np": 29, "NP": 28}}
 DENOM = 30
+VERSION_ID = 438198
+VERSION_NUMBER = 3
+# Table 1 reports an unlabeled +/- term in the survival column.
+TABLE_SPREAD_PP = {21: {"np": 6.67, "Np": 0.0, "NP": 3.33},
+                   24: {"np": 16.67, "Np": 3.33, "NP": 0.0}}
+
+def container_sensitivity():
+    """Exact integer allocation bounds; SE reconstruction strictly conditional."""
+    def allocations(total):
+        return [(a,total-a) for a in range(16) if a <= total-a <= 15]
+    rows = {}
+    for t, cells in COUNTS.items():
+        all_sets = {k: allocations(v) for k,v in cells.items()}
+        # For two equal-sized containers, SE of the mean equals half the gap.
+        se_sets = {k:[x for x in all_sets[k] if abs(abs(x[1]-x[0])*100/30-TABLE_SPREAD_PP[t][k])<0.011] for k in cells}
+        out = {"all_integer_allocations":all_sets,"conditional_if_reported_spread_is_SE":se_sets}
+        for name, sets in (("total_only", all_sets),("conditional_SE",se_sets)):
+            out[name] = {}
+            for key, a, b in (("N_fixed_low_P","Np","np"),("P_fixed_high_N","NP","Np")):
+                diffs = [(x-y)/15 for A,B in itertools.product(sets[a],sets[b]) for x,y in itertools.product(A,B)]
+                out[name][key] = {"single_retained_container_each_min_max":[min(diffs),max(diffs)]} if diffs else {"status":"NO_FEASIBLE_ALLOCATION"}
+        rows[t]=out
+    return {"status":"DESCRIPTIVE_PARTIAL_IDENTIFICATION_NOT_RAW_CONTAINER_DATA", "rows":rows}
+
 EXPECTED = {"CaterpillarWeights_Alevana.csv", "Determining_abdomenweight_Alevana.csv",
             "Fresh_and_dryweigth_Alevana.csv", "Heattolerance_file_ALevana.csv",
             "N_P_mol_calculated.csv", "README.md", "survival_data_Alevana.csv"}
@@ -29,7 +56,7 @@ def contrasts():
         "status": "PUBLISHED_TABLE_DESCRIPTIVE_RECALCULATION",
         "article": "https://doi.org/10.1111/1365-2435.70347",
         "data_doi": DOI, "assigned_larvae": 180,
-        "published_surviving_counts": COUNTS, "assigned_per_cell": DENOM,
+        "published_adult_eclosion_counts": COUNTS, "container_sensitivity": container_sensitivity(), "assigned_per_cell": DENOM,
         "fertilizer_kg_ha_yr": {"np": [50,20], "Np": [300,20], "NP": [300,80]},
         "N_at_low_P_risk_difference": n, "P_at_high_N_risk_difference": p,
         "N_at_low_P_warm_minus_control_difference_in_differences": n[24]-n[21],
@@ -37,10 +64,10 @@ def contrasts():
         "limitations": [
           "Published counts, not independent raw data replay.",
           "15 larvae shared a rearing container; no individual-level binomial tests.",
-          "Two climate chambers, one per stated regime; no independent chamber replication established.",
+          "Two climate chambers rotated treatments twice; no independently replicated temperature regimes established.",
           "No low-N/high-P cell; cannot identify full N x P factorial interaction.",
           "The methods and Table 1 disagree on the control night-temperature label; retain daytime labels.",
-          "Larval survival is not adult eclosion or realized population growth."
+          "Original methods define Table 1 survival as initially assigned larvae producing adults, not larval-only survival or population growth."
         ]}
 def request_json(url, path):
     req = Request(url,headers={"Accept":"application/json","User-Agent":"gesui-source-audit/1.0"})
@@ -65,8 +92,8 @@ def audit_source(out):
         receipt["versions"] = rows
         if not rows:
             raise ValueError("No versions in documented embedded key")
-        # Match the publisher's April 2026 release only when uniquely identifiable.
-        candidates = [v for v in rows if str(v.get("publicationDate","")).startswith("2026-04-16")]
+        # Pin published v3 (metadata update 2026-04-23), identified in run 49087676443.
+        candidates = [v for v in rows if v.get("versionNumber")==VERSION_NUMBER and v.get("_links",{}).get("self",{}).get("href","").endswith("/versions/"+str(VERSION_ID)) and v.get("visibility")=="public" and v.get("curationStatus")=="Published"]
         if len(candidates)!=1:
             receipt["status"]="HOLD_VERSION_REQUIRES_MANUAL_PIN"
             return receipt
@@ -84,6 +111,41 @@ def audit_source(out):
         receipt.update({"version_api_id":m.group(1),"version_number":vid,
                         "files":records,"missing_expected_files":sorted(EXPECTED-names)})
         receipt["status"] = "METADATA_ONLY_RAW_FILES_NOT_ACQUIRED" if EXPECTED <= names else "HOLD_FILE_SCHEMA"
+        if EXPECTED <= names:
+            # Official documented version download. Respect any 401/403.
+            url = "https://datadryad.org/api/v2/versions/"+str(VERSION_ID)+"/download"
+            req = Request(url, headers={"User-Agent":"gesui-source-audit/1.0","Accept":"application/zip"})
+            try:
+                with urlopen(req,timeout=60) as response:
+                    payload=response.read(2_000_001)
+                if len(payload)>2_000_000:
+                    raise ValueError("Archive exceeds guard")
+                with zipfile.ZipFile(io.BytesIO(payload)) as z:
+                    found={Path(n).name for n in z.namelist() if not n.endswith("/")}
+                    if not EXPECTED <= found:
+                        raise ValueError("Downloaded archive missing expected files")
+                    manifest=[]
+                    for rec in records:
+                        name=Path(str(rec.get("path",""))).name
+                        matches=[n for n in z.namelist() if Path(n).name==name and not n.endswith("/")]
+                        if len(matches)!=1:
+                            raise ValueError("Nonunique file: "+name)
+                        if z.getinfo(matches[0]).file_size>1_000_000:
+                            raise ValueError("File exceeds guard")
+                        b=z.read(matches[0])
+                        if rec.get("size") is not None and int(rec["size"])!=len(b):
+                            raise ValueError("Publisher size mismatch: "+name)
+                        digest=rec.get("digest"); algorithm=str(rec.get("digestType","")).lower().replace("-","")
+                        verified=bool(digest and algorithm in {"md5","sha1","sha256"})
+                        if verified and hashlib.new(algorithm,b).hexdigest().lower()!=str(digest).lower():
+                            raise ValueError("Publisher checksum mismatch: "+name)
+                        manifest.append({"name":name,"size":len(b),"sha256":hashlib.sha256(b).hexdigest(),"publisher_digest_verified":verified})
+                    (out/"source.zip").write_bytes(payload)
+                    receipt.update({"status":"RAW_ARCHIVE_ACQUIRED_SCHEMA_ANALYSIS_PENDING","archive_sha256":hashlib.sha256(payload).hexdigest(),"local_files":manifest})
+            except HTTPError as exc:
+                receipt.update({"status":"HOLD_RAW_DOWNLOAD_HTTP_"+str(exc.code),"download_http_status":exc.code})
+            except (URLError,TimeoutError,ValueError,zipfile.BadZipFile) as exc:
+                receipt.update({"status":"HOLD_RAW_DOWNLOAD_OR_VALIDATION","download_error":str(exc)})
     except (URLError,TimeoutError,ValueError,KeyError,TypeError) as exc:
         receipt.update({"status":"HOLD_SOURCE_ACCESS_OR_SCHEMA","error":str(exc)})
     return receipt
@@ -96,6 +158,7 @@ def main():
     args.out.mkdir(parents=True,exist_ok=True)
     result=contrasts()
     assert abs(result["N_at_low_P_risk_difference"][24]-.2)<1e-12
+    assert all(len(v)==1 for t in result["container_sensitivity"]["rows"].values() for v in t["conditional_if_reported_spread_is_SE"].values())
     assert abs(result["N_at_low_P_warm_minus_control_difference_in_differences"]-2/15)<1e-12
     if args.metadata:
         result["dryad_source"]=audit_source(args.out)
