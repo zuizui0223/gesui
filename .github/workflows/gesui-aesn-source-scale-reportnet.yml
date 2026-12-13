@@ -1,0 +1,56 @@
+name: AESN source-scale aggregation and public Reportnet discovery
+on:
+  pull_request:
+    branches: ["source/gesui-eru-historical-export-20261213"]
+    paths:
+      - "analysis/20261213_aesn_source_scale/**"
+      - ".github/workflows/gesui-aesn-source-scale-reportnet.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  scale:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.5"
+      - name: Replay source totals and fixed size and spatial grouping
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/source_scale_inputs"
+          mkdir -p "$root"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16026307564/zip > "$root/prior233.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16656045316/zip > "$root/prior246.zip"
+          python -u analysis/20261213_aesn_source_scale/scale.py --work "$root" --out "$RUNNER_TEMP/source_scale"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-aesn-source-scale
+          path: ${{ runner.temp }}/source_scale/
+          if-no-files-found: warn
+          retention-days: 90
+  reportnet:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.5"
+      - run: pip install -q playwright==1.51.0
+      - run: python -m playwright install --with-deps chromium
+      - name: Inspect public France 2022 national delivery only
+        run: python -u analysis/20261213_aesn_source_scale/reportnet.py --out "$RUNNER_TEMP/reportnet_public"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-reportnet-france-2022-public-source
+          path: ${{ runner.temp }}/reportnet_public/
+          if-no-files-found: warn
+          retention-days: 90
