@@ -1,0 +1,39 @@
+name: Official ERU historical discharge export source audit
+on:
+  pull_request:
+    branches: ["analysis/gesui-aesn-load-change-decomposition-20261213"]
+    paths:
+      - "analysis/20261213_eru_historical_export/**"
+      - ".github/workflows/gesui-eru-historical-export.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  source:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.5"
+      - run: pip install -q requests==2.32.5 beautifulsoup4==4.13.4
+      - name: Capture official export schema and bounded dated source if supported
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/eru_inputs"
+          mkdir -p "$root"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16026307564/zip > "$root/prior233.zip"
+          python -m py_compile analysis/20261213_eru_historical_export/fit.py
+          python -u analysis/20261213_eru_historical_export/fit.py --work "$root" --out "$RUNNER_TEMP/eru_audit"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-eru-historical-export-audit
+          path: ${{ runner.temp }}/eru_audit/
+          if-no-files-found: warn
+          retention-days: 90
