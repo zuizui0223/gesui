@@ -1,0 +1,29 @@
+name: Swiss lake longitudinal resource source census
+on:
+  push:
+    branches: [analysis/gesui-turnover-swiss-lakes-20261213]
+    paths:
+      - 'analysis/20261213_swiss_lakes/**'
+      - '.github/workflows/gesui-swiss-lakes.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q openpyxl==3.1.5 numpy==1.26.4
+      - run: python -u analysis/20261213_swiss_lakes/audit.py "${{ runner.temp }}/swiss_lakes"
+      - run: python -u analysis/20261213_swiss_lakes/semantics.py "${{ runner.temp }}/swiss_lakes"
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/20261213_swiss_lakes/compensation.py "${{ runner.temp }}/swiss_lakes"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: swiss-lakes-source-audit
+          path: ${{ runner.temp }}/swiss_lakes/
+          retention-days: 90

@@ -1,0 +1,2187 @@
+{
+  "run_id": 49060127792,
+  "job_id": 150909492436,
+  "source_commit": "4c81a306d651b4071d7e5897cf257a56784143df",
+  "artifact_id": 16653467092,
+  "reported_artifact_sha256": "7736029acec16307c2bc49ef4fbe8b45452cf6026048f7dccdc60332cbcb0a68",
+  "result": {
+    "status": "COMPLETE",
+    "source_audit": {
+      "LU": {
+        "raw_rows": 28594,
+        "dates": 738,
+        "duplicated_date_taxon_extra_rows": 3792,
+        "RF_exact_date_matches": 201,
+        "RF_count_relative_error_quantiles": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "RF_replay_fraction_1e_5": 1,
+        "unit_replay_gate": true,
+        "mapped_phylum_rows": 27852,
+        "unknown_native_taxon_labels": 5,
+        "native_phylum_rows": {
+          "bacillariophyta": 7718,
+          "cryptophyta": 2162,
+          "chlorophyta": 4248,
+          "cyanobacteria": 3026,
+          "charophyta": 2166,
+          "dinophyta": 3368,
+          "ochrophyta": 4345,
+          "UNKNOWN": 742,
+          "katablepharidophyta": 353,
+          "euglenozoa": 71,
+          "bigyra": 148,
+          "choanozoa": 228,
+          "haptophyta": 19
+        },
+        "count_coverage_median": 0.9983067939039086,
+        "derived_volume_coverage_median": 0.9992740084960718
+      },
+      "LZ": {
+        "raw_rows": 26095,
+        "dates": 420,
+        "duplicated_date_taxon_extra_rows": 0,
+        "RF_exact_date_matches": 364,
+        "RF_count_relative_error_quantiles": [
+          1.0178378166875068e-11,
+          3.784047307130977e-9,
+          1.3310045723952756e-8,
+          5.046078459840036e-8
+        ],
+        "RF_replay_fraction_1e_5": 1,
+        "unit_replay_gate": true,
+        "mapped_phylum_rows": 25079,
+        "unknown_native_taxon_labels": 3,
+        "native_phylum_rows": {
+          "cyanobacteria": 2665,
+          "ochrophyta": 3541,
+          "bacillariophyta": 7585,
+          "dinophyta": 1609,
+          "cryptophyta": 1405,
+          "chlorophyta": 5775,
+          "charophyta": 2171,
+          "UNKNOWN": 1016,
+          "choanozoa": 123,
+          "haptophyta": 104,
+          "euglenozoa": 101
+        },
+        "count_coverage_median": 0.8425769975724164,
+        "derived_volume_coverage_median": 0.9664819424152584
+      },
+      "SE": {
+        "raw_rows": 12041,
+        "dates": 388,
+        "duplicated_date_taxon_extra_rows": 21,
+        "RF_exact_date_matches": 150,
+        "RF_count_relative_error_quantiles": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "RF_replay_fraction_1e_5": 1,
+        "unit_replay_gate": true,
+        "mapped_phylum_rows": 11724,
+        "unknown_native_taxon_labels": 6,
+        "native_phylum_rows": {
+          "bacillariophyta": 2020,
+          "cryptophyta": 1255,
+          "katablepharidophyta": 256,
+          "chlorophyta": 2986,
+          "cyanobacteria": 1263,
+          "UNKNOWN": 317,
+          "ochrophyta": 893,
+          "charophyta": 1330,
+          "dinophyta": 1264,
+          "choanozoa": 41,
+          "haptophyta": 162,
+          "euglenozoa": 232,
+          "bigyra": 22
+        },
+        "count_coverage_median": 0.9978935124104569,
+        "derived_volume_coverage_median": 0.998826067785699
+      },
+      "HA": {
+        "raw_rows": 13793,
+        "dates": 415,
+        "duplicated_date_taxon_extra_rows": 134,
+        "RF_exact_date_matches": 123,
+        "RF_count_relative_error_quantiles": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "RF_replay_fraction_1e_5": 1,
+        "unit_replay_gate": true,
+        "mapped_phylum_rows": 13454,
+        "unknown_native_taxon_labels": 5,
+        "native_phylum_rows": {
+          "bacillariophyta": 2206,
+          "dinophyta": 1421,
+          "cryptophyta": 1361,
+          "chlorophyta": 3355,
+          "charophyta": 1425,
+          "cyanobacteria": 1859,
+          "UNKNOWN": 339,
+          "ochrophyta": 1139,
+          "euglenozoa": 208,
+          "katablepharidophyta": 263,
+          "bigyra": 29,
+          "choanozoa": 53,
+          "haptophyta": 135
+        },
+        "count_coverage_median": 0.9987201703709202,
+        "derived_volume_coverage_median": 0.999177090190915
+      },
+      "BA": {
+        "raw_rows": 12158,
+        "dates": 403,
+        "duplicated_date_taxon_extra_rows": 26,
+        "RF_exact_date_matches": 156,
+        "RF_count_relative_error_quantiles": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "RF_replay_fraction_1e_5": 1,
+        "unit_replay_gate": true,
+        "mapped_phylum_rows": 11890,
+        "unknown_native_taxon_labels": 4,
+        "native_phylum_rows": {
+          "bacillariophyta": 1943,
+          "dinophyta": 1325,
+          "cryptophyta": 1300,
+          "chlorophyta": 2878,
+          "cyanobacteria": 1418,
+          "charophyta": 1331,
+          "UNKNOWN": 268,
+          "ochrophyta": 1022,
+          "katablepharidophyta": 246,
+          "euglenozoa": 205,
+          "bigyra": 24,
+          "haptophyta": 162,
+          "choanozoa": 36
+        },
+        "count_coverage_median": 0.9988468656848368,
+        "derived_volume_coverage_median": 0.99942026969054
+      },
+      "GR": {
+        "raw_rows": 22647,
+        "dates": 429,
+        "duplicated_date_taxon_extra_rows": 775,
+        "RF_exact_date_matches": 285,
+        "RF_count_relative_error_quantiles": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "RF_replay_fraction_1e_5": 1,
+        "unit_replay_gate": true,
+        "mapped_phylum_rows": 22134,
+        "unknown_native_taxon_labels": 6,
+        "native_phylum_rows": {
+          "cyanobacteria": 2925,
+          "ochrophyta": 2664,
+          "bigyra": 164,
+          "bacillariophyta": 3942,
+          "dinophyta": 1707,
+          "cryptophyta": 1316,
+          "katablepharidophyta": 438,
+          "chlorophyta": 6493,
+          "charophyta": 1732,
+          "UNKNOWN": 513,
+          "haptophyta": 34,
+          "euglenozoa": 401,
+          "choanozoa": 318
+        },
+        "count_coverage_median": 0.9968876874218705,
+        "derived_volume_coverage_median": 0.9978997684653842
+      },
+      "environment_mean.po4": {
+        "extra_duplicate_rows": 2,
+        "conflicting_date_keys": 2,
+        "quarantined_months": 2,
+        "available_months": 2222
+      },
+      "environment_ab.daph": {
+        "extra_duplicate_rows": 3,
+        "conflicting_date_keys": 2,
+        "quarantined_months": 2,
+        "available_months": 2779
+      }
+    },
+    "native_phyla": [
+      "bacillariophyta",
+      "bigyra",
+      "charophyta",
+      "chlorophyta",
+      "choanozoa",
+      "cryptophyta",
+      "cyanobacteria",
+      "dinophyta",
+      "euglenozoa",
+      "haptophyta",
+      "katablepharidophyta",
+      "ochrophyta",
+      "planctomycetes",
+      "proteobacteria"
+    ],
+    "panels": {
+      "cell_density_strict": {
+        "by_lake": {
+          "LU": {
+            "qualified_months": 508,
+            "accounting": {
+              "pairs": 456,
+              "years": 46,
+              "year_equal_means": {
+                "total": 0.26566055692206486,
+                "within": 0.15326599199913793,
+                "between": 0.11239456492292692,
+                "two_class": 0.13995868343599727,
+                "opposite": 0.35586846728151067,
+                "food_decline_total_gain": 0.1860734675952067,
+                "share_change": 0.002709378878695851
+              },
+              "opposite_count": 165,
+              "food_decline_total_gain_count": 84
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 239,
+              "years": 33,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 0.5393289228900922,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "LZ": {
+            "qualified_months": 159,
+            "accounting": {
+              "pairs": 104,
+              "years": 22,
+              "year_equal_means": {
+                "total": 0.22722523923506596,
+                "within": 0.07839387237330213,
+                "between": 0.14883136686176376,
+                "two_class": 0.15990681869405612,
+                "opposite": 0.41080447330447334,
+                "food_decline_total_gain": 0.2237734487734488,
+                "share_change": 0.014230080082569685
+              },
+              "opposite_count": 52,
+              "food_decline_total_gain_count": 27
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 97,
+              "years": 21,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 11.787474975655847,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "SE": {
+            "qualified_months": 342,
+            "accounting": {
+              "pairs": 315,
+              "years": 30,
+              "year_equal_means": {
+                "total": 0.23379252746261334,
+                "within": 0.1432085046316394,
+                "between": 0.09058402283097385,
+                "two_class": 0.11595235093921123,
+                "opposite": 0.4002356902356903,
+                "food_decline_total_gain": 0.19436507936507932,
+                "share_change": 0.005251490660109457
+              },
+              "opposite_count": 124,
+              "food_decline_total_gain_count": 58
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 144,
+              "years": 14,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 1.2978148315565694,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "HA": {
+            "qualified_months": 347,
+            "accounting": {
+              "pairs": 308,
+              "years": 30,
+              "year_equal_means": {
+                "total": 0.12036467095072725,
+                "within": 0.0633357265311102,
+                "between": 0.05702894441961707,
+                "two_class": 0.06334532823323911,
+                "opposite": 0.4208080808080808,
+                "food_decline_total_gain": 0.23316498316498316,
+                "share_change": 0.004604118930547346
+              },
+              "opposite_count": 135,
+              "food_decline_total_gain_count": 75
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 74,
+              "years": 16,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 2.9577698938179973,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "BA": {
+            "qualified_months": 347,
+            "accounting": {
+              "pairs": 324,
+              "years": 30,
+              "year_equal_means": {
+                "total": 0.19468056970912018,
+                "within": 0.10829868633496983,
+                "between": 0.08638188337415031,
+                "two_class": 0.1064877786198468,
+                "opposite": 0.4870875420875421,
+                "food_decline_total_gain": 0.24281144781144784,
+                "share_change": -0.007581118122224746
+              },
+              "opposite_count": 155,
+              "food_decline_total_gain_count": 78
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 147,
+              "years": 14,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 4.035165051891509,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "GR": {
+            "qualified_months": 346,
+            "accounting": {
+              "pairs": 311,
+              "years": 31,
+              "year_equal_means": {
+                "total": 0.24719227656529064,
+                "within": 0.16891656620249706,
+                "between": 0.07827571036279359,
+                "two_class": 0.11037251371176064,
+                "opposite": 0.2802983754596658,
+                "food_decline_total_gain": 0.12723781594749337,
+                "share_change": 0.006457519807159853
+              },
+              "opposite_count": 90,
+              "food_decline_total_gain_count": 40
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 296,
+              "years": 30,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 0.6271061847360464,
+              "descriptive_no_independent_lake_ci": true
+            }
+          }
+        },
+        "qualified_lakes": 6,
+        "equal_lake_accounting": {
+          "total": 0.2148193068074804,
+          "within": 0.11923655801210943,
+          "between": 0.09558274879537092,
+          "two_class": 0.11600391227235185,
+          "opposite": 0.39251710486282715,
+          "food_decline_total_gain": 0.20123770710960986,
+          "share_change": 0.004278578372809574
+        },
+        "next_month": {
+          "status": "COMPLETE",
+          "support": {
+            "all_rows": 892,
+            "held_rows": 367,
+            "held_by_lake": {
+              "LZ": 71,
+              "SE": 37,
+              "HA": 32,
+              "BA": 34,
+              "GR": 193
+            },
+            "folds": [
+              {
+                "lake": "BA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 396,
+                "test": 34
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 425,
+                "test": 44
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 541,
+                "test": 49
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 597,
+                "test": 51
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2010,
+                  2014
+                ],
+                "train": 616,
+                "test": 49
+              },
+              {
+                "lake": "HA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 447,
+                "test": 22
+              },
+              {
+                "lake": "HA",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 585,
+                "test": 10
+              },
+              {
+                "lake": "LU",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 501,
+                "test": 10
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 490,
+                "test": 16
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 634,
+                "test": 36
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 703,
+                "test": 19
+              },
+              {
+                "lake": "SE",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 419,
+                "test": 37
+              }
+            ]
+          },
+          "MSE": {
+            "baseline": 1.0185172553331234,
+            "total": 1.006277459921431,
+            "food": 1.0119961242191569
+          },
+          "contrasts": {
+            "total_over_base": {
+              "equal_lake_gain": 0.012017268580971852,
+              "lake_gains": {
+                "BA": 0.05045502983765626,
+                "GR": 0.01012116229878568,
+                "HA": -0.08192686885799949,
+                "LZ": -0.1529452873502164,
+                "SE": 0.06548411056640091
+              },
+              "positive_lakes": 3
+            },
+            "food_over_total": {
+              "equal_lake_gain": -0.005682989558538187,
+              "lake_gains": {
+                "BA": 0.002647985557680088,
+                "GR": -0.0022879994332154485,
+                "HA": 0.018542138743046332,
+                "LZ": -0.0646316368141433,
+                "SE": -0.0009919967715374955
+              },
+              "positive_lakes": 2
+            },
+            "food_over_base": {
+              "equal_lake_gain": 0.006402573034301473,
+              "lake_gains": {
+                "BA": 0.05296941120501386,
+                "GR": 0.007856320079173251,
+                "HA": -0.061865630745804756,
+                "LZ": -0.22746202842881358,
+                "SE": 0.0645570738211324
+              },
+              "positive_lakes": 3
+            }
+          },
+          "primary_consistent_positive": false,
+          "descriptive_few_lakes_no_population_CI": true
+        },
+        "three_month_sensitivity": {
+          "status": "COMPLETE",
+          "support": {
+            "all_rows": 877,
+            "held_rows": 353,
+            "held_by_lake": {
+              "LZ": 69,
+              "SE": 37,
+              "HA": 20,
+              "BA": 36,
+              "GR": 191
+            },
+            "folds": [
+              {
+                "lake": "BA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 383,
+                "test": 36
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 417,
+                "test": 44
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 531,
+                "test": 48
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 587,
+                "test": 50
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2010,
+                  2014
+                ],
+                "train": 607,
+                "test": 49
+              },
+              {
+                "lake": "HA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 432,
+                "test": 20
+              },
+              {
+                "lake": "LU",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 485,
+                "test": 10
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 480,
+                "test": 14
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 620,
+                "test": 36
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 688,
+                "test": 19
+              },
+              {
+                "lake": "SE",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 410,
+                "test": 37
+              }
+            ]
+          },
+          "MSE": {
+            "baseline": 1.5282677835478136,
+            "total": 1.3995672849103071,
+            "food": 1.4146557361120888
+          },
+          "contrasts": {
+            "total_over_base": {
+              "equal_lake_gain": 0.08421331655551445,
+              "lake_gains": {
+                "BA": 0.09153668498312861,
+                "GR": 0.11223590614377699,
+                "HA": -0.19180035361300596,
+                "LZ": 0.10872282933717714,
+                "SE": 0.122891935380816
+              },
+              "positive_lakes": 4
+            },
+            "food_over_total": {
+              "equal_lake_gain": -0.010780797296750633,
+              "lake_gains": {
+                "BA": -0.218258226606733,
+                "GR": -0.04348378943089992,
+                "HA": -0.01648396369226446,
+                "LZ": -0.011759582249477596,
+                "SE": 0.049840069876766036
+              },
+              "positive_lakes": 1
+            },
+            "food_over_base": {
+              "equal_lake_gain": 0.07434040595423586,
+              "lake_gains": {
+                "BA": -0.10674290708972745,
+                "GR": 0.07363255922221934,
+                "HA": -0.2114459473703909,
+                "LZ": 0.098241782141686,
+                "SE": 0.16660706261091118
+              },
+              "positive_lakes": 3
+            }
+          },
+          "primary_consistent_positive": false,
+          "descriptive_few_lakes_no_population_CI": true
+        }
+      },
+      "cell_density_broad": {
+        "by_lake": {
+          "LU": {
+            "qualified_months": 508,
+            "accounting": {
+              "pairs": 456,
+              "years": 46,
+              "year_equal_means": {
+                "total": 0.26566055692206486,
+                "within": 0.14921949597748882,
+                "between": 0.11644106094457603,
+                "two_class": 0.14704998000948705,
+                "opposite": 0.3319569922830792,
+                "food_decline_total_gain": 0.16698193111236587,
+                "share_change": 0.004466964308854366
+              },
+              "opposite_count": 156,
+              "food_decline_total_gain_count": 76
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 239,
+              "years": 33,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 1.573064851702015,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "LZ": {
+            "qualified_months": 159,
+            "accounting": {
+              "pairs": 104,
+              "years": 22,
+              "year_equal_means": {
+                "total": 0.22722523923506602,
+                "within": 0.062454324514392416,
+                "between": 0.1647709147206735,
+                "two_class": 0.17619835745449103,
+                "opposite": 0.44244227994227986,
+                "food_decline_total_gain": 0.24801587301587302,
+                "share_change": 0.013800769944483888
+              },
+              "opposite_count": 54,
+              "food_decline_total_gain_count": 29
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 97,
+              "years": 21,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 12.054314578653543,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "SE": {
+            "qualified_months": 342,
+            "accounting": {
+              "pairs": 315,
+              "years": 30,
+              "year_equal_means": {
+                "total": 0.23379252746261334,
+                "within": 0.13214153842674745,
+                "between": 0.10165098903586581,
+                "two_class": 0.12561712311455026,
+                "opposite": 0.4177633477633478,
+                "food_decline_total_gain": 0.21968494468494468,
+                "share_change": 0.007632658043498283
+              },
+              "opposite_count": 130,
+              "food_decline_total_gain_count": 66
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 144,
+              "years": 14,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 1.759582948689837,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "HA": {
+            "qualified_months": 347,
+            "accounting": {
+              "pairs": 308,
+              "years": 30,
+              "year_equal_means": {
+                "total": 0.12036467095072725,
+                "within": 0.05844035794724519,
+                "between": 0.06192431300348205,
+                "two_class": 0.07077546265056213,
+                "opposite": 0.4415488215488215,
+                "food_decline_total_gain": 0.23760942760942766,
+                "share_change": 0.011126144902899742
+              },
+              "opposite_count": 141,
+              "food_decline_total_gain_count": 76
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 74,
+              "years": 16,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 6.292243946217779,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "BA": {
+            "qualified_months": 347,
+            "accounting": {
+              "pairs": 324,
+              "years": 30,
+              "year_equal_means": {
+                "total": 0.19468056970912018,
+                "within": 0.09741867052500743,
+                "between": 0.09726189918411271,
+                "two_class": 0.11592007095302947,
+                "opposite": 0.47452020202020206,
+                "food_decline_total_gain": 0.23473063973063973,
+                "share_change": -0.013378097464556765
+              },
+              "opposite_count": 151,
+              "food_decline_total_gain_count": 75
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 147,
+              "years": 14,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 6.552319340194924,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "GR": {
+            "qualified_months": 346,
+            "accounting": {
+              "pairs": 311,
+              "years": 31,
+              "year_equal_means": {
+                "total": 0.24719227656529064,
+                "within": 0.14659394592938235,
+                "between": 0.10059833063590831,
+                "two_class": 0.1345456559434082,
+                "opposite": 0.2825873946841688,
+                "food_decline_total_gain": 0.11958059861285666,
+                "share_change": 0.01396063393709066
+              },
+              "opposite_count": 91,
+              "food_decline_total_gain_count": 38
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 296,
+              "years": 30,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 0.4571057992000263,
+              "descriptive_no_independent_lake_ci": true
+            }
+          }
+        },
+        "qualified_lakes": 6,
+        "equal_lake_accounting": {
+          "total": 0.2148193068074804,
+          "within": 0.10771138888671061,
+          "between": 0.10710791792076974,
+          "two_class": 0.1283511083542547,
+          "opposite": 0.3984698397069832,
+          "food_decline_total_gain": 0.20443390246101792,
+          "share_change": 0.0062681789453783625
+        },
+        "next_month": {
+          "status": "COMPLETE",
+          "support": {
+            "all_rows": 892,
+            "held_rows": 367,
+            "held_by_lake": {
+              "LZ": 71,
+              "SE": 37,
+              "HA": 32,
+              "BA": 34,
+              "GR": 193
+            },
+            "folds": [
+              {
+                "lake": "BA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 396,
+                "test": 34
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 425,
+                "test": 44
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 541,
+                "test": 49
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 597,
+                "test": 51
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2010,
+                  2014
+                ],
+                "train": 616,
+                "test": 49
+              },
+              {
+                "lake": "HA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 447,
+                "test": 22
+              },
+              {
+                "lake": "HA",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 585,
+                "test": 10
+              },
+              {
+                "lake": "LU",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 501,
+                "test": 10
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 490,
+                "test": 16
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 634,
+                "test": 36
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 703,
+                "test": 19
+              },
+              {
+                "lake": "SE",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 419,
+                "test": 37
+              }
+            ]
+          },
+          "MSE": {
+            "baseline": 1.0185172553331234,
+            "total": 1.006277459921431,
+            "food": 1.0211520926215185
+          },
+          "contrasts": {
+            "total_over_base": {
+              "equal_lake_gain": 0.012017268580971852,
+              "lake_gains": {
+                "BA": 0.05045502983765626,
+                "GR": 0.01012116229878568,
+                "HA": -0.08192686885799949,
+                "LZ": -0.1529452873502164,
+                "SE": 0.06548411056640091
+              },
+              "positive_lakes": 3
+            },
+            "food_over_total": {
+              "equal_lake_gain": -0.014781840290101433,
+              "lake_gains": {
+                "BA": 0.0020749006114066937,
+                "GR": -0.003866075584907147,
+                "HA": 0.003706833209285443,
+                "LZ": -0.08307423635696609,
+                "SE": -0.011988595602101748
+              },
+              "positive_lakes": 2
+            },
+            "food_over_base": {
+              "equal_lake_gain": -0.002586934364242399,
+              "lake_gains": {
+                "BA": 0.05242524127680426,
+                "GR": 0.0062942158923327,
+                "HA": -0.07791634641049838,
+                "LZ": -0.2487253366581983,
+                "SE": 0.054280577484242976
+              },
+              "positive_lakes": 3
+            }
+          },
+          "primary_consistent_positive": false,
+          "descriptive_few_lakes_no_population_CI": true
+        },
+        "three_month_sensitivity": {
+          "status": "COMPLETE",
+          "support": {
+            "all_rows": 877,
+            "held_rows": 353,
+            "held_by_lake": {
+              "LZ": 69,
+              "SE": 37,
+              "HA": 20,
+              "BA": 36,
+              "GR": 191
+            },
+            "folds": [
+              {
+                "lake": "BA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 383,
+                "test": 36
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 417,
+                "test": 44
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 531,
+                "test": 48
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 587,
+                "test": 50
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2010,
+                  2014
+                ],
+                "train": 607,
+                "test": 49
+              },
+              {
+                "lake": "HA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 432,
+                "test": 20
+              },
+              {
+                "lake": "LU",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 485,
+                "test": 10
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 480,
+                "test": 14
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 620,
+                "test": 36
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 688,
+                "test": 19
+              },
+              {
+                "lake": "SE",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 410,
+                "test": 37
+              }
+            ]
+          },
+          "MSE": {
+            "baseline": 1.5282677835478136,
+            "total": 1.3995672849103071,
+            "food": 1.4511516241754268
+          },
+          "contrasts": {
+            "total_over_base": {
+              "equal_lake_gain": 0.08421331655551445,
+              "lake_gains": {
+                "BA": 0.09153668498312861,
+                "GR": 0.11223590614377699,
+                "HA": -0.19180035361300596,
+                "LZ": 0.10872282933717714,
+                "SE": 0.122891935380816
+              },
+              "positive_lakes": 4
+            },
+            "food_over_total": {
+              "equal_lake_gain": -0.03685734856857947,
+              "lake_gains": {
+                "BA": -0.39876008795995643,
+                "GR": -0.05056084663698468,
+                "HA": -0.018471373225766197,
+                "LZ": -0.01692459996683593,
+                "SE": 0.029911409871772987
+              },
+              "positive_lakes": 1
+            },
+            "food_over_base": {
+              "equal_lake_gain": 0.05045984754933763,
+              "lake_gains": {
+                "BA": -0.27072222642139243,
+                "GR": 0.0673498019444907,
+                "HA": -0.21381454275519207,
+                "LZ": 0.0936383197641355,
+                "SE": 0.14912747420347794
+              },
+              "positive_lakes": 3
+            }
+          },
+          "primary_consistent_positive": false,
+          "descriptive_few_lakes_no_population_CI": true
+        }
+      },
+      "derived_cell_biovolume_strict": {
+        "by_lake": {
+          "LU": {
+            "qualified_months": 522,
+            "accounting": {
+              "pairs": 481,
+              "years": 46,
+              "year_equal_means": {
+                "total": 0.36993101401806167,
+                "within": 0.21662812667866396,
+                "between": 0.1533028873393977,
+                "two_class": 0.20486815378616105,
+                "opposite": 0.21346853629462317,
+                "food_decline_total_gain": 0.11566597653554173,
+                "share_change": 0.0032732318730800004
+              },
+              "opposite_count": 106,
+              "food_decline_total_gain_count": 56
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 264,
+              "years": 33,
+              "food_share_pp_per_SD_delta_log1p_phosphate": -0.6912812061191336,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "LZ": {
+            "qualified_months": 369,
+            "accounting": {
+              "pairs": 336,
+              "years": 34,
+              "year_equal_means": {
+                "total": 0.39015602074860456,
+                "within": 0.2264111717800626,
+                "between": 0.16374484896854202,
+                "two_class": 0.21952635710194274,
+                "opposite": 0.3246106018164841,
+                "food_decline_total_gain": 0.17063385960444782,
+                "share_change": -0.006837275277200795
+              },
+              "opposite_count": 109,
+              "food_decline_total_gain_count": 59
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 324,
+              "years": 33,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 1.066965088660822,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "SE": {
+            "qualified_months": 342,
+            "accounting": {
+              "pairs": 315,
+              "years": 30,
+              "year_equal_means": {
+                "total": 0.4282742329898583,
+                "within": 0.30015651706442453,
+                "between": 0.12811771592543364,
+                "two_class": 0.19661793955735604,
+                "opposite": 0.3527128427128426,
+                "food_decline_total_gain": 0.14771765271765266,
+                "share_change": 0.011292259878351342
+              },
+              "opposite_count": 112,
+              "food_decline_total_gain_count": 46
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 144,
+              "years": 14,
+              "food_share_pp_per_SD_delta_log1p_phosphate": -0.08397459268859736,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "HA": {
+            "qualified_months": 355,
+            "accounting": {
+              "pairs": 322,
+              "years": 30,
+              "year_equal_means": {
+                "total": 0.3592873175945936,
+                "within": 0.2648585009676247,
+                "between": 0.09442881662696895,
+                "two_class": 0.15533663265203027,
+                "opposite": 0.3775252525252525,
+                "food_decline_total_gain": 0.21249158249158248,
+                "share_change": -0.008335658663467933
+              },
+              "opposite_count": 121,
+              "food_decline_total_gain_count": 67
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 79,
+              "years": 16,
+              "food_share_pp_per_SD_delta_log1p_phosphate": -0.6370633012653726,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "BA": {
+            "qualified_months": 353,
+            "accounting": {
+              "pairs": 335,
+              "years": 30,
+              "year_equal_means": {
+                "total": 0.4233911351090221,
+                "within": 0.2961494551564621,
+                "between": 0.1272416799525598,
+                "two_class": 0.2051824665352687,
+                "opposite": 0.40559764309764307,
+                "food_decline_total_gain": 0.21590909090909088,
+                "share_change": -0.010829961313503082
+              },
+              "opposite_count": 133,
+              "food_decline_total_gain_count": 71
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 151,
+              "years": 14,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 4.815682556551927,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "GR": {
+            "qualified_months": 353,
+            "accounting": {
+              "pairs": 322,
+              "years": 31,
+              "year_equal_means": {
+                "total": 0.43397623291559717,
+                "within": 0.28350846360813187,
+                "between": 0.1504677693074653,
+                "two_class": 0.22592448992564312,
+                "opposite": 0.27863310524600843,
+                "food_decline_total_gain": 0.135752688172043,
+                "share_change": -0.0028784259903301026
+              },
+              "opposite_count": 92,
+              "food_decline_total_gain_count": 45
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 307,
+              "years": 30,
+              "food_share_pp_per_SD_delta_log1p_phosphate": -0.8602066532907238,
+              "descriptive_no_independent_lake_ci": true
+            }
+          }
+        },
+        "qualified_lakes": 6,
+        "equal_lake_accounting": {
+          "total": 0.4008359922292895,
+          "within": 0.2646187058758949,
+          "between": 0.13621728635339456,
+          "two_class": 0.20124267325973366,
+          "opposite": 0.3254246636154757,
+          "food_decline_total_gain": 0.16636180840505976,
+          "share_change": -0.002385971582178428
+        },
+        "next_month": {
+          "status": "COMPLETE",
+          "support": {
+            "all_rows": 1131,
+            "held_rows": 453,
+            "held_by_lake": {
+              "LZ": 156,
+              "SE": 37,
+              "HA": 33,
+              "BA": 34,
+              "GR": 193
+            },
+            "folds": [
+              {
+                "lake": "BA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 545,
+                "test": 34
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 569,
+                "test": 44
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 726,
+                "test": 49
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 806,
+                "test": 51
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2010,
+                  2014
+                ],
+                "train": 846,
+                "test": 49
+              },
+              {
+                "lake": "HA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 597,
+                "test": 23
+              },
+              {
+                "lake": "HA",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 775,
+                "test": 10
+              },
+              {
+                "lake": "LU",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 678,
+                "test": 10
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 523,
+                "test": 56
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 668,
+                "test": 60
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 737,
+                "test": 40
+              },
+              {
+                "lake": "SE",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 572,
+                "test": 37
+              }
+            ]
+          },
+          "MSE": {
+            "baseline": 1.046135132420307,
+            "total": 0.9699526977574837,
+            "food": 0.9697534417487169
+          },
+          "contrasts": {
+            "total_over_base": {
+              "equal_lake_gain": 0.07282274756089102,
+              "lake_gains": {
+                "BA": 0.12439554106183504,
+                "GR": 0.04965045686433511,
+                "HA": -0.01589216969365137,
+                "LZ": 0.0760702982373298,
+                "SE": 0.09366937229093708
+              },
+              "positive_lakes": 4
+            },
+            "food_over_total": {
+              "equal_lake_gain": 0.00020542858350458548,
+              "lake_gains": {
+                "BA": -0.03197543515216461,
+                "GR": 0.0023063868863170134,
+                "HA": 0.031158116090402754,
+                "LZ": 0.0032878065496148023,
+                "SE": -0.003262469823821945
+              },
+              "positive_lakes": 3
+            },
+            "food_over_base": {
+              "equal_lake_gain": 0.07301321627051727,
+              "lake_gains": {
+                "BA": 0.09639770746611154,
+                "GR": 0.051842330588040664,
+                "HA": 0.015761116464994562,
+                "LZ": 0.0791080003621688,
+                "SE": 0.09071249596763065
+              },
+              "positive_lakes": 5
+            }
+          },
+          "primary_consistent_positive": false,
+          "descriptive_few_lakes_no_population_CI": true
+        },
+        "three_month_sensitivity": {
+          "status": "COMPLETE",
+          "support": {
+            "all_rows": 1114,
+            "held_rows": 438,
+            "held_by_lake": {
+              "LZ": 154,
+              "SE": 37,
+              "HA": 20,
+              "BA": 36,
+              "GR": 191
+            },
+            "folds": [
+              {
+                "lake": "BA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 529,
+                "test": 36
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 558,
+                "test": 44
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 715,
+                "test": 48
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 793,
+                "test": 50
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2010,
+                  2014
+                ],
+                "train": 834,
+                "test": 49
+              },
+              {
+                "lake": "HA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 580,
+                "test": 20
+              },
+              {
+                "lake": "LU",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 662,
+                "test": 10
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 504,
+                "test": 56
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 652,
+                "test": 60
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 720,
+                "test": 38
+              },
+              {
+                "lake": "SE",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 562,
+                "test": 37
+              }
+            ]
+          },
+          "MSE": {
+            "baseline": 1.61057279844307,
+            "total": 1.5316859804792267,
+            "food": 1.5328577534354981
+          },
+          "contrasts": {
+            "total_over_base": {
+              "equal_lake_gain": 0.04898059748687089,
+              "lake_gains": {
+                "BA": 0.06855507552999407,
+                "GR": 0.11016480393616213,
+                "HA": 0.014801052931851522,
+                "LZ": 0.07691677066294988,
+                "SE": 0.020239419140187453
+              },
+              "positive_lakes": 5
+            },
+            "food_over_total": {
+              "equal_lake_gain": -0.0007650216631902573,
+              "lake_gains": {
+                "BA": -0.09203595296887146,
+                "GR": 0.027526707481781543,
+                "HA": -0.017839887268679133,
+                "LZ": 0.01891374426652992,
+                "SE": 0.0057223487777310345
+              },
+              "positive_lakes": 3
+            },
+            "food_over_base": {
+              "equal_lake_gain": 0.048253047041834085,
+              "lake_gains": {
+                "BA": -0.01717134573162138,
+                "GR": 0.1346590370852051,
+                "HA": -0.0027747852210655566,
+                "LZ": 0.09437573079935346,
+                "SE": 0.025845950902539716
+              },
+              "positive_lakes": 3
+            }
+          },
+          "primary_consistent_positive": false,
+          "descriptive_few_lakes_no_population_CI": true
+        }
+      },
+      "derived_cell_biovolume_broad": {
+        "by_lake": {
+          "LU": {
+            "qualified_months": 522,
+            "accounting": {
+              "pairs": 481,
+              "years": 46,
+              "year_equal_means": {
+                "total": 0.36993101401806167,
+                "within": 0.2303371319710429,
+                "between": 0.13959388204701878,
+                "two_class": 0.19215249284380373,
+                "opposite": 0.16792615596963426,
+                "food_decline_total_gain": 0.08900809335591944,
+                "share_change": 0.004910288274709491
+              },
+              "opposite_count": 84,
+              "food_decline_total_gain_count": 43
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 264,
+              "years": 33,
+              "food_share_pp_per_SD_delta_log1p_phosphate": -2.2870009242017098,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "LZ": {
+            "qualified_months": 369,
+            "accounting": {
+              "pairs": 336,
+              "years": 34,
+              "year_equal_means": {
+                "total": 0.39015602074860456,
+                "within": 0.23022424165301783,
+                "between": 0.15993177909558676,
+                "two_class": 0.20488085259352729,
+                "opposite": 0.2687950937950938,
+                "food_decline_total_gain": 0.1476763432645785,
+                "share_change": -0.002075919050693991
+              },
+              "opposite_count": 92,
+              "food_decline_total_gain_count": 51
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 324,
+              "years": 33,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 1.1050716966422596,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "SE": {
+            "qualified_months": 342,
+            "accounting": {
+              "pairs": 315,
+              "years": 30,
+              "year_equal_means": {
+                "total": 0.4282742329898583,
+                "within": 0.30105241020351037,
+                "between": 0.1272218227863478,
+                "two_class": 0.19702117320230864,
+                "opposite": 0.30820586820586826,
+                "food_decline_total_gain": 0.13777056277056274,
+                "share_change": 0.01584297222866522
+              },
+              "opposite_count": 99,
+              "food_decline_total_gain_count": 43
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 144,
+              "years": 14,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 0.9448521080291622,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "HA": {
+            "qualified_months": 355,
+            "accounting": {
+              "pairs": 322,
+              "years": 30,
+              "year_equal_means": {
+                "total": 0.3592873175945936,
+                "within": 0.26432936359143405,
+                "between": 0.09495795400315958,
+                "two_class": 0.14897525234480163,
+                "opposite": 0.35774410774410764,
+                "food_decline_total_gain": 0.20388888888888884,
+                "share_change": -0.022793791890056047
+              },
+              "opposite_count": 117,
+              "food_decline_total_gain_count": 66
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 79,
+              "years": 16,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 2.5040139155201366,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "BA": {
+            "qualified_months": 353,
+            "accounting": {
+              "pairs": 335,
+              "years": 30,
+              "year_equal_means": {
+                "total": 0.4233911351090221,
+                "within": 0.2598225098603091,
+                "between": 0.16356862524871293,
+                "two_class": 0.23563356119617376,
+                "opposite": 0.3781144781144781,
+                "food_decline_total_gain": 0.19473905723905718,
+                "share_change": -0.01770079995480143
+              },
+              "opposite_count": 124,
+              "food_decline_total_gain_count": 64
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 151,
+              "years": 14,
+              "food_share_pp_per_SD_delta_log1p_phosphate": 7.5053678700519,
+              "descriptive_no_independent_lake_ci": true
+            }
+          },
+          "GR": {
+            "qualified_months": 353,
+            "accounting": {
+              "pairs": 322,
+              "years": 31,
+              "year_equal_means": {
+                "total": 0.43397623291559717,
+                "within": 0.3003342844478466,
+                "between": 0.13364194846775046,
+                "two_class": 0.2044870715331564,
+                "opposite": 0.2018817204301075,
+                "food_decline_total_gain": 0.09880254154447703,
+                "share_change": 0.00442119134780789
+              },
+              "opposite_count": 66,
+              "food_decline_total_gain_count": 33
+            },
+            "phosphate_association": {
+              "status": "COMPLETE",
+              "rows": 307,
+              "years": 30,
+              "food_share_pp_per_SD_delta_log1p_phosphate": -0.4171254298322255,
+              "descriptive_no_independent_lake_ci": true
+            }
+          }
+        },
+        "qualified_lakes": 6,
+        "equal_lake_accounting": {
+          "total": 0.4008359922292895,
+          "within": 0.26434999028786016,
+          "between": 0.13648600194142937,
+          "two_class": 0.19719173395229525,
+          "opposite": 0.2804445707098816,
+          "food_decline_total_gain": 0.14531424784391395,
+          "share_change": -0.002899343174061478
+        },
+        "next_month": {
+          "status": "COMPLETE",
+          "support": {
+            "all_rows": 1131,
+            "held_rows": 453,
+            "held_by_lake": {
+              "LZ": 156,
+              "SE": 37,
+              "HA": 33,
+              "BA": 34,
+              "GR": 193
+            },
+            "folds": [
+              {
+                "lake": "BA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 545,
+                "test": 34
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 569,
+                "test": 44
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 726,
+                "test": 49
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 806,
+                "test": 51
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2010,
+                  2014
+                ],
+                "train": 846,
+                "test": 49
+              },
+              {
+                "lake": "HA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 597,
+                "test": 23
+              },
+              {
+                "lake": "HA",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 775,
+                "test": 10
+              },
+              {
+                "lake": "LU",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 678,
+                "test": 10
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 523,
+                "test": 56
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 668,
+                "test": 60
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 737,
+                "test": 40
+              },
+              {
+                "lake": "SE",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 572,
+                "test": 37
+              }
+            ]
+          },
+          "MSE": {
+            "baseline": 1.046135132420307,
+            "total": 0.9699526977574837,
+            "food": 0.9540719519497582
+          },
+          "contrasts": {
+            "total_over_base": {
+              "equal_lake_gain": 0.07282274756089102,
+              "lake_gains": {
+                "BA": 0.12439554106183504,
+                "GR": 0.04965045686433511,
+                "HA": -0.01589216969365137,
+                "LZ": 0.0760702982373298,
+                "SE": 0.09366937229093708
+              },
+              "positive_lakes": 4
+            },
+            "food_over_total": {
+              "equal_lake_gain": 0.016372701312591387,
+              "lake_gains": {
+                "BA": -0.011022832083158463,
+                "GR": 0.00006538876453099363,
+                "HA": 0.023691000154238973,
+                "LZ": 0.05800993640451202,
+                "SE": 0.017170635820484503
+              },
+              "positive_lakes": 4
+            },
+            "food_over_base": {
+              "equal_lake_gain": 0.08800314377890561,
+              "lake_gains": {
+                "BA": 0.11474390013969482,
+                "GR": 0.04971259904683334,
+                "HA": 0.0081753318552511,
+                "LZ": 0.12966740147882205,
+                "SE": 0.10923164543228059
+              },
+              "positive_lakes": 5
+            }
+          },
+          "primary_consistent_positive": false,
+          "descriptive_few_lakes_no_population_CI": true
+        },
+        "three_month_sensitivity": {
+          "status": "COMPLETE",
+          "support": {
+            "all_rows": 1114,
+            "held_rows": 438,
+            "held_by_lake": {
+              "LZ": 154,
+              "SE": 37,
+              "HA": 20,
+              "BA": 36,
+              "GR": 191
+            },
+            "folds": [
+              {
+                "lake": "BA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 529,
+                "test": 36
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 558,
+                "test": 44
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 715,
+                "test": 48
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 793,
+                "test": 50
+              },
+              {
+                "lake": "GR",
+                "years": [
+                  2010,
+                  2014
+                ],
+                "train": 834,
+                "test": 49
+              },
+              {
+                "lake": "HA",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 580,
+                "test": 20
+              },
+              {
+                "lake": "LU",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 662,
+                "test": 10
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 504,
+                "test": 56
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2000,
+                  2004
+                ],
+                "train": 652,
+                "test": 60
+              },
+              {
+                "lake": "LZ",
+                "years": [
+                  2005,
+                  2009
+                ],
+                "train": 720,
+                "test": 38
+              },
+              {
+                "lake": "SE",
+                "years": [
+                  1995,
+                  1999
+                ],
+                "train": 562,
+                "test": 37
+              }
+            ]
+          },
+          "MSE": {
+            "baseline": 1.61057279844307,
+            "total": 1.5316859804792267,
+            "food": 1.5550963059983172
+          },
+          "contrasts": {
+            "total_over_base": {
+              "equal_lake_gain": 0.04898059748687089,
+              "lake_gains": {
+                "BA": 0.06855507552999407,
+                "GR": 0.11016480393616213,
+                "HA": 0.014801052931851522,
+                "LZ": 0.07691677066294988,
+                "SE": 0.020239419140187453
+              },
+              "positive_lakes": 5
+            },
+            "food_over_total": {
+              "equal_lake_gain": -0.01528402415210861,
+              "lake_gains": {
+                "BA": -0.19095564216020455,
+                "GR": 0.05802103503801115,
+                "HA": -0.05684696054152827,
+                "LZ": -0.031199176129372397,
+                "SE": 0.004805619517272541
+              },
+              "positive_lakes": 2
+            },
+            "food_over_base": {
+              "equal_lake_gain": 0.03444519396973644,
+              "lake_gains": {
+                "BA": -0.10930958815903913,
+                "GR": 0.16179396302503757,
+                "HA": -0.04120451273768677,
+                "LZ": 0.0481173344087934,
+                "SE": 0.024947775709821762
+              },
+              "positive_lakes": 3
+            }
+          },
+          "primary_consistent_positive": false,
+          "descriptive_few_lakes_no_population_CI": true
+        }
+      }
+    },
+    "limits": "Six ID-coded lakes only, two name-coded WA/UZ held. Primary cell density on original total-replayed lakes and >=90% known-phylum coverage each source date; derived individual-cell volume density sensitivity, not measured edible biomass or colony size. Within-date source positive counts and matched months only, no missing sample zeros. Food proxy broad taxonomic classes not observed diets. Within-group denominator is phylum-level, not taxon-level; not identical to Washington or NutNet. PO4 association retrospective, no total P or causal sewage. Daphnid density positive conditional sample, not true absence; monthly aggregation of independent measurements, held-lake and earlier-year models, few lakes descriptive. No causal nutrient effects or population persistence."
+  }
+}
