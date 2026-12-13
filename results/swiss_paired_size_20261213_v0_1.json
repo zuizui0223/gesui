@@ -1,0 +1,845 @@
+{
+  "run_id": 49065176146,
+  "job_id": 150925700777,
+  "source_commit": "88235f65e8fc6589bebbda2ecb7437ad1199f2a2",
+  "artifact_id": 16655307497,
+  "reported_artifact_sha256": "0fbb3fdafa0eaf5ed1340d30e9ab355a17ad5b8143c31c16e1f35178d414cb78",
+  "result": {
+    "status": "COMPLETE",
+    "source_receipt": {
+      "LU": {
+        "native_dates": 738,
+        "joint_qualified_dates": 723,
+        "joint_months": 508,
+        "count_months": 508,
+        "volume_months": 522,
+        "native_id_labels": 343
+      },
+      "LZ": {
+        "native_dates": 420,
+        "joint_qualified_dates": 159,
+        "joint_months": 159,
+        "count_months": 159,
+        "volume_months": 369,
+        "native_id_labels": 254
+      },
+      "SE": {
+        "native_dates": 388,
+        "joint_qualified_dates": 388,
+        "joint_months": 342,
+        "count_months": 342,
+        "volume_months": 342,
+        "native_id_labels": 272
+      },
+      "HA": {
+        "native_dates": 415,
+        "joint_qualified_dates": 407,
+        "joint_months": 347,
+        "count_months": 347,
+        "volume_months": 355,
+        "native_id_labels": 300
+      },
+      "BA": {
+        "native_dates": 403,
+        "joint_qualified_dates": 397,
+        "joint_months": 347,
+        "count_months": 347,
+        "volume_months": 353,
+        "native_id_labels": 286
+      },
+      "GR": {
+        "native_dates": 429,
+        "joint_qualified_dates": 420,
+        "joint_months": 346,
+        "count_months": 346,
+        "volume_months": 353,
+        "native_id_labels": 362
+      }
+    },
+    "parent_accounting_and_phosphate_replayed": true,
+    "panels": {
+      "strict": {
+        "lakes": {
+          "BA": {
+            "accounting": {
+              "pairs": 324,
+              "years": 30,
+              "count": {
+                "total": 0.19468056970912018,
+                "within": 0.10829868633496983,
+                "between": 0.08638188337415031,
+                "opposite": 0.4870875420875421,
+                "food_decline_total_gain": 0.24281144781144784
+              },
+              "volume": {
+                "total": 0.41637430596599534,
+                "within": 0.2912118616576216,
+                "between": 0.12516244430837367,
+                "opposite": 0.39818181818181814,
+                "food_decline_total_gain": 0.21481481481481482
+              },
+              "difference": {
+                "total": 0.22169373625687516,
+                "within": 0.18291317532265175,
+                "between": 0.038780560934223364,
+                "opposite": -0.0889057239057239,
+                "food_decline_total_gain": -0.027996632996633
+              }
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 147,
+              "years": 14,
+              "coefficients_per_SD_phosphate_change": {
+                "count_logodds": 0.3729196459757227,
+                "volume_logodds": 0.288139890942316,
+                "relative_size_logratio": -0.08477975503340626,
+                "sorting_logratio": -0.08477975503340626,
+                "within_label_logratio": -1.9773647280115125e-19,
+                "count_share_pp": 3.3757475084564676,
+                "volume_share_pp": 4.065546786783438,
+                "share_difference_pp": 0.6897992783269664,
+                "volume_share_count_component_pp": 5.4485201619006185,
+                "volume_share_sorting_component_pp": -1.3829733751171807,
+                "volume_share_within_label_component_pp": 0
+              }
+            },
+            "support": {
+              "joint_annual_month_pairs": 324,
+              "positive_both_resource_classes": 324,
+              "missing_paired_chemistry": 177
+            }
+          },
+          "GR": {
+            "accounting": {
+              "pairs": 311,
+              "years": 31,
+              "count": {
+                "total": 0.24719227656529064,
+                "within": 0.16891656620249706,
+                "between": 0.07827571036279359,
+                "opposite": 0.2802983754596658,
+                "food_decline_total_gain": 0.12723781594749337
+              },
+              "volume": {
+                "total": 0.43776166882697654,
+                "within": 0.2862394339281793,
+                "between": 0.1515222348987972,
+                "opposite": 0.2870432434948564,
+                "food_decline_total_gain": 0.14303868174835915
+              },
+              "difference": {
+                "total": 0.19056939226168576,
+                "within": 0.11732286772568223,
+                "between": 0.0732465245360036,
+                "opposite": 0.006744868035190616,
+                "food_decline_total_gain": 0.015800865800865798
+              }
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 296,
+              "years": 30,
+              "coefficients_per_SD_phosphate_change": {
+                "count_logodds": 0.004789444085710526,
+                "volume_logodds": -0.009395885922115686,
+                "relative_size_logratio": -0.014185330007826541,
+                "sorting_logratio": -0.014185330007826485,
+                "within_label_logratio": -5.179337501217467e-19,
+                "count_share_pp": 1.212375318974988,
+                "volume_share_pp": 0.1414168663256435,
+                "share_difference_pp": -1.070958452649352,
+                "volume_share_count_component_pp": 0.23147766622784172,
+                "volume_share_sorting_component_pp": -0.0900607999022065,
+                "volume_share_within_label_component_pp": -8.620629955275657e-18
+              }
+            },
+            "support": {
+              "joint_annual_month_pairs": 311,
+              "positive_both_resource_classes": 311,
+              "missing_paired_chemistry": 15
+            }
+          },
+          "HA": {
+            "accounting": {
+              "pairs": 308,
+              "years": 30,
+              "count": {
+                "total": 0.12036467095072725,
+                "within": 0.06333572653111018,
+                "between": 0.05702894441961707,
+                "opposite": 0.4208080808080808,
+                "food_decline_total_gain": 0.23316498316498316
+              },
+              "volume": {
+                "total": 0.3547730811052304,
+                "within": 0.2578944260098417,
+                "between": 0.09687865509538872,
+                "opposite": 0.3596296296296296,
+                "food_decline_total_gain": 0.19627946127946128
+              },
+              "difference": {
+                "total": 0.23440841015450317,
+                "within": 0.19455869947873153,
+                "between": 0.03984971067577166,
+                "opposite": -0.06117845117845118,
+                "food_decline_total_gain": -0.03688552188552188
+              }
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 74,
+              "years": 16,
+              "coefficients_per_SD_phosphate_change": {
+                "count_logodds": 0.03562993129287251,
+                "volume_logodds": -0.012197319587006539,
+                "relative_size_logratio": -0.047827250879878935,
+                "sorting_logratio": -0.047827250879878935,
+                "within_label_logratio": 1.2597424069938486e-19,
+                "count_share_pp": 3.143055580741329,
+                "volume_share_pp": -0.4016230171942503,
+                "share_difference_pp": -3.5446785979355715,
+                "volume_share_count_component_pp": 1.9363703461319233,
+                "volume_share_sorting_component_pp": -2.3379933633261683,
+                "volume_share_within_label_component_pp": 0
+              }
+            },
+            "support": {
+              "joint_annual_month_pairs": 308,
+              "positive_both_resource_classes": 308,
+              "missing_paired_chemistry": 234
+            }
+          },
+          "LU": {
+            "accounting": {
+              "pairs": 456,
+              "years": 46,
+              "count": {
+                "total": 0.26566055692206486,
+                "within": 0.15326599199913787,
+                "between": 0.11239456492292692,
+                "opposite": 0.35586846728151067,
+                "food_decline_total_gain": 0.1860734675952067
+              },
+              "volume": {
+                "total": 0.37544771427812035,
+                "within": 0.2203589001243967,
+                "between": 0.15508881415372383,
+                "opposite": 0.2207407930234016,
+                "food_decline_total_gain": 0.11865628333019637
+              },
+              "difference": {
+                "total": 0.10978715735605565,
+                "within": 0.06709290812525874,
+                "between": 0.042694249230796906,
+                "opposite": -0.13512767425810904,
+                "food_decline_total_gain": -0.06741718426501037
+              }
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 238,
+              "years": 33,
+              "coefficients_per_SD_phosphate_change": {
+                "count_logodds": -0.05898266695075893,
+                "volume_logodds": -0.05049903634036272,
+                "relative_size_logratio": 0.008483630610396198,
+                "sorting_logratio": 0.008483630610396198,
+                "within_label_logratio": -3.2446445981985e-19,
+                "count_share_pp": 0.004822247910035493,
+                "volume_share_pp": -0.18694100540819913,
+                "share_difference_pp": -0.19176325331823474,
+                "volume_share_count_component_pp": 0.07465184363392385,
+                "volume_share_sorting_component_pp": -0.26159284904213465,
+                "volume_share_within_label_component_pp": -5.836885773777522e-18
+              }
+            },
+            "support": {
+              "joint_annual_month_pairs": 456,
+              "positive_both_resource_classes": 455,
+              "zero_resource_class_endpoint": 1,
+              "missing_paired_chemistry": 217
+            }
+          },
+          "LZ": {
+            "accounting": {
+              "pairs": 104,
+              "years": 22,
+              "count": {
+                "total": 0.22722523923506596,
+                "within": 0.0783938723733021,
+                "between": 0.14883136686176376,
+                "opposite": 0.41080447330447334,
+                "food_decline_total_gain": 0.2237734487734488
+              },
+              "volume": {
+                "total": 0.37435366618117977,
+                "within": 0.20130796908899803,
+                "between": 0.17304569709218182,
+                "opposite": 0.3602092352092352,
+                "food_decline_total_gain": 0.19347041847041851
+              },
+              "difference": {
+                "total": 0.1471284269461139,
+                "within": 0.12291409671569585,
+                "between": 0.024214330230417982,
+                "opposite": -0.050595238095238096,
+                "food_decline_total_gain": -0.030303030303030307
+              }
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 97,
+              "years": 21,
+              "coefficients_per_SD_phosphate_change": {
+                "count_logodds": 0.6582610247777501,
+                "volume_logodds": 0.41237319168648845,
+                "relative_size_logratio": -0.2458878330912619,
+                "sorting_logratio": -0.2458878330912619,
+                "within_label_logratio": -5.368247902702676e-18,
+                "count_share_pp": 8.882445860494267,
+                "volume_share_pp": 6.7417035628446165,
+                "share_difference_pp": -2.1407422976496453,
+                "volume_share_count_component_pp": 11.13210242752909,
+                "volume_share_sorting_component_pp": -4.390398864684473,
+                "volume_share_within_label_component_pp": -6.522124539401413e-17
+              }
+            },
+            "support": {
+              "joint_annual_month_pairs": 104,
+              "positive_both_resource_classes": 104,
+              "missing_paired_chemistry": 7
+            }
+          },
+          "SE": {
+            "accounting": {
+              "pairs": 315,
+              "years": 30,
+              "count": {
+                "total": 0.23379252746261334,
+                "within": 0.14320850463163942,
+                "between": 0.09058402283097385,
+                "opposite": 0.4002356902356903,
+                "food_decline_total_gain": 0.19436507936507932
+              },
+              "volume": {
+                "total": 0.4282742329898583,
+                "within": 0.30015651706442453,
+                "between": 0.12811771592543364,
+                "opposite": 0.3527128427128426,
+                "food_decline_total_gain": 0.14771765271765266
+              },
+              "difference": {
+                "total": 0.19448170552724492,
+                "within": 0.15694801243278517,
+                "between": 0.03753369309445977,
+                "opposite": -0.04752284752284752,
+                "food_decline_total_gain": -0.046647426647426646
+              }
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 144,
+              "years": 14,
+              "coefficients_per_SD_phosphate_change": {
+                "count_logodds": 0.15396667039278153,
+                "volume_logodds": 0.09888237808718109,
+                "relative_size_logratio": -0.05508429230560008,
+                "sorting_logratio": -0.05508429230560008,
+                "within_label_logratio": -8.663870928895341e-20,
+                "count_share_pp": 0.7777114354456578,
+                "volume_share_pp": 0.4217233825091608,
+                "share_difference_pp": -0.3559880529364978,
+                "volume_share_count_component_pp": 0.9845039735189491,
+                "volume_share_sorting_component_pp": -0.562780591009787,
+                "volume_share_within_label_component_pp": 0
+              }
+            },
+            "support": {
+              "joint_annual_month_pairs": 315,
+              "positive_both_resource_classes": 315,
+              "missing_paired_chemistry": 171
+            }
+          }
+        },
+        "accounting_lakes": 6,
+        "association_lakes": 6,
+        "equal_lake_accounting": {
+          "count": {
+            "total": 0.21481930680748038,
+            "within": 0.11923655801210942,
+            "between": 0.09558274879537092,
+            "opposite": 0.39251710486282715,
+            "food_decline_total_gain": 0.20123770710960986
+          },
+          "volume": {
+            "total": 0.3978307782245601,
+            "within": 0.259528184645577,
+            "between": 0.13830259357898314,
+            "opposite": 0.3297529270419639,
+            "food_decline_total_gain": 0.16899621872681714
+          },
+          "difference": {
+            "total": 0.18301147141707977,
+            "within": 0.14029162663346753,
+            "between": 0.04271984478361221,
+            "opposite": -0.06276417782086317,
+            "food_decline_total_gain": -0.032241488382792734
+          }
+        },
+        "equal_lake_coefficients": {
+          "count_logodds": 0.1944306749290131,
+          "volume_logodds": 0.12121720314441675,
+          "relative_size_logratio": -0.07321347178459625,
+          "sorting_logratio": -0.07321347178459624,
+          "within_label_logratio": -1.0615078423391653e-18,
+          "count_share_pp": 2.8993596586704573,
+          "volume_share_pp": 1.7969710959767349,
+          "share_difference_pp": -1.1023885626937224,
+          "volume_share_count_component_pp": 3.301271069823725,
+          "volume_share_sorting_component_pp": -1.5042999738469918,
+          "volume_share_within_label_component_pp": -1.3279793520511219e-17
+        },
+        "coefficient_signs": {
+          "count_logodds": {
+            "positive": 5,
+            "negative": 1
+          },
+          "volume_logodds": {
+            "positive": 3,
+            "negative": 3
+          },
+          "relative_size_logratio": {
+            "positive": 1,
+            "negative": 5
+          },
+          "sorting_logratio": {
+            "positive": 1,
+            "negative": 5
+          },
+          "within_label_logratio": {
+            "positive": 0,
+            "negative": 0
+          },
+          "count_share_pp": {
+            "positive": 6,
+            "negative": 0
+          },
+          "volume_share_pp": {
+            "positive": 4,
+            "negative": 2
+          },
+          "share_difference_pp": {
+            "positive": 1,
+            "negative": 5
+          },
+          "volume_share_count_component_pp": {
+            "positive": 6,
+            "negative": 0
+          },
+          "volume_share_sorting_component_pp": {
+            "positive": 0,
+            "negative": 6
+          },
+          "volume_share_within_label_component_pp": {
+            "positive": 0,
+            "negative": 0
+          }
+        },
+        "count_positive_size_negative_lakes": 5,
+        "descriptive_attenuation_consistent": true
+      },
+      "broad": {
+        "lakes": {
+          "BA": {
+            "accounting": {
+              "pairs": 324,
+              "years": 30,
+              "count": {
+                "total": 0.19468056970912018,
+                "within": 0.0974186705250074,
+                "between": 0.09726189918411271,
+                "opposite": 0.47452020202020206,
+                "food_decline_total_gain": 0.23473063973063973
+              },
+              "volume": {
+                "total": 0.41637430596599534,
+                "within": 0.25495695771327254,
+                "between": 0.16141734825272278,
+                "opposite": 0.36508417508417507,
+                "food_decline_total_gain": 0.1903535353535353
+              },
+              "difference": {
+                "total": 0.22169373625687516,
+                "within": 0.15753828718826507,
+                "between": 0.06415544906861008,
+                "opposite": -0.10943602693602696,
+                "food_decline_total_gain": -0.04437710437710439
+              }
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 147,
+              "years": 14,
+              "coefficients_per_SD_phosphate_change": {
+                "count_logodds": 0.502998357620608,
+                "volume_logodds": 0.41070377407195907,
+                "relative_size_logratio": -0.09229458354864906,
+                "sorting_logratio": -0.09229458354864906,
+                "within_label_logratio": 3.4659419077602166e-19,
+                "count_share_pp": 4.6799812871237,
+                "volume_share_pp": 7.885031794417391,
+                "share_difference_pp": 3.2050505072936866,
+                "volume_share_count_component_pp": 8.7344193526637,
+                "volume_share_sorting_component_pp": -0.8493875582463131,
+                "volume_share_within_label_component_pp": 0
+              }
+            },
+            "support": {
+              "joint_annual_month_pairs": 324,
+              "positive_both_resource_classes": 324,
+              "missing_paired_chemistry": 177
+            }
+          },
+          "GR": {
+            "accounting": {
+              "pairs": 311,
+              "years": 31,
+              "count": {
+                "total": 0.24719227656529064,
+                "within": 0.14659394592938235,
+                "between": 0.10059833063590831,
+                "opposite": 0.2825873946841688,
+                "food_decline_total_gain": 0.11958059861285666
+              },
+              "volume": {
+                "total": 0.43776166882697654,
+                "within": 0.3030885982111192,
+                "between": 0.1346730706158572,
+                "opposite": 0.2069892473118279,
+                "food_decline_total_gain": 0.10168621700879764
+              },
+              "difference": {
+                "total": 0.19056939226168576,
+                "within": 0.15649465228173692,
+                "between": 0.034074739979948906,
+                "opposite": -0.07559814737234091,
+                "food_decline_total_gain": -0.017894381604059022
+              }
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 296,
+              "years": 30,
+              "coefficients_per_SD_phosphate_change": {
+                "count_logodds": -0.0008160544224297961,
+                "volume_logodds": -0.00037489691556843834,
+                "relative_size_logratio": 0.0004411575068614393,
+                "sorting_logratio": 0.0004411575068613838,
+                "within_label_logratio": -5.986076249833996e-20,
+                "count_share_pp": 0.981813502012832,
+                "volume_share_pp": 0.11186166409663892,
+                "share_difference_pp": -0.8699518379161901,
+                "volume_share_count_component_pp": 0.31467806842955337,
+                "volume_share_sorting_component_pp": -0.20281640433291814,
+                "volume_share_within_label_component_pp": -2.1105237534073115e-17
+              }
+            },
+            "support": {
+              "joint_annual_month_pairs": 311,
+              "positive_both_resource_classes": 311,
+              "missing_paired_chemistry": 15
+            }
+          },
+          "HA": {
+            "accounting": {
+              "pairs": 308,
+              "years": 30,
+              "count": {
+                "total": 0.12036467095072725,
+                "within": 0.05844035794724519,
+                "between": 0.06192431300348205,
+                "opposite": 0.4415488215488215,
+                "food_decline_total_gain": 0.23760942760942766
+              },
+              "volume": {
+                "total": 0.3547730811052304,
+                "within": 0.25703262156306117,
+                "between": 0.09774045954216923,
+                "opposite": 0.3586616161616161,
+                "food_decline_total_gain": 0.20160774410774404
+              },
+              "difference": {
+                "total": 0.23440841015450317,
+                "within": 0.198592263615816,
+                "between": 0.03581614653868719,
+                "opposite": -0.08288720538720538,
+                "food_decline_total_gain": -0.03600168350168351
+              }
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 74,
+              "years": 16,
+              "coefficients_per_SD_phosphate_change": {
+                "count_logodds": 0.12463589529524488,
+                "volume_logodds": 0.07812433636051663,
+                "relative_size_logratio": -0.04651155893472858,
+                "sorting_logratio": -0.04651155893472858,
+                "within_label_logratio": 7.785525234328548e-20,
+                "count_share_pp": 5.192724139726103,
+                "volume_share_pp": 1.9531339904914162,
+                "share_difference_pp": -3.2395901492346812,
+                "volume_share_count_component_pp": 3.1994319278267405,
+                "volume_share_sorting_component_pp": -1.2462979373353296,
+                "volume_share_within_label_component_pp": 0
+              }
+            },
+            "support": {
+              "joint_annual_month_pairs": 308,
+              "positive_both_resource_classes": 308,
+              "missing_paired_chemistry": 234
+            }
+          },
+          "LU": {
+            "accounting": {
+              "pairs": 456,
+              "years": 46,
+              "count": {
+                "total": 0.26566055692206486,
+                "within": 0.14921949597748882,
+                "between": 0.11644106094457603,
+                "opposite": 0.3319569922830792,
+                "food_decline_total_gain": 0.16698193111236587
+              },
+              "volume": {
+                "total": 0.37544771427812035,
+                "within": 0.23337041176200532,
+                "between": 0.1420773025161152,
+                "opposite": 0.17769464834682228,
+                "food_decline_total_gain": 0.09498870694522868
+              },
+              "difference": {
+                "total": 0.10978715735605565,
+                "within": 0.08415091578451649,
+                "between": 0.02563624157153916,
+                "opposite": -0.15426234393625696,
+                "food_decline_total_gain": -0.0719932241671372
+              }
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 239,
+              "years": 33,
+              "coefficients_per_SD_phosphate_change": {
+                "count_logodds": 0.014583613445140075,
+                "volume_logodds": -0.06584880559878292,
+                "relative_size_logratio": -0.0804324190439229,
+                "sorting_logratio": -0.0804324190439229,
+                "within_label_logratio": -8.98881083096032e-19,
+                "count_share_pp": 1.8751238761794575,
+                "volume_share_pp": -1.4398929792096569,
+                "share_difference_pp": -3.3150168553891133,
+                "volume_share_count_component_pp": 0.51160504747747,
+                "volume_share_sorting_component_pp": -1.9514980266871333,
+                "volume_share_within_label_component_pp": -1.7030872040723455e-17
+              }
+            },
+            "support": {
+              "joint_annual_month_pairs": 456,
+              "positive_both_resource_classes": 456,
+              "missing_paired_chemistry": 217
+            }
+          },
+          "LZ": {
+            "accounting": {
+              "pairs": 104,
+              "years": 22,
+              "count": {
+                "total": 0.22722523923506596,
+                "within": 0.06245432451439243,
+                "between": 0.1647709147206735,
+                "opposite": 0.44244227994227986,
+                "food_decline_total_gain": 0.24801587301587302
+              },
+              "volume": {
+                "total": 0.37435366618117977,
+                "within": 0.1834122349587507,
+                "between": 0.1909414312224291,
+                "opposite": 0.3099747474747475,
+                "food_decline_total_gain": 0.1461219336219336
+              },
+              "difference": {
+                "total": 0.14712842694611392,
+                "within": 0.12095791044435823,
+                "between": 0.02617051650175565,
+                "opposite": -0.13246753246753246,
+                "food_decline_total_gain": -0.1018939393939394
+              }
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 97,
+              "years": 21,
+              "coefficients_per_SD_phosphate_change": {
+                "count_logodds": 0.6376768545715806,
+                "volume_logodds": 0.3844829842739441,
+                "relative_size_logratio": -0.25319387029763646,
+                "sorting_logratio": -0.25319387029763646,
+                "within_label_logratio": -5.710115976311091e-18,
+                "count_share_pp": 8.532377851240284,
+                "volume_share_pp": 7.364107241261639,
+                "share_difference_pp": -1.1682706099786424,
+                "volume_share_count_component_pp": 12.100889636167055,
+                "volume_share_sorting_component_pp": -4.73678239490542,
+                "volume_share_within_label_component_pp": -9.623520754387867e-17
+              }
+            },
+            "support": {
+              "joint_annual_month_pairs": 104,
+              "positive_both_resource_classes": 104,
+              "missing_paired_chemistry": 7
+            }
+          },
+          "SE": {
+            "accounting": {
+              "pairs": 315,
+              "years": 30,
+              "count": {
+                "total": 0.23379252746261334,
+                "within": 0.13214153842674745,
+                "between": 0.10165098903586581,
+                "opposite": 0.4177633477633478,
+                "food_decline_total_gain": 0.21968494468494468
+              },
+              "volume": {
+                "total": 0.4282742329898583,
+                "within": 0.30105241020351037,
+                "between": 0.1272218227863478,
+                "opposite": 0.30820586820586826,
+                "food_decline_total_gain": 0.13777056277056274
+              },
+              "difference": {
+                "total": 0.19448170552724492,
+                "within": 0.16891087177676292,
+                "between": 0.025570833750482004,
+                "opposite": -0.10955747955747956,
+                "food_decline_total_gain": -0.08191438191438193
+              }
+            },
+            "association": {
+              "status": "COMPLETE",
+              "pairs": 144,
+              "years": 14,
+              "coefficients_per_SD_phosphate_change": {
+                "count_logodds": 0.19866924905443095,
+                "volume_logodds": 0.1275346894656042,
+                "relative_size_logratio": -0.07113455958882646,
+                "sorting_logratio": -0.07113455958882646,
+                "within_label_logratio": -8.573659531804941e-20,
+                "count_share_pp": 1.1896180694249505,
+                "volume_share_pp": 0.9018251823764398,
+                "share_difference_pp": -0.28779288704851247,
+                "volume_share_count_component_pp": 1.6064555057228525,
+                "volume_share_sorting_component_pp": -0.704630323346423,
+                "volume_share_within_label_component_pp": 0
+              }
+            },
+            "support": {
+              "joint_annual_month_pairs": 315,
+              "positive_both_resource_classes": 315,
+              "missing_paired_chemistry": 171
+            }
+          }
+        },
+        "accounting_lakes": 6,
+        "association_lakes": 6,
+        "equal_lake_accounting": {
+          "count": {
+            "total": 0.21481930680748038,
+            "within": 0.10771138888671061,
+            "between": 0.10710791792076974,
+            "opposite": 0.3984698397069832,
+            "food_decline_total_gain": 0.20443390246101797
+          },
+          "volume": {
+            "total": 0.3978307782245601,
+            "within": 0.25548553906861987,
+            "between": 0.14234523915594022,
+            "opposite": 0.2877683837641762,
+            "food_decline_total_gain": 0.145421449967967
+          },
+          "difference": {
+            "total": 0.18301147141707977,
+            "within": 0.1477741501819093,
+            "between": 0.035237321235170496,
+            "opposite": -0.11070145594280702,
+            "food_decline_total_gain": -0.059012452493050906
+          }
+        },
+        "equal_lake_coefficients": {
+          "count_logodds": 0.24629131926076245,
+          "volume_logodds": 0.15577034694294545,
+          "relative_size_logratio": -0.09052097231781699,
+          "sorting_logratio": -0.09052097231781701,
+          "within_label_logratio": -1.0550241623507009e-18,
+          "count_share_pp": 3.7419397876178877,
+          "volume_share_pp": 2.796011148905645,
+          "share_difference_pp": -0.9459286387122421,
+          "volume_share_count_component_pp": 4.411246589714563,
+          "volume_share_sorting_component_pp": -1.615235440808923,
+          "volume_share_within_label_component_pp": -2.239521951977921e-17
+        },
+        "coefficient_signs": {
+          "count_logodds": {
+            "positive": 5,
+            "negative": 1
+          },
+          "volume_logodds": {
+            "positive": 4,
+            "negative": 2
+          },
+          "relative_size_logratio": {
+            "positive": 1,
+            "negative": 5
+          },
+          "sorting_logratio": {
+            "positive": 1,
+            "negative": 5
+          },
+          "within_label_logratio": {
+            "positive": 0,
+            "negative": 0
+          },
+          "count_share_pp": {
+            "positive": 6,
+            "negative": 0
+          },
+          "volume_share_pp": {
+            "positive": 5,
+            "negative": 1
+          },
+          "share_difference_pp": {
+            "positive": 1,
+            "negative": 5
+          },
+          "volume_share_count_component_pp": {
+            "positive": 6,
+            "negative": 0
+          },
+          "volume_share_sorting_component_pp": {
+            "positive": 0,
+            "negative": 6
+          },
+          "volume_share_within_label_component_pp": {
+            "positive": 0,
+            "negative": 0
+          }
+        },
+        "count_positive_size_negative_lakes": 5,
+        "descriptive_attenuation_consistent": true
+      }
+    },
+    "limits": "Post-result diagnostic on same six lakes; both measures exactly same dates, known-phylum native ID roster and >=90% coverage by both weights. Counts times reported unit biovolume is a derived quantity; within-ID size variation is not individual plasticity, native IDs not always species. Recorded non-occurrence in an existing sample not true absence. Food taxonomy proxy not measured diet. Exact arithmetic decomposition, association not causal mediation; six descriptive lakes, no population CI, no new forecast. Same outcome-blind chemistry quarantine as parent; prior forecast FAIL remains."
+  }
+}
