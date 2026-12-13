@@ -19,6 +19,7 @@ jobs:
           python-version: '3.11'
       - run: pip install -q openpyxl==3.1.5 numpy==1.26.4
       - run: OPENBLAS_NUM_THREADS=1 python -u analysis/20261213_independent_grazing/audit.py "${{ runner.temp }}/grazing"
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/20261213_independent_grazing/ringsjon.py "${{ runner.temp }}/grazing"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
