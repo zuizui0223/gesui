@@ -1,0 +1,27 @@
+name: Swiss size composition taxonomic attribution
+on:
+  push:
+    branches: [analysis/gesui-turnover-swiss-size-taxonomy-20261213]
+    paths:
+      - 'analysis/20261213_swiss_lakes/size_taxonomy.py'
+      - '.github/workflows/gesui-swiss-size-taxonomy.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  attribution:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q openpyxl==3.1.5 numpy==1.26.4
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/20261213_swiss_lakes/size_taxonomy.py "${{ runner.temp }}/size_taxonomy"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: swiss-size-taxonomy-aggregate
+          path: ${{ runner.temp }}/size_taxonomy/
+          retention-days: 90
