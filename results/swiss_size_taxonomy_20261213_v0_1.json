@@ -1,0 +1,2143 @@
+{
+  "run_id": 49065810504,
+  "job_id": 150927736229,
+  "source_commit": "735283d468dd011372bb9418f21f42baaad15c4c",
+  "artifact_id": 16655303426,
+  "reported_artifact_sha256": "sha256:14b81590a38b40926364dab72bcd0c0b4df11b61e96ace98a1a1f32fd5dea821",
+  "result": {
+    "status": "COMPLETE",
+    "parent_247_248_replayed": true,
+    "source_receipt": {
+      "LU": {
+        "native_dates": 738,
+        "joint_qualified_dates": 723,
+        "joint_months": 508,
+        "count_months": 508,
+        "volume_months": 522,
+        "native_id_labels": 343
+      },
+      "LZ": {
+        "native_dates": 420,
+        "joint_qualified_dates": 159,
+        "joint_months": 159,
+        "count_months": 159,
+        "volume_months": 369,
+        "native_id_labels": 254
+      },
+      "SE": {
+        "native_dates": 388,
+        "joint_qualified_dates": 388,
+        "joint_months": 342,
+        "count_months": 342,
+        "volume_months": 342,
+        "native_id_labels": 272
+      },
+      "HA": {
+        "native_dates": 415,
+        "joint_qualified_dates": 407,
+        "joint_months": 347,
+        "count_months": 347,
+        "volume_months": 355,
+        "native_id_labels": 300
+      },
+      "BA": {
+        "native_dates": 403,
+        "joint_qualified_dates": 397,
+        "joint_months": 347,
+        "count_months": 347,
+        "volume_months": 353,
+        "native_id_labels": 286
+      },
+      "GR": {
+        "native_dates": 429,
+        "joint_qualified_dates": 420,
+        "joint_months": 346,
+        "count_months": 346,
+        "volume_months": 353,
+        "native_id_labels": 362
+      }
+    },
+    "traits_audit": {
+      "metadata_columns": [
+        "EstimatedBiovolumesFromLiterature",
+        "Literature",
+        "affiliation",
+        "class",
+        "empire",
+        "family",
+        "genus",
+        "id_CH",
+        "id_RO",
+        "id_ZH",
+        "kingdom",
+        "kremer_key",
+        "kremer_match",
+        "max_nu.biovol",
+        "mdn_nu.biovol",
+        "min_nu.biovol",
+        "mn_cells.per.nu",
+        "mn_nu.biovol",
+        "n",
+        "n_sources",
+        "order",
+        "phylum",
+        "potentiallyToxic",
+        "sd_nu.biovol",
+        "size",
+        "species",
+        "synonyms",
+        "volume_um.3",
+        "w.tsn"
+      ],
+      "matched_native_ids": 551,
+      "matched_metadata_rows": 551,
+      "size_field_nonmissing_rows": 70,
+      "size_field_literals": {
+        "small": 13,
+        "large": 10,
+        "intermediate": 11,
+        "(30-45 um)": 1,
+        "cysts": 5,
+        "(10-20 um)": 1,
+        "(20-30 um)": 2,
+        "(>30 um)": 1,
+        "(45-60 um)": 1,
+        "(<10 um)": 1,
+        "small (<7 um)": 1,
+        "intermediate (7-15 um)": 1,
+        "(25-35 um)": 2,
+        "(>35 um)": 2,
+        "(10-18 um)": 1,
+        "(>18-25 um)": 1,
+        "(>25-35 um)": 1,
+        "(>9 um)": 3,
+        "(<9 um)": 3,
+        "(18-25 um)": 1,
+        "(<5 um)": 2,
+        "(<20 um)": 1,
+        "(30-40 um)": 1,
+        "(>40 um)": 1,
+        "(>5 um)": 1,
+        "juvenile": 2
+      },
+      "potentiallyToxic_nonmissing_rows": 43,
+      "potentiallyToxic_literals": {
+        "0": 4,
+        "1": 39
+      },
+      "colony_or_filament_named_fields": [],
+      "native_unit_volume_variation": {
+        "LU": {
+          "native_labels": 343,
+          "labels_with_multiple_recorded_unit_volumes": 0
+        },
+        "LZ": {
+          "native_labels": 254,
+          "labels_with_multiple_recorded_unit_volumes": 0
+        },
+        "SE": {
+          "native_labels": 272,
+          "labels_with_multiple_recorded_unit_volumes": 0
+        },
+        "HA": {
+          "native_labels": 300,
+          "labels_with_multiple_recorded_unit_volumes": 0
+        },
+        "BA": {
+          "native_labels": 286,
+          "labels_with_multiple_recorded_unit_volumes": 0
+        },
+        "GR": {
+          "native_labels": 362,
+          "labels_with_multiple_recorded_unit_volumes": 0
+        }
+      },
+      "colony_size_source_gate": "HOLD: original article explicitly uses individual cell volume, no measured colony size; toxicity flag not a feeding measure."
+    },
+    "panels": {
+      "strict": {
+        "lakes": {
+          "BA": {
+            "status": "COMPLETE",
+            "pairs": 147,
+            "years": 14,
+            "relative_size_logratio": -0.0847797550334062,
+            "sorting_pp": -1.3829733751171773,
+            "class_size_and_cyano_share": {
+              "food_mean_log": -0.013337559556532293,
+              "other_mean_log": 0.07144219547687403,
+              "all_mean_log": 0.06743463548016418,
+              "cyano_share_pp": 0.35761424856190716
+            },
+            "phylum_contributions": {
+              "bacillariophyta": {
+                "between_phylum_sorting": 0.06825505920262406,
+                "within_phylum_native_label_sorting": -0.06906485955864618,
+                "within_native_label_size": 9.215838840198448e-20,
+                "total_logratio": -0.0008098003560221139,
+                "sorting_pp": -0.03973635637176035
+              },
+              "bigyra": {
+                "between_phylum_sorting": -0.000052983191868899475,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.000052983191868899475,
+                "sorting_pp": -0.00025441536021155765
+              },
+              "charophyta": {
+                "between_phylum_sorting": -0.016932671611096073,
+                "within_phylum_native_label_sorting": 0.005065178578947737,
+                "within_native_label_size": 9.619265794157739e-21,
+                "total_logratio": -0.011867493032148336,
+                "sorting_pp": -0.15541936043290183
+              },
+              "chlorophyta": {
+                "between_phylum_sorting": -0.0008007861029955751,
+                "within_phylum_native_label_sorting": -0.011726973097514689,
+                "within_native_label_size": 2.159176065658744e-19,
+                "total_logratio": -0.012527759200510264,
+                "sorting_pp": -0.2883374516021982
+              },
+              "choanozoa": {
+                "between_phylum_sorting": -0.00005914076677423979,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.00005914076677423979,
+                "sorting_pp": -0.0007074762996502012
+              },
+              "cryptophyta": {
+                "between_phylum_sorting": -0.03326814846455983,
+                "within_phylum_native_label_sorting": -0.0033297680524104548,
+                "within_native_label_size": -6.496363490270676e-19,
+                "total_logratio": -0.03659791651697029,
+                "sorting_pp": -0.5674875430075679
+              },
+              "cyanobacteria": {
+                "between_phylum_sorting": 0.004981760747036509,
+                "within_phylum_native_label_sorting": 0.02720188199574848,
+                "within_native_label_size": 0,
+                "total_logratio": 0.03218364274278499,
+                "sorting_pp": 0.5227125886624997
+              },
+              "dinophyta": {
+                "between_phylum_sorting": -0.05306721753767936,
+                "within_phylum_native_label_sorting": 0.013872008460775914,
+                "within_native_label_size": 0,
+                "total_logratio": -0.039195209076903444,
+                "sorting_pp": -0.6027795089666607
+              },
+              "euglenozoa": {
+                "between_phylum_sorting": -0.002482611167441662,
+                "within_phylum_native_label_sorting": 0.001008955591102192,
+                "within_native_label_size": 0,
+                "total_logratio": -0.0014736555763394702,
+                "sorting_pp": -0.024123820790192728
+              },
+              "haptophyta": {
+                "between_phylum_sorting": -0.00019062868492432137,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.00019062868492432137,
+                "sorting_pp": -0.003334267854450059
+              },
+              "katablepharidophyta": {
+                "between_phylum_sorting": -0.0007868540721847675,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.0007868540721847675,
+                "sorting_pp": -0.002301486117258774
+              },
+              "ochrophyta": {
+                "between_phylum_sorting": -0.014236136452554662,
+                "within_phylum_native_label_sorting": 0.000834179151009507,
+                "within_native_label_size": -6.733779539290228e-21,
+                "total_logratio": -0.013401957301545156,
+                "sorting_pp": -0.22120427697682477
+              },
+              "planctomycetes": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "proteobacteria": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              }
+            },
+            "exclude_cyano_same_rows": {
+              "status": "COMPLETE",
+              "pairs": 147,
+              "full_relative_size": -0.08477975503340618,
+              "without_cyano_relative_size": -0.0925810947699871,
+              "difference": -0.007801339736580926
+            }
+          },
+          "GR": {
+            "status": "COMPLETE",
+            "pairs": 296,
+            "years": 30,
+            "relative_size_logratio": -0.014185330007825958,
+            "sorting_pp": -0.09006079990219623,
+            "class_size_and_cyano_share": {
+              "food_mean_log": 0.025991095984747248,
+              "other_mean_log": 0.04017642599257318,
+              "all_mean_log": 0.003132869476704561,
+              "cyano_share_pp": 1.6491364550854204
+            },
+            "phylum_contributions": {
+              "bacillariophyta": {
+                "between_phylum_sorting": 0.011224894379825448,
+                "within_phylum_native_label_sorting": 0.001306209919042664,
+                "within_native_label_size": -3.80965530175356e-19,
+                "total_logratio": 0.012531104298868112,
+                "sorting_pp": 0.3093044635215354
+              },
+              "bigyra": {
+                "between_phylum_sorting": 0.0008923853815859675,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": -3.042969459723588e-21,
+                "total_logratio": 0.0008923853815859675,
+                "sorting_pp": 0.008433592603986855
+              },
+              "charophyta": {
+                "between_phylum_sorting": -0.00303569840830886,
+                "within_phylum_native_label_sorting": 0.005067849727814667,
+                "within_native_label_size": -4.45963020341086e-21,
+                "total_logratio": 0.002032151319505807,
+                "sorting_pp": 0.04971643956803386
+              },
+              "chlorophyta": {
+                "between_phylum_sorting": -0.008627078061567962,
+                "within_phylum_native_label_sorting": 0.022087069747447063,
+                "within_native_label_size": 1.1641048014091454e-19,
+                "total_logratio": 0.013459991685879101,
+                "sorting_pp": 0.34315279030919
+              },
+              "choanozoa": {
+                "between_phylum_sorting": -0.001169547074255216,
+                "within_phylum_native_label_sorting": 0.000016450407286568316,
+                "within_native_label_size": 9.747939184264478e-22,
+                "total_logratio": -0.0011530966669686478,
+                "sorting_pp": -0.0302677072242266
+              },
+              "cryptophyta": {
+                "between_phylum_sorting": 0.026751232450615225,
+                "within_phylum_native_label_sorting": -0.03160898162375304,
+                "within_native_label_size": 6.112078256180358e-20,
+                "total_logratio": -0.004857749173137811,
+                "sorting_pp": -0.16833178251017045
+              },
+              "cyanobacteria": {
+                "between_phylum_sorting": 0.01572565782734344,
+                "within_phylum_native_label_sorting": -0.0032931266796156072,
+                "within_native_label_size": 1.2418773807030381e-19,
+                "total_logratio": 0.012432531147727834,
+                "sorting_pp": 0.1841319899122118
+              },
+              "dinophyta": {
+                "between_phylum_sorting": -0.018924050101375208,
+                "within_phylum_native_label_sorting": -0.008106473761537787,
+                "within_native_label_size": 7.750433219028359e-22,
+                "total_logratio": -0.027030523862912995,
+                "sorting_pp": -0.4375963409124881
+              },
+              "euglenozoa": {
+                "between_phylum_sorting": -0.002455765237864011,
+                "within_phylum_native_label_sorting": 0.0003952010119227612,
+                "within_native_label_size": 3.3288931182320637e-22,
+                "total_logratio": -0.0020605642259412496,
+                "sorting_pp": -0.049992521606577134
+              },
+              "haptophyta": {
+                "between_phylum_sorting": -0.0005664708091311869,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.0005664708091311869,
+                "sorting_pp": -0.009355479862774463
+              },
+              "katablepharidophyta": {
+                "between_phylum_sorting": -0.0006066610951520057,
+                "within_phylum_native_label_sorting": 4.8090230706942765e-21,
+                "within_native_label_size": 4.198648745469724e-20,
+                "total_logratio": -0.0006066610951520057,
+                "sorting_pp": -0.024362131623629282
+              },
+              "ochrophyta": {
+                "between_phylum_sorting": -0.006629811455604724,
+                "within_phylum_native_label_sorting": -0.012628616552544068,
+                "within_native_label_size": -1.8120408188990897e-19,
+                "total_logratio": -0.01925842800814879,
+                "sorting_pp": -0.26489411207728814
+              },
+              "planctomycetes": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "proteobacteria": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              }
+            },
+            "exclude_cyano_same_rows": {
+              "status": "COMPLETE",
+              "pairs": 296,
+              "full_relative_size": -0.01418533000782618,
+              "without_cyano_relative_size": -0.07581690613635944,
+              "difference": -0.06163157612853326
+            }
+          },
+          "HA": {
+            "status": "COMPLETE",
+            "pairs": 74,
+            "years": 16,
+            "relative_size_logratio": -0.04782725087987938,
+            "sorting_pp": -2.3379933633261807,
+            "class_size_and_cyano_share": {
+              "food_mean_log": 0.10501897521152243,
+              "other_mean_log": 0.15284622609140175,
+              "all_mean_log": 0.09250175529618837,
+              "cyano_share_pp": -6.277116303761442
+            },
+            "phylum_contributions": {
+              "bacillariophyta": {
+                "between_phylum_sorting": 0.0015651661635868175,
+                "within_phylum_native_label_sorting": 0.09734210945413826,
+                "within_native_label_size": -5.561718811763579e-20,
+                "total_logratio": 0.09890727561772508,
+                "sorting_pp": 0.8907993968961994
+              },
+              "bigyra": {
+                "between_phylum_sorting": -0.000012329222710195348,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.000012329222710195348,
+                "sorting_pp": -0.0008293249437914878
+              },
+              "charophyta": {
+                "between_phylum_sorting": -0.01236762912361418,
+                "within_phylum_native_label_sorting": -0.003526874974616588,
+                "within_native_label_size": 5.440108779901776e-20,
+                "total_logratio": -0.015894504098230768,
+                "sorting_pp": -0.16845824185959601
+              },
+              "chlorophyta": {
+                "between_phylum_sorting": 0.007892551252520405,
+                "within_phylum_native_label_sorting": -0.0017808516587231246,
+                "within_native_label_size": 1.6377284479949926e-19,
+                "total_logratio": 0.00611169959379728,
+                "sorting_pp": -0.2122863700211117
+              },
+              "choanozoa": {
+                "between_phylum_sorting": 0.00006510820799763995,
+                "within_phylum_native_label_sorting": 0.00009521429711277863,
+                "within_native_label_size": 0,
+                "total_logratio": 0.00016032250511041857,
+                "sorting_pp": -0.001109353580093181
+              },
+              "cryptophyta": {
+                "between_phylum_sorting": -0.05751458357467401,
+                "within_phylum_native_label_sorting": 0.011236998702515016,
+                "within_native_label_size": 0,
+                "total_logratio": -0.046277584872158994,
+                "sorting_pp": -0.7390553203048853
+              },
+              "cyanobacteria": {
+                "between_phylum_sorting": -0.07048980730741317,
+                "within_phylum_native_label_sorting": 0.040554215219610855,
+                "within_native_label_size": -2.825675260095254e-20,
+                "total_logratio": -0.02993559208780231,
+                "sorting_pp": -0.6463012334077427
+              },
+              "dinophyta": {
+                "between_phylum_sorting": -0.023197257331802473,
+                "within_phylum_native_label_sorting": -0.03665381161702297,
+                "within_native_label_size": 1.1872378896256367e-21,
+                "total_logratio": -0.05985106894882544,
+                "sorting_pp": -1.3615949063759758
+              },
+              "euglenozoa": {
+                "between_phylum_sorting": -0.007055063737187583,
+                "within_phylum_native_label_sorting": -0.00013038890734925126,
+                "within_native_label_size": 0,
+                "total_logratio": -0.007185452644536835,
+                "sorting_pp": -0.1387130695218846
+              },
+              "haptophyta": {
+                "between_phylum_sorting": 0.0008463726437830945,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0.0008463726437830945,
+                "sorting_pp": 0.008561131303457552
+              },
+              "katablepharidophyta": {
+                "between_phylum_sorting": 0.0002198832151299439,
+                "within_phylum_native_label_sorting": 4.3709857576125215e-21,
+                "within_native_label_size": 0,
+                "total_logratio": 0.0002198832151299439,
+                "sorting_pp": 0.005298436698799748
+              },
+              "ochrophyta": {
+                "between_phylum_sorting": 0.013202283605188351,
+                "within_phylum_native_label_sorting": -0.00811855618634914,
+                "within_native_label_size": -2.7924295341757777e-20,
+                "total_logratio": 0.005083727418839211,
+                "sorting_pp": 0.02569549179044371
+              },
+              "planctomycetes": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "proteobacteria": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              }
+            },
+            "exclude_cyano_same_rows": {
+              "status": "COMPLETE",
+              "pairs": 74,
+              "full_relative_size": -0.04782725087987949,
+              "without_cyano_relative_size": 0.08871762167898838,
+              "difference": 0.13654487255886788
+            }
+          },
+          "LU": {
+            "status": "COMPLETE",
+            "pairs": 238,
+            "years": 33,
+            "relative_size_logratio": 0.008483630610395698,
+            "sorting_pp": -0.26159284904213886,
+            "class_size_and_cyano_share": {
+              "food_mean_log": 0.0464719559568571,
+              "other_mean_log": 0.03798832534646157,
+              "all_mean_log": 0.0737579146943124,
+              "cyano_share_pp": -3.509251768654762
+            },
+            "phylum_contributions": {
+              "bacillariophyta": {
+                "between_phylum_sorting": -0.00592839943127252,
+                "within_phylum_native_label_sorting": 0.059639696756986035,
+                "within_native_label_size": -4.240306722488543e-19,
+                "total_logratio": 0.05371129732571352,
+                "sorting_pp": 0.9765763729964658
+              },
+              "bigyra": {
+                "between_phylum_sorting": -0.00008470032301612594,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": -3.6122152069425975e-21,
+                "total_logratio": -0.00008470032301612594,
+                "sorting_pp": -0.002058392350473814
+              },
+              "charophyta": {
+                "between_phylum_sorting": -0.009042238432375132,
+                "within_phylum_native_label_sorting": 0.010469487458873364,
+                "within_native_label_size": 1.2271624904532986e-20,
+                "total_logratio": 0.0014272490264982327,
+                "sorting_pp": 0.021315797493610122
+              },
+              "chlorophyta": {
+                "between_phylum_sorting": -0.011403177344910424,
+                "within_phylum_native_label_sorting": 0.0041638359760541276,
+                "within_native_label_size": -1.865866702544e-20,
+                "total_logratio": -0.007239341368856296,
+                "sorting_pp": -0.07273101777930885
+              },
+              "choanozoa": {
+                "between_phylum_sorting": -0.008364366459035944,
+                "within_phylum_native_label_sorting": 0.00007156751268713207,
+                "within_native_label_size": 0,
+                "total_logratio": -0.008292798946348812,
+                "sorting_pp": -0.1712413147843293
+              },
+              "cryptophyta": {
+                "between_phylum_sorting": -0.014135781059782655,
+                "within_phylum_native_label_sorting": 0.04188225113268922,
+                "within_native_label_size": 2.0954154495921184e-19,
+                "total_logratio": 0.02774647007290657,
+                "sorting_pp": 0.4155016720429987
+              },
+              "cyanobacteria": {
+                "between_phylum_sorting": -0.02476485739282515,
+                "within_phylum_native_label_sorting": -0.0159801771025957,
+                "within_native_label_size": -5.583381961652143e-20,
+                "total_logratio": -0.04074503449542085,
+                "sorting_pp": -0.7239328894907475
+              },
+              "dinophyta": {
+                "between_phylum_sorting": -0.01171488766404527,
+                "within_phylum_native_label_sorting": 0.007462580431822956,
+                "within_native_label_size": 4.128842080200752e-20,
+                "total_logratio": -0.004252307232222315,
+                "sorting_pp": -0.3800949046420403
+              },
+              "euglenozoa": {
+                "between_phylum_sorting": -0.00042537657349449445,
+                "within_phylum_native_label_sorting": 0.00004740174694311588,
+                "within_native_label_size": 0,
+                "total_logratio": -0.00037797482655137855,
+                "sorting_pp": -0.007708700396821375
+              },
+              "haptophyta": {
+                "between_phylum_sorting": 0.00015249652013128072,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0.00015249652013128072,
+                "sorting_pp": 0.0035759672714880623
+              },
+              "katablepharidophyta": {
+                "between_phylum_sorting": -0.0013612423680623303,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.0013612423680623303,
+                "sorting_pp": -0.029411731288324697
+              },
+              "ochrophyta": {
+                "between_phylum_sorting": 0.0008016496090984052,
+                "within_phylum_native_label_sorting": -0.013002132383474023,
+                "within_native_label_size": -1.6143805783089015e-19,
+                "total_logratio": -0.012200482774375618,
+                "sorting_pp": -0.29138370811465575
+              },
+              "planctomycetes": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "proteobacteria": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              }
+            },
+            "exclude_cyano_same_rows": {
+              "status": "COMPLETE",
+              "pairs": 238,
+              "full_relative_size": 0.008483630610395532,
+              "without_cyano_relative_size": 0.11962233254756127,
+              "difference": 0.11113870193716574
+            }
+          },
+          "LZ": {
+            "status": "COMPLETE",
+            "pairs": 97,
+            "years": 21,
+            "relative_size_logratio": -0.24588783309126144,
+            "sorting_pp": -4.390398864684474,
+            "class_size_and_cyano_share": {
+              "food_mean_log": -0.15401083796869558,
+              "other_mean_log": 0.09187699512256584,
+              "all_mean_log": -0.004398616427164388,
+              "cyano_share_pp": -1.5858726320003145
+            },
+            "phylum_contributions": {
+              "bacillariophyta": {
+                "between_phylum_sorting": -0.01323683283054874,
+                "within_phylum_native_label_sorting": -0.09335190387711634,
+                "within_native_label_size": -2.105535519705827e-18,
+                "total_logratio": -0.10658873670766508,
+                "sorting_pp": -2.4359312898150436
+              },
+              "bigyra": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "charophyta": {
+                "between_phylum_sorting": -0.008223009212026143,
+                "within_phylum_native_label_sorting": 0.0022395778298866967,
+                "within_native_label_size": 1.2661615780333913e-19,
+                "total_logratio": -0.005983431382139446,
+                "sorting_pp": -0.10045854701342362
+              },
+              "chlorophyta": {
+                "between_phylum_sorting": -0.02084363134082407,
+                "within_phylum_native_label_sorting": -0.02657846992020664,
+                "within_native_label_size": 2.6729143910597624e-18,
+                "total_logratio": -0.04742210126103071,
+                "sorting_pp": -0.890000865022657
+              },
+              "choanozoa": {
+                "between_phylum_sorting": 0.000001505250577245742,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": -1.3976782473218126e-23,
+                "total_logratio": 0.000001505250577245742,
+                "sorting_pp": 0.00001717376088504849
+              },
+              "cryptophyta": {
+                "between_phylum_sorting": -0.03987888404054831,
+                "within_phylum_native_label_sorting": 0.013112847015820692,
+                "within_native_label_size": -8.955885589519985e-20,
+                "total_logratio": -0.02676603702472762,
+                "sorting_pp": -0.3800594316653419
+              },
+              "cyanobacteria": {
+                "between_phylum_sorting": -0.002499581264823088,
+                "within_phylum_native_label_sorting": -0.02274281524016123,
+                "within_native_label_size": -6.174330157407601e-18,
+                "total_logratio": -0.025242396504984325,
+                "sorting_pp": -0.15759334485375226
+              },
+              "dinophyta": {
+                "between_phylum_sorting": -0.020612748806462574,
+                "within_phylum_native_label_sorting": -0.0002777594816036625,
+                "within_native_label_size": 4.562064895826027e-19,
+                "total_logratio": -0.020890508288066236,
+                "sorting_pp": -0.24930674313285595
+              },
+              "euglenozoa": {
+                "between_phylum_sorting": 0.000013870846199663618,
+                "within_phylum_native_label_sorting": 0.0000026664723921465905,
+                "within_native_label_size": 0,
+                "total_logratio": 0.00001653731859181021,
+                "sorting_pp": 0.0001343325661175823
+              },
+              "haptophyta": {
+                "between_phylum_sorting": -0.00005719633232092642,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.00005719633232092642,
+                "sorting_pp": -0.000923163072158745
+              },
+              "katablepharidophyta": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "ochrophyta": {
+                "between_phylum_sorting": -0.009343302902647371,
+                "within_phylum_native_label_sorting": -0.003612165256849166,
+                "within_native_label_size": 2.6668129708367716e-20,
+                "total_logratio": -0.012955468159496537,
+                "sorting_pp": -0.1762769864362432
+              },
+              "planctomycetes": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "proteobacteria": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              }
+            },
+            "exclude_cyano_same_rows": {
+              "status": "COMPLETE",
+              "pairs": 97,
+              "full_relative_size": -0.2458878330912614,
+              "without_cyano_relative_size": -0.03517008159389173,
+              "difference": 0.21071775149736965
+            }
+          },
+          "SE": {
+            "status": "COMPLETE",
+            "pairs": 144,
+            "years": 14,
+            "relative_size_logratio": -0.05508429230559998,
+            "sorting_pp": -0.5627805910097874,
+            "class_size_and_cyano_share": {
+              "food_mean_log": -0.019726006515748573,
+              "other_mean_log": 0.03535828578985176,
+              "all_mean_log": -0.01224051459975381,
+              "cyano_share_pp": -2.8325855038569703
+            },
+            "phylum_contributions": {
+              "bacillariophyta": {
+                "between_phylum_sorting": -0.010211107321429663,
+                "within_phylum_native_label_sorting": -0.00658799510745053,
+                "within_native_label_size": -1.5426900589359014e-19,
+                "total_logratio": -0.01679910242888019,
+                "sorting_pp": -0.12137295121407066
+              },
+              "bigyra": {
+                "between_phylum_sorting": 0.0000010470563403296247,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0.0000010470563403296247,
+                "sorting_pp": 0.00003198602923746725
+              },
+              "charophyta": {
+                "between_phylum_sorting": -0.03304013419146132,
+                "within_phylum_native_label_sorting": 0.008809719039814229,
+                "within_native_label_size": 3.9991784513273485e-20,
+                "total_logratio": -0.02423041515164709,
+                "sorting_pp": -0.2750786970992105
+              },
+              "chlorophyta": {
+                "between_phylum_sorting": 0.0031372870242200104,
+                "within_phylum_native_label_sorting": -0.006064191111088302,
+                "within_native_label_size": 3.4118311807498995e-20,
+                "total_logratio": -0.0029269040868682913,
+                "sorting_pp": -0.13464468731679324
+              },
+              "choanozoa": {
+                "between_phylum_sorting": -0.00002248690561801076,
+                "within_phylum_native_label_sorting": 0.000002156157205417504,
+                "within_native_label_size": 0,
+                "total_logratio": -0.000020330748412593255,
+                "sorting_pp": 0.00011936484258021594
+              },
+              "cryptophyta": {
+                "between_phylum_sorting": 0.00002558095238949787,
+                "within_phylum_native_label_sorting": 0.014467072062837752,
+                "within_native_label_size": 6.4485082261422274e-21,
+                "total_logratio": 0.01449265301522725,
+                "sorting_pp": 0.15614025774180074
+              },
+              "cyanobacteria": {
+                "between_phylum_sorting": -0.03559763366784192,
+                "within_phylum_native_label_sorting": 0.01255928327056313,
+                "within_native_label_size": -6.735682624674487e-22,
+                "total_logratio": -0.023038350397278785,
+                "sorting_pp": -0.4140477818675107
+              },
+              "dinophyta": {
+                "between_phylum_sorting": 0.008529763493502679,
+                "within_phylum_native_label_sorting": -0.0073481688596835695,
+                "within_native_label_size": 0,
+                "total_logratio": 0.0011815946338191094,
+                "sorting_pp": 0.24896495123178042
+              },
+              "euglenozoa": {
+                "between_phylum_sorting": -0.002262956258972843,
+                "within_phylum_native_label_sorting": -0.0006193361053230189,
+                "within_native_label_size": 0,
+                "total_logratio": -0.002882292364295862,
+                "sorting_pp": -0.03890540575936924
+              },
+              "haptophyta": {
+                "between_phylum_sorting": -0.0002883511149793577,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.0002883511149793577,
+                "sorting_pp": -0.00421885168442071
+              },
+              "katablepharidophyta": {
+                "between_phylum_sorting": 0.0003530406639963152,
+                "within_phylum_native_label_sorting": 1.6197450326661081e-21,
+                "within_native_label_size": -2.308859739270528e-22,
+                "total_logratio": 0.0003530406639963152,
+                "sorting_pp": 0.0088268678573174
+              },
+              "ochrophyta": {
+                "between_phylum_sorting": -0.00978262954122725,
+                "within_phylum_native_label_sorting": 0.008855748158606232,
+                "within_native_label_size": -6.052871502898218e-22,
+                "total_logratio": -0.0009268813826210174,
+                "sorting_pp": 0.01140435622887126
+              },
+              "planctomycetes": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "proteobacteria": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              }
+            },
+            "exclude_cyano_same_rows": {
+              "status": "COMPLETE",
+              "pairs": 144,
+              "full_relative_size": -0.0550842923056,
+              "without_cyano_relative_size": 0.016148912738250115,
+              "difference": 0.07123320504385011
+            }
+          }
+        },
+        "summary": {
+          "equal_lake_phyla": {
+            "bacillariophyta": {
+              "between_phylum_sorting": 0.008611463360464235,
+              "within_phylum_native_label_sorting": -0.0017861237355076803,
+              "within_native_label_size": -5.047099212898798e-19,
+              "total_logratio": 0.006825339624956554,
+              "total_logratio_negative_lakes": 3,
+              "total_logratio_leave_one_lake_range": [
+                -0.011591047573597153,
+                0.02950815489148088
+              ],
+              "sorting_pp": -0.0700600606644457,
+              "sorting_pp_negative_lakes": 3,
+              "sorting_pp_leave_one_lake_range": [
+                -0.279387347396628,
+                0.4031141851656739
+              ]
+            },
+            "bigyra": {
+              "between_phylum_sorting": 0.0001239032833885127,
+              "within_phylum_native_label_sorting": 0,
+              "within_native_label_size": -1.1091974444443642e-21,
+              "total_logratio": 0.0001239032833885127,
+              "total_logratio_negative_lakes": 3,
+              "total_logratio_leave_one_lake_range": [
+                -0.000029793136250978237,
+                0.00016562400466944044
+              ],
+              "sorting_pp": 0.0008872409964579105,
+              "sorting_pp_negative_lakes": 3,
+              "sorting_pp_leave_one_lake_range": [
+                -0.0006220293250478786,
+                0.0014763676658442553
+              ]
+            },
+            "charophyta": {
+              "between_phylum_sorting": -0.013773563496480285,
+              "within_phylum_native_label_sorting": 0.004687489610120017,
+              "within_native_label_size": 3.9740048435151706e-20,
+              "total_logratio": -0.009086073886360266,
+              "total_logratio_negative_lakes": 4,
+              "total_logratio_leave_one_lake_range": [
+                -0.01130971892753348,
+                -0.006057205633302902
+              ],
+              "sorting_pp": -0.10473043489058133,
+              "sorting_pp_negative_lakes": 4,
+              "sorting_pp_leave_one_lake_range": [
+                -0.13561980978230437,
+                -0.0706607824488555
+              ]
+            },
+            "chlorophyta": {
+              "between_phylum_sorting": -0.00510747242892627,
+              "within_phylum_native_label_sorting": -0.0033165966773385943,
+              "within_native_label_size": 5.307458278913516e-19,
+              "total_logratio": -0.008424069106264863,
+              "total_logratio_negative_lakes": 4,
+              "total_logratio_leave_one_lake_range": [
+                -0.012800881264693656,
+                -0.0006244626753116933
+              ],
+              "sorting_pp": -0.20914126690547982,
+              "sorting_pp_negative_lakes": 5,
+              "sorting_pp_leave_one_lake_range": [
+                -0.31960007834841375,
+                -0.07296934728204438
+              ]
+            },
+            "choanozoa": {
+              "between_phylum_sorting": -0.0015914879578514212,
+              "within_phylum_native_label_sorting": 0.00003089806238198275,
+              "within_native_label_size": 1.6013618932553829e-22,
+              "total_logratio": -0.0015605898954694382,
+              "total_logratio_negative_lakes": 4,
+              "total_logratio_leave_one_lake_range": [
+                -0.0019047723755854095,
+                -0.0002141480852935633
+              ],
+              "sorting_pp": -0.033864885547472336,
+              "sorting_pp_negative_lakes": 4,
+              "sorting_pp_leave_one_lake_range": [
+                -0.040661735625482844,
+                -0.00638959970010094
+              ]
+            },
+            "cryptophyta": {
+              "between_phylum_sorting": -0.019670097289426678,
+              "within_phylum_native_label_sorting": 0.007626736539616533,
+              "within_native_label_size": -7.701406152918496e-20,
+              "total_logratio": -0.01204336074981015,
+              "total_logratio_negative_lakes": 4,
+              "total_logratio_leave_one_lake_range": [
+                -0.020001326914353492,
+                -0.005196515925340381
+              ],
+              "sorting_pp": -0.21388202461719433,
+              "sorting_pp_negative_lakes": 4,
+              "sorting_pp_leave_one_lake_range": [
+                -0.33975876394923293,
+                -0.10884736547965615
+              ]
+            },
+            "cyanobacteria": {
+              "between_phylum_sorting": -0.018774076843087226,
+              "within_phylum_native_label_sorting": 0.006383210243924989,
+              "within_native_label_size": -1.0224844266362064e-18,
+              "total_logratio": -0.012390866599162241,
+              "total_logratio_negative_lakes": 4,
+              "total_logratio_leave_one_lake_range": [
+                -0.021305768467551688,
+                -0.00672003301991052
+              ],
+              "sorting_pp": -0.20583844517417363,
+              "sorting_pp_negative_lakes": 4,
+              "sorting_pp_leave_one_lake_range": [
+                -0.3515486519415083,
+                -0.10221955631085886
+              ]
+            },
+            "dinophyta": {
+              "between_phylum_sorting": -0.0198310663246437,
+              "within_phylum_native_label_sorting": -0.005175270804541519,
+              "within_native_label_size": 8.324286526602312e-20,
+              "total_logratio": -0.02500633712918522,
+              "total_logratio_negative_lakes": 5,
+              "total_logratio_leave_one_lake_range": [
+                -0.03024392348178609,
+                -0.018037390765257177
+              ],
+              "sorting_pp": -0.46373457546637337,
+              "sorting_pp_negative_lakes": 5,
+              "sorting_pp_leave_one_lake_range": [
+                -0.6062744808060041,
+                -0.2841625092844529
+              ]
+            },
+            "euglenozoa": {
+              "between_phylum_sorting": -0.0024446503547934885,
+              "within_phylum_native_label_sorting": 0.0001174166349479909,
+              "within_native_label_size": 5.548155197053439e-23,
+              "total_logratio": -0.0023272337198454976,
+              "total_logratio_negative_lakes": 5,
+              "total_logratio_leave_one_lake_range": [
+                -0.002795987927532959,
+                -0.0013555899349072303
+              ],
+              "sorting_pp": -0.04321819758478792,
+              "sorting_pp_negative_lakes": 5,
+              "sorting_pp_leave_one_lake_range": [
+                -0.051888703614969015,
+                -0.02411922319736858
+              ]
+            },
+            "haptophyta": {
+              "between_phylum_sorting": -0.00001729629624023618,
+              "within_phylum_native_label_sorting": 0,
+              "within_native_label_size": 0,
+              "total_logratio": -0.00001729629624023618,
+              "total_logratio_negative_lakes": 4,
+              "total_logratio_leave_one_lake_range": [
+                -0.00019003008424490234,
+                0.00009253860633795395
+              ],
+              "sorting_pp": -0.0009491106498097273,
+              "sorting_pp_negative_lakes": 4,
+              "sorting_pp_leave_one_lake_range": [
+                -0.002851159040463183,
+                0.0007321631927832198
+              ]
+            },
+            "katablepharidophyta": {
+              "between_phylum_sorting": -0.0003636389427121407,
+              "within_phylum_native_label_sorting": 1.799958976828818e-21,
+              "within_native_label_size": 6.959266913461698e-21,
+              "total_logratio": -0.0003636389427121407,
+              "total_logratio_negative_lakes": 3,
+              "total_logratio_leave_one_lake_range": [
+                -0.0005069748640538319,
+                -0.00016411825764210282
+              ],
+              "sorting_pp": -0.006991674078849268,
+              "sorting_pp_negative_lakes": 3,
+              "sorting_pp_leave_one_lake_range": [
+                -0.010155382466082602,
+                -0.0025076626369541825
+              ]
+            },
+            "ochrophyta": {
+              "between_phylum_sorting": -0.004331324522957876,
+              "within_phylum_native_label_sorting": -0.004611923844933442,
+              "within_native_label_size": -5.853956200729486e-20,
+              "total_logratio": -0.008943248367891319,
+              "total_logratio_negative_lakes": 5,
+              "total_logratio_leave_one_lake_range": [
+                -0.011748643525237424,
+                -0.006880212439839825
+              ],
+              "sorting_pp": -0.1527765392642828,
+              "sorting_pp_negative_lakes": 4,
+              "sorting_pp_leave_one_lake_range": [
+                -0.1884709454752281,
+                -0.12505510549420823
+              ]
+            },
+            "planctomycetes": {
+              "between_phylum_sorting": 0,
+              "within_phylum_native_label_sorting": 0,
+              "within_native_label_size": 0,
+              "total_logratio": 0,
+              "total_logratio_negative_lakes": 0,
+              "total_logratio_leave_one_lake_range": [
+                0,
+                0
+              ],
+              "sorting_pp": 0,
+              "sorting_pp_negative_lakes": 0,
+              "sorting_pp_leave_one_lake_range": [
+                0,
+                0
+              ]
+            },
+            "proteobacteria": {
+              "between_phylum_sorting": 0,
+              "within_phylum_native_label_sorting": 0,
+              "within_native_label_size": 0,
+              "total_logratio": 0,
+              "total_logratio_negative_lakes": 0,
+              "total_logratio_leave_one_lake_range": [
+                0,
+                0
+              ],
+              "sorting_pp": 0,
+              "sorting_pp_negative_lakes": 0,
+              "sorting_pp_leave_one_lake_range": [
+                0,
+                0
+              ]
+            }
+          },
+          "total_sorting_pp": -1.5042999738469922,
+          "gross_negative_mean_contributions_pp": 1.5051872148434502,
+          "cyanobacteria_share_of_gross_negative_mean": 0.13675271962470278,
+          "cyanobacteria_dominance_criterion": false,
+          "equal_lake_relative_size_logratio": -0.07321347178459621,
+          "equal_lake_between_phyla_logratio": -0.07716930781326659,
+          "equal_lake_within_phylum_sorting_logratio": 0.003955836028670276,
+          "equal_lake_within_native_label_logratio": -1.0029535426597263e-18,
+          "class_size_and_cyano_share": {
+            "food_mean_log": -0.001598729481308278,
+            "other_mean_log": 0.07161474230328803,
+            "all_mean_log": 0.03669800732007522,
+            "cyano_share_pp": -2.0330125841043603
+          },
+          "class_size_signs": {
+            "food_mean_log": 3,
+            "other_mean_log": 6,
+            "all_mean_log": 4,
+            "cyano_share_pp": 2
+          },
+          "exclude_cyano": {
+            "full_relative_size": -0.07321347178459629,
+            "without_cyano_relative_size": 0.0034867974107602472,
+            "difference": 0.07670026919535654
+          }
+        }
+      },
+      "broad": {
+        "lakes": {
+          "BA": {
+            "status": "COMPLETE",
+            "pairs": 147,
+            "years": 14,
+            "relative_size_logratio": -0.0922945835486492,
+            "sorting_pp": -0.8493875582463128,
+            "class_size_and_cyano_share": {
+              "food_mean_log": -0.03993187927989646,
+              "other_mean_log": 0.0523627042687527,
+              "all_mean_log": 0.08533425792963034,
+              "cyano_share_pp": 2.4205831038385313
+            },
+            "phylum_contributions": {
+              "bacillariophyta": {
+                "between_phylum_sorting": 0.01542892043859156,
+                "within_phylum_native_label_sorting": -0.03475443918811302,
+                "within_native_label_size": 5.682975503962588e-20,
+                "total_logratio": -0.019325518749521466,
+                "sorting_pp": -0.15106904793125453
+              },
+              "bigyra": {
+                "between_phylum_sorting": -0.00012555738322773933,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.00012555738322773933,
+                "sorting_pp": -0.0003160430752246397
+              },
+              "charophyta": {
+                "between_phylum_sorting": -0.023582141137624205,
+                "within_phylum_native_label_sorting": 0.004774203798827759,
+                "within_native_label_size": 2.061335716660466e-20,
+                "total_logratio": -0.018807937338796446,
+                "sorting_pp": -0.16375625800305396
+              },
+              "chlorophyta": {
+                "between_phylum_sorting": 0.0008040495588327642,
+                "within_phylum_native_label_sorting": -0.02699495459619319,
+                "within_native_label_size": 5.142176975830387e-20,
+                "total_logratio": -0.026190905037360428,
+                "sorting_pp": -0.45547312333517803
+              },
+              "choanozoa": {
+                "between_phylum_sorting": -0.00014726362407192423,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.00014726362407192423,
+                "sorting_pp": -0.0032538415307301043
+              },
+              "cryptophyta": {
+                "between_phylum_sorting": -0.03615309979770226,
+                "within_phylum_native_label_sorting": 0.041737644304687495,
+                "within_native_label_size": 3.029625450304503e-19,
+                "total_logratio": 0.005584544506985235,
+                "sorting_pp": 0.11649001594999686
+              },
+              "cyanobacteria": {
+                "between_phylum_sorting": 0.013722887331341312,
+                "within_phylum_native_label_sorting": 0.03671453262749004,
+                "within_native_label_size": 0,
+                "total_logratio": 0.05043741995883135,
+                "sorting_pp": 0.8503632421134046
+              },
+              "dinophyta": {
+                "between_phylum_sorting": -0.0764887247943183,
+                "within_phylum_native_label_sorting": 0.011370309219322132,
+                "within_native_label_size": 0,
+                "total_logratio": -0.06511841557499617,
+                "sorting_pp": -0.9967790347675767
+              },
+              "euglenozoa": {
+                "between_phylum_sorting": -0.004405060116624108,
+                "within_phylum_native_label_sorting": 0.0008728392753151511,
+                "within_native_label_size": 0,
+                "total_logratio": -0.0035322208413089565,
+                "sorting_pp": -0.08408526730333335
+              },
+              "haptophyta": {
+                "between_phylum_sorting": -0.0009830743506409494,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.0009830743506409494,
+                "sorting_pp": -0.007825048213644008
+              },
+              "katablepharidophyta": {
+                "between_phylum_sorting": 0.00002703927551652753,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0.00002703927551652753,
+                "sorting_pp": 0.002581816835366034
+              },
+              "ochrophyta": {
+                "between_phylum_sorting": -0.01550112798184127,
+                "within_phylum_native_label_sorting": 0.0013884335917828444,
+                "within_native_label_size": -9.215896203664079e-21,
+                "total_logratio": -0.014112694390058425,
+                "sorting_pp": 0.04373503101491499
+              },
+              "planctomycetes": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "proteobacteria": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              }
+            },
+            "exclude_cyano_same_rows": {
+              "status": "COMPLETE",
+              "pairs": 147,
+              "full_relative_size": -0.09229458354864911,
+              "without_cyano_relative_size": -0.1865168054201441,
+              "difference": -0.09422222187149498
+            }
+          },
+          "GR": {
+            "status": "COMPLETE",
+            "pairs": 296,
+            "years": 30,
+            "relative_size_logratio": 0.0004411575068616891,
+            "sorting_pp": -0.20281640433291445,
+            "class_size_and_cyano_share": {
+              "food_mean_log": 0.05990008828416413,
+              "other_mean_log": 0.059458930777302396,
+              "all_mean_log": 0.002159600177565474,
+              "cyano_share_pp": 2.1324501499388946
+            },
+            "phylum_contributions": {
+              "bacillariophyta": {
+                "between_phylum_sorting": 0.010516219723310065,
+                "within_phylum_native_label_sorting": 0.00016322953713180516,
+                "within_native_label_size": -2.1531055199974777e-20,
+                "total_logratio": 0.01067944926044187,
+                "sorting_pp": 0.2326034144658098
+              },
+              "bigyra": {
+                "between_phylum_sorting": 0.0019778998611280703,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": -5.018505072750344e-21,
+                "total_logratio": 0.0019778998611280703,
+                "sorting_pp": 0.03821619965178199
+              },
+              "charophyta": {
+                "between_phylum_sorting": -0.006380596550902082,
+                "within_phylum_native_label_sorting": 0.004665393167860979,
+                "within_native_label_size": -1.1352396793914407e-20,
+                "total_logratio": -0.0017152033830411034,
+                "sorting_pp": -0.007140438806181371
+              },
+              "chlorophyta": {
+                "between_phylum_sorting": -0.004471234739617452,
+                "within_phylum_native_label_sorting": 0.015352464928388317,
+                "within_native_label_size": 8.483828923905221e-20,
+                "total_logratio": 0.010881230188770866,
+                "sorting_pp": 0.25140338927473294
+              },
+              "choanozoa": {
+                "between_phylum_sorting": -0.0021778163644514173,
+                "within_phylum_native_label_sorting": 0.000004462568918491526,
+                "within_native_label_size": 3.0276167912899243e-21,
+                "total_logratio": -0.002173353795532926,
+                "sorting_pp": -0.04529675629664231
+              },
+              "cryptophyta": {
+                "between_phylum_sorting": -0.007806898503415721,
+                "within_phylum_native_label_sorting": 0.046146307338366936,
+                "within_native_label_size": 7.997117537165365e-21,
+                "total_logratio": 0.03833940883495122,
+                "sorting_pp": 0.6538128145402711
+              },
+              "cyanobacteria": {
+                "between_phylum_sorting": 0.017049481632919403,
+                "within_phylum_native_label_sorting": -0.009215588500621485,
+                "within_native_label_size": 1.7159432098618424e-19,
+                "total_logratio": 0.007833893132297917,
+                "sorting_pp": 0.09664997194436964
+              },
+              "dinophyta": {
+                "between_phylum_sorting": -0.029361308337867334,
+                "within_phylum_native_label_sorting": -0.03686715095525345,
+                "within_native_label_size": -8.313682240059576e-21,
+                "total_logratio": -0.06622845929312078,
+                "sorting_pp": -1.3312916256017326
+              },
+              "euglenozoa": {
+                "between_phylum_sorting": -0.001521523955651239,
+                "within_phylum_native_label_sorting": -0.00010422796219895021,
+                "within_native_label_size": 1.1801320314734314e-21,
+                "total_logratio": -0.0016257519178501892,
+                "sorting_pp": -0.06019112016152442
+              },
+              "haptophyta": {
+                "between_phylum_sorting": -0.0020378879111396,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.0020378879111396,
+                "sorting_pp": -0.048380567410549385
+              },
+              "katablepharidophyta": {
+                "between_phylum_sorting": 0.007101399470661018,
+                "within_phylum_native_label_sorting": 1.1386761907001464e-20,
+                "within_native_label_size": 1.4142403799780216e-19,
+                "total_logratio": 0.007101399470661018,
+                "sorting_pp": 0.10692172618650223
+              },
+              "ochrophyta": {
+                "between_phylum_sorting": 0.0194596338032086,
+                "within_phylum_native_label_sorting": -0.02205110074391339,
+                "within_native_label_size": -1.3324722231372151e-19,
+                "total_logratio": -0.002591466940704789,
+                "sorting_pp": -0.09012341211975194
+              },
+              "planctomycetes": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "proteobacteria": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              }
+            },
+            "exclude_cyano_same_rows": {
+              "status": "COMPLETE",
+              "pairs": 296,
+              "full_relative_size": 0.0004411575068616891,
+              "without_cyano_relative_size": -0.06163631485155244,
+              "difference": -0.062077472358414126
+            }
+          },
+          "HA": {
+            "status": "COMPLETE",
+            "pairs": 74,
+            "years": 16,
+            "relative_size_logratio": -0.04651155893472851,
+            "sorting_pp": -1.246297937335333,
+            "class_size_and_cyano_share": {
+              "food_mean_log": 0.06915976885040225,
+              "other_mean_log": 0.11567132778513095,
+              "all_mean_log": 0.03983959414575039,
+              "cyano_share_pp": -0.9408691208687254
+            },
+            "phylum_contributions": {
+              "bacillariophyta": {
+                "between_phylum_sorting": -0.012377273275822609,
+                "within_phylum_native_label_sorting": 0.06942933222892889,
+                "within_native_label_size": -2.9862507356951666e-20,
+                "total_logratio": 0.05705205895310628,
+                "sorting_pp": 0.8686918812981353
+              },
+              "bigyra": {
+                "between_phylum_sorting": -0.000035402484796858864,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.000035402484796858864,
+                "sorting_pp": -0.0011491620421270347
+              },
+              "charophyta": {
+                "between_phylum_sorting": -0.02443752845933973,
+                "within_phylum_native_label_sorting": 0.007863437154396042,
+                "within_native_label_size": 8.88201536494708e-20,
+                "total_logratio": -0.016574091304943687,
+                "sorting_pp": -0.37669722571187164
+              },
+              "chlorophyta": {
+                "between_phylum_sorting": 0.003395479054123342,
+                "within_phylum_native_label_sorting": 0.014689414862892682,
+                "within_native_label_size": 9.204300755447364e-20,
+                "total_logratio": 0.018084893917016023,
+                "sorting_pp": 0.008150514721915358
+              },
+              "choanozoa": {
+                "between_phylum_sorting": -0.00024411922824984415,
+                "within_phylum_native_label_sorting": 0.00016693946616240746,
+                "within_native_label_size": 0,
+                "total_logratio": -0.0000771797620874367,
+                "sorting_pp": -0.0036137013457457033
+              },
+              "cryptophyta": {
+                "between_phylum_sorting": 0.011832214751259935,
+                "within_phylum_native_label_sorting": -0.01780939877098006,
+                "within_native_label_size": 0,
+                "total_logratio": -0.0059771840197201265,
+                "sorting_pp": 0.06539845529423616
+              },
+              "cyanobacteria": {
+                "between_phylum_sorting": -0.006875986871504036,
+                "within_phylum_native_label_sorting": 0.04764937309687052,
+                "within_native_label_size": -5.0664506864877055e-20,
+                "total_logratio": 0.040773386225366484,
+                "sorting_pp": 0.6906127733779845
+              },
+              "dinophyta": {
+                "between_phylum_sorting": -0.07854211696498978,
+                "within_phylum_native_label_sorting": -0.06517494964251709,
+                "within_native_label_size": 2.00565956270462e-21,
+                "total_logratio": -0.14371706660750688,
+                "sorting_pp": -2.5647132483398214
+              },
+              "euglenozoa": {
+                "between_phylum_sorting": -0.015433129217173418,
+                "within_phylum_native_label_sorting": -0.00011055728877471937,
+                "within_native_label_size": 0,
+                "total_logratio": -0.015543686505948139,
+                "sorting_pp": -0.21583999832645007
+              },
+              "haptophyta": {
+                "between_phylum_sorting": 0.0012240439868466818,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0.0012240439868466818,
+                "sorting_pp": 0.012468397390153362
+              },
+              "katablepharidophyta": {
+                "between_phylum_sorting": -0.002761394791162346,
+                "within_phylum_native_label_sorting": 1.2535550588364651e-20,
+                "within_native_label_size": 0,
+                "total_logratio": -0.002761394791162346,
+                "sorting_pp": -0.046766762708186305
+              },
+              "ochrophyta": {
+                "between_phylum_sorting": 0.027579487602630078,
+                "within_phylum_native_label_sorting": -0.006539424143528828,
+                "within_native_label_size": -3.33034195448094e-20,
+                "total_logratio": 0.021040063459101248,
+                "sorting_pp": 0.31716013905644447
+              },
+              "planctomycetes": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "proteobacteria": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              }
+            },
+            "exclude_cyano_same_rows": {
+              "status": "COMPLETE",
+              "pairs": 74,
+              "full_relative_size": -0.0465115589347289,
+              "without_cyano_relative_size": 0.11341510171827202,
+              "difference": 0.15992666065300093
+            }
+          },
+          "LU": {
+            "status": "COMPLETE",
+            "pairs": 239,
+            "years": 33,
+            "relative_size_logratio": -0.08043241904392107,
+            "sorting_pp": -1.9514980266871063,
+            "class_size_and_cyano_share": {
+              "food_mean_log": 0.0020222538103867316,
+              "other_mean_log": 0.08245467285430791,
+              "all_mean_log": 0.08363450566473754,
+              "cyano_share_pp": -2.5047370577470396
+            },
+            "phylum_contributions": {
+              "bacillariophyta": {
+                "between_phylum_sorting": -0.014017102956848118,
+                "within_phylum_native_label_sorting": 0.04481338525488404,
+                "within_native_label_size": -3.8375960721419918e-19,
+                "total_logratio": 0.030796282298035924,
+                "sorting_pp": 0.47906155048502885
+              },
+              "bigyra": {
+                "between_phylum_sorting": -0.00017757669912969926,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": -5.961749116462363e-21,
+                "total_logratio": -0.00017757669912969926,
+                "sorting_pp": -0.004152714245478882
+              },
+              "charophyta": {
+                "between_phylum_sorting": -0.017145483286012127,
+                "within_phylum_native_label_sorting": 0.013736151990175707,
+                "within_native_label_size": -7.241702654916257e-22,
+                "total_logratio": -0.0034093312958364194,
+                "sorting_pp": -0.05608006974615887
+              },
+              "chlorophyta": {
+                "between_phylum_sorting": -0.005002038940809141,
+                "within_phylum_native_label_sorting": 0.0046866259869513295,
+                "within_native_label_size": -4.559803959312555e-21,
+                "total_logratio": -0.00031541295385781147,
+                "sorting_pp": -0.003858813922470117
+              },
+              "choanozoa": {
+                "between_phylum_sorting": -0.011572407642073028,
+                "within_phylum_native_label_sorting": 0.00011229018838564864,
+                "within_native_label_size": 0,
+                "total_logratio": -0.01146011745368738,
+                "sorting_pp": -0.21866909435529205
+              },
+              "cryptophyta": {
+                "between_phylum_sorting": 0.01248106357617941,
+                "within_phylum_native_label_sorting": -0.04093967910997062,
+                "within_native_label_size": -3.1097215965085186e-19,
+                "total_logratio": -0.028458615533791212,
+                "sorting_pp": -0.6061146728154589
+              },
+              "cyanobacteria": {
+                "between_phylum_sorting": -0.006299365450505717,
+                "within_phylum_native_label_sorting": -0.029456774276916668,
+                "within_native_label_size": -6.764653138997013e-20,
+                "total_logratio": -0.035756139727422385,
+                "sorting_pp": -0.589289868082993
+              },
+              "dinophyta": {
+                "between_phylum_sorting": -0.012543754162584908,
+                "within_phylum_native_label_sorting": 0.00546576323009865,
+                "within_native_label_size": 7.516897734293509e-20,
+                "total_logratio": -0.007077990932486258,
+                "sorting_pp": -0.4349582965897665
+              },
+              "euglenozoa": {
+                "between_phylum_sorting": -0.0008754021927989441,
+                "within_phylum_native_label_sorting": 0.00006064502099682262,
+                "within_native_label_size": 0,
+                "total_logratio": -0.0008147571718021215,
+                "sorting_pp": -0.015771382627189433
+              },
+              "haptophyta": {
+                "between_phylum_sorting": 0.00019185035808282796,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0.00019185035808282796,
+                "sorting_pp": 0.004153223158921372
+              },
+              "katablepharidophyta": {
+                "between_phylum_sorting": -0.003595128775704265,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.003595128775704265,
+                "sorting_pp": -0.06733306706792015
+              },
+              "ochrophyta": {
+                "between_phylum_sorting": 0.003712628915810659,
+                "within_phylum_native_label_sorting": -0.024068110072132724,
+                "within_native_label_size": -2.5984850509827867e-19,
+                "total_logratio": -0.020355481156322065,
+                "sorting_pp": -0.43848482087832863
+              },
+              "planctomycetes": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "proteobacteria": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              }
+            },
+            "exclude_cyano_same_rows": {
+              "status": "COMPLETE",
+              "pairs": 239,
+              "full_relative_size": -0.08043241904392096,
+              "without_cyano_relative_size": 0.06421539823822686,
+              "difference": 0.14464781728214782
+            }
+          },
+          "LZ": {
+            "status": "COMPLETE",
+            "pairs": 97,
+            "years": 21,
+            "relative_size_logratio": -0.2531938702976364,
+            "sorting_pp": -4.73678239490542,
+            "class_size_and_cyano_share": {
+              "food_mean_log": -0.18546910080047613,
+              "other_mean_log": 0.0677247694971602,
+              "all_mean_log": -0.012397825568394532,
+              "cyano_share_pp": -0.16660692296647306
+            },
+            "phylum_contributions": {
+              "bacillariophyta": {
+                "between_phylum_sorting": -0.0068517039635295485,
+                "within_phylum_native_label_sorting": -0.1032435847036759,
+                "within_native_label_size": -8.710166754750422e-19,
+                "total_logratio": -0.11009528866720544,
+                "sorting_pp": -2.3428260706985005
+              },
+              "bigyra": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "charophyta": {
+                "between_phylum_sorting": -0.008858415726611064,
+                "within_phylum_native_label_sorting": 0.002097838025580727,
+                "within_native_label_size": 1.4406156875331138e-19,
+                "total_logratio": -0.006760577701030337,
+                "sorting_pp": -0.13135909037496787
+              },
+              "chlorophyta": {
+                "between_phylum_sorting": -0.019854320955982243,
+                "within_phylum_native_label_sorting": -0.02759737692913726,
+                "within_native_label_size": 2.267671619511784e-18,
+                "total_logratio": -0.047451697885119506,
+                "sorting_pp": -0.910638914164025
+              },
+              "choanozoa": {
+                "between_phylum_sorting": 0.0000011712667404487409,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": -4.096376212552835e-23,
+                "total_logratio": 0.0000011712667404487409,
+                "sorting_pp": 0.000015691741741012804
+              },
+              "cryptophyta": {
+                "between_phylum_sorting": -0.013777659737383034,
+                "within_phylum_native_label_sorting": -0.014144454510768047,
+                "within_native_label_size": 6.455780727676813e-19,
+                "total_logratio": -0.02792211424815108,
+                "sorting_pp": -0.5116367470221665
+              },
+              "cyanobacteria": {
+                "between_phylum_sorting": 0.000682119646238712,
+                "within_phylum_native_label_sorting": -0.026267680608969113,
+                "within_native_label_size": -8.314005677787887e-18,
+                "total_logratio": -0.02558556096273041,
+                "sorting_pp": -0.2418366346743071
+              },
+              "dinophyta": {
+                "between_phylum_sorting": -0.021451519288286244,
+                "within_phylum_native_label_sorting": -0.0010598287536303496,
+                "within_native_label_size": 4.804764412880535e-19,
+                "total_logratio": -0.022511348041916596,
+                "sorting_pp": -0.36669602751883695
+              },
+              "euglenozoa": {
+                "between_phylum_sorting": -0.0000025228746974118325,
+                "within_phylum_native_label_sorting": 0.000004853574074226364,
+                "within_native_label_size": 0,
+                "total_logratio": 0.0000023306993768145313,
+                "sorting_pp": -0.00012105648894494185
+              },
+              "haptophyta": {
+                "between_phylum_sorting": -0.000016045963646810107,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.000016045963646810107,
+                "sorting_pp": -0.00021999333222538883
+              },
+              "katablepharidophyta": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "ochrophyta": {
+                "between_phylum_sorting": -0.00957416421414329,
+                "within_phylum_native_label_sorting": -0.003280574579810162,
+                "within_native_label_size": 2.946147790447017e-20,
+                "total_logratio": -0.012854738793953453,
+                "sorting_pp": -0.23146355237318644
+              },
+              "planctomycetes": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "proteobacteria": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              }
+            },
+            "exclude_cyano_same_rows": {
+              "status": "COMPLETE",
+              "pairs": 97,
+              "full_relative_size": -0.25319387029763646,
+              "without_cyano_relative_size": -0.1612712505988833,
+              "difference": 0.09192261969875315
+            }
+          },
+          "SE": {
+            "status": "COMPLETE",
+            "pairs": 144,
+            "years": 14,
+            "relative_size_logratio": -0.07113455958882617,
+            "sorting_pp": -0.7046303233464166,
+            "class_size_and_cyano_share": {
+              "food_mean_log": -0.022622487419169002,
+              "other_mean_log": 0.04851207216965715,
+              "all_mean_log": -0.008978434996720658,
+              "cyano_share_pp": -2.6799708982247825
+            },
+            "phylum_contributions": {
+              "bacillariophyta": {
+                "between_phylum_sorting": 0.0059055384674953325,
+                "within_phylum_native_label_sorting": -0.010622709885260373,
+                "within_native_label_size": -1.3341336278312318e-19,
+                "total_logratio": -0.0047171714177650405,
+                "sorting_pp": 0.006555440711878552
+              },
+              "bigyra": {
+                "between_phylum_sorting": -0.000002405708929108351,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.000002405708929108351,
+                "sorting_pp": -0.0000032852936733359815
+              },
+              "charophyta": {
+                "between_phylum_sorting": -0.04710592073854844,
+                "within_phylum_native_label_sorting": 0.023154225714682786,
+                "within_native_label_size": 4.628716196059259e-20,
+                "total_logratio": -0.023951695023865655,
+                "sorting_pp": -0.3723042290680978
+              },
+              "chlorophyta": {
+                "between_phylum_sorting": -0.004473948450719802,
+                "within_phylum_native_label_sorting": -0.01216771578447362,
+                "within_native_label_size": 3.4882417848180795e-20,
+                "total_logratio": -0.01664166423519342,
+                "sorting_pp": -0.27870851715402944
+              },
+              "choanozoa": {
+                "between_phylum_sorting": -0.0000027914402659272655,
+                "within_phylum_native_label_sorting": 0.0000022255898848529318,
+                "within_native_label_size": 0,
+                "total_logratio": -5.658503810743338e-7,
+                "sorting_pp": 0.00002373844015019118
+              },
+              "cryptophyta": {
+                "between_phylum_sorting": 0.0037124253476383956,
+                "within_phylum_native_label_sorting": -0.004976077113848995,
+                "within_native_label_size": -1.2273657834819878e-20,
+                "total_logratio": -0.0012636517662105995,
+                "sorting_pp": -0.07045617059310294
+              },
+              "cyanobacteria": {
+                "between_phylum_sorting": -0.03377223370531824,
+                "within_phylum_native_label_sorting": 0.014117579699201733,
+                "within_native_label_size": -5.826419472043798e-22,
+                "total_logratio": -0.019654654006116507,
+                "sorting_pp": -0.32142635463414293
+              },
+              "dinophyta": {
+                "between_phylum_sorting": 0.002596998701482972,
+                "within_phylum_native_label_sorting": -0.006048391740211044,
+                "within_native_label_size": 0,
+                "total_logratio": -0.0034513930387280716,
+                "sorting_pp": 0.3350395043338412
+              },
+              "euglenozoa": {
+                "between_phylum_sorting": -0.0010698969401976201,
+                "within_phylum_native_label_sorting": -0.000781555893735116,
+                "within_native_label_size": 0,
+                "total_logratio": -0.0018514528339327362,
+                "sorting_pp": -0.021235369240650392
+              },
+              "haptophyta": {
+                "between_phylum_sorting": -0.00032910027902285227,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": -0.00032910027902285227,
+                "sorting_pp": -0.007001823237294666
+              },
+              "katablepharidophyta": {
+                "between_phylum_sorting": -0.00007232277137344655,
+                "within_phylum_native_label_sorting": 6.009011015548489e-21,
+                "within_native_label_size": -2.769694157994173e-22,
+                "total_logratio": -0.00007232277137344655,
+                "sorting_pp": 0.009999119969649278
+              },
+              "ochrophyta": {
+                "between_phylum_sorting": -0.011398100661952234,
+                "within_phylum_native_label_sorting": 0.012199618004644601,
+                "within_native_label_size": -4.745471601902474e-22,
+                "total_logratio": 0.0008015173426923674,
+                "sorting_pp": 0.014887622419055752
+              },
+              "planctomycetes": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              },
+              "proteobacteria": {
+                "between_phylum_sorting": 0,
+                "within_phylum_native_label_sorting": 0,
+                "within_native_label_size": 0,
+                "total_logratio": 0,
+                "sorting_pp": 0
+              }
+            },
+            "exclude_cyano_same_rows": {
+              "status": "COMPLETE",
+              "pairs": 144,
+              "full_relative_size": -0.0711345595888262,
+              "without_cyano_relative_size": 0.05433517017558245,
+              "difference": 0.12546972976440865
+            }
+          }
+        },
+        "summary": {
+          "equal_lake_phyla": {
+            "bacillariophyta": {
+              "between_phylum_sorting": -0.00023256692780055342,
+              "within_phylum_native_label_sorting": -0.0057024644593507605,
+              "within_native_label_size": -2.3045890883161085e-19,
+              "total_logratio": -0.005935031387151314,
+              "total_logratio_negative_lakes": 3,
+              "total_logratio_leave_one_lake_range": [
+                -0.018532449455202833,
+                0.014897020068859512
+              ],
+              "sorting_pp": -0.1511638052781504,
+              "sorting_pp_negative_lakes": 2,
+              "sorting_pp_leave_one_lake_range": [
+                -0.35513494259340755,
+                0.2871686478059196
+              ]
+            },
+            "bigyra": {
+              "between_phylum_sorting": 0.00027282626417411075,
+              "within_phylum_native_label_sorting": 0,
+              "within_native_label_size": -1.8300423648687844e-21,
+              "total_logratio": 0.00027282626417411075,
+              "total_logratio_negative_lakes": 4,
+              "total_logratio_leave_one_lake_range": [
+                -0.00006818845521668117,
+                0.00036290685683487277
+              ],
+              "sorting_pp": 0.005432499165879683,
+              "sorting_pp_negative_lakes": 4,
+              "sorting_pp_leave_one_lake_range": [
+                -0.0011242409313007781,
+                0.007349541848151396
+              ]
+            },
+            "charophyta": {
+              "between_phylum_sorting": -0.02125168098317294,
+              "within_phylum_native_label_sorting": 0.009381874975254,
+              "within_native_label_size": 4.7950945745095564e-20,
+              "total_logratio": -0.01186980600791894,
+              "total_logratio_negative_lakes": 6,
+              "total_logratio_leave_one_lake_range": [
+                -0.013900726532894508,
+                -0.009453428204729598
+              ],
+              "sorting_pp": -0.18455621861838858,
+              "sorting_pp_negative_lakes": 6,
+              "sorting_pp_leave_one_lake_range": [
+                -0.22003937458083006,
+                -0.14612801719969198
+              ]
+            },
+            "chlorophyta": {
+              "between_phylum_sorting": -0.004933669079028755,
+              "within_phylum_native_label_sorting": -0.005338590255261957,
+              "within_native_label_size": 4.2104954999208027e-19,
+              "total_logratio": -0.010272259334290714,
+              "total_logratio_negative_lakes": 4,
+              "total_logratio_leave_one_lake_range": [
+                -0.015943689984552062,
+                -0.0028363716241249547
+              ],
+              "sorting_pp": -0.2315209107631757,
+              "sorting_pp_negative_lakes": 4,
+              "sorting_pp_leave_one_lake_range": [
+                -0.3281057707707574,
+                -0.09569731008300586
+              ]
+            },
+            "choanozoa": {
+              "between_phylum_sorting": -0.0023572045053952824,
+              "within_phylum_native_label_sorting": 0.00004765296889190009,
+              "within_native_label_size": 4.977755048607327e-22,
+              "total_logratio": -0.002309551536503382,
+              "total_logratio_negative_lakes": 5,
+              "total_logratio_leave_one_lake_range": [
+                -0.002771696097152148,
+                -0.0004794383530665823
+              ],
+              "sorting_pp": -0.04513232722441984,
+              "sorting_pp_negative_lakes": 4,
+              "sorting_pp_leave_one_lake_range": [
+                -0.05416354035733384,
+                -0.01042497379824539
+              ]
+            },
+            "cryptophyta": {
+              "between_phylum_sorting": -0.004951992393903878,
+              "within_phylum_native_label_sorting": 0.0016690570229144508,
+              "within_native_label_size": 1.0554865297493755e-19,
+              "total_logratio": -0.0032829353709894274,
+              "total_logratio_negative_lakes": 4,
+              "total_logratio_leave_one_lake_range": [
+                -0.011607404212177557,
+                0.0017522006615709295
+              ],
+              "sorting_pp": -0.058751050774370726,
+              "sorting_pp_negative_lakes": 3,
+              "sorting_pp_leave_one_lake_range": [
+                -0.20126382383729907,
+                0.05072167363384692
+              ]
+            },
+            "cyanobacteria": {
+              "between_phylum_sorting": -0.0025821829028047616,
+              "within_phylum_native_label_sorting": 0.0055902403395091714,
+              "within_native_label_size": -1.3768841728339592e-18,
+              "total_logratio": 0.0030080574367044085,
+              "total_logratio_negative_lakes": 3,
+              "total_logratio_leave_one_lake_range": [
+                -0.0064778150677209795,
+                0.010760896869529768
+              ],
+              "sorting_pp": 0.08084552167405264,
+              "sorting_pp_negative_lakes": 3,
+              "sorting_pp_leave_one_lake_range": [
+                -0.07305802241381776,
+                0.21487259962546176
+              ]
+            },
+            "dinophyta": {
+              "between_phylum_sorting": -0.0359650708077606,
+              "within_phylum_native_label_sorting": -0.01538570810703186,
+              "within_native_label_size": 9.155623265893894e-20,
+              "total_logratio": -0.05135077891479246,
+              "total_logratio_negative_lakes": 6,
+              "total_logratio_leave_one_lake_range": [
+                -0.06093065609000534,
+                -0.03287752137624957
+              ],
+              "sorting_pp": -0.893233121413982,
+              "sorting_pp_negative_lakes": 5,
+              "sorting_pp_leave_one_lake_range": [
+                -1.1388876465635467,
+                -0.5589370960288143
+              ]
+            },
+            "euglenozoa": {
+              "between_phylum_sorting": -0.0038845892161904574,
+              "within_phylum_native_label_sorting": -0.00000966721238709757,
+              "within_native_label_size": 1.9668867191223857e-22,
+              "total_logratio": -0.003894256428577554,
+              "total_logratio_negative_lakes": 5,
+              "total_logratio_leave_one_lake_range": [
+                -0.004673573854168428,
+                -0.0015643704131034371
+              ],
+              "sorting_pp": -0.06620736569134876,
+              "sorting_pp_negative_lakes": 6,
+              "sorting_pp_leave_one_lake_range": [
+                -0.07942462753182952,
+                -0.036280839164328504
+              ]
+            },
+            "haptophyta": {
+              "between_phylum_sorting": -0.0003250356932534503,
+              "within_phylum_native_label_sorting": 0,
+              "within_native_label_size": 0,
+              "total_logratio": -0.0003250356932534503,
+              "total_logratio_negative_lakes": 4,
+              "total_logratio_leave_one_lake_range": [
+                -0.0006348516292734767,
+                0.00001753475032377962
+              ],
+              "sorting_pp": -0.007800968607439785,
+              "sorting_pp_negative_lakes": 4,
+              "sorting_pp_leave_one_lake_range": [
+                -0.011854841806958415,
+                0.00031495115318213446
+              ]
+            },
+            "katablepharidophyta": {
+              "between_phylum_sorting": 0.00011659873465624804,
+              "within_phylum_native_label_sorting": 4.988553918485767e-21,
+              "within_native_label_size": 2.3524511430333793e-20,
+              "total_logratio": 0.00011659873465624804,
+              "total_logratio_negative_lakes": 3,
+              "total_logratio_leave_one_lake_range": [
+                -0.0012803614125447061,
+                0.0008589442367283506
+              ],
+              "sorting_pp": 0.0009004722025685146,
+              "sorting_pp_negative_lakes": 2,
+              "sorting_pp_leave_one_lake_range": [
+                -0.020303778594218228,
+                0.014547180056666248
+              ]
+            },
+            "ochrophyta": {
+              "between_phylum_sorting": 0.0023797262439520903,
+              "within_phylum_native_label_sorting": -0.007058526323826277,
+              "within_native_label_size": -6.777135206936563e-20,
+              "total_logratio": -0.004678800079874187,
+              "total_logratio_negative_lakes": 4,
+              "total_logratio_leave_one_lake_range": [
+                -0.009822572787669273,
+                -0.0015434638645846106
+              ],
+              "sorting_pp": -0.06404816548014197,
+              "sorting_pp_negative_lakes": 3,
+              "sorting_pp_leave_one_lake_range": [
+                -0.14028982638745927,
+                0.01083916559949536
+              ]
+            },
+            "planctomycetes": {
+              "between_phylum_sorting": 0,
+              "within_phylum_native_label_sorting": 0,
+              "within_native_label_size": 0,
+              "total_logratio": 0,
+              "total_logratio_negative_lakes": 0,
+              "total_logratio_leave_one_lake_range": [
+                0,
+                0
+              ],
+              "sorting_pp": 0,
+              "sorting_pp_negative_lakes": 0,
+              "sorting_pp_leave_one_lake_range": [
+                0,
+                0
+              ]
+            },
+            "proteobacteria": {
+              "between_phylum_sorting": 0,
+              "within_phylum_native_label_sorting": 0,
+              "within_native_label_size": 0,
+              "total_logratio": 0,
+              "total_logratio_negative_lakes": 0,
+              "total_logratio_leave_one_lake_range": [
+                0,
+                0
+              ],
+              "sorting_pp": 0,
+              "sorting_pp_negative_lakes": 0,
+              "sorting_pp_leave_one_lake_range": [
+                0,
+                0
+              ]
+            }
+          },
+          "total_sorting_pp": -1.615235440808917,
+          "gross_negative_mean_contributions_pp": 1.7024139338514177,
+          "cyanobacteria_share_of_gross_negative_mean": 0,
+          "cyanobacteria_dominance_criterion": false,
+          "equal_lake_relative_size_logratio": -0.0905209723178166,
+          "equal_lake_between_phyla_logratio": -0.07371484126652825,
+          "equal_lake_within_phylum_sorting_logratio": -0.016806131051288434,
+          "equal_lake_within_native_label_logratio": -9.866201191216454e-19,
+          "class_size_and_cyano_share": {
+            "food_mean_log": -0.019490226092431413,
+            "other_mean_log": 0.07103074622538522,
+            "all_mean_log": 0.031598616225428096,
+            "cyano_share_pp": -0.2898584576715991
+          },
+          "class_size_signs": {
+            "food_mean_log": 3,
+            "other_mean_log": 6,
+            "all_mean_log": 4,
+            "cyano_share_pp": 2
+          },
+          "exclude_cyano": {
+            "full_relative_size": -0.09052097231781665,
+            "without_cyano_relative_size": -0.029576450123083086,
+            "difference": 0.06094452219473357
+          }
+        }
+      }
+    },
+    "limits": "Same six lake post-result diagnostic. Centered symmetric phylum composition allocation relative to midpoint class mean; individual contributions depend on allocation convention, sum exact. Shapley sorting term allocated proportionally to signed component on logodds scale (continuous derivative limit). Cyanobacteria dominance defined before fitting as >=5/6 negative and >=50% of gross negative mean phylum contributions; descriptive, not causal. Excluding cyanobacteria changes definition on same rows; not intervention. Native label fixed reference volume, no individual plasticity, colony size, feeding efficiency or causal nutrient/effluent claim. Prior Daphnid forecast FAIL unchanged."
+  }
+}
