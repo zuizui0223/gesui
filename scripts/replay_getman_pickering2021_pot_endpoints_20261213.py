@@ -20,7 +20,7 @@ def number(v):
     if not math.isfinite(x):raise ValueError("Nonfinite")
     return x
 def read(path):
-    out={}
+    out={}; identity_audit={}
     with zipfile.ZipFile(path) as z:
         for name,sha in PINS.items():
             raw=z.read(next(n for n in z.namelist() if Path(n).name==name))
@@ -31,10 +31,18 @@ def read(path):
             if len(set(h))!=len(h):raise ValueError("duplicate column")
             records=[dict(zip(h,row)) for row in r]
             if len(records)!=(137 if "1.xlsx" in name else 81):raise ValueError("row count")
-            if len({x["Number.1"] for x in records})!=len(records):raise ValueError("duplicate pot IDs")
+            # Do not assume duplicate IDs represent independent experimental pots.
+            byid=defaultdict(list)
+            for row in records:byid[row["Number.1"]].append(row)
+            dup={str(k):{"n":len(v),"rows":v} for k,v in byid.items() if len(v)>1 or k is None}
+            unique=[v[0] for k,v in byid.items() if k is not None and len(v)==1]
+            identity_audit[name]={"raw_n":len(records),"duplicate_or_missing_id_groups":dup,"unique_nonmissing_id_rows":len(unique),
+                "excluded_n":len(records)-len(unique),"selection":"post-HOLD strict singleton IDs only; no arbitrary de-duplication"}
+            print("POT_IDENTITY_AUDIT",name,json.dumps(identity_audit[name],default=str),flush=True)
+            records=unique
             if {x["Myco"] for x in records}!=MYCO or {x["Fertilizer"] for x in records}!=TREATMENTS[name]:raise ValueError("design")
             out[name]=records
-    return out
+    return out,identity_audit
 def q(x):
     y=sorted(x);return [y[int(.025*(len(y)-1))],y[int(.975*(len(y)-1))]]
 def contrast(a,b,seed=20261213):
@@ -70,7 +78,7 @@ def summary(rows,name):
     return {"cell_summary":audit,"contrasts":results}
 def main():
     p=argparse.ArgumentParser();p.add_argument("--zip",type=Path,required=True);p.add_argument("--out",type=Path,required=True);a=p.parse_args()
-    data=read(a.zip);names=list(PINS)
+    data,identity_audit=read(a.zip);names=list(PINS)
     x,y=({r["Number.1"]:r for r in data[k]} for k in names)
     overlap=sorted(set(x)&set(y))
     matches=[];conflicts=[]
@@ -78,7 +86,7 @@ def main():
         if all(x[k][f]==y[k][f] for f in SHARED):matches.append(k)
         else:conflicts.append({"pot":k,"different_fields":[f for f in SHARED if x[k][f]!=y[k][f]]})
     result={"source":"10.5061/dryad.6djh9w10m","article":"10.1111/1365-2664.13833","pins":PINS,
-      "overlap":{"shared_pot_ids":len(overlap),"exact_shared_field_matches":len(matches),"matching_ids":matches,"conflicts":conflicts,"total_unique_id_labels":len(set(x)|set(y))},
+      "identity_audit":identity_audit,"status":"POST_HOLD_SINGLETON_ID_SENSITIVITY_NOT_FULL_COHORT","overlap":{"shared_pot_ids":len(overlap),"exact_shared_field_matches":len(matches),"matching_ids":matches,"conflicts":conflicts,"total_unique_id_labels":len(set(x)|set(y))},
       "tables":{k:summary(data[k],k) for k in names},
       "unresolved_fields":["log_cat/logs lack original codebook definition; no weight back-transformation or larval growth inference","Atesome denotes visible feeding, or death before visible feeding; handling mortality cannot be separated","damage2 zero fill is source-coded sensitivity, not confirmed zero consumption","No individual survival counts per dish; cannot calculate survival or unconditional larval biomass"],
       "boundary":["Original pot experimental unit, two caterpillars on one excised leaf","Separate tables, no cross-table pooling or independence claim","Conditional recorded damage with missingness; contrast intervals are descriptive pot resamples, not multiplicity-adjusted or blocked original analyses","Fertilizer quantity simultaneously changes N P K; no isolated N causal contrast","Plant biomass is not measured food available to each assay larva; no conversion efficiency or wastewater exposure"]}
