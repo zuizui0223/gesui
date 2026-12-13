@@ -1,0 +1,1705 @@
+{
+  "source": "10.5061/dryad.cc3jg",
+  "source_row_counts": [
+    107,
+    954,
+    78
+  ],
+  "source_reported_assigned_larvae": {
+    "Aglais.urticae": 629,
+    "Aglais.io": 441,
+    "P.c_album": 476
+  },
+  "plant_chemistry": {
+    "Field": {
+      "n": 36,
+      "N_percent_mean": 3.8407077232777778,
+      "P_percent_mean": 0.5289830962777777,
+      "NP_mass_ratio_mean": 9.138099388466335
+    },
+    "N+P": {
+      "n": 11,
+      "N_percent_mean": 7.084189578090909,
+      "P_percent_mean": 0.7020270155454545,
+      "NP_mass_ratio_mean": 10.478577091393342
+    },
+    "N": {
+      "n": 11,
+      "N_percent_mean": 7.337941885545455,
+      "P_percent_mean": 0.5060782464545455,
+      "NP_mass_ratio_mean": 15.197656181400294
+    },
+    "P": {
+      "n": 11,
+      "N_percent_mean": 3.537188074363636,
+      "P_percent_mean": 0.963838082,
+      "NP_mass_ratio_mean": 3.784627148352114
+    },
+    "Control": {
+      "n": 9,
+      "N_percent_mean": 4.067073839777778,
+      "P_percent_mean": 0.7466231833333333,
+      "NP_mass_ratio_mean": 5.825154607577835
+    }
+  },
+  "performance_status_counts": [
+    {
+      "status": [
+        "S",
+        "mass_present",
+        "time_present"
+      ],
+      "n": 636
+    },
+    {
+      "status": [
+        "S",
+        "mass_missing",
+        "time_missing"
+      ],
+      "n": 315
+    },
+    {
+      "status": [
+        "S",
+        "mass_missing",
+        "time_present"
+      ],
+      "n": 2
+    },
+    {
+      "status": [
+        "S",
+        "mass_present",
+        "time_missing"
+      ],
+      "n": 1
+    }
+  ],
+  "exact": 1,
+  "species": {
+    "Aglais.urticae": {
+      "survival_source_denominator": 396,
+      "survival_source_counts": {
+        "Control": {
+          "n": 118,
+          "succeed": 38,
+          "families": 13
+        },
+        "N": {
+          "n": 90,
+          "succeed": 45,
+          "families": 12
+        },
+        "P": {
+          "n": 96,
+          "succeed": 34,
+          "families": 13
+        },
+        "N+P": {
+          "n": 92,
+          "succeed": 37,
+          "families": 13
+        }
+      },
+      "joint": {
+        "N_at_no_added_P": {
+          "n": 11,
+          "mass_up_survival_not_up": 6,
+          "mass_up_survival_down": 4
+        },
+        "P_at_no_added_N": {
+          "n": 10,
+          "mass_up_survival_not_up": 2,
+          "mass_up_survival_down": 2
+        },
+        "N_at_added_P": {
+          "n": 10,
+          "mass_up_survival_not_up": 6,
+          "mass_up_survival_down": 4
+        },
+        "P_at_added_N": {
+          "n": 11,
+          "mass_up_survival_not_up": 2,
+          "mass_up_survival_down": 2
+        }
+      },
+      "survival": {
+        "all": {
+          "N_at_no_added_P": {
+            "n_family": 12,
+            "estimate": 0.0722778379028379,
+            "observed_family_range": [
+              -0.24675324675324684,
+              0.519047619047619
+            ],
+            "positive": 5,
+            "negative": 4,
+            "zero": 3,
+            "family_bootstrap_descriptive_95": [
+              -0.05496031746031745,
+              0.21666666666666667
+            ]
+          },
+          "P_at_no_added_N": {
+            "n_family": 13,
+            "estimate": 0.0060796603306724675,
+            "observed_family_range": [
+              -0.4444444444444444,
+              0.5025641025641026
+            ],
+            "positive": 6,
+            "negative": 4,
+            "zero": 3,
+            "family_bootstrap_descriptive_95": [
+              -0.13184651605704237,
+              0.15401051939513477
+            ]
+          },
+          "N_at_added_P": {
+            "n_family": 13,
+            "estimate": -0.022115013866026004,
+            "observed_family_range": [
+              -0.5714285714285714,
+              0.8
+            ],
+            "positive": 3,
+            "negative": 6,
+            "zero": 4,
+            "family_bootstrap_descriptive_95": [
+              -0.19636832465779833,
+              0.16964322789221575
+            ]
+          },
+          "P_at_added_N": {
+            "n_family": 12,
+            "estimate": -0.0896494708994709,
+            "observed_family_range": [
+              -0.375,
+              0.24444444444444446
+            ],
+            "positive": 3,
+            "negative": 7,
+            "zero": 2,
+            "family_bootstrap_descriptive_95": [
+              -0.1838293650793651,
+              0.006845238095238108
+            ]
+          },
+          "N_by_P_interaction": {
+            "n_family": 12,
+            "estimate": -0.09623576959103274,
+            "observed_family_range": [
+              -0.8464285714285714,
+              0.6888888888888889
+            ],
+            "positive": 3,
+            "negative": 7,
+            "zero": 2,
+            "family_bootstrap_descriptive_95": [
+              -0.3164090539090539,
+              0.12083159287106654
+            ]
+          }
+        },
+        "exclude0": {
+          "N_at_no_added_P": {
+            "n_family": 11,
+            "estimate": 0.03166240325331235,
+            "observed_family_range": [
+              -0.24675324675324684,
+              0.49702380952380953
+            ],
+            "positive": 4,
+            "negative": 4,
+            "zero": 3,
+            "family_bootstrap_descriptive_95": [
+              -0.07957497048406138,
+              0.1602813852813853
+            ]
+          },
+          "P_at_no_added_N": {
+            "n_family": 12,
+            "estimate": -0.03529404318878004,
+            "observed_family_range": [
+              -0.4444444444444444,
+              0.4714285714285714
+            ],
+            "positive": 5,
+            "negative": 4,
+            "zero": 3,
+            "family_bootstrap_descriptive_95": [
+              -0.16782771322245008,
+              0.09651211361737676
+            ]
+          },
+          "N_at_added_P": {
+            "n_family": 12,
+            "estimate": -0.015410923141186283,
+            "observed_family_range": [
+              -0.5714285714285714,
+              0.8
+            ],
+            "positive": 3,
+            "negative": 5,
+            "zero": 4,
+            "family_bootstrap_descriptive_95": [
+              -0.20843253968253966,
+              0.19437656641604012
+            ]
+          },
+          "P_at_added_N": {
+            "n_family": 11,
+            "estimate": -0.08697691197691197,
+            "observed_family_range": [
+              -0.375,
+              0.24444444444444446
+            ],
+            "positive": 3,
+            "negative": 6,
+            "zero": 2,
+            "family_bootstrap_descriptive_95": [
+              -0.19177489177489176,
+              0.01277056277056277
+            ]
+          },
+          "N_by_P_interaction": {
+            "n_family": 11,
+            "estimate": -0.04847431940733375,
+            "observed_family_range": [
+              -0.8464285714285714,
+              0.6888888888888889
+            ],
+            "positive": 3,
+            "negative": 6,
+            "zero": 2,
+            "family_bootstrap_descriptive_95": [
+              -0.27580676898858714,
+              0.1661892334141138
+            ]
+          }
+        }
+      },
+      "mass": {
+        "all": {
+          "N_at_no_added_P": {
+            "n_family": 11,
+            "estimate": 0.09063597123079281,
+            "observed_family_range": [
+              -0.015506235010126695,
+              0.3275050840718655
+            ],
+            "positive": 10,
+            "negative": 1,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              0.043581071313160774,
+              0.15102406308133112
+            ]
+          },
+          "P_at_no_added_N": {
+            "n_family": 10,
+            "estimate": 0.013741495945494743,
+            "observed_family_range": [
+              -0.22807191759143264,
+              0.3263997827647621
+            ],
+            "positive": 7,
+            "negative": 3,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.07408734942427841,
+              0.11019498380886451
+            ]
+          },
+          "N_at_added_P": {
+            "n_family": 10,
+            "estimate": 0.05422820748616742,
+            "observed_family_range": [
+              -0.12894985018615684,
+              0.2878387079222033
+            ],
+            "positive": 8,
+            "negative": 2,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.015060613302871116,
+              0.1267070939816353
+            ]
+          },
+          "P_at_added_N": {
+            "n_family": 11,
+            "estimate": -0.023323705860790633,
+            "observed_family_range": [
+              -0.13005515149326027,
+              0.25638254309041086
+            ],
+            "positive": 3,
+            "negative": 8,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.07489907484055015,
+              0.044902188810296485
+            ]
+          },
+          "N_by_P_interaction": {
+            "n_family": 10,
+            "estimate": -0.03266187569142591,
+            "observed_family_range": [
+              -0.45645493425802197,
+              0.24674154367267764
+            ],
+            "positive": 4,
+            "negative": 6,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.1529105953060803,
+              0.06716809442215724
+            ]
+          }
+        },
+        "exclude0": {
+          "N_at_no_added_P": {
+            "n_family": 10,
+            "estimate": 0.10125019185488476,
+            "observed_family_range": [
+              0.0018273326036182804,
+              0.3275050840718655
+            ],
+            "positive": 10,
+            "negative": 0,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              0.05551156959216797,
+              0.16092499530263038
+            ]
+          },
+          "P_at_no_added_N": {
+            "n_family": 9,
+            "estimate": 0.03733290408830215,
+            "observed_family_range": [
+              -0.22807191759143264,
+              0.3263997827647621
+            ],
+            "positive": 7,
+            "negative": 2,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.04724475147304747,
+              0.13296003875959603
+            ]
+          },
+          "N_at_added_P": {
+            "n_family": 9,
+            "estimate": 0.05249159606607134,
+            "observed_family_range": [
+              -0.12894985018615684,
+              0.2878387079222033
+            ],
+            "positive": 7,
+            "negative": 2,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.023853392038229147,
+              0.13185370061939486
+            ]
+          },
+          "P_at_added_N": {
+            "n_family": 10,
+            "estimate": -0.014334353240608395,
+            "observed_family_range": [
+              -0.13005515149326027,
+              0.25638254309041086
+            ],
+            "positive": 3,
+            "negative": 7,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.06711421249260068,
+              0.056949699042407396
+            ]
+          },
+          "N_by_P_interaction": {
+            "n_family": 9,
+            "estimate": -0.04577585579904654,
+            "observed_family_range": [
+              -0.45645493425802197,
+              0.24674154367267764
+            ],
+            "positive": 3,
+            "negative": 6,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.1760117313806639,
+              0.06590274586665353
+            ]
+          }
+        }
+      },
+      "duration": {
+        "all": {
+          "N_at_no_added_P": {
+            "n_family": 11,
+            "estimate": -0.12646654898697263,
+            "observed_family_range": [
+              -0.31149272114549936,
+              0.0408219945202552
+            ],
+            "positive": 1,
+            "negative": 10,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.1800568710798755,
+              -0.0771367315816243
+            ]
+          },
+          "P_at_no_added_N": {
+            "n_family": 9,
+            "estimate": 0.013695472943453534,
+            "observed_family_range": [
+              -0.1479201300766222,
+              0.06648345988152561
+            ],
+            "positive": 6,
+            "negative": 3,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.033699145297789904,
+              0.050188133039965874
+            ]
+          },
+          "N_at_added_P": {
+            "n_family": 9,
+            "estimate": -0.06681211716898607,
+            "observed_family_range": [
+              -0.2231435513142097,
+              0.10985086895945266
+            ],
+            "positive": 3,
+            "negative": 6,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.13400300919744704,
+              0.0019681600264276383
+            ]
+          },
+          "P_at_added_N": {
+            "n_family": 11,
+            "estimate": 0.0816069462060891,
+            "observed_family_range": [
+              -0.04445176257083381,
+              0.1690763300439341
+            ],
+            "positive": 10,
+            "negative": 1,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              0.04800268642152724,
+              0.11217028298784279
+            ]
+          },
+          "N_by_P_interaction": {
+            "n_family": 9,
+            "estimate": 0.0687915852633181,
+            "observed_family_range": [
+              -0.10054122922187725,
+              0.24150765656950046
+            ],
+            "positive": 7,
+            "negative": 2,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              0.003580933137415501,
+              0.1339691108473181
+            ]
+          }
+        },
+        "exclude0": {
+          "N_at_no_added_P": {
+            "n_family": 10,
+            "estimate": -0.10796393177111996,
+            "observed_family_range": [
+              -0.21152071148621698,
+              0.0408219945202552
+            ],
+            "positive": 1,
+            "negative": 9,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.14903658498783098,
+              -0.06450345619713228
+            ]
+          },
+          "P_at_no_added_N": {
+            "n_family": 8,
+            "estimate": 0.033897423320963,
+            "observed_family_range": [
+              -0.03149866705937105,
+              0.06648345988152561
+            ],
+            "positive": 6,
+            "negative": 2,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              0.008800350473142357,
+              0.055336527363191154
+            ]
+          },
+          "N_at_added_P": {
+            "n_family": 8,
+            "estimate": -0.0664154987431095,
+            "observed_family_range": [
+              -0.2231435513142097,
+              0.10985086895945266
+            ],
+            "positive": 3,
+            "negative": 5,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.1423444069900373,
+              0.011967848790666159
+            ]
+          },
+          "P_at_added_N": {
+            "n_family": 10,
+            "estimate": 0.08040888817741015,
+            "observed_family_range": [
+              -0.04445176257083381,
+              0.1690763300439341
+            ],
+            "positive": 9,
+            "negative": 1,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              0.04407306710407399,
+              0.11370910973524995
+            ]
+          },
+          "N_by_P_interaction": {
+            "n_family": 8,
+            "estimate": 0.04720207635004531,
+            "observed_family_range": [
+              -0.10054122922187725,
+              0.15524791984972142
+            ],
+            "positive": 6,
+            "negative": 2,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.011603095617819192,
+              0.10287949262083684
+            ]
+          }
+        }
+      },
+      "cohort_mass_per_source_denominator": {
+        "all": {
+          "N_at_no_added_P": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "P_at_no_added_N": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "N_at_added_P": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "P_at_added_N": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "N_by_P_interaction": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          }
+        },
+        "exclude0": {
+          "N_at_no_added_P": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "P_at_no_added_N": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "N_at_added_P": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "P_at_added_N": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "N_by_P_interaction": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          }
+        }
+      }
+    },
+    "Aglais.io": {
+      "survival_source_denominator": 345,
+      "survival_source_counts": {
+        "Control": {
+          "n": 79,
+          "succeed": 18,
+          "families": 7
+        },
+        "N": {
+          "n": 93,
+          "succeed": 5,
+          "families": 7
+        },
+        "P": {
+          "n": 88,
+          "succeed": 14,
+          "families": 7
+        },
+        "N+P": {
+          "n": 85,
+          "succeed": 10,
+          "families": 7
+        }
+      },
+      "joint": {
+        "N_at_no_added_P": {
+          "n": 3,
+          "mass_up_survival_not_up": 1,
+          "mass_up_survival_down": 1
+        },
+        "P_at_no_added_N": {
+          "n": 3,
+          "mass_up_survival_not_up": 2,
+          "mass_up_survival_down": 2
+        },
+        "N_at_added_P": {
+          "n": 4,
+          "mass_up_survival_not_up": 1,
+          "mass_up_survival_down": 1
+        },
+        "P_at_added_N": {
+          "n": 4,
+          "mass_up_survival_not_up": 1,
+          "mass_up_survival_down": 1
+        }
+      },
+      "survival": {
+        "all": {
+          "N_at_no_added_P": {
+            "n_family": 7,
+            "estimate": -0.06385572225494612,
+            "observed_family_range": [
+              -0.5,
+              0.5
+            ],
+            "positive": 1,
+            "negative": 3,
+            "zero": 3,
+            "family_bootstrap_descriptive_95": [
+              -0.2705685873670351,
+              0.15042999203076815
+            ]
+          },
+          "P_at_no_added_N": {
+            "n_family": 7,
+            "estimate": -0.007346938775510217,
+            "observed_family_range": [
+              -0.3666666666666667,
+              0.5
+            ],
+            "positive": 2,
+            "negative": 2,
+            "zero": 3,
+            "family_bootstrap_descriptive_95": [
+              -0.18272108843537418,
+              0.18789115646258503
+            ]
+          },
+          "N_at_added_P": {
+            "n_family": 7,
+            "estimate": 0.04956828885400315,
+            "observed_family_range": [
+              -0.13186813186813184,
+              0.5
+            ],
+            "positive": 2,
+            "negative": 2,
+            "zero": 3,
+            "family_bootstrap_descriptive_95": [
+              -0.05660648874934588,
+              0.20833333333333334
+            ]
+          },
+          "P_at_added_N": {
+            "n_family": 7,
+            "estimate": 0.10607707233343906,
+            "observed_family_range": [
+              -0.032894736842105254,
+              0.5
+            ],
+            "positive": 3,
+            "negative": 1,
+            "zero": 3,
+            "family_bootstrap_descriptive_95": [
+              0.0032719826862441515,
+              0.2490251683800071
+            ]
+          },
+          "N_by_P_interaction": {
+            "n_family": 7,
+            "estimate": 0.11342401110894927,
+            "observed_family_range": [
+              0,
+              0.5205128205128206
+            ],
+            "positive": 3,
+            "negative": 0,
+            "zero": 4,
+            "family_bootstrap_descriptive_95": [
+              0.016553400516534165,
+              0.26214195982689803
+            ]
+          }
+        },
+        "exclude0": {
+          "N_at_no_added_P": {
+            "n_family": 6,
+            "estimate": -0.1578316759641038,
+            "observed_family_range": [
+              -0.5,
+              0
+            ],
+            "positive": 0,
+            "negative": 3,
+            "zero": 3,
+            "family_bootstrap_descriptive_95": [
+              -0.3244983426307705,
+              -0.03320802005012532
+            ]
+          },
+          "P_at_no_added_N": {
+            "n_family": 6,
+            "estimate": -0.09190476190476192,
+            "observed_family_range": [
+              -0.3666666666666667,
+              0.005714285714285672
+            ],
+            "positive": 1,
+            "negative": 2,
+            "zero": 3,
+            "family_bootstrap_descriptive_95": [
+              -0.2150793650793651,
+              0.0019047619047618907
+            ]
+          },
+          "N_at_added_P": {
+            "n_family": 6,
+            "estimate": -0.025503663003662996,
+            "observed_family_range": [
+              -0.13186813186813184,
+              0.020512820512820523
+            ],
+            "positive": 1,
+            "negative": 2,
+            "zero": 3,
+            "family_bootstrap_descriptive_95": [
+              -0.07287851037851037,
+              0.006837606837606841
+            ]
+          },
+          "P_at_added_N": {
+            "n_family": 6,
+            "estimate": 0.040423251055678906,
+            "observed_family_range": [
+              -0.032894736842105254,
+              0.15384615384615385
+            ],
+            "positive": 2,
+            "negative": 1,
+            "zero": 3,
+            "family_bootstrap_descriptive_95": [
+              -0.010964912280701752,
+              0.09718775847808106
+            ]
+          },
+          "N_by_P_interaction": {
+            "n_family": 6,
+            "estimate": 0.13232801296044083,
+            "observed_family_range": [
+              0,
+              0.5205128205128206
+            ],
+            "positive": 3,
+            "negative": 0,
+            "zero": 3,
+            "family_bootstrap_descriptive_95": [
+              0.019312300602623192,
+              0.30583228646471433
+            ]
+          }
+        }
+      },
+      "mass": {
+        "all": {
+          "N_at_no_added_P": {
+            "n_family": 3,
+            "estimate": -0.03705337911165063,
+            "observed_family_range": [
+              -0.09637602031581759,
+              0.04602429290791274
+            ],
+            "positive": 1,
+            "negative": 2,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "P_at_no_added_N": {
+            "n_family": 3,
+            "estimate": 0.08753460361302938,
+            "observed_family_range": [
+              0.0669502333679738,
+              0.1017520971762793
+            ],
+            "positive": 3,
+            "negative": 0,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "N_at_added_P": {
+            "n_family": 4,
+            "estimate": -0.07212386032099534,
+            "observed_family_range": [
+              -0.2201570656400648,
+              0.04060607816209149
+            ],
+            "positive": 1,
+            "negative": 3,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "P_at_added_N": {
+            "n_family": 4,
+            "estimate": 0.07108563736941016,
+            "observed_family_range": [
+              -0.02108302305248323,
+              0.13196151874313028
+            ],
+            "positive": 3,
+            "negative": 1,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "N_by_P_interaction": {
+            "n_family": 3,
+            "estimate": 0.014273920563678821,
+            "observed_family_range": [
+              -0.005418214745820826,
+              0.030209421566851802
+            ],
+            "positive": 2,
+            "negative": 1,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          }
+        },
+        "exclude0": {
+          "N_at_no_added_P": {
+            "n_family": 3,
+            "estimate": -0.03705337911165063,
+            "observed_family_range": [
+              -0.09637602031581759,
+              0.04602429290791274
+            ],
+            "positive": 1,
+            "negative": 2,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "P_at_no_added_N": {
+            "n_family": 3,
+            "estimate": 0.08753460361302938,
+            "observed_family_range": [
+              0.0669502333679738,
+              0.1017520971762793
+            ],
+            "positive": 3,
+            "negative": 0,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "N_at_added_P": {
+            "n_family": 3,
+            "estimate": -0.02277945854797219,
+            "observed_family_range": [
+              -0.07834546544581183,
+              0.04060607816209149
+            ],
+            "positive": 1,
+            "negative": 2,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "P_at_added_N": {
+            "n_family": 3,
+            "estimate": 0.10180852417670795,
+            "observed_family_range": [
+              0.08498078823797968,
+              0.13196151874313028
+            ],
+            "positive": 3,
+            "negative": 0,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "N_by_P_interaction": {
+            "n_family": 3,
+            "estimate": 0.014273920563678821,
+            "observed_family_range": [
+              -0.005418214745820826,
+              0.030209421566851802
+            ],
+            "positive": 2,
+            "negative": 1,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          }
+        }
+      },
+      "duration": {
+        "all": {
+          "N_at_no_added_P": {
+            "n_family": 3,
+            "estimate": 0.03496756114798455,
+            "observed_family_range": [
+              -0.065355181044127,
+              0.22957444164450017
+            ],
+            "positive": 1,
+            "negative": 2,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "P_at_no_added_N": {
+            "n_family": 3,
+            "estimate": 0.015629373240799375,
+            "observed_family_range": [
+              -0.020720098735660435,
+              0.05460413403485195
+            ],
+            "positive": 2,
+            "negative": 1,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "N_at_added_P": {
+            "n_family": 4,
+            "estimate": 0.020739887237025818,
+            "observed_family_range": [
+              -0.10697211955216783,
+              0.17693070815907824
+            ],
+            "positive": 2,
+            "negative": 2,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "P_at_added_N": {
+            "n_family": 4,
+            "estimate": 0.014433702012384687,
+            "observed_family_range": [
+              -0.2602830982636664,
+              0.2097205309820691
+            ],
+            "positive": 3,
+            "negative": 1,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "N_by_P_interaction": {
+            "n_family": 3,
+            "estimate": -0.06629128088497642,
+            "observed_family_range": [
+              -0.23956299952800642,
+              0.0823060953811181
+            ],
+            "positive": 1,
+            "negative": 2,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          }
+        },
+        "exclude0": {
+          "N_at_no_added_P": {
+            "n_family": 3,
+            "estimate": 0.03496756114798455,
+            "observed_family_range": [
+              -0.065355181044127,
+              0.22957444164450017
+            ],
+            "positive": 1,
+            "negative": 2,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "P_at_no_added_N": {
+            "n_family": 3,
+            "estimate": 0.015629373240799375,
+            "observed_family_range": [
+              -0.020720098735660435,
+              0.05460413403485195
+            ],
+            "positive": 2,
+            "negative": 1,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "N_at_added_P": {
+            "n_family": 3,
+            "estimate": -0.031323719736991655,
+            "observed_family_range": [
+              -0.10697211955216783,
+              0.02298951822469878
+            ],
+            "positive": 1,
+            "negative": 2,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "P_at_added_N": {
+            "n_family": 3,
+            "estimate": -0.05066190764417679,
+            "observed_family_range": [
+              -0.2602830982636664,
+              0.09531017980432493
+            ],
+            "positive": 2,
+            "negative": 1,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          },
+          "N_by_P_interaction": {
+            "n_family": 3,
+            "estimate": -0.06629128088497642,
+            "observed_family_range": [
+              -0.23956299952800642,
+              0.0823060953811181
+            ],
+            "positive": 1,
+            "negative": 2,
+            "zero": 0,
+            "status": "DESCRIPTIVE_ONLY_LT5_FAMILIES"
+          }
+        }
+      },
+      "cohort_mass_per_source_denominator": {
+        "all": {
+          "N_at_no_added_P": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "P_at_no_added_N": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "N_at_added_P": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "P_at_added_N": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "N_by_P_interaction": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          }
+        },
+        "exclude0": {
+          "N_at_no_added_P": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "P_at_no_added_N": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "N_at_added_P": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "P_at_added_N": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "N_by_P_interaction": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          }
+        }
+      }
+    },
+    "P.c_album": {
+      "survival_source_denominator": 227,
+      "survival_source_counts": {
+        "Control": {
+          "n": 80,
+          "succeed": 65,
+          "families": 7
+        },
+        "N": {
+          "n": 45,
+          "succeed": 38,
+          "families": 7
+        },
+        "P": {
+          "n": 51,
+          "succeed": 38,
+          "families": 7
+        },
+        "N+P": {
+          "n": 51,
+          "succeed": 34,
+          "families": 7
+        }
+      },
+      "joint": {
+        "N_at_no_added_P": {
+          "n": 7,
+          "mass_up_survival_not_up": 2,
+          "mass_up_survival_down": 1
+        },
+        "P_at_no_added_N": {
+          "n": 7,
+          "mass_up_survival_not_up": 5,
+          "mass_up_survival_down": 4
+        },
+        "N_at_added_P": {
+          "n": 7,
+          "mass_up_survival_not_up": 2,
+          "mass_up_survival_down": 1
+        },
+        "P_at_added_N": {
+          "n": 7,
+          "mass_up_survival_not_up": 4,
+          "mass_up_survival_down": 4
+        }
+      },
+      "survival": {
+        "all": {
+          "N_at_no_added_P": {
+            "n_family": 7,
+            "estimate": 0.03956916099773241,
+            "observed_family_range": [
+              -0.4285714285714286,
+              0.25
+            ],
+            "positive": 4,
+            "negative": 2,
+            "zero": 1,
+            "family_bootstrap_descriptive_95": [
+              -0.13208616780045354,
+              0.1841269841269841
+            ]
+          },
+          "P_at_no_added_N": {
+            "n_family": 7,
+            "estimate": -0.026674912389198106,
+            "observed_family_range": [
+              -0.20238095238095233,
+              0.25
+            ],
+            "positive": 2,
+            "negative": 4,
+            "zero": 1,
+            "family_bootstrap_descriptive_95": [
+              -0.11220366934652648,
+              0.08484848484848484
+            ]
+          },
+          "N_at_added_P": {
+            "n_family": 7,
+            "estimate": -0.1271799628942486,
+            "observed_family_range": [
+              -0.75,
+              0.13333333333333341
+            ],
+            "positive": 3,
+            "negative": 3,
+            "zero": 1,
+            "family_bootstrap_descriptive_95": [
+              -0.36051329622758194,
+              0.05701917130488562
+            ]
+          },
+          "P_at_added_N": {
+            "n_family": 7,
+            "estimate": -0.19342403628117913,
+            "observed_family_range": [
+              -0.33333333333333337,
+              -0.0357142857142857
+            ],
+            "positive": 0,
+            "negative": 7,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.27154195011337867,
+              -0.11451247165532877
+            ]
+          },
+          "N_by_P_interaction": {
+            "n_family": 7,
+            "estimate": -0.16674912389198102,
+            "observed_family_range": [
+              -0.5833333333333335,
+              0.039393939393939426
+            ],
+            "positive": 3,
+            "negative": 4,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.3404040404040405,
+              -0.026242011956297637
+            ]
+          }
+        },
+        "exclude0": {
+          "N_at_no_added_P": {
+            "n_family": 7,
+            "estimate": 0.03956916099773241,
+            "observed_family_range": [
+              -0.4285714285714286,
+              0.25
+            ],
+            "positive": 4,
+            "negative": 2,
+            "zero": 1,
+            "family_bootstrap_descriptive_95": [
+              -0.13208616780045354,
+              0.1841269841269841
+            ]
+          },
+          "P_at_no_added_N": {
+            "n_family": 7,
+            "estimate": -0.026674912389198106,
+            "observed_family_range": [
+              -0.20238095238095233,
+              0.25
+            ],
+            "positive": 2,
+            "negative": 4,
+            "zero": 1,
+            "family_bootstrap_descriptive_95": [
+              -0.11220366934652648,
+              0.08484848484848484
+            ]
+          },
+          "N_at_added_P": {
+            "n_family": 7,
+            "estimate": -0.1271799628942486,
+            "observed_family_range": [
+              -0.75,
+              0.13333333333333341
+            ],
+            "positive": 3,
+            "negative": 3,
+            "zero": 1,
+            "family_bootstrap_descriptive_95": [
+              -0.36051329622758194,
+              0.05701917130488562
+            ]
+          },
+          "P_at_added_N": {
+            "n_family": 7,
+            "estimate": -0.19342403628117913,
+            "observed_family_range": [
+              -0.33333333333333337,
+              -0.0357142857142857
+            ],
+            "positive": 0,
+            "negative": 7,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.27154195011337867,
+              -0.11451247165532877
+            ]
+          },
+          "N_by_P_interaction": {
+            "n_family": 7,
+            "estimate": -0.16674912389198102,
+            "observed_family_range": [
+              -0.5833333333333335,
+              0.039393939393939426
+            ],
+            "positive": 3,
+            "negative": 4,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.3404040404040405,
+              -0.026242011956297637
+            ]
+          }
+        }
+      },
+      "mass": {
+        "all": {
+          "N_at_no_added_P": {
+            "n_family": 7,
+            "estimate": 0.06483898157623819,
+            "observed_family_range": [
+              -0.012670401107452387,
+              0.137664279407151
+            ],
+            "positive": 6,
+            "negative": 1,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              0.026895180020343527,
+              0.1007895433947233
+            ]
+          },
+          "P_at_no_added_N": {
+            "n_family": 7,
+            "estimate": 0.04924582766247089,
+            "observed_family_range": [
+              0.0054079520342551505,
+              0.0801854936143014
+            ],
+            "positive": 7,
+            "negative": 0,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              0.029088855163815708,
+              0.06796418385095152
+            ]
+          },
+          "N_at_added_P": {
+            "n_family": 7,
+            "estimate": 0.018725420596074523,
+            "observed_family_range": [
+              -0.06802446454888261,
+              0.12797243695091412
+            ],
+            "positive": 4,
+            "negative": 3,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.020836059068481707,
+              0.0610838982505745
+            ]
+          },
+          "P_at_added_N": {
+            "n_family": 7,
+            "estimate": 0.003132266682307256,
+            "observed_family_range": [
+              -0.0711746519430088,
+              0.05361723964283782
+            ],
+            "positive": 4,
+            "negative": 3,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.029217084404716803,
+              0.032712062292531895
+            ]
+          },
+          "N_by_P_interaction": {
+            "n_family": 7,
+            "estimate": -0.046113560980163344,
+            "observed_family_range": [
+              -0.1263590060074673,
+              -0.009691842456236444
+            ],
+            "positive": 0,
+            "negative": 7,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.0760037918633522,
+              -0.021777104911979452
+            ]
+          }
+        },
+        "exclude0": {
+          "N_at_no_added_P": {
+            "n_family": 7,
+            "estimate": 0.06483898157623819,
+            "observed_family_range": [
+              -0.012670401107452387,
+              0.137664279407151
+            ],
+            "positive": 6,
+            "negative": 1,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              0.026895180020343527,
+              0.1007895433947233
+            ]
+          },
+          "P_at_no_added_N": {
+            "n_family": 7,
+            "estimate": 0.04924582766247089,
+            "observed_family_range": [
+              0.0054079520342551505,
+              0.0801854936143014
+            ],
+            "positive": 7,
+            "negative": 0,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              0.029088855163815708,
+              0.06796418385095152
+            ]
+          },
+          "N_at_added_P": {
+            "n_family": 7,
+            "estimate": 0.018725420596074523,
+            "observed_family_range": [
+              -0.06802446454888261,
+              0.12797243695091412
+            ],
+            "positive": 4,
+            "negative": 3,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.020836059068481707,
+              0.0610838982505745
+            ]
+          },
+          "P_at_added_N": {
+            "n_family": 7,
+            "estimate": 0.003132266682307256,
+            "observed_family_range": [
+              -0.0711746519430088,
+              0.05361723964283782
+            ],
+            "positive": 4,
+            "negative": 3,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.029217084404716803,
+              0.032712062292531895
+            ]
+          },
+          "N_by_P_interaction": {
+            "n_family": 7,
+            "estimate": -0.046113560980163344,
+            "observed_family_range": [
+              -0.1263590060074673,
+              -0.009691842456236444
+            ],
+            "positive": 0,
+            "negative": 7,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.0760037918633522,
+              -0.021777104911979452
+            ]
+          }
+        }
+      },
+      "duration": {
+        "all": {
+          "N_at_no_added_P": {
+            "n_family": 7,
+            "estimate": -0.02980444498934125,
+            "observed_family_range": [
+              -0.0670139031258834,
+              0.01680711831638119
+            ],
+            "positive": 1,
+            "negative": 5,
+            "zero": 1,
+            "family_bootstrap_descriptive_95": [
+              -0.049825415813198014,
+              -0.008627468450157787
+            ]
+          },
+          "P_at_no_added_N": {
+            "n_family": 7,
+            "estimate": 0.027525778786704924,
+            "observed_family_range": [
+              -0.009829946827982784,
+              0.06230388333615484
+            ],
+            "positive": 6,
+            "negative": 1,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              0.009771143511102599,
+              0.04503597378788443
+            ]
+          },
+          "N_at_added_P": {
+            "n_family": 7,
+            "estimate": 0.009636328717120151,
+            "observed_family_range": [
+              -0.07235421918965625,
+              0.06139652459501677
+            ],
+            "positive": 4,
+            "negative": 3,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.023401419978211806,
+              0.03723769154149214
+            ]
+          },
+          "P_at_added_N": {
+            "n_family": 7,
+            "estimate": 0.06696655249316635,
+            "observed_family_range": [
+              -0.01005033585350145,
+              0.12054419709771154
+            ],
+            "positive": 6,
+            "negative": 1,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              0.03604739989918978,
+              0.09191447514437892
+            ]
+          },
+          "N_by_P_interaction": {
+            "n_family": 7,
+            "estimate": 0.03944077370646142,
+            "observed_family_range": [
+              -0.07235421918965601,
+              0.10668944801735414
+            ],
+            "positive": 6,
+            "negative": 1,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.006692550237208129,
+              0.07810194055534568
+            ]
+          }
+        },
+        "exclude0": {
+          "N_at_no_added_P": {
+            "n_family": 7,
+            "estimate": -0.02980444498934125,
+            "observed_family_range": [
+              -0.0670139031258834,
+              0.01680711831638119
+            ],
+            "positive": 1,
+            "negative": 5,
+            "zero": 1,
+            "family_bootstrap_descriptive_95": [
+              -0.049825415813198014,
+              -0.008627468450157787
+            ]
+          },
+          "P_at_no_added_N": {
+            "n_family": 7,
+            "estimate": 0.027525778786704924,
+            "observed_family_range": [
+              -0.009829946827982784,
+              0.06230388333615484
+            ],
+            "positive": 6,
+            "negative": 1,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              0.009771143511102599,
+              0.04503597378788443
+            ]
+          },
+          "N_at_added_P": {
+            "n_family": 7,
+            "estimate": 0.009636328717120151,
+            "observed_family_range": [
+              -0.07235421918965625,
+              0.06139652459501677
+            ],
+            "positive": 4,
+            "negative": 3,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.023401419978211806,
+              0.03723769154149214
+            ]
+          },
+          "P_at_added_N": {
+            "n_family": 7,
+            "estimate": 0.06696655249316635,
+            "observed_family_range": [
+              -0.01005033585350145,
+              0.12054419709771154
+            ],
+            "positive": 6,
+            "negative": 1,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              0.03604739989918978,
+              0.09191447514437892
+            ]
+          },
+          "N_by_P_interaction": {
+            "n_family": 7,
+            "estimate": 0.03944077370646142,
+            "observed_family_range": [
+              -0.07235421918965601,
+              0.10668944801735414
+            ],
+            "positive": 6,
+            "negative": 1,
+            "zero": 0,
+            "family_bootstrap_descriptive_95": [
+              -0.006692550237208129,
+              0.07810194055534568
+            ]
+          }
+        }
+      },
+      "cohort_mass_per_source_denominator": {
+        "all": {
+          "N_at_no_added_P": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "P_at_no_added_N": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "N_at_added_P": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "P_at_added_N": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "N_by_P_interaction": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          }
+        },
+        "exclude0": {
+          "N_at_no_added_P": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "P_at_no_added_N": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "N_at_added_P": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "P_at_added_N": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          },
+          "N_by_P_interaction": {
+            "n_family": 0,
+            "status": "HOLD_NO_MATCHED_FAMILY"
+          }
+        }
+      }
+    }
+  }
+}
