@@ -47,17 +47,20 @@ def main():
     sh,_=read_rows(src["survival_data_Alevana.csv"])
     sc=field(sh,"Container"); ss=field(sh,"Species"); stemp=field(sh,"rearing_temperature"); sl=field(sh,"plant_treatment"); sn=field(sh,"survived"); sg=field(sh,"stage")
     cells=defaultdict(list); result={}
+    raw_levana=[row for row in sur if species(row[ss])=="A. levana"]
+    print("RAW_LEVANA_SURVIVAL_ROWS",json.dumps(raw_levana),flush=True)
+    result["raw_levana_survival_rows"]=raw_levana
     for row in sur:
         if species(row[ss])!="A. levana":continue
         t,l,c=temp(row[stemp]),label(row[sl]),cid(row[sc])
         n=number(row[sn])
-        if not 0<=n<=15 or n!=int(n) or stage(row[sg])!="pupa":raise ValueError("Invalid raw pupae count")
-        cells[(t,l)].append({"temp":t,"label":l,"container":c,"pupae":int(n),"pupae_per_initial":n/15,"raw_stage":row[sg]})
+        valid=0<=n<=15 and n==int(n) and stage(row[sg])=="pupa"
+        cells[(t,l)].append({"temp":t,"label":l,"container":c,"pupae":int(n) if valid else None,"source_survived_numeric":n,"pupae_per_initial":n/15 if valid else None,"raw_stage":row[sg],"count_valid_under_15_assigned":valid})
     if set(cells)!=CELLS or any(len(v)!=2 for v in cells.values()):raise ValueError("Source cell allocation changed")
     rows=[r for v in cells.values() for r in v]
     if len({r["container"] for r in rows})!=12:raise ValueError("Container identity mismatch")
-    result["literal_pupa_counts"]={"status":"PUPA_LABEL_ONLY_ADULT_ENDPOINT_NOT_IDENTIFIED","rows":rows,"summary":summarize(rows,["pupae_per_initial"])}
-    totals={f"{t}_{l}":sum(x["pupae"] for x in v) for (t,l),v in cells.items()}
+    result["literal_pupa_counts"]={"status":"PUPA_LABEL_ONLY_ADULT_ENDPOINT_NOT_IDENTIFIED" if all(r["count_valid_under_15_assigned"] for r in rows) else "HOLD_PUPA_COUNT_DENOMINATOR_MISMATCH","rows":rows,"summary":summarize(rows,["pupae_per_initial"]) if all(r["count_valid_under_15_assigned"] for r in rows) else None}
+    totals={f"{t}_{l}":sum(x["pupae"] for x in v) if all(x["pupae"] is not None for x in v) else None for (t,l),v in cells.items()}
     result["raw_pupa_totals"]=totals
     # Published Table 1 uses adult outcome; numerical agreement is not stage equivalence.
     matches=[]
@@ -67,6 +70,7 @@ def main():
     result["table1_count_agreement_only"]={"matching_label_permutations":matches,"warning":"Outcome agreement cannot independently prove treatment mapping or pupation=adult emergence."}
     # Separate leaf stoichiometry evidence. Published NP-np=3.896, Np-np=3.025.
     nh,nr=read_rows(src["N_P_mol_calculated.csv"])
+    print("RAW_LEAF_SCHEMA",json.dumps(nh),flush=True)
     nlabel=field(nh,"treatment"); nval=field(nh,"N_P_mol")
     ndata=defaultdict(list)
     for row in nr:
@@ -114,9 +118,9 @@ def main():
     for x in rows:
         k=(x["temp"],x["label"],x["container"]); m=stage_mass[(k,"pupa")]
         # Only claim a complete pupal cohort biomass if row count reconciles.
-        massrows.append({**{f:x[f] for f in ("temp","label","container")},"pupa_count":x["pupae"],"positive_pupa_weights":len(m),"mean_recorded_pupa_g":st.mean(m) if m else None,"pupal_g_per_initial_if_count_matches":sum(m)/15 if len(m)==x["pupae"] else None})
+        massrows.append({**{f:x[f] for f in ("temp","label","container")},"pupa_count":x["pupae"],"positive_pupa_weights":len(m),"mean_recorded_pupa_g":st.mean(m) if m else None,"pupal_g_per_initial_if_count_matches":sum(m)/15 if x["pupae"] is not None and len(m)==x["pupae"] else None})
     result["pupa_mass"]={"rows":massrows,"summary":summarize(massrows,["mean_recorded_pupa_g","pupal_g_per_initial_if_count_matches"]),"warning":"Count agreement is necessary but not sufficient to establish every weight is from a unique pupa. No individual IDs; source methods state pupae were weighed once."}
-    result["status"]="LITERAL_LABEL_PUPA_AND_WEIGHT_REPLAY_NO_ADULT_TRANSITION"
+    result["status"]="LITERAL_LABEL_WEIGHT_REPLAY_NO_ADULT_TRANSITION"
     result["source"]={"doi":"10.5061/dryad.jsxksn0r1","archive_sha256":hashlib.sha256(a.zip.read_bytes()).hexdigest()}
     a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(result,indent=2)+"\n")
     print("LITERAL_STAGE_REPLAY",json.dumps(result))
