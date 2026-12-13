@@ -1,0 +1,1223 @@
+{
+  "run_id": 49067260459,
+  "job_id": 150932391530,
+  "source_commit": "75a726367d24cb64a1fea374d546885ba5c09fcf",
+  "artifact_id": 16656009852,
+  "reported_artifact_sha256": "7ca08c8d4253784e70499dc01511397ea063a878bca405fd9fc763cdfc72b6d2",
+  "result": {
+    "status": "COMPLETE",
+    "support": {
+      "BA": {
+        "pairs": 147,
+        "years": 14,
+        "joint_months": 347
+      },
+      "GR": {
+        "pairs": 296,
+        "years": 30,
+        "joint_months": 346
+      },
+      "HA": {
+        "pairs": 74,
+        "years": 16,
+        "joint_months": 347
+      },
+      "LU": {
+        "pairs": 239,
+        "years": 33,
+        "joint_months": 508
+      },
+      "LZ": {
+        "pairs": 97,
+        "years": 21,
+        "joint_months": 159
+      },
+      "SE": {
+        "pairs": 144,
+        "years": 14,
+        "joint_months": 342
+      }
+    },
+    "agreement": {
+      "Rimet": 136,
+      "French": 110,
+      "both": 78,
+      "complete_profile_agree": 33,
+      "complete_profile_conflict_held": 45,
+      "conservative_union": 123,
+      "trait_agreement": {
+        "nano": {
+          "agree": 53,
+          "disagree": 25
+        },
+        "colonial": {
+          "agree": 65,
+          "disagree": 13
+        },
+        "filament": {
+          "agree": 77,
+          "disagree": 1
+        },
+        "mixotrophic": {
+          "agree": 58,
+          "disagree": 20
+        },
+        "autotrophic": {
+          "agree": 57,
+          "disagree": 21
+        },
+        "heterotrophic": {
+          "agree": 77,
+          "disagree": 1
+        }
+      }
+    },
+    "panels": {
+      "allow_single": {
+        "nano": {
+          "known_ids": 143,
+          "known_mean_count_volume_share": [
+            0.14968810834320004,
+            0.22985518586833215
+          ],
+          "scales": {
+            "count": {
+              "lower": -8.42341401828565,
+              "upper": 7.588637933742854,
+              "width": 16.012051952028504,
+              "known_contribution": 0.17924620287055693,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 6.462803181488675,
+                "no_reference": 9.54924877053983,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.6684231878772889
+            },
+            "volume": {
+              "lower": -7.861932019372953,
+              "upper": 6.851642574741855,
+              "width": 14.713574594114808,
+              "known_contribution": 0.4199763821426936,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 5.163803751289592,
+                "no_reference": 9.549770842825216,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.5577175029540746
+            },
+            "volume_minus_count": {
+              "lower": -5.60947969050214,
+              "upper": 5.433966330413836,
+              "width": 11.043446020915976,
+              "known_contribution": 0.2407301792721369,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 1.670883326050728,
+                "no_reference": 9.372562694865248,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.3874623904505615
+            }
+          },
+          "top_volume_priorities": [
+            {
+              "id": "341",
+              "name": "Planktothrix rubescens",
+              "phylum": "Cyanobacteria",
+              "reason": "disagreement",
+              "width_pp": 4.489270056060748,
+              "coefficient_if_trait_1": -4.489270056060748,
+              "mean_count_volume_share": [
+                0.328591660608249,
+                0.22293708589595784
+              ]
+            },
+            {
+              "id": "332",
+              "name": "Oscillatoria/Limnothrix/Planktothrix sp",
+              "phylum": "Cyanobacteria",
+              "reason": "no_reference",
+              "width_pp": 0.8996511020708211,
+              "coefficient_if_trait_1": 0.8996511020708211,
+              "mean_count_volume_share": [
+                0.13045482129744382,
+                0.07081461912546856
+              ]
+            },
+            {
+              "id": "1307",
+              "name": "Aulacoseira granulata",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.7249496490079159,
+              "coefficient_if_trait_1": 0.7249496490079159,
+              "mean_count_volume_share": [
+                0.011799638728774145,
+                0.004129564741182362
+              ]
+            }
+          ]
+        },
+        "colonial": {
+          "known_ids": 155,
+          "known_mean_count_volume_share": [
+            0.1658407594664539,
+            0.24780510490319266
+          ],
+          "scales": {
+            "count": {
+              "lower": -7.0459763791615195,
+              "upper": 8.136733430963083,
+              "width": 15.182709810124603,
+              "known_contribution": 1.538835358125319,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 5.633461039584773,
+                "no_reference": 9.54924877053983,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.7032872641805794
+            },
+            "volume": {
+              "lower": -6.500512142587046,
+              "upper": 7.714273602054959,
+              "width": 14.214785744642004,
+              "known_contribution": 1.546655433126806,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 4.665014901816786,
+                "no_reference": 9.549770842825216,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.5736575892888537
+            },
+            "volume_minus_count": {
+              "lower": -5.1732070327997715,
+              "upper": 5.29621144046612,
+              "width": 10.469418473265891,
+              "known_contribution": 0.007820075001486624,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 1.0968557784006425,
+                "no_reference": 9.372562694865248,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.4087065585354383
+            }
+          },
+          "top_volume_priorities": [
+            {
+              "id": "341",
+              "name": "Planktothrix rubescens",
+              "phylum": "Cyanobacteria",
+              "reason": "disagreement",
+              "width_pp": 4.489270056060748,
+              "coefficient_if_trait_1": -4.489270056060748,
+              "mean_count_volume_share": [
+                0.328591660608249,
+                0.22293708589595784
+              ]
+            },
+            {
+              "id": "332",
+              "name": "Oscillatoria/Limnothrix/Planktothrix sp",
+              "phylum": "Cyanobacteria",
+              "reason": "no_reference",
+              "width_pp": 0.8996511020708211,
+              "coefficient_if_trait_1": 0.8996511020708211,
+              "mean_count_volume_share": [
+                0.13045482129744382,
+                0.07081461912546856
+              ]
+            },
+            {
+              "id": "1307",
+              "name": "Aulacoseira granulata",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.7249496490079159,
+              "coefficient_if_trait_1": 0.7249496490079159,
+              "mean_count_volume_share": [
+                0.011799638728774145,
+                0.004129564741182362
+              ]
+            }
+          ]
+        },
+        "filament": {
+          "known_ids": 167,
+          "known_mean_count_volume_share": [
+            0.5105900084449115,
+            0.4798860341607014
+          ],
+          "scales": {
+            "count": {
+              "lower": -7.584150978283397,
+              "upper": 1.965178978814074,
+              "width": 9.54932995709747,
+              "known_contribution": -4.538520069378805,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.00008118655764036218,
+                "no_reference": 9.54924877053983,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.5983486931245133
+            },
+            "volume": {
+              "lower": -6.598473143285673,
+              "upper": 2.951444564496572,
+              "width": 9.549917707782246,
+              "known_contribution": -3.1496522157046125,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.0001468649570283306,
+                "no_reference": 9.549770842825216,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.4046556086544118
+            },
+            "volume_minus_count": {
+              "lower": -3.7003424762922075,
+              "upper": 5.672285896972429,
+              "width": 9.372628373264636,
+              "known_contribution": 1.388867853674193,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.00006567839938796845,
+                "no_reference": 9.372562694865248,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.40527230695440947
+            }
+          },
+          "top_volume_priorities": [
+            {
+              "id": "332",
+              "name": "Oscillatoria/Limnothrix/Planktothrix sp",
+              "phylum": "Cyanobacteria",
+              "reason": "no_reference",
+              "width_pp": 0.8996511020708211,
+              "coefficient_if_trait_1": 0.8996511020708211,
+              "mean_count_volume_share": [
+                0.13045482129744382,
+                0.07081461912546856
+              ]
+            },
+            {
+              "id": "1307",
+              "name": "Aulacoseira granulata",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.7249496490079159,
+              "coefficient_if_trait_1": 0.7249496490079159,
+              "mean_count_volume_share": [
+                0.011799638728774145,
+                0.004129564741182362
+              ]
+            },
+            {
+              "id": "1003",
+              "name": "Cyclotella sp",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.490971313548934,
+              "coefficient_if_trait_1": -0.490971313548934,
+              "mean_count_volume_share": [
+                0.002242358182420042,
+                0.0121368922005657
+              ]
+            }
+          ]
+        },
+        "mixotrophic": {
+          "known_ids": 148,
+          "known_mean_count_volume_share": [
+            0.4755094520647588,
+            0.41760639225494955
+          ],
+          "scales": {
+            "count": {
+              "lower": -3.1262826474998726,
+              "upper": 7.1925881439167965,
+              "width": 10.31887079141667,
+              "known_contribution": 0.07131426980667847,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.7696220208768374,
+                "no_reference": 9.54924877053983,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.5537261988779676
+            },
+            "volume": {
+              "lower": -3.0589825250890277,
+              "upper": 7.3951405994555435,
+              "width": 10.454123124544571,
+              "known_contribution": 0.7536902789962968,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.9043522817193539,
+                "no_reference": 9.549770842825216,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.3751272555063506
+            },
+            "volume_minus_count": {
+              "lower": -4.909242761838412,
+              "upper": 5.179095339788005,
+              "width": 10.088338101626416,
+              "known_contribution": 0.6823760091896184,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.7157754067611676,
+                "no_reference": 9.372562694865248,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.3765205611464324
+            }
+          },
+          "top_volume_priorities": [
+            {
+              "id": "332",
+              "name": "Oscillatoria/Limnothrix/Planktothrix sp",
+              "phylum": "Cyanobacteria",
+              "reason": "no_reference",
+              "width_pp": 0.8996511020708211,
+              "coefficient_if_trait_1": 0.8996511020708211,
+              "mean_count_volume_share": [
+                0.13045482129744382,
+                0.07081461912546856
+              ]
+            },
+            {
+              "id": "1307",
+              "name": "Aulacoseira granulata",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.7249496490079159,
+              "coefficient_if_trait_1": 0.7249496490079159,
+              "mean_count_volume_share": [
+                0.011799638728774145,
+                0.004129564741182362
+              ]
+            },
+            {
+              "id": "1003",
+              "name": "Cyclotella sp",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.490971313548934,
+              "coefficient_if_trait_1": -0.490971313548934,
+              "mean_count_volume_share": [
+                0.002242358182420042,
+                0.0121368922005657
+              ]
+            }
+          ]
+        },
+        "autotrophic": {
+          "known_ids": 147,
+          "known_mean_count_volume_share": [
+            0.4755059206662469,
+            0.4176024091248307
+          ],
+          "scales": {
+            "count": {
+              "lower": -7.196586563519384,
+              "upper": 3.122596562758571,
+              "width": 10.319183126277956,
+              "known_contribution": -3.998677311351547,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.7699343557381235,
+                "no_reference": 9.54924877053983,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.5537094390246535
+            },
+            "volume": {
+              "lower": -7.375161510437008,
+              "upper": 3.0793088201883867,
+              "width": 10.454470330625394,
+              "known_contribution": -3.56214150027086,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.9046994878001768,
+                "no_reference": 9.549770842825216,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.37511479705938244
+            },
+            "volume_minus_count": {
+              "lower": -5.155117831166881,
+              "upper": 4.933255141679073,
+              "width": 10.088372972845953,
+              "known_contribution": 0.4365358110806864,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.7158102779807044,
+                "no_reference": 9.372562694865248,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.37651925967480926
+            }
+          },
+          "top_volume_priorities": [
+            {
+              "id": "332",
+              "name": "Oscillatoria/Limnothrix/Planktothrix sp",
+              "phylum": "Cyanobacteria",
+              "reason": "no_reference",
+              "width_pp": 0.8996511020708211,
+              "coefficient_if_trait_1": 0.8996511020708211,
+              "mean_count_volume_share": [
+                0.13045482129744382,
+                0.07081461912546856
+              ]
+            },
+            {
+              "id": "1307",
+              "name": "Aulacoseira granulata",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.7249496490079159,
+              "coefficient_if_trait_1": 0.7249496490079159,
+              "mean_count_volume_share": [
+                0.011799638728774145,
+                0.004129564741182362
+              ]
+            },
+            {
+              "id": "1003",
+              "name": "Cyclotella sp",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.490971313548934,
+              "coefficient_if_trait_1": -0.490971313548934,
+              "mean_count_volume_share": [
+                0.002242358182420042,
+                0.0121368922005657
+              ]
+            }
+          ]
+        },
+        "heterotrophic": {
+          "known_ids": 167,
+          "known_mean_count_volume_share": [
+            0.5105912168619504,
+            0.47990545078202274
+          ],
+          "scales": {
+            "count": {
+              "lower": -3.04186363760565,
+              "upper": 6.507697467795467,
+              "width": 9.549561105401116,
+              "known_contribution": 0.003998419602587275,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.0003123348612861574,
+                "no_reference": 9.54924877053983,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.598334210020643
+            },
+            "volume": {
+              "lower": -3.4690003577233925,
+              "upper": 6.081117691182648,
+              "width": 9.55011804890604,
+              "known_contribution": -0.019979089018536948,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.00034720608082293376,
+                "no_reference": 9.549770842825216,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.4046471198421298
+            },
+            "volume_minus_count": {
+              "lower": -5.113157031407674,
+              "upper": 4.259440534677113,
+              "width": 9.372597566084787,
+              "known_contribution": -0.02397750862112422,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.00003487121953677636,
+                "no_reference": 9.372562694865248,
+                "single_reference": 0
+              },
+              "top10_unknown_width_share": 0.4052736390607718
+            }
+          },
+          "top_volume_priorities": [
+            {
+              "id": "332",
+              "name": "Oscillatoria/Limnothrix/Planktothrix sp",
+              "phylum": "Cyanobacteria",
+              "reason": "no_reference",
+              "width_pp": 0.8996511020708211,
+              "coefficient_if_trait_1": 0.8996511020708211,
+              "mean_count_volume_share": [
+                0.13045482129744382,
+                0.07081461912546856
+              ]
+            },
+            {
+              "id": "1307",
+              "name": "Aulacoseira granulata",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.7249496490079159,
+              "coefficient_if_trait_1": 0.7249496490079159,
+              "mean_count_volume_share": [
+                0.011799638728774145,
+                0.004129564741182362
+              ]
+            },
+            {
+              "id": "1003",
+              "name": "Cyclotella sp",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.490971313548934,
+              "coefficient_if_trait_1": -0.490971313548934,
+              "mean_count_volume_share": [
+                0.002242358182420042,
+                0.0121368922005657
+              ]
+            }
+          ]
+        }
+      },
+      "both_agree_only": {
+        "nano": {
+          "known_ids": 53,
+          "known_mean_count_volume_share": [
+            0.06623135413510291,
+            0.06272105873551274
+          ],
+          "scales": {
+            "count": {
+              "lower": -9.17870172297924,
+              "upper": 8.79479275250352,
+              "width": 17.97349447548276,
+              "known_contribution": -0.006107510987506898,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 6.462803181488675,
+                "no_reference": 9.54924877053983,
+                "single_reference": 1.9614425234542543
+              },
+              "top10_unknown_width_share": 0.600027478624374
+            },
+            "volume": {
+              "lower": -8.983687966243846,
+              "upper": 8.655017135014074,
+              "width": 17.63870510125792,
+              "known_contribution": 0.0036023421640479646,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 5.163803751289592,
+                "no_reference": 9.549770842825216,
+                "single_reference": 2.925130507143109
+              },
+              "top10_unknown_width_share": 0.5090144717728774
+            },
+            "volume_minus_count": {
+              "lower": -6.5026045060226005,
+              "upper": 6.557842645268551,
+              "width": 13.060447151291152,
+              "known_contribution": 0.009709853151554933,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 1.670883326050728,
+                "no_reference": 9.372562694865248,
+                "single_reference": 2.017001130375174
+              },
+              "top10_unknown_width_share": 0.3492038672215661
+            }
+          },
+          "top_volume_priorities": [
+            {
+              "id": "341",
+              "name": "Planktothrix rubescens",
+              "phylum": "Cyanobacteria",
+              "reason": "disagreement",
+              "width_pp": 4.489270056060748,
+              "coefficient_if_trait_1": -4.489270056060748,
+              "mean_count_volume_share": [
+                0.328591660608249,
+                0.22293708589595784
+              ]
+            },
+            {
+              "id": "332",
+              "name": "Oscillatoria/Limnothrix/Planktothrix sp",
+              "phylum": "Cyanobacteria",
+              "reason": "no_reference",
+              "width_pp": 0.8996511020708211,
+              "coefficient_if_trait_1": 0.8996511020708211,
+              "mean_count_volume_share": [
+                0.13045482129744382,
+                0.07081461912546856
+              ]
+            },
+            {
+              "id": "1307",
+              "name": "Aulacoseira granulata",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.7249496490079159,
+              "coefficient_if_trait_1": 0.7249496490079159,
+              "mean_count_volume_share": [
+                0.011799638728774145,
+                0.004129564741182362
+              ]
+            }
+          ]
+        },
+        "colonial": {
+          "known_ids": 65,
+          "known_mean_count_volume_share": [
+            0.08238400525835676,
+            0.08067097777037331
+          ],
+          "scales": {
+            "count": {
+              "lower": -8.297152353171615,
+              "upper": 8.846999980407242,
+              "width": 17.14415233357886,
+              "known_contribution": 0.8575933749507487,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 5.633461039584773,
+                "no_reference": 9.54924877053983,
+                "single_reference": 1.9614425234542543
+              },
+              "top10_unknown_width_share": 0.6290535899561588
+            },
+            "volume": {
+              "lower": -8.316025587104088,
+              "upper": 8.823890664681027,
+              "width": 17.139916251785117,
+              "known_contribution": 0.4365238955020078,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 4.665014901816786,
+                "no_reference": 9.549770842825216,
+                "single_reference": 2.925130507143109
+              },
+              "top10_unknown_width_share": 0.5226363704640697
+            },
+            "volume_minus_count": {
+              "lower": -6.264201076649877,
+              "upper": 6.22221852699119,
+              "width": 12.486419603641068,
+              "known_contribution": -0.4210694794487408,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 1.0968557784006425,
+                "no_reference": 9.372562694865248,
+                "single_reference": 2.017001130375174
+              },
+              "top10_unknown_width_share": 0.36525751958101976
+            }
+          },
+          "top_volume_priorities": [
+            {
+              "id": "341",
+              "name": "Planktothrix rubescens",
+              "phylum": "Cyanobacteria",
+              "reason": "disagreement",
+              "width_pp": 4.489270056060748,
+              "coefficient_if_trait_1": -4.489270056060748,
+              "mean_count_volume_share": [
+                0.328591660608249,
+                0.22293708589595784
+              ]
+            },
+            {
+              "id": "332",
+              "name": "Oscillatoria/Limnothrix/Planktothrix sp",
+              "phylum": "Cyanobacteria",
+              "reason": "no_reference",
+              "width_pp": 0.8996511020708211,
+              "coefficient_if_trait_1": 0.8996511020708211,
+              "mean_count_volume_share": [
+                0.13045482129744382,
+                0.07081461912546856
+              ]
+            },
+            {
+              "id": "1307",
+              "name": "Aulacoseira granulata",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.7249496490079159,
+              "coefficient_if_trait_1": 0.7249496490079159,
+              "mean_count_volume_share": [
+                0.011799638728774145,
+                0.004129564741182362
+              ]
+            }
+          ]
+        },
+        "filament": {
+          "known_ids": 77,
+          "known_mean_count_volume_share": [
+            0.427133254236814,
+            0.3127519070278821
+          ],
+          "scales": {
+            "count": {
+              "lower": -8.89112073325325,
+              "upper": 2.6196517472984775,
+              "width": 11.510772480551726,
+              "known_contribution": -5.275555833513131,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.00008118655764036218,
+                "no_reference": 9.54924877053983,
+                "single_reference": 1.9614425234542543
+              },
+              "top10_unknown_width_share": 0.5118186075825352
+            },
+            "volume": {
+              "lower": -8.662474912718544,
+              "upper": 3.8125733022068102,
+              "width": 12.475048214925355,
+              "known_contribution": -4.508272078245239,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.0001468649570283306,
+                "no_reference": 9.549770842825216,
+                "single_reference": 2.925130507143109
+              },
+              "top10_unknown_width_share": 0.3770356555784189
+            },
+            "volume_minus_count": {
+              "lower": -4.984031064098386,
+              "upper": 6.405598439541425,
+              "width": 11.38962950363981,
+              "known_contribution": 0.7672837552678923,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.00006567839938796845,
+                "no_reference": 9.372562694865248,
+                "single_reference": 2.017001130375174
+              },
+              "top10_unknown_width_share": 0.3621875101804607
+            }
+          },
+          "top_volume_priorities": [
+            {
+              "id": "332",
+              "name": "Oscillatoria/Limnothrix/Planktothrix sp",
+              "phylum": "Cyanobacteria",
+              "reason": "no_reference",
+              "width_pp": 0.8996511020708211,
+              "coefficient_if_trait_1": 0.8996511020708211,
+              "mean_count_volume_share": [
+                0.13045482129744382,
+                0.07081461912546856
+              ]
+            },
+            {
+              "id": "1307",
+              "name": "Aulacoseira granulata",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.7249496490079159,
+              "coefficient_if_trait_1": 0.7249496490079159,
+              "mean_count_volume_share": [
+                0.011799638728774145,
+                0.004129564741182362
+              ]
+            },
+            {
+              "id": "1230",
+              "name": "Fragilaria crotonensis",
+              "phylum": "Bacillariophyta",
+              "reason": "single_reference",
+              "width_pp": 0.7121420483125807,
+              "coefficient_if_trait_1": 0.7121420483125807,
+              "mean_count_volume_share": [
+                0.013279930171536313,
+                0.036672348609182316
+              ]
+            }
+          ]
+        },
+        "mixotrophic": {
+          "known_ids": 58,
+          "known_mean_count_volume_share": [
+            0.39205269785666164,
+            0.2504722651221302
+          ],
+          "scales": {
+            "count": {
+              "lower": -3.7666753829995803,
+              "upper": 8.513637931871342,
+              "width": 12.280313314870922,
+              "known_contribution": 0.0008555251424967538,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.7696220208768374,
+                "no_reference": 9.54924877053983,
+                "single_reference": 1.9614425234542543
+              },
+              "top10_unknown_width_share": 0.47974570290980173
+            },
+            "volume": {
+              "lower": -4.513344502610106,
+              "upper": 8.865909129077576,
+              "width": 13.379253631687682,
+              "known_contribution": 0.004710208367462589,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.9043522817193539,
+                "no_reference": 9.549770842825216,
+                "single_reference": 2.925130507143109
+              },
+              "top10_unknown_width_share": 0.3531699558043316
+            },
+            "volume_minus_count": {
+              "lower": -6.249868577202942,
+              "upper": 5.855470654798649,
+              "width": 12.10533923200159,
+              "known_contribution": 0.003854683224965832,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.7157754067611676,
+                "no_reference": 9.372562694865248,
+                "single_reference": 2.017001130375174
+              },
+              "top10_unknown_width_share": 0.3407737257701889
+            }
+          },
+          "top_volume_priorities": [
+            {
+              "id": "332",
+              "name": "Oscillatoria/Limnothrix/Planktothrix sp",
+              "phylum": "Cyanobacteria",
+              "reason": "no_reference",
+              "width_pp": 0.8996511020708211,
+              "coefficient_if_trait_1": 0.8996511020708211,
+              "mean_count_volume_share": [
+                0.13045482129744382,
+                0.07081461912546856
+              ]
+            },
+            {
+              "id": "1307",
+              "name": "Aulacoseira granulata",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.7249496490079159,
+              "coefficient_if_trait_1": 0.7249496490079159,
+              "mean_count_volume_share": [
+                0.011799638728774145,
+                0.004129564741182362
+              ]
+            },
+            {
+              "id": "1230",
+              "name": "Fragilaria crotonensis",
+              "phylum": "Bacillariophyta",
+              "reason": "single_reference",
+              "width_pp": 0.7121420483125807,
+              "coefficient_if_trait_1": 0.7121420483125807,
+              "mean_count_volume_share": [
+                0.013279930171536313,
+                0.036672348609182316
+              ]
+            }
+          ]
+        },
+        "autotrophic": {
+          "known_ids": 57,
+          "known_mean_count_volume_share": [
+            0.39204916645814974,
+            0.2504682819920114
+          ],
+          "scales": {
+            "count": {
+              "lower": -8.513637931871344,
+              "upper": 3.7669877178608653,
+              "width": 12.280625649732208,
+              "known_contribution": -4.7457946888679805,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.7699343557381235,
+                "no_reference": 9.54924877053983,
+                "single_reference": 1.9614425234542543
+              },
+              "top10_unknown_width_share": 0.47973350147057175
+            },
+            "volume": {
+              "lower": -8.865909129077574,
+              "upper": 4.51369170869093,
+              "width": 13.379600837768503,
+              "known_contribution": -4.347507212019183,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.9046994878001768,
+                "no_reference": 9.549770842825216,
+                "single_reference": 2.925130507143109
+              },
+              "top10_unknown_width_share": 0.3531607909004076
+            },
+            "volume_minus_count": {
+              "lower": -5.855470654798649,
+              "upper": 6.2499034484224785,
+              "width": 12.105374103221127,
+              "known_contribution": 0.3982874768487956,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.7158102779807044,
+                "no_reference": 9.372562694865248,
+                "single_reference": 2.017001130375174
+              },
+              "top10_unknown_width_share": 0.34077274412391323
+            }
+          },
+          "top_volume_priorities": [
+            {
+              "id": "332",
+              "name": "Oscillatoria/Limnothrix/Planktothrix sp",
+              "phylum": "Cyanobacteria",
+              "reason": "no_reference",
+              "width_pp": 0.8996511020708211,
+              "coefficient_if_trait_1": 0.8996511020708211,
+              "mean_count_volume_share": [
+                0.13045482129744382,
+                0.07081461912546856
+              ]
+            },
+            {
+              "id": "1307",
+              "name": "Aulacoseira granulata",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.7249496490079159,
+              "coefficient_if_trait_1": 0.7249496490079159,
+              "mean_count_volume_share": [
+                0.011799638728774145,
+                0.004129564741182362
+              ]
+            },
+            {
+              "id": "1230",
+              "name": "Fragilaria crotonensis",
+              "phylum": "Bacillariophyta",
+              "reason": "single_reference",
+              "width_pp": 0.7121420483125807,
+              "coefficient_if_trait_1": 0.7121420483125807,
+              "mean_count_volume_share": [
+                0.013279930171536313,
+                0.036672348609182316
+              ]
+            }
+          ]
+        },
+        "heterotrophic": {
+          "known_ids": 77,
+          "known_mean_count_volume_share": [
+            0.4271344626538529,
+            0.31277132364920335
+          ],
+          "scales": {
+            "count": {
+              "lower": -3.615796048043763,
+              "upper": 7.895207580811609,
+              "width": 11.511003628855372,
+              "known_contribution": 0,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.0003123348612861574,
+                "no_reference": 9.54924877053983,
+                "single_reference": 1.9614425234542543
+              },
+              "top10_unknown_width_share": 0.5118083299380541
+            },
+            "volume": {
+              "lower": -4.1544031755971,
+              "upper": 8.320845380452049,
+              "width": 12.475248556049149,
+              "known_contribution": 0,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.00034720608082293376,
+                "no_reference": 9.549770842825216,
+                "single_reference": 2.925130507143109
+              },
+              "top10_unknown_width_share": 0.37702960072936237
+            },
+            "volume_minus_count": {
+              "lower": -5.751284012186427,
+              "upper": 5.638314684273533,
+              "width": 11.38959869645996,
+              "known_contribution": 0,
+              "direction": "unidentified",
+              "positive_lakes_robust": 0,
+              "negative_lakes_robust": 0,
+              "unknown_width_by_reason": {
+                "agreement": 0,
+                "disagreement": 0.00003487121953677636,
+                "no_reference": 9.372562694865248,
+                "single_reference": 2.017001130375174
+              },
+              "top10_unknown_width_share": 0.362188489844105
+            }
+          },
+          "top_volume_priorities": [
+            {
+              "id": "332",
+              "name": "Oscillatoria/Limnothrix/Planktothrix sp",
+              "phylum": "Cyanobacteria",
+              "reason": "no_reference",
+              "width_pp": 0.8996511020708211,
+              "coefficient_if_trait_1": 0.8996511020708211,
+              "mean_count_volume_share": [
+                0.13045482129744382,
+                0.07081461912546856
+              ]
+            },
+            {
+              "id": "1307",
+              "name": "Aulacoseira granulata",
+              "phylum": "Bacillariophyta",
+              "reason": "no_reference",
+              "width_pp": 0.7249496490079159,
+              "coefficient_if_trait_1": 0.7249496490079159,
+              "mean_count_volume_share": [
+                0.011799638728774145,
+                0.004129564741182362
+              ]
+            },
+            {
+              "id": "1230",
+              "name": "Fragilaria crotonensis",
+              "phylum": "Bacillariophyta",
+              "reason": "single_reference",
+              "width_pp": 0.7121420483125807,
+              "coefficient_if_trait_1": 0.7121420483125807,
+              "mean_count_volume_share": [
+                0.013279930171536313,
+                0.036672348609182316
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "note": "Console aggregate. Full per-lake identification intervals, bound widths, and ten priority native labels per trait and scale are in the CI artifact."
+}

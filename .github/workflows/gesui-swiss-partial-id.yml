@@ -1,0 +1,27 @@
+name: Swiss morphology partial identification
+on:
+  push:
+    branches: [analysis/gesui-turnover-swiss-partial-id-20261213]
+    paths:
+      - 'analysis/20261213_swiss_lakes/partial_id.py'
+      - '.github/workflows/gesui-swiss-partial-id.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bounds:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q openpyxl==3.1.5 numpy==1.26.4
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/20261213_swiss_lakes/partial_id.py "${{ runner.temp }}/partial_id"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: swiss-partial-identification
+          path: ${{ runner.temp }}/partial_id/
+          retention-days: 90
