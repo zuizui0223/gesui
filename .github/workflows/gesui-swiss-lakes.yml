@@ -19,6 +19,7 @@ jobs:
           python-version: "3.11"
       - run: pip install -q openpyxl==3.1.5
       - run: python -u analysis/20261213_swiss_lakes/audit.py "${{ runner.temp }}/swiss_lakes"
+      - run: python -u analysis/20261213_swiss_lakes/semantics.py "${{ runner.temp }}/swiss_lakes"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
