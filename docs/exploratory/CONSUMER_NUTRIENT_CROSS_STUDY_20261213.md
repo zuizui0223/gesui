@@ -28,3 +28,17 @@ The two Kurze reports may represent related experimental programs; do not assume
 5. Formal pooled effects only after enough independent experiments with comparable endpoint and variance; study-level sensitivity and prediction intervals, random study effects where estimable. Pilot results must retain null and negative directions. No direct wastewater exposure in these experiments.
 
 Current status: source acquisition and schema screen implemented. No new experimental effects or pooled estimate yet.
+
+## Source acquisition and executed factorial reanalysis (13 Dec 2026)
+
+All three publisher archives acquired and each listed file digest and size verified: [source audit run 49089460449](https://github.com/zuizui0223/gesui/actions/runs/49089460449). Audusseau 2015 v1/12749, four files; Grutters 2016 (data published 2017) v1/17641, two files; fertilizer/mycorrhiza v3/98555, two XLSX files. Raw archive SHA256 respectively 3eb42d6f217fb7a2aa5769b40d9a4c52b9c051b040fb08102be9942271892348, 5d58ee0d303925852bdf090c183dd36cdb8bde1989de4f0c4ea92b9bc902b6bd, b87ab0f150cebfa5fd883c851c1b2aee748340a71cd6fcdfeb7357ee41a6f9. The mycorrhiza workbooks are source-verified only, not yet parsed for experimental outcomes.
+
+[Audusseau 2015 factorial run 49089561607](https://github.com/zuizui0223/gesui/actions/runs/49089561607) SUCCESS. [Verified numeric receipt](../../results/consumer_nutrient_cross_study_20261213/AUDUSSEAU2015_FAMILY_REPLAY_VERIFIED.json). 107 survival family-treatment cells, 954 performance rows, 78 plant chemistry samples; 637 positive pupal mass values. All performance rows have status S, so status does not discriminate outcomes; analyses are of recorded mass and duration, not proof of a complete survivor cohort. Survival denominators 396/345/227 for A. urticae/A. io/P. c-album total 968, below 1546 originally assigned larvae. Purposeful chemistry sampling noted in source; exact missing-cohort identity not established. Only one family-treatment cell passed the complete-cohort mass arithmetic check and no paired treatment comparisons did. Unconditional cohort mass remains HOLD. Family/clutch equal comparisons, observed mass log response ratios, separate source survival risk differences, descriptive family bootstrap, not an exact reproduction of original covariate-adjusted models.
+
+| N vs control | Mass log RR | Days log RR | Survival risk difference |
+|---|---:|---:|---:|
+| A. urticae | .090636 (11) | -.126467 (11) | .072278 (12) |
+| P. c-album | .064839 (7) | -.029804 (7) | .039569 (7) |
+| A. io | -.037053 (3) | .034968 (3) | -.063856 (7) |
+
+Numbers in parentheses are matched family/clutch counts. A. urticae, N vs control: 11 matched families with both measured mass and source survival; 6 heavier but not higher survival, 4 heavier but lower survival. P. c-album, P vs control: 7/7 positive mass responses, 4/7 heavier but lower survival. Adding P at high N: source survival declines in all 7 P. c-album families, mean -0.193424, descriptive bootstrap [-0.271542,-0.114512]; this is a post-hoc contrast, not general toxicity or independent multi-study evidence. Original authors reported no overall fertilization survival effect. Plant N concentrations: control 4.067%, N 7.338%, P 3.537%, N+P 7.084%; leaf P: .747%, .506%, .964%, .702%. Treatment chemistry is not a same-individual diet measurement. Report full factorial and family-0 exclusion sensitivities in receipt. No claims of independently replicated species effects across studies or formal pooled meta-analysis.
