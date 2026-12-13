@@ -1,0 +1,25 @@
+name: Lycaenid nutrient conversion source audit
+on:
+  push:
+    branches: [analysis/lycaenid-nutrient-conversion-20261213]
+    paths:
+      - scripts/acquire_lycaenid_conversion_sources_20261213.py
+      - .github/workflows/gesui-lycaenid-conversion-source.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  acquire:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python scripts/acquire_lycaenid_conversion_sources_20261213.py --out work/lycaenid_conversion_sources
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lycaenid-conversion-sources
+          path: work/lycaenid_conversion_sources/
+          retention-days: 90
