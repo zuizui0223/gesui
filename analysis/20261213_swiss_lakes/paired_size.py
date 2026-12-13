@@ -66,7 +66,7 @@ def partition(a,b,mask):
     f=float(d[mask].sum());o=float(d[~mask].sum());n=f+o
     w=A-abs(f)-abs(o);q=abs(f)+abs(o)-abs(n)
     need(min(w,q)>=-1e-9*max(A,1),"negative cancellation")
-    close(w+q,A-abs(n),"signed identity")
+    need(abs(w+q-(A-abs(n)))<=1e-10*max(A,1),"signed identity scaled to absolute total change")
     return np.array([(w+q)/A,max(w,0)/A,max(q,0)/A,float(f*n<0),float(f<0 and n>0)])
 def logmean(a,b):
     if abs(b-a)<=1e-10*max(a,b):return (a+b)/2
