@@ -54,11 +54,13 @@ def main():
     p=argparse.ArgumentParser();p.add_argument("--zip",type=Path,required=True);p.add_argument("--out",type=Path,required=True);a=p.parse_args()
     with zipfile.ZipFile(a.zip) as z:r=read(z,"caterpillar.txt");p=read(z,"plantCNP.txt")
     if (len(r),len(p))!=(92,33):raise ValueError("source row counts "+str((len(r),len(p))))
-    C=defaultdict(list);T=defaultdict(list)
+    C=defaultdict(list);T=defaultdict(list); chemistry_issues=[]
     for x in p:
         vals=[num(x[k]) for k in ("N%","P%","C%")]
-        if any(v is None or v<=0 for v in vals):raise ValueError("invalid chemistry")
+        if any(v is None or v<=0 for v in vals):
+            chemistry_issues.append({"species":x["speciesName"],"replicate":x["Replicate"],"raw_NPC":[x[k] for k in ("N%","P%","C%")]})
         C[x["speciesName"]].append(vals)
+    print("CHEMISTRY_ISSUES",json.dumps(chemistry_issues),flush=True)
     for x in r:
         if x["species"]=="tap water":continue
         k=(x["species"],x["treatment"])
@@ -74,15 +76,20 @@ def main():
         a0,na=mean(h,"FWeaten (g)");a1,nb=mean(c,"FWeaten (g)")
         m,nm=mean(h,"caterpillar.DM")
         if None in (a0,a1,m):raise ValueError("missing entire host endpoint")
-        n,pctP,cc=map(st.mean,zip(*C[s]))
+        complete=[v for v in C[s] if all(x is not None and x>0 for x in v)]
+        if len(complete)<2:
+            print("HOST_CHEMISTRY_HOLD",s,len(complete),flush=True)
+            continue
+        n,pctP,cc=map(st.mean,zip(*complete))
         out.append({"host":s,"N":n,"P":pctP,"C":cc,"NP_mass_ratio":n/pctP,"CN_mass_ratio":cc/n,"CP_mass_ratio":cc/pctP,
                     "net_plant_fresh_mass_removed":a0-a1,"final_consumer_dry_mass":m,
-                    "herbivore_n_mass":nm,"herbivore_n_food":na,"control_n_food":nb})
+                    "chemistry_complete_reps":len(complete),"herbivore_n_mass":nm,"herbivore_n_food":na,"control_n_food":nb})
+    if len(out)<8:raise ValueError("Too few hosts with at least two complete chemistry samples")
     stats={}
     for a0 in ("N","P","NP_mass_ratio","CN_mass_ratio","CP_mass_ratio","net_plant_fresh_mass_removed"):
         for b in ("net_plant_fresh_mass_removed","final_consumer_dry_mass"):
             if a0!=b:stats[a0+"__"+b]=stat(out,a0,b)
-    result={"source":"10.5061/dryad.8ct25","source_paper":"10.1007/s10750-015-2448-1","pins":PINS,"hosts":out,"correlations":stats,"prediction":prediction(out),
+    result={"source":"10.5061/dryad.8ct25","source_paper":"10.1007/s10750-015-2448-1","pins":PINS,"hosts":out,"chemistry_issues":chemistry_issues,"n_hosts_retained":len(out),"correlations":stats,"prediction":prediction(out),
       "boundary":["Four herbivore and four control trays per host; three caterpillars pooled per herbivore tray.","Independent baseline chemistry from three host samples per species; no randomized N/P dose.","Final pooled consumer dry mass without initial dry mass; net fresh plant mass removed is not measured dry ingestion or efficiency.","Eleven host species, not 44 independent nutrient gradients. LOHO diagnostic not generalizable proof.","Original paper already reported nutrient–final mass association; this is host-level conditional predictive reanalysis."]}
     a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(result,indent=2)+"\n");print("GRUTTERS_HOST_REPLAY",json.dumps(result))
 if __name__=="__main__":main()
