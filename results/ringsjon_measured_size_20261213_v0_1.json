@@ -1,0 +1,2249 @@
+{
+  "run_id": 49095092710,
+  "job_id": 151020156038,
+  "source_commit": "46b17b4304240d109bd10a81f5088d8e4449f97c",
+  "artifact_id": 16667794124,
+  "reported_artifact_digest": "sha256:450aac45efedd8d30571e1bdb3a352b25961c41f094bc294a80f6c3d8bc03070",
+  "result": {
+    "status": "COMPLETE",
+    "source_DOI": "10.1371/journal.pone.0153032.s001",
+    "source_sha256": "a959a4fac5a7162fad3a80ad8934c978979e56bacfc3d69fce143124aa21a069",
+    "size_table_DOI": "10.1371/journal.pone.0153032.t001",
+    "size_table_source": "Published Table 1 manually transcribed (means/SD), confirmed from indexed publisher PDF page 6; not individual measurements. Source XML access prior HOLD unchanged.",
+    "receipt": {
+      "June": {
+        "source_header_row": 6,
+        "enclosure_count": 6,
+        "complete_native_series": [
+          "Aph. gracile",
+          "Aph. klebanhii",
+          "Aphanizomenon",
+          "Chlorophyll-a",
+          "D. crassum",
+          "D. flos-aquae",
+          "D. lemmermanii",
+          "Dolichospermum",
+          "M. botrys",
+          "M. viridis",
+          "M. wesenbergii",
+          "Microcystis",
+          "P. agardhii",
+          "Planktothrix",
+          "Total Cyano"
+        ],
+        "excluded_series": {},
+        "replayed_positive_cells": 90,
+        "max_replay_error": 2.220446049250313e-16
+      },
+      "July": {
+        "source_header_row": 16,
+        "enclosure_count": 6,
+        "complete_native_series": [
+          "Aph. gracile",
+          "Aph. klebanhii",
+          "Aphanizomenon",
+          "Chlorophyll-a",
+          "D. crassum",
+          "D. flos-aquae",
+          "D. lemmermanii",
+          "Dolichospermum",
+          "M. botrys",
+          "M. viridis",
+          "M. wesenbergii",
+          "Microcystis",
+          "P. agardhii",
+          "Planktothrix",
+          "Total Cyano"
+        ],
+        "excluded_series": {},
+        "replayed_positive_cells": 90,
+        "max_replay_error": 1.3183898417423734e-16
+      },
+      "August": {
+        "source_header_row": 26,
+        "enclosure_count": 6,
+        "complete_native_series": [
+          "Aph. gracile",
+          "Aph. klebanhii",
+          "Aphanizomenon",
+          "Chlorophyll-a",
+          "D. crassum",
+          "D. flos-aquae",
+          "D. lemmermanii",
+          "Dolichospermum",
+          "M. botrys",
+          "M. viridis",
+          "M. wesenbergii",
+          "Microcystis",
+          "P. agardhii",
+          "Planktothrix",
+          "Total Cyano"
+        ],
+        "excluded_series": {},
+        "replayed_positive_cells": 90,
+        "max_replay_error": 1.1102230246251565e-16
+      }
+    },
+    "rows": [
+      {
+        "month": "June",
+        "species": "Aph. gracile",
+        "genus": "Aphanizomenon",
+        "shape": "straight",
+        "length_um": 63,
+        "size_sd_um": 40,
+        "initial_mean_mg_L": 0.005878887701804368,
+        "initial_nine_species_share": 0.00494542587008551,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.13095738524625447,
+            "leave_one_range": [
+              -0.18064945373720312,
+              -0.0866131369159625
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.09280235623680672,
+            "leave_one_range": [
+              -0.2117168380067052,
+              -0.028357893574810833
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.1293603869937104,
+            "leave_one_range": [
+              -0.1791593200093403,
+              -0.08203916561755975
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "June",
+        "species": "Aph. klebanhii",
+        "genus": "Aphanizomenon",
+        "shape": "straight",
+        "length_um": 95,
+        "size_sd_um": 35,
+        "initial_mean_mg_L": 0.013371548710034825,
+        "initial_nine_species_share": 0.011248386815318572,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.0977556960049946,
+            "leave_one_range": [
+              -0.171865383502116,
+              -0.0562713886383814
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.12130243877368016,
+            "leave_one_range": [
+              -0.1471574145244862,
+              -0.07528488937265185
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.10011579707260952,
+            "leave_one_range": [
+              -0.1727036755132174,
+              -0.05902753696391352
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "June",
+        "species": "D. crassum",
+        "genus": "Dolichospermum",
+        "shape": "spiral",
+        "length_um": 62,
+        "size_sd_um": 25,
+        "initial_mean_mg_L": 0.6847264085648148,
+        "initial_nine_species_share": 0.5760041468061811,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.03266261290798024,
+            "leave_one_range": [
+              -0.06450580972854297,
+              -0.01404454542912605
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.027889321603964054,
+            "leave_one_range": [
+              -0.06783719340251332,
+              -0.007827591709494926
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.03381437805745146,
+            "leave_one_range": [
+              -0.0654099505869188,
+              -0.01570540869212809
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "June",
+        "species": "D. flos-aquae",
+        "genus": "Dolichospermum",
+        "shape": "spiral",
+        "length_um": 53,
+        "size_sd_um": 27,
+        "initial_mean_mg_L": 0.014135168234063389,
+        "initial_nine_species_share": 0.011890757267108996,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.21175655123137554,
+            "leave_one_range": [
+              -0.2996394009259922,
+              -0.17385451428181464
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.22059223830558636,
+            "leave_one_range": [
+              -0.3052062933591038,
+              -0.1839714547164416
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.20852164219611885,
+            "leave_one_range": [
+              -0.28271926762373295,
+              -0.17030833184282562
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "June",
+        "species": "D. lemmermanii",
+        "genus": "Dolichospermum",
+        "shape": "spiral",
+        "length_um": 52,
+        "size_sd_um": 21,
+        "initial_mean_mg_L": 0.01885016575854701,
+        "initial_nine_species_share": 0.015857097826363718,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.2591457861952284,
+            "leave_one_range": [
+              -0.5068098829962476,
+              -0.17509069284367734
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.24813236426947244,
+            "leave_one_range": [
+              -0.38241281889557255,
+              -0.14889331733711034
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.26342022989333047,
+            "leave_one_range": [
+              -0.501245081260785,
+              -0.17551751578595484
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "June",
+        "species": "M. botrys",
+        "genus": "Microcystis",
+        "shape": "colony",
+        "length_um": 113,
+        "size_sd_um": 38,
+        "initial_mean_mg_L": 0.05567017054447609,
+        "initial_nine_species_share": 0.046830746829578745,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.4254073349767396,
+            "leave_one_range": [
+              -0.529413057065178,
+              -0.035591104545196754
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.3247473433536221,
+            "leave_one_range": [
+              -0.44968771272202973,
+              -0.025236748596250518
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.42049080835790675,
+            "leave_one_range": [
+              -0.5378409083477671,
+              -0.03344166317198486
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "June",
+        "species": "M. viridis",
+        "genus": "Microcystis",
+        "shape": "colony",
+        "length_um": 108,
+        "size_sd_um": 57,
+        "initial_mean_mg_L": 0.315617476109924,
+        "initial_nine_species_share": 0.2655030867362968,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.05702361407205607,
+            "leave_one_range": [
+              -0.12150317300633194,
+              -0.04539992206509854
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.06668664092427626,
+            "leave_one_range": [
+              -0.08841783240243689,
+              -0.0574640591897375
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.05573910816232584,
+            "leave_one_range": [
+              -0.11385315942023168,
+              -0.04439479608390307
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "June",
+        "species": "M. wesenbergii",
+        "genus": "Microcystis",
+        "shape": "colony",
+        "length_um": 87,
+        "size_sd_um": 41,
+        "initial_mean_mg_L": 0.06094522482886198,
+        "initial_nine_species_share": 0.051268217189167443,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.059350435817427244,
+            "leave_one_range": [
+              -0.14979592197320712,
+              -0.03267602391630176
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.0723566209166441,
+            "leave_one_range": [
+              -0.10640869322182446,
+              -0.04390161462853255
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.06148169232707564,
+            "leave_one_range": [
+              -0.14995236167329676,
+              -0.03346651773977691
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "June",
+        "species": "P. agardhii",
+        "genus": "Planktothrix",
+        "shape": "straight",
+        "length_um": 212,
+        "size_sd_um": 93,
+        "initial_mean_mg_L": 0.019557517322333014,
+        "initial_nine_species_share": 0.016452134659899264,
+        "slopes": {
+          "added_gradient": {
+            "slope": 0.029920090936714355,
+            "leave_one_range": [
+              0.001419383677182594,
+              0.14194514497292138
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": 0.04186294143896963,
+            "leave_one_range": [
+              0.015921836973610815,
+              0.08990460679993112
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": 0.028107867129788047,
+            "leave_one_range": [
+              0.0007684170054206006,
+              0.13108011768035976
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "July",
+        "species": "Aph. gracile",
+        "genus": "Aphanizomenon",
+        "shape": "straight",
+        "length_um": 116,
+        "size_sd_um": 72,
+        "initial_mean_mg_L": 0.09592454910731246,
+        "initial_nine_species_share": 0.01222426098225278,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.08231941398382175,
+            "leave_one_range": [
+              -0.09117301927196497,
+              -0.05723291554594764
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.07698825769815483,
+            "leave_one_range": [
+              -0.08801170683880073,
+              -0.04803532201772817
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.08392205374737532,
+            "leave_one_range": [
+              -0.09280186348264115,
+              -0.07044598811863464
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "July",
+        "species": "Aph. klebanhii",
+        "genus": "Aphanizomenon",
+        "shape": "straight",
+        "length_um": 103,
+        "size_sd_um": 43,
+        "initial_mean_mg_L": 0.41337206701234575,
+        "initial_nine_species_share": 0.0526785695315506,
+        "slopes": {
+          "added_gradient": {
+            "slope": 0.014312893790833068,
+            "leave_one_range": [
+              -0.025471767311713123,
+              0.024777752353817652
+            ],
+            "stable_sign": false
+          },
+          "log_added_gradient": {
+            "slope": 0.0073713506465992035,
+            "leave_one_range": [
+              -0.01587651344999529,
+              0.017443289323676392
+            ],
+            "stable_sign": false
+          },
+          "final_grazer_biomass": {
+            "slope": 0.01815478884520565,
+            "leave_one_range": [
+              -0.03290349621702987,
+              0.027941638440840535
+            ],
+            "stable_sign": false
+          }
+        }
+      },
+      {
+        "month": "July",
+        "species": "D. crassum",
+        "genus": "Dolichospermum",
+        "shape": "spiral",
+        "length_um": 77,
+        "size_sd_um": 45,
+        "initial_mean_mg_L": 6.233261836111111,
+        "initial_nine_species_share": 0.794343264205448,
+        "slopes": {
+          "added_gradient": {
+            "slope": 0.05298687875216943,
+            "leave_one_range": [
+              0.0423335440285097,
+              0.06334309408625605
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": 0.04383364379790251,
+            "leave_one_range": [
+              0.030943122714826653,
+              0.07508130204807567
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": 0.05218317744830586,
+            "leave_one_range": [
+              0.04151282338465591,
+              0.07379791066074183
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "July",
+        "species": "D. flos-aquae",
+        "genus": "Dolichospermum",
+        "shape": "spiral",
+        "length_um": 39,
+        "size_sd_um": 16,
+        "initial_mean_mg_L": 0.11784267632697437,
+        "initial_nine_species_share": 0.015017424044980595,
+        "slopes": {
+          "added_gradient": {
+            "slope": 0.045269182120188906,
+            "leave_one_range": [
+              0.03132597524312326,
+              0.09798895351352188
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": 0.05283725287704294,
+            "leave_one_range": [
+              0.03865859605674276,
+              0.07067422553075832
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": 0.03880540603126737,
+            "leave_one_range": [
+              0.026608941721445872,
+              0.1206933686400164
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "July",
+        "species": "D. lemmermanii",
+        "genus": "Dolichospermum",
+        "shape": "spiral",
+        "length_um": 41,
+        "size_sd_um": 13,
+        "initial_mean_mg_L": 0.07281549744444445,
+        "initial_nine_species_share": 0.009279331022110527,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.12385433326429782,
+            "leave_one_range": [
+              -0.28121348774590016,
+              -0.09571343322820088
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.15875778117107955,
+            "leave_one_range": [
+              -0.22097036346019344,
+              -0.136707937900306
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.10768444979043476,
+            "leave_one_range": [
+              -0.3591991623648142,
+              -0.07852561465392686
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "July",
+        "species": "M. botrys",
+        "genus": "Microcystis",
+        "shape": "colony",
+        "length_um": 103,
+        "size_sd_um": 51,
+        "initial_mean_mg_L": 0.12165968977524531,
+        "initial_nine_species_share": 0.01550384977227,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.35398036322309523,
+            "leave_one_range": [
+              -0.40982612211552577,
+              -0.13708748201104337
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.28162553338340707,
+            "leave_one_range": [
+              -0.4257027468928954,
+              -0.08385278954096609
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.37310680153455916,
+            "leave_one_range": [
+              -0.4117622888183829,
+              -0.16945082756181812
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "July",
+        "species": "M. viridis",
+        "genus": "Microcystis",
+        "shape": "colony",
+        "length_um": 101,
+        "size_sd_um": 60,
+        "initial_mean_mg_L": 0.523526433206711,
+        "initial_nine_species_share": 0.06671622447208254,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.04870335675927754,
+            "leave_one_range": [
+              -0.08655171256603324,
+              -0.027795917785109106
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.03548102409817948,
+            "leave_one_range": [
+              -0.07809163781931809,
+              -0.0077715357966047045
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.042451036882649625,
+            "leave_one_range": [
+              -0.1006189686336907,
+              -0.028245513503219303
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "July",
+        "species": "M. wesenbergii",
+        "genus": "Microcystis",
+        "shape": "colony",
+        "length_um": 92,
+        "size_sd_um": 49,
+        "initial_mean_mg_L": 0.14052161344571068,
+        "initial_nine_species_share": 0.017907541837761533,
+        "slopes": {
+          "added_gradient": {
+            "slope": 0.04868554454430348,
+            "leave_one_range": [
+              0.03289819705452393,
+              0.10229536596272666
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": 0.04792126297246582,
+            "leave_one_range": [
+              0.029588021977525962,
+              0.08318783283523243
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": 0.04225167154105142,
+            "leave_one_range": [
+              0.0304239612082003,
+              0.12676064982698595
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "July",
+        "species": "P. agardhii",
+        "genus": "Planktothrix",
+        "shape": "straight",
+        "length_um": 326,
+        "size_sd_um": 162,
+        "initial_mean_mg_L": 0.1281388871666667,
+        "initial_nine_species_share": 0.016329534131543453,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.03368084028724989,
+            "leave_one_range": [
+              -0.04740088552671978,
+              -0.019395512585564434
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.02660802715804501,
+            "leave_one_range": [
+              -0.0388272600091061,
+              -0.008149181680921762
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.029701924087613005,
+            "leave_one_range": [
+              -0.04978042179220528,
+              -0.019999603866156568
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "August",
+        "species": "Aph. gracile",
+        "genus": "Aphanizomenon",
+        "shape": "straight",
+        "length_um": 148,
+        "size_sd_um": 55,
+        "initial_mean_mg_L": 1.262657894589,
+        "initial_nine_species_share": 0.1471977206527448,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.10235263917732369,
+            "leave_one_range": [
+              -0.1256752767685315,
+              -0.051563587689498244
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.0753073414708036,
+            "leave_one_range": [
+              -0.09923558436783567,
+              -0.019715854962164044
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.11056027934153476,
+            "leave_one_range": [
+              -0.12453553867793363,
+              -0.09709968795930743
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "August",
+        "species": "Aph. klebanhii",
+        "genus": "Aphanizomenon",
+        "shape": "straight",
+        "length_um": 107,
+        "size_sd_um": 46,
+        "initial_mean_mg_L": 0.679981555575,
+        "initial_nine_species_share": 0.07927066824314116,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.01971637484049337,
+            "leave_one_range": [
+              -0.02389547392362613,
+              -0.004526484500546516
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.0133669814075216,
+            "leave_one_range": [
+              -0.019536509178370565,
+              0.0002449541187153715
+            ],
+            "stable_sign": false
+          },
+          "final_grazer_biomass": {
+            "slope": -0.022375132304691098,
+            "leave_one_range": [
+              -0.02494742570503291,
+              -0.009962241713722
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "August",
+        "species": "D. crassum",
+        "genus": "Dolichospermum",
+        "shape": "spiral",
+        "length_um": 70,
+        "size_sd_um": 24,
+        "initial_mean_mg_L": 2.2077857418749995,
+        "initial_nine_species_share": 0.25737852690448015,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.05891136338341957,
+            "leave_one_range": [
+              -0.07354699744220419,
+              -0.023233216031498412
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.04660590840233303,
+            "leave_one_range": [
+              -0.06271165700939184,
+              -0.013720163085326996
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.061553099135829493,
+            "leave_one_range": [
+              -0.07025230695925504,
+              -0.02067442417536885
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "August",
+        "species": "D. flos-aquae",
+        "genus": "Dolichospermum",
+        "shape": "spiral",
+        "length_um": 36,
+        "size_sd_um": 19,
+        "initial_mean_mg_L": 0.05928959117966748,
+        "initial_nine_species_share": 0.006911842643585501,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.11067851579681415,
+            "leave_one_range": [
+              -0.13424692170963756,
+              -0.05896147733681094
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.10602461604528354,
+            "leave_one_range": [
+              -0.13019495390414473,
+              -0.060948691172679405
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.11979225450479863,
+            "leave_one_range": [
+              -0.13377071741300198,
+              -0.09698586480591141
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "August",
+        "species": "D. lemmermanii",
+        "genus": "Dolichospermum",
+        "shape": "spiral",
+        "length_um": 37,
+        "size_sd_um": 13,
+        "initial_mean_mg_L": 0.034099949857211535,
+        "initial_nine_species_share": 0.003975292844455128,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.1996740999915199,
+            "leave_one_range": [
+              -0.23633791272535368,
+              -0.11194129702428117
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.1481139459061325,
+            "leave_one_range": [
+              -0.24623140151206735,
+              -0.045094688724033175
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.21107966009213125,
+            "leave_one_range": [
+              -0.23666184676335236,
+              -0.19052021507900224
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "August",
+        "species": "M. botrys",
+        "genus": "Microcystis",
+        "shape": "colony",
+        "length_um": 98,
+        "size_sd_um": 34,
+        "initial_mean_mg_L": 0.2165281099759615,
+        "initial_nine_species_share": 0.025242343458425843,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.19387865875158758,
+            "leave_one_range": [
+              -0.22148094322423667,
+              -0.1470901286957548
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.21192150243042174,
+            "leave_one_range": [
+              -0.22492528443636522,
+              -0.1772095082035103
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.18366973392170724,
+            "leave_one_range": [
+              -0.37621094243074127,
+              -0.13904570846768532
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "August",
+        "species": "M. viridis",
+        "genus": "Microcystis",
+        "shape": "colony",
+        "length_um": 94,
+        "size_sd_um": 41,
+        "initial_mean_mg_L": 0.8310507078826123,
+        "initial_nine_species_share": 0.09688195866148612,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.04474389474591231,
+            "leave_one_range": [
+              -0.058447301355006594,
+              -0.03406392573951039
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.04497543527602345,
+            "leave_one_range": [
+              -0.06539809532916986,
+              -0.039126130204653074
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.03711573008640833,
+            "leave_one_range": [
+              -0.07062798503973464,
+              -0.02746803066691851
+            ],
+            "stable_sign": true
+          }
+        }
+      },
+      {
+        "month": "August",
+        "species": "M. wesenbergii",
+        "genus": "Microcystis",
+        "shape": "colony",
+        "length_um": 71,
+        "size_sd_um": 46,
+        "initial_mean_mg_L": 0.640533154296875,
+        "initial_nine_species_share": 0.07467186537150115,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.018090219370383763,
+            "leave_one_range": [
+              -0.029795676573733935,
+              -0.0028209204321738264
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.004917609933125885,
+            "leave_one_range": [
+              -0.0257198984093445,
+              0.012059809050530116
+            ],
+            "stable_sign": false
+          },
+          "final_grazer_biomass": {
+            "slope": -0.01939792560631204,
+            "leave_one_range": [
+              -0.028473514543811997,
+              0.002111441634099509
+            ],
+            "stable_sign": false
+          }
+        }
+      },
+      {
+        "month": "August",
+        "species": "P. agardhii",
+        "genus": "Planktothrix",
+        "shape": "straight",
+        "length_um": 297,
+        "size_sd_um": 145,
+        "initial_mean_mg_L": 2.64604507986,
+        "initial_nine_species_share": 0.30846978122018015,
+        "slopes": {
+          "added_gradient": {
+            "slope": -0.06008608724577644,
+            "leave_one_range": [
+              -0.06838325486144664,
+              -0.05485362942263859
+            ],
+            "stable_sign": true
+          },
+          "log_added_gradient": {
+            "slope": -0.05923458167709464,
+            "leave_one_range": [
+              -0.06411764072865535,
+              -0.050959788655200594
+            ],
+            "stable_sign": true
+          },
+          "final_grazer_biomass": {
+            "slope": -0.05600025025901353,
+            "leave_one_range": [
+              -0.10901259732280934,
+              -0.04943995683795622
+            ],
+            "stable_sign": true
+          }
+        }
+      }
+    ],
+    "months": {
+      "June": {
+        "grazer_dose_multiplier": [
+          0.25,
+          0.5,
+          1,
+          2,
+          4,
+          6
+        ],
+        "final_grazer_biomass": [
+          73.10677,
+          141.4948,
+          266.0436,
+          455.1205,
+          990.6273,
+          1427.566
+        ],
+        "dose_final_correlation": 0.9992207127007003,
+        "biomass_gradient_accounting": {
+          "added_gradient": {
+            "total_cancellation": 0.013753194949605623,
+            "within_morphology": 0.013753194949605444,
+            "between_morphology": 1.7890765436870956e-16,
+            "net_slope": -0.15300545898854653,
+            "initial_slope": 0.033563073392536696,
+            "final_slope": -0.11944238559600982,
+            "species_change_slopes": {
+              "Aph. gracile": -0.0016508114481536922,
+              "Aph. klebanhii": -0.0012895852355919166,
+              "D. crassum": -0.058370898811083406,
+              "D. flos-aquae": -0.00696071934144375,
+              "D. lemmermanii": -0.010335132450703317,
+              "M. botrys": -0.017447799121487178,
+              "M. viridis": -0.05079871156412813,
+              "M. wesenbergii": -0.007218630279709171,
+              "P. agardhii": 0.0010668292637540297
+            },
+            "group_change_slopes": {
+              "filament": -0.07754031802322206,
+              "colonial": -0.07546514096532449
+            },
+            "leave_one_enclosure_total_range": [
+              0.0015546472280351545,
+              0.041904174453807244
+            ],
+            "leave_one_enclosure_net_range": [
+              -0.27107511287074904,
+              -0.1153180675812946
+            ]
+          },
+          "log_added_gradient": {
+            "total_cancellation": 0.022306353630807307,
+            "within_morphology": 0.022306353630807307,
+            "between_morphology": 0,
+            "net_slope": -0.15369845883175925,
+            "initial_slope": 0.01223730873680348,
+            "final_slope": -0.14146115009495572,
+            "species_change_slopes": {
+              "Aph. gracile": -0.0012206068799008045,
+              "Aph. klebanhii": -0.002230804433617814,
+              "D. crassum": -0.053067329568615505,
+              "D. flos-aquae": -0.00724069909604372,
+              "D. lemmermanii": -0.009328285953443297,
+              "M. botrys": -0.014179270205904697,
+              "M. viridis": -0.05935319116969402,
+              "M. wesenbergii": -0.008831608159150519,
+              "P. agardhii": 0.0017533366346111283
+            },
+            "group_change_slopes": {
+              "filament": -0.07133438929701003,
+              "colonial": -0.08236406953474923
+            },
+            "leave_one_enclosure_total_range": [
+              0.012095458187267835,
+              0.04348027338148761
+            ],
+            "leave_one_enclosure_net_range": [
+              -0.24129207280362902,
+              -0.11547400416264275
+            ]
+          },
+          "final_grazer_biomass": {
+            "total_cancellation": 0.0127743136294607,
+            "within_morphology": 0.0127743136294607,
+            "between_morphology": 0,
+            "net_slope": -0.15379712883322127,
+            "initial_slope": 0.034980620939043874,
+            "final_slope": -0.11881650789417739,
+            "species_change_slopes": {
+              "Aph. gracile": -0.0016300340176127334,
+              "Aph. klebanhii": -0.0013589414964841756,
+              "D. crassum": -0.06017266360335308,
+              "D. flos-aquae": -0.006870327761046273,
+              "D. lemmermanii": -0.01036971707663586,
+              "M. botrys": -0.017227462986971538,
+              "M. viridis": -0.04972711442786417,
+              "M. wesenbergii": -0.007435904761284571,
+              "P. agardhii": 0.0009950372980311317
+            },
+            "group_change_slopes": {
+              "filament": -0.079406646657101,
+              "colonial": -0.07439048217612028
+            },
+            "leave_one_enclosure_total_range": [
+              0,
+              0.03977648398569133
+            ],
+            "leave_one_enclosure_net_range": [
+              -0.2645397559286304,
+              -0.11663774997948609
+            ]
+          }
+        }
+      },
+      "July": {
+        "grazer_dose_multiplier": [
+          0.25,
+          0.5,
+          1,
+          2,
+          4,
+          6
+        ],
+        "final_grazer_biomass": [
+          58.23856,
+          101.5858,
+          167.1704,
+          337.5883,
+          589.7938,
+          1118.998
+        ],
+        "dose_final_correlation": 0.9893395745585912,
+        "biomass_gradient_accounting": {
+          "added_gradient": {
+            "total_cancellation": 0.35071398863909814,
+            "within_morphology": 0.17048475836527435,
+            "between_morphology": 0.18022923027382382,
+            "net_slope": 0.08824558456916023,
+            "initial_slope": -0.10663049654243023,
+            "final_slope": -0.018384911973269948,
+            "species_change_slopes": {
+              "Aph. gracile": -0.002557956641479517,
+              "Aph. klebanhii": 0.001289821573248428,
+              "D. crassum": 0.1067055171842057,
+              "D. flos-aquae": 0.0018988265381471366,
+              "D. lemmermanii": -0.0035766790445241003,
+              "M. botrys": -0.006614094198196324,
+              "M. viridis": -0.007818030578163958,
+              "M. wesenbergii": 0.002184491604171863,
+              "P. agardhii": -0.003266311868248992
+            },
+            "group_change_slopes": {
+              "filament": 0.10049321774134864,
+              "colonial": -0.01224763317218842
+            },
+            "leave_one_enclosure_total_range": [
+              0.2767958785758142,
+              0.5308500915215819
+            ],
+            "leave_one_enclosure_net_range": [
+              0.07128982792235954,
+              0.10590823471763246
+            ]
+          },
+          "log_added_gradient": {
+            "total_cancellation": 0.38327127905532443,
+            "within_morphology": 0.2163068124391435,
+            "between_morphology": 0.16696446661618095,
+            "net_slope": 0.07046258178563625,
+            "initial_slope": -0.08158690726796163,
+            "final_slope": -0.011124325482325285,
+            "species_change_slopes": {
+              "Aph. gracile": -0.0023872017934179067,
+              "Aph. klebanhii": 0.0007049188680780676,
+              "D. crassum": 0.08738867384467015,
+              "D. flos-aquae": 0.0022799387556601824,
+              "D. lemmermanii": -0.004574478060868678,
+              "M. botrys": -0.0060734221704285265,
+              "M. viridis": -0.005448436376786868,
+              "M. wesenbergii": 0.001983833979284539,
+              "P. agardhii": -0.003411245260554714
+            },
+            "group_change_slopes": {
+              "filament": 0.08000060635356711,
+              "colonial": -0.009538024567930854
+            },
+            "leave_one_enclosure_total_range": [
+              0.2801636857794915,
+              0.5621144437163308
+            ],
+            "leave_one_enclosure_net_range": [
+              0.03687518791820999,
+              0.12132160076047217
+            ]
+          },
+          "final_grazer_biomass": {
+            "total_cancellation": 0.324746967016319,
+            "within_morphology": 0.15656464150190993,
+            "between_morphology": 0.16818232551440906,
+            "net_slope": 0.08968498212198409,
+            "initial_slope": -0.11250504782570876,
+            "final_slope": -0.022820065703724628,
+            "species_change_slopes": {
+              "Aph. gracile": -0.0025884926008126787,
+              "Aph. klebanhii": 0.0015565731207280238,
+              "D. crassum": 0.10613169379323525,
+              "D. flos-aquae": 0.0016526754609293213,
+              "D. lemmermanii": -0.003059383858858466,
+              "M. botrys": -0.006431599685839616,
+              "M. viridis": -0.006647098499349565,
+              "M. wesenbergii": 0.0019099746695422628,
+              "P. agardhii": -0.0028393602775904367
+            },
+            "group_change_slopes": {
+              "filament": 0.100853705637631,
+              "colonial": -0.011168723515646916
+            },
+            "leave_one_enclosure_total_range": [
+              0.27635891797350487,
+              0.5156135810832816
+            ],
+            "leave_one_enclosure_net_range": [
+              0.07470216536684299,
+              0.10448760830813321
+            ]
+          }
+        }
+      },
+      "August": {
+        "grazer_dose_multiplier": [
+          0.25,
+          0.5,
+          1,
+          2,
+          4,
+          6
+        ],
+        "final_grazer_biomass": [
+          45.44138,
+          173.3853,
+          261.1564,
+          338.671,
+          841.6402,
+          2017.518
+        ],
+        "dose_final_correlation": 0.9610641413092732,
+        "biomass_gradient_accounting": {
+          "added_gradient": {
+            "total_cancellation": 0,
+            "within_morphology": 1.423872227081288e-16,
+            "between_morphology": -1.423872227081288e-16,
+            "net_slope": -0.19493024084417626,
+            "initial_slope": -0.06045204702266856,
+            "final_slope": -0.25538228786684486,
+            "species_change_slopes": {
+              "Aph. gracile": -0.06988797815295007,
+              "Aph. klebanhii": -0.00040517502028365206,
+              "D. crassum": -0.03662645177116228,
+              "D. flos-aquae": -0.0012120188853315258,
+              "D. lemmermanii": -0.0017059682913930702,
+              "M. botrys": -0.014316150752838677,
+              "M. viridis": -0.017424890835035137,
+              "M. wesenbergii": -0.00857125817557696,
+              "P. agardhii": -0.04478034895960488
+            },
+            "group_change_slopes": {
+              "filament": -0.15461794108072546,
+              "colonial": -0.04031229976345078
+            },
+            "leave_one_enclosure_total_range": [
+              0,
+              0.07105756520870445
+            ],
+            "leave_one_enclosure_net_range": [
+              -0.22904746225649672,
+              -0.16511205633997914
+            ]
+          },
+          "log_added_gradient": {
+            "total_cancellation": 0.0013092613998742953,
+            "within_morphology": 0.0013092613998742953,
+            "between_morphology": 0,
+            "net_slope": -0.17182014029664985,
+            "initial_slope": -0.05274803460752413,
+            "final_slope": -0.22456817490417397,
+            "species_change_slopes": {
+              "Aph. gracile": -0.05905088362766601,
+              "Aph. klebanhii": 0.00011262619583651142,
+              "D. crassum": -0.0290580098821662,
+              "D. flos-aquae": -0.0013600187438972862,
+              "D. lemmermanii": -0.0012207553384292983,
+              "M. botrys": -0.014859230035170031,
+              "M. viridis": -0.017517632269942296,
+              "M. wesenbergii": -0.004303090101760585,
+              "P. agardhii": -0.04456314649345467
+            },
+            "group_change_slopes": {
+              "filament": -0.13514018788977694,
+              "colonial": -0.03667995240687291
+            },
+            "leave_one_enclosure_total_range": [
+              0,
+              0.06388632666681429
+            ],
+            "leave_one_enclosure_net_range": [
+              -0.20391865721203045,
+              -0.11149007843763387
+            ]
+          },
+          "final_grazer_biomass": {
+            "total_cancellation": 0,
+            "within_morphology": 0,
+            "between_morphology": 0,
+            "net_slope": -0.19056753471494065,
+            "initial_slope": -0.04605561469207092,
+            "final_slope": -0.23662314940701157,
+            "species_change_slopes": {
+              "Aph. gracile": -0.0699845081753815,
+              "Aph. klebanhii": -0.0020610525371967973,
+              "D. crassum": -0.03724756253238936,
+              "D. flos-aquae": -0.0012564547333168375,
+              "D. lemmermanii": -0.0017967860669190735,
+              "M. botrys": -0.013723583582110168,
+              "M. viridis": -0.01433831732053761,
+              "M. wesenbergii": -0.008097859483137588,
+              "P. agardhii": -0.04206141028395171
+            },
+            "group_change_slopes": {
+              "filament": -0.15440777432915528,
+              "colonial": -0.03615976038578536
+            },
+            "leave_one_enclosure_total_range": [
+              0,
+              0.06040608212129455
+            ],
+            "leave_one_enclosure_net_range": [
+              -0.2562692073088071,
+              -0.16381446449475748
+            ]
+          }
+        }
+      }
+    },
+    "mean_dose_response_cancellation": {
+      "added_gradient": {
+        "total_cancellation": 0.1214890611962346,
+        "within_morphology": 0.06141265110495998,
+        "between_morphology": 0.06007641009127462
+      },
+      "log_added_gradient": {
+        "total_cancellation": 0.13562896469533534,
+        "within_morphology": 0.0799741424899417,
+        "between_morphology": 0.055654822205393646
+      },
+      "final_grazer_biomass": {
+        "total_cancellation": 0.11250709354859323,
+        "within_morphology": 0.05644631837712354,
+        "between_morphology": 0.056060775171469686
+      }
+    },
+    "panels": {
+      "filament_only": {
+        "n": 18,
+        "dose_final_sign_agreement": 18,
+        "raw_log_dose_sign_agreement": 18,
+        "raw_final_slope_correlation": 0.9975397175223564,
+        "size_increment_consistent": false,
+        "axes": {
+          "added_gradient": {
+            "association": {
+              "month_only": {
+                "residual_df": 13,
+                "size_coefficient_per_residual_SD": 0.019368545884706975,
+                "initial_share_coefficient_per_residual_SD": 0.03535707909160073,
+                "conditional_R2": 0.35848792419155573,
+                "correlations_residualized": [
+                  [
+                    0.9999999999999998,
+                    0.3176076796258933,
+                    0.40361897206841296
+                  ],
+                  [
+                    0.3176076796258933,
+                    1,
+                    0.5475379551553641
+                  ],
+                  [
+                    0.403618972068413,
+                    0.5475379551553641,
+                    1
+                  ]
+                ]
+              },
+              "species_and_month": {
+                "residual_df": 8,
+                "size_coefficient_per_residual_SD": -0.036522823550213065,
+                "initial_share_coefficient_per_residual_SD": 0.024624380509273246,
+                "conditional_R2": 0.47718310076574255,
+                "correlations_residualized": [
+                  [
+                    0.9999999999999998,
+                    0.6067155658300487,
+                    -0.5116858394498647
+                  ],
+                  [
+                    0.6067155658300486,
+                    0.9999999999999998,
+                    0.05845007360083644
+                  ],
+                  [
+                    -0.5116858394498648,
+                    0.05845007360083645,
+                    1
+                  ]
+                ]
+              }
+            },
+            "held_genus": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.007222620258624134,
+                "size": 0.00515480732397096,
+                "initial_share": 0.00741422466385051,
+                "size_and_share": 0.006255964842230573
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": 0.28629678158478733,
+                  "improved_folds": 3
+                },
+                "share_over_intercept": {
+                  "gain": -0.026528378672212583,
+                  "improved_folds": 2
+                },
+                "size_over_share": {
+                  "gain": 0.15622130082829255,
+                  "improved_folds": 3
+                },
+                "share_over_size": {
+                  "gain": -0.21361759015492088,
+                  "improved_folds": 2
+                }
+              },
+              "n_folds": 3
+            },
+            "held_month": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.009451134758890438,
+                "size": 0.009295944151999434,
+                "initial_share": 0.007774772202780111,
+                "size_and_share": 0.009108078594404804
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": 0.016420314687082382,
+                  "improved_folds": 2
+                },
+                "share_over_intercept": {
+                  "gain": 0.17737156424877087,
+                  "improved_folds": 3
+                },
+                "size_over_share": {
+                  "gain": -0.17149137709114193,
+                  "improved_folds": 1
+                },
+                "share_over_size": {
+                  "gain": 0.02020941117145414,
+                  "improved_folds": 2
+                }
+              },
+              "n_folds": 3
+            },
+            "held_genus_and_month": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.008003234064315051,
+                "size": 0.007326529039298295,
+                "initial_share": 0.009284207644773683,
+                "size_and_share": 0.010379871764545532
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": 0.08455394651445469,
+                  "improved_folds": 5
+                },
+                "share_over_intercept": {
+                  "gain": -0.16005699323105604,
+                  "improved_folds": 2
+                },
+                "size_over_share": {
+                  "gain": -0.11801374567366829,
+                  "improved_folds": 3
+                },
+                "share_over_size": {
+                  "gain": -0.41675160350414364,
+                  "improved_folds": 2
+                }
+              },
+              "n_folds": 9
+            }
+          },
+          "log_added_gradient": {
+            "association": {
+              "month_only": {
+                "residual_df": 13,
+                "size_coefficient_per_residual_SD": 0.02039663516380398,
+                "initial_share_coefficient_per_residual_SD": 0.030647377421908074,
+                "conditional_R2": 0.30006981927013954,
+                "correlations_residualized": [
+                  [
+                    0.9999999999999998,
+                    0.3176076796258933,
+                    0.3942807203124529
+                  ],
+                  [
+                    0.3176076796258933,
+                    1,
+                    0.48581609638124335
+                  ],
+                  [
+                    0.3942807203124529,
+                    0.4858160963812433,
+                    0.9999999999999998
+                  ]
+                ]
+              },
+              "species_and_month": {
+                "residual_df": 8,
+                "size_coefficient_per_residual_SD": -0.03958807261450562,
+                "initial_share_coefficient_per_residual_SD": 0.021729515203453155,
+                "conditional_R2": 0.43180504978914114,
+                "correlations_residualized": [
+                  [
+                    0.9999999999999998,
+                    0.6067155658300487,
+                    -0.5499048038229204
+                  ],
+                  [
+                    0.6067155658300486,
+                    0.9999999999999998,
+                    -0.04767507917496243
+                  ],
+                  [
+                    -0.5499048038229204,
+                    -0.04767507917496243,
+                    0.9999999999999999
+                  ]
+                ]
+              }
+            },
+            "held_genus": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.0071330302240563545,
+                "size": 0.004989871599948502,
+                "initial_share": 0.007452719802425356,
+                "size_and_share": 0.006218336490632175
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": 0.30045556471637913,
+                  "improved_folds": 3
+                },
+                "share_over_intercept": {
+                  "gain": -0.04481820044598139,
+                  "improved_folds": 2
+                },
+                "size_over_share": {
+                  "gain": 0.16562856843101392,
+                  "improved_folds": 3
+                },
+                "share_over_size": {
+                  "gain": -0.24619168370912625,
+                  "improved_folds": 2
+                }
+              },
+              "n_folds": 3
+            },
+            "held_month": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.008572079250626469,
+                "size": 0.00832392306752657,
+                "initial_share": 0.00704446338542115,
+                "size_and_share": 0.008402940110477868
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": 0.028949357074803395,
+                  "improved_folds": 2
+                },
+                "share_over_intercept": {
+                  "gain": 0.17820832268829956,
+                  "improved_folds": 3
+                },
+                "size_over_share": {
+                  "gain": -0.1928431806272355,
+                  "improved_folds": 1
+                },
+                "share_over_size": {
+                  "gain": -0.009492764686829025,
+                  "improved_folds": 2
+                }
+              },
+              "n_folds": 3
+            },
+            "held_genus_and_month": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.007512806699721119,
+                "size": 0.006634255690673978,
+                "initial_share": 0.008420377485467251,
+                "size_and_share": 0.009174923471983785
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": 0.11694045170625167,
+                  "improved_folds": 4
+                },
+                "share_over_intercept": {
+                  "gain": -0.12080315946100706,
+                  "improved_folds": 2
+                },
+                "size_over_share": {
+                  "gain": -0.08960952021673685,
+                  "improved_folds": 3
+                },
+                "share_over_size": {
+                  "gain": -0.38296199299061073,
+                  "improved_folds": 1
+                }
+              },
+              "n_folds": 9
+            }
+          },
+          "final_grazer_biomass": {
+            "association": {
+              "month_only": {
+                "residual_df": 13,
+                "size_coefficient_per_residual_SD": 0.020507280629867453,
+                "initial_share_coefficient_per_residual_SD": 0.03571100808798783,
+                "conditional_R2": 0.3797500120584757,
+                "correlations_residualized": [
+                  [
+                    0.9999999999999998,
+                    0.3176076796258933,
+                    0.4222025146457809
+                  ],
+                  [
+                    0.3176076796258933,
+                    1,
+                    0.5597346423153895
+                  ],
+                  [
+                    0.42220251464578096,
+                    0.5597346423153895,
+                    1
+                  ]
+                ]
+              },
+              "species_and_month": {
+                "residual_df": 8,
+                "size_coefficient_per_residual_SD": -0.03724793843973981,
+                "initial_share_coefficient_per_residual_SD": 0.025959154519974735,
+                "conditional_R2": 0.5294515398745293,
+                "correlations_residualized": [
+                  [
+                    0.9999999999999998,
+                    0.6067155658300487,
+                    -0.5249398257571933
+                  ],
+                  [
+                    0.6067155658300486,
+                    0.9999999999999998,
+                    0.08205041567962154
+                  ],
+                  [
+                    -0.5249398257571933,
+                    0.08205041567962154,
+                    1
+                  ]
+                ]
+              }
+            },
+            "held_genus": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.007441390203971321,
+                "size": 0.005105789092708,
+                "initial_share": 0.0076188957068107814,
+                "size_and_share": 0.006377827386653284
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": 0.31386623295427485,
+                  "improved_folds": 3
+                },
+                "share_over_intercept": {
+                  "gain": -0.023853809298258533,
+                  "improved_folds": 2
+                },
+                "size_over_share": {
+                  "gain": 0.16289346486893963,
+                  "improved_folds": 3
+                },
+                "share_over_size": {
+                  "gain": -0.2491364744701241,
+                  "improved_folds": 2
+                }
+              },
+              "n_folds": 3
+            },
+            "held_month": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.009787417621404101,
+                "size": 0.009537137774171778,
+                "initial_share": 0.008096023117287065,
+                "size_and_share": 0.009250290486020553
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": 0.025571591702083563,
+                  "improved_folds": 2
+                },
+                "share_over_intercept": {
+                  "gain": 0.17281315353481252,
+                  "improved_folds": 3
+                },
+                "size_over_share": {
+                  "gain": -0.1425721433859095,
+                  "improved_folds": 1
+                },
+                "share_over_size": {
+                  "gain": 0.03007687368510681,
+                  "improved_folds": 2
+                }
+              },
+              "n_folds": 3
+            },
+            "held_genus_and_month": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.00841487945950213,
+                "size": 0.0072380986927783175,
+                "initial_share": 0.009719448157815851,
+                "size_and_share": 0.01046499617689883
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": 0.1398452315790435,
+                  "improved_folds": 5
+                },
+                "share_over_intercept": {
+                  "gain": -0.15503118073077027,
+                  "improved_folds": 2
+                },
+                "size_over_share": {
+                  "gain": -0.07670682604376555,
+                  "improved_folds": 3
+                },
+                "share_over_size": {
+                  "gain": -0.44582115015094925,
+                  "improved_folds": 1
+                }
+              },
+              "n_folds": 9
+            }
+          }
+        }
+      },
+      "all_nine": {
+        "n": 27,
+        "dose_final_sign_agreement": 27,
+        "raw_log_dose_sign_agreement": 27,
+        "raw_final_slope_correlation": 0.9982134268888538,
+        "size_increment_consistent": false,
+        "axes": {
+          "added_gradient": {
+            "association": {
+              "month_only": {
+                "residual_df": 22,
+                "size_coefficient_per_residual_SD": 0.002707104473050823,
+                "initial_share_coefficient_per_residual_SD": 0.03933711565212139,
+                "conditional_R2": 0.1342490190019725,
+                "correlations_residualized": [
+                  [
+                    1,
+                    0.32161920406965305,
+                    0.1396749754221372
+                  ],
+                  [
+                    0.32161920406965305,
+                    1,
+                    0.36565778961411943
+                  ],
+                  [
+                    0.1396749754221372,
+                    0.36565778961411943,
+                    0.9999999999999999
+                  ]
+                ]
+              },
+              "species_and_month": {
+                "residual_df": 14,
+                "size_coefficient_per_residual_SD": -0.028344942094309242,
+                "initial_share_coefficient_per_residual_SD": 0.01701965446883021,
+                "conditional_R2": 0.21725990161991837,
+                "correlations_residualized": [
+                  [
+                    1,
+                    0.6055068571948674,
+                    -0.37273683164576454
+                  ],
+                  [
+                    0.6055068571948674,
+                    1,
+                    -0.0029630286753631126
+                  ],
+                  [
+                    -0.3727368316457646,
+                    -0.0029630286753631126,
+                    1
+                  ]
+                ]
+              }
+            },
+            "held_genus": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.012169762921128358,
+                "size": 0.012493671087606151,
+                "initial_share": 0.012197226683078752,
+                "size_and_share": 0.016806422369280313
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": -0.026615815655327557,
+                  "improved_folds": 2
+                },
+                "share_over_intercept": {
+                  "gain": -0.0022567211973136825,
+                  "improved_folds": 2
+                },
+                "size_over_share": {
+                  "gain": -0.37788882718691386,
+                  "improved_folds": 1
+                },
+                "share_over_size": {
+                  "gain": -0.3451948791858668,
+                  "improved_folds": 2
+                }
+              },
+              "n_folds": 4
+            },
+            "held_month": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.014803821550002627,
+                "size": 0.014906360330917556,
+                "initial_share": 0.013423264457759014,
+                "size_and_share": 0.013883969746301609
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": -0.006926507494607659,
+                  "improved_folds": 2
+                },
+                "share_over_intercept": {
+                  "gain": 0.093256804506899,
+                  "improved_folds": 3
+                },
+                "size_over_share": {
+                  "gain": -0.03432140445361598,
+                  "improved_folds": 0
+                },
+                "share_over_size": {
+                  "gain": 0.06858753994396527,
+                  "improved_folds": 3
+                }
+              },
+              "n_folds": 3
+            },
+            "held_genus_and_month": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.01290187928167027,
+                "size": 0.013485233806300163,
+                "initial_share": 0.012831978890395683,
+                "size_and_share": 0.017412204190027616
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": -0.04521469406853518,
+                  "improved_folds": 7
+                },
+                "share_over_intercept": {
+                  "gain": 0.005417845706702118,
+                  "improved_folds": 8
+                },
+                "size_over_share": {
+                  "gain": -0.35693834433129257,
+                  "improved_folds": 2
+                },
+                "share_over_size": {
+                  "gain": -0.2912052130599925,
+                  "improved_folds": 9
+                }
+              },
+              "n_folds": 12
+            }
+          },
+          "log_added_gradient": {
+            "association": {
+              "month_only": {
+                "residual_df": 22,
+                "size_coefficient_per_residual_SD": 0.0059565839345309575,
+                "initial_share_coefficient_per_residual_SD": 0.03415108303649944,
+                "conditional_R2": 0.1478025322520391,
+                "correlations_residualized": [
+                  [
+                    1,
+                    0.32161920406965305,
+                    0.17840450947310388
+                  ],
+                  [
+                    0.32161920406965305,
+                    1,
+                    0.3798346719093539
+                  ],
+                  [
+                    0.1784045094731039,
+                    0.3798346719093538,
+                    1
+                  ]
+                ]
+              },
+              "species_and_month": {
+                "residual_df": 14,
+                "size_coefficient_per_residual_SD": -0.030227636119564787,
+                "initial_share_coefficient_per_residual_SD": 0.01643550124530946,
+                "conditional_R2": 0.316675941307612,
+                "correlations_residualized": [
+                  [
+                    1,
+                    0.6055068571948674,
+                    -0.47288046113800863
+                  ],
+                  [
+                    0.6055068571948674,
+                    1,
+                    -0.043555462244851
+                  ],
+                  [
+                    -0.4728804611380087,
+                    -0.043555462244851,
+                    1
+                  ]
+                ]
+              }
+            },
+            "held_genus": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.009505024850396317,
+                "size": 0.009249665728949048,
+                "initial_share": 0.009697072489924503,
+                "size_and_share": 0.012638247778588659
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": 0.026865697403896993,
+                  "improved_folds": 3
+                },
+                "share_over_intercept": {
+                  "gain": -0.02020485401678651,
+                  "improved_folds": 2
+                },
+                "size_over_share": {
+                  "gain": -0.3033054864465652,
+                  "improved_folds": 1
+                },
+                "share_over_size": {
+                  "gain": -0.36634643336723305,
+                  "improved_folds": 2
+                }
+              },
+              "n_folds": 4
+            },
+            "held_month": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.01134819048656567,
+                "size": 0.011335249772438253,
+                "initial_share": 0.010209290694238543,
+                "size_and_share": 0.010749540324878995
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": 0.0011403328259900203,
+                  "improved_folds": 2
+                },
+                "share_over_intercept": {
+                  "gain": 0.10035959421683938,
+                  "improved_folds": 3
+                },
+                "size_over_share": {
+                  "gain": -0.05291745007763704,
+                  "improved_folds": 0
+                },
+                "share_over_size": {
+                  "gain": 0.05167150784655972,
+                  "improved_folds": 3
+                }
+              },
+              "n_folds": 3
+            },
+            "held_genus_and_month": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.010163823228931087,
+                "size": 0.010072990659496442,
+                "initial_share": 0.010160745317191635,
+                "size_and_share": 0.013588504698040285
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": 0.008936850571750532,
+                  "improved_folds": 5
+                },
+                "share_over_intercept": {
+                  "gain": 0.0003028301132481648,
+                  "improved_folds": 8
+                },
+                "size_over_share": {
+                  "gain": -0.337353144266789,
+                  "improved_folds": 2
+                },
+                "share_over_size": {
+                  "gain": -0.34900400063704473,
+                  "improved_folds": 8
+                }
+              },
+              "n_folds": 12
+            }
+          },
+          "final_grazer_biomass": {
+            "association": {
+              "month_only": {
+                "residual_df": 22,
+                "size_coefficient_per_residual_SD": 0.0035521996060799686,
+                "initial_share_coefficient_per_residual_SD": 0.040235705873795394,
+                "conditional_R2": 0.13981594848193268,
+                "correlations_residualized": [
+                  [
+                    1,
+                    0.32161920406965305,
+                    0.14854938014222419
+                  ],
+                  [
+                    0.32161920406965305,
+                    1,
+                    0.37269047364071467
+                  ],
+                  [
+                    0.14854938014222419,
+                    0.37269047364071467,
+                    0.9999999999999999
+                  ]
+                ]
+              },
+              "species_and_month": {
+                "residual_df": 14,
+                "size_coefficient_per_residual_SD": -0.029327471668779234,
+                "initial_share_coefficient_per_residual_SD": 0.018419380179435077,
+                "conditional_R2": 0.21704493166417926,
+                "correlations_residualized": [
+                  [
+                    1,
+                    0.6055068571948674,
+                    -0.3626272399366886
+                  ],
+                  [
+                    0.6055068571948674,
+                    1,
+                    0.013196567440674527
+                  ],
+                  [
+                    -0.3626272399366886,
+                    0.01319656744067453,
+                    0.9999999999999999
+                  ]
+                ]
+              }
+            },
+            "held_genus": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.012389573815565099,
+                "size": 0.01264099387666537,
+                "initial_share": 0.012349744760243942,
+                "size_and_share": 0.01705526804615644
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": -0.020292874060317656,
+                  "improved_folds": 3
+                },
+                "share_over_intercept": {
+                  "gain": 0.0032147235985728884,
+                  "improved_folds": 2
+                },
+                "size_over_share": {
+                  "gain": -0.3810219058988513,
+                  "improved_folds": 1
+                },
+                "share_over_size": {
+                  "gain": -0.34920309372505876,
+                  "improved_folds": 2
+                }
+              },
+              "n_folds": 4
+            },
+            "held_month": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.015008017371961765,
+                "size": 0.015114894672548096,
+                "initial_share": 0.013568689820772856,
+                "size_and_share": 0.013997115903322413
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": -0.007121347073198336,
+                  "improved_folds": 2
+                },
+                "share_over_intercept": {
+                  "gain": 0.09590391025785228,
+                  "improved_folds": 3
+                },
+                "size_over_share": {
+                  "gain": -0.03157460950236057,
+                  "improved_folds": 0
+                },
+                "share_over_size": {
+                  "gain": 0.07395213750684015,
+                  "improved_folds": 3
+                }
+              },
+              "n_folds": 3
+            },
+            "held_genus_and_month": {
+              "status": "COMPLETE",
+              "MSE": {
+                "intercept": 0.01307827904701061,
+                "size": 0.013585689274733281,
+                "initial_share": 0.012975932411335109,
+                "size_and_share": 0.017421841880379114
+              },
+              "contrasts": {
+                "size_over_intercept": {
+                  "gain": -0.03879793556160993,
+                  "improved_folds": 7
+                },
+                "share_over_intercept": {
+                  "gain": 0.007825695973270652,
+                  "improved_folds": 8
+                },
+                "size_over_share": {
+                  "gain": -0.3426273602627805,
+                  "improved_folds": 3
+                },
+                "share_over_size": {
+                  "gain": -0.28236716798611927,
+                  "improved_folds": 8
+                }
+              },
+              "n_folds": 12
+            }
+          }
+        }
+      }
+    },
+    "limits": "One lake, three months, one enclosure at each positive dose. Initial nominal addition gradient from source Methods (0.25..6 times reference abundance); random placement not documented, no zero-dose or true ingestion. Final Daphnia biomass is post-exposure sensitivity. Table 1 lengths/diameters measured at T0 (n=30), rounded means, no individual raw morphology. Initial nine-species share computed from T0 before treatment; dominance not experimentally manipulated. Slopes are shared-enclosure estimates and seasonal/taxon observations dependent. No inferential CI or population inference. Fixed-penalty held genus/month diagnostics do not validate across independent lakes or consumers. Dose-associated signed biomass change cancellation additive, distinct from prior within-enclosure changes; includes growth, recycling, competition. No causal nutrient/wastewater or actual dietary assimilation inference."
+  },
+  "note": "Console aggregate, complete fold-level predictions and recorded Table 1 means/SD in workflow artifact."
+}
