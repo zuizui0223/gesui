@@ -1,0 +1,1036 @@
+{
+  "run_id": 49085745150,
+  "job_id": 150990652280,
+  "source_commit": "63f3f64acd147f172427fe5b49c71831b2f317bf",
+  "artifact_id": 16663939189,
+  "reported_artifact_sha256": "707205f6712f7f3e22d21206b37ba4452354cad5aa677a193168208d40f5dd2a",
+  "result": {
+    "status": "COMPLETE",
+    "support": {
+      "BA": {
+        "pairs": 147,
+        "years": 14,
+        "joint_months": 347
+      },
+      "GR": {
+        "pairs": 296,
+        "years": 30,
+        "joint_months": 346
+      },
+      "HA": {
+        "pairs": 74,
+        "years": 16,
+        "joint_months": 347
+      },
+      "LU": {
+        "pairs": 239,
+        "years": 33,
+        "joint_months": 508
+      },
+      "LZ": {
+        "pairs": 97,
+        "years": 21,
+        "joint_months": 159
+      },
+      "SE": {
+        "pairs": 144,
+        "years": 14,
+        "joint_months": 342
+      }
+    },
+    "parent_255_replayed": true,
+    "french_field_specific": {
+      "native_mapped_rows": 137,
+      "previous_complete_profiles": 110,
+      "mapping": {
+        "direct": 136,
+        "explicit_dinophyceae_bridge": 6,
+        "source_synonym": 1
+      },
+      "morphology_defined": 137,
+      "mucilage_defined": 137
+    },
+    "exact_phylum_share_coefficients": {
+      "cyanobacteria": {
+        "count": -3.2200964798268954,
+        "volume": -3.1646021597037404,
+        "volume_minus_count": 0.055494320123154806
+      },
+      "diatoms": {
+        "count": 2.3596198952567584,
+        "volume": 1.9327699117478165,
+        "volume_minus_count": -0.4268499835089419
+      },
+      "other": {
+        "count": 0.8604765845701379,
+        "volume": 1.231832247955924,
+        "volume_minus_count": 0.3713556633857865
+      }
+    },
+    "panels": {
+      "reference_only": {
+        "source_disposition": {
+          "filament": {
+            "unknown": 375,
+            "known": 174,
+            "conflict": 2
+          },
+          "organized": {
+            "unknown": 375,
+            "known": 169,
+            "conflict": 7
+          }
+        },
+        "cyano_filament_minus_diatom_organized": {
+          "count": {
+            "lower": -8.760189328822685,
+            "upper": -2.62026270397286,
+            "direction": "negative"
+          },
+          "volume": {
+            "lower": -7.637824144390741,
+            "upper": -2.915737033263563,
+            "direction": "negative"
+          },
+          "volume_minus_count": {
+            "lower": -2.011222011181428,
+            "upper": 2.8381128663226667,
+            "direction": "unidentified"
+          }
+        },
+        "groups": {
+          "cyano_filament": {
+            "domain_labels": 87,
+            "known_domain_labels": 33,
+            "positive_domain_labels": 16,
+            "unknown_domain_labels": 54,
+            "domain_mean_count_volume_share": [
+              0.7179852117119416,
+              0.37608027826691304
+            ],
+            "within_domain_known_mass_fraction": [
+              0.5930818122812119,
+              0.7061135196429645
+            ],
+            "scales": {
+              "count": {
+                "lower": -6.265492891739504,
+                "upper": -2.3892440235765355,
+                "width": 3.876248868162968,
+                "known_contribution": -4.869021756292896,
+                "direction": "negative",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 3
+              },
+              "volume": {
+                "lower": -4.729831236088234,
+                "upper": -2.5314636394502505,
+                "width": 2.1983675966379836,
+                "known_contribution": -3.9109093342570382,
+                "direction": "negative",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 3
+              },
+              "volume_minus_count": {
+                "lower": -0.6666684672531936,
+                "upper": 2.0601105070307466,
+                "width": 2.72677897428394,
+                "known_contribution": 0.9581124220358567,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 1
+              }
+            }
+          },
+          "cyano_not_filament": {
+            "domain_labels": 87,
+            "known_domain_labels": 33,
+            "positive_domain_labels": 17,
+            "unknown_domain_labels": 54,
+            "domain_mean_count_volume_share": [
+              0.7179852117119416,
+              0.37608027826691304
+            ],
+            "within_domain_known_mass_fraction": [
+              0.5930818122812119,
+              0.7061135196429645
+            ],
+            "scales": {
+              "count": {
+                "lower": -0.8308524562503616,
+                "upper": 3.045396411912607,
+                "width": 3.8762488681629685,
+                "known_contribution": 0.5656186791962465,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              },
+              "volume": {
+                "lower": -0.6331385202534909,
+                "upper": 1.5652290763844932,
+                "width": 2.198367596637984,
+                "known_contribution": 0.1857833815777052,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              },
+              "volume_minus_count": {
+                "lower": -2.0046161869075916,
+                "upper": 0.7221627873763484,
+                "width": 2.72677897428394,
+                "known_contribution": -0.3798352976185414,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              }
+            }
+          },
+          "diatom_colonial_or_filament": {
+            "domain_labels": 110,
+            "known_domain_labels": 36,
+            "positive_domain_labels": 17,
+            "unknown_domain_labels": 74,
+            "domain_mean_count_volume_share": [
+              0.0874107084391412,
+              0.1646007167751417
+            ],
+            "within_domain_known_mass_fraction": [
+              0.5631962150150935,
+              0.6858561707881302
+            ],
+            "scales": {
+              "count": {
+                "lower": 0.23101868039632414,
+                "upper": 2.494696437083182,
+                "width": 2.2636777566868576,
+                "known_contribution": 0.4238438504299786,
+                "direction": "positive",
+                "positive_lakes_robust": 3,
+                "negative_lakes_robust": 0
+              },
+              "volume": {
+                "lower": 0.3842733938133125,
+                "upper": 2.907992908302507,
+                "width": 2.5237195144891946,
+                "known_contribution": 1.0355670921980233,
+                "direction": "positive",
+                "positive_lakes_robust": 4,
+                "negative_lakes_robust": 0
+              },
+              "volume_minus_count": {
+                "lower": -0.7780023592919202,
+                "upper": 1.3445535439282343,
+                "width": 2.1225559032201544,
+                "known_contribution": 0.6117232417680448,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 0
+              }
+            }
+          },
+          "diatom_neither": {
+            "domain_labels": 110,
+            "known_domain_labels": 36,
+            "positive_domain_labels": 19,
+            "unknown_domain_labels": 74,
+            "domain_mean_count_volume_share": [
+              0.0874107084391412,
+              0.1646007167751417
+            ],
+            "within_domain_known_mass_fraction": [
+              0.5631962150150935,
+              0.6858561707881302
+            ],
+            "scales": {
+              "count": {
+                "lower": -0.1350765418264232,
+                "upper": 2.1286012148604345,
+                "width": 2.2636777566868576,
+                "known_contribution": 0.05774862820723123,
+                "direction": "unidentified",
+                "positive_lakes_robust": 2,
+                "negative_lakes_robust": 0
+              },
+              "volume": {
+                "lower": -0.9752229965546908,
+                "upper": 1.548496517934504,
+                "width": 2.523719514489195,
+                "known_contribution": -0.3239292981699799,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 1
+              },
+              "volume_minus_count": {
+                "lower": -1.771403527437176,
+                "upper": 0.35115237578297837,
+                "width": 2.1225559032201544,
+                "known_contribution": -0.38167792637721104,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 2
+              }
+            }
+          },
+          "other_colonial_or_filament": {
+            "domain_labels": 354,
+            "known_domain_labels": 100,
+            "positive_domain_labels": 42,
+            "unknown_domain_labels": 254,
+            "domain_mean_count_volume_share": [
+              0.19460407984891728,
+              0.45931900495794503
+            ],
+            "within_domain_known_mass_fraction": [
+              0.17503025985265389,
+              0.2285590366855906
+            ],
+            "scales": {
+              "count": {
+                "lower": -1.0089176260505153,
+                "upper": 2.4330597223603028,
+                "width": 3.441977348410818,
+                "known_contribution": 0.6173543855957474,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              },
+              "volume": {
+                "lower": -1.5715320718845838,
+                "upper": 3.1729541954354215,
+                "width": 4.7444862673200054,
+                "known_contribution": 0.4327647613698853,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              },
+              "volume_minus_count": {
+                "lower": -2.2130800425208124,
+                "upper": 2.390360069761864,
+                "width": 4.6034401122826765,
+                "known_contribution": -0.1845896242258622,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              }
+            }
+          },
+          "other_neither": {
+            "domain_labels": 354,
+            "known_domain_labels": 100,
+            "positive_domain_labels": 58,
+            "unknown_domain_labels": 254,
+            "domain_mean_count_volume_share": [
+              0.19460407984891728,
+              0.45931900495794503
+            ],
+            "within_domain_known_mass_fraction": [
+              0.17503025985265389,
+              0.2285590366855906
+            ],
+            "scales": {
+              "count": {
+                "lower": -1.5725831377901653,
+                "upper": 1.8693942106206527,
+                "width": 3.441977348410818,
+                "known_contribution": 0.05368887385609733,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              },
+              "volume": {
+                "lower": -1.9411219474794985,
+                "upper": 2.803364319840507,
+                "width": 4.7444862673200054,
+                "known_contribution": 0.0631748857749706,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 0
+              },
+              "volume_minus_count": {
+                "lower": -2.019004406376077,
+                "upper": 2.5844357059065994,
+                "width": 4.6034401122826765,
+                "known_contribution": 0.009486011918873227,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 0
+              }
+            }
+          }
+        }
+      },
+      "reference_plus_morphology": {
+        "source_disposition": {
+          "filament": {
+            "unknown": 366,
+            "known": 183,
+            "conflict": 2
+          },
+          "organized": {
+            "unknown": 373,
+            "known": 171,
+            "conflict": 7
+          }
+        },
+        "cyano_filament_minus_diatom_organized": {
+          "count": {
+            "lower": -6.811956750406978,
+            "upper": -4.241753593513428,
+            "direction": "negative"
+          },
+          "volume": {
+            "lower": -6.28253814095189,
+            "upper": -3.680621104959468,
+            "direction": "negative"
+          },
+          "volume_minus_count": {
+            "lower": -1.0846638740192391,
+            "upper": 2.175214972028286,
+            "direction": "unidentified"
+          }
+        },
+        "groups": {
+          "cyano_filament": {
+            "domain_labels": 87,
+            "known_domain_labels": 37,
+            "positive_domain_labels": 17,
+            "unknown_domain_labels": 50,
+            "domain_mean_count_volume_share": [
+              0.7179852117119416,
+              0.37608027826691304
+            ],
+            "within_domain_known_mass_fraction": [
+              0.8017126062987531,
+              0.9081857363184902
+            ],
+            "scales": {
+              "count": {
+                "lower": -4.317260313323796,
+                "upper": -2.608162730953315,
+                "width": 1.7090975823704815,
+                "known_contribution": -3.5645216553373267,
+                "direction": "negative",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 3
+              },
+              "volume": {
+                "lower": -3.3745452326493828,
+                "upper": -2.5713980621382397,
+                "width": 0.803147170511143,
+                "known_contribution": -3.0112582321862167,
+                "direction": "negative",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 3
+              },
+              "volume_minus_count": {
+                "lower": -0.4177328632468781,
+                "upper": 1.3972126127363658,
+                "width": 1.8149454759832437,
+                "known_contribution": 0.5532634231511094,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 1
+              }
+            }
+          },
+          "cyano_not_filament": {
+            "domain_labels": 87,
+            "known_domain_labels": 37,
+            "positive_domain_labels": 20,
+            "unknown_domain_labels": 50,
+            "domain_mean_count_volume_share": [
+              0.7179852117119416,
+              0.37608027826691304
+            ],
+            "within_domain_known_mass_fraction": [
+              0.8017126062987531,
+              0.9081857363184902
+            ],
+            "scales": {
+              "count": {
+                "lower": -0.6119337488735813,
+                "upper": 1.0971638334968996,
+                "width": 1.709097582370481,
+                "known_contribution": 0.1408049091128879,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 2
+              },
+              "volume": {
+                "lower": -0.5932040975655013,
+                "upper": 0.2099430729456416,
+                "width": 0.8031471705111429,
+                "known_contribution": -0.22991709710233546,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 3
+              },
+              "volume_minus_count": {
+                "lower": -1.341718292613211,
+                "upper": 0.47322718337003283,
+                "width": 1.8149454759832437,
+                "known_contribution": -0.3707220062152234,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 2
+              }
+            }
+          },
+          "diatom_colonial_or_filament": {
+            "domain_labels": 110,
+            "known_domain_labels": 37,
+            "positive_domain_labels": 18,
+            "unknown_domain_labels": 73,
+            "domain_mean_count_volume_share": [
+              0.0874107084391412,
+              0.1646007167751417
+            ],
+            "within_domain_known_mass_fraction": [
+              0.6981869837604301,
+              0.7109445472064645
+            ],
+            "scales": {
+              "count": {
+                "lower": 1.6335908625601132,
+                "upper": 2.494696437083182,
+                "width": 0.8611055745230687,
+                "known_contribution": 1.8264160325937677,
+                "direction": "positive",
+                "positive_lakes_robust": 4,
+                "negative_lakes_robust": 0
+              },
+              "volume": {
+                "lower": 1.1092230428212284,
+                "upper": 2.907992908302507,
+                "width": 1.7987698654812787,
+                "known_contribution": 1.7605167412059393,
+                "direction": "positive",
+                "positive_lakes_robust": 4,
+                "negative_lakes_robust": 0
+              },
+              "volume_minus_count": {
+                "lower": -0.7780023592919202,
+                "upper": 0.666931010772361,
+                "width": 1.4449333700642812,
+                "known_contribution": -0.06589929138782835,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 1
+              }
+            }
+          },
+          "diatom_neither": {
+            "domain_labels": 110,
+            "known_domain_labels": 37,
+            "positive_domain_labels": 19,
+            "unknown_domain_labels": 73,
+            "domain_mean_count_volume_share": [
+              0.0874107084391412,
+              0.1646007167751417
+            ],
+            "within_domain_known_mass_fraction": [
+              0.6981869837604301,
+              0.7109445472064645
+            ],
+            "scales": {
+              "count": {
+                "lower": -0.13507654182642317,
+                "upper": 0.7260290326966453,
+                "width": 0.8611055745230685,
+                "known_contribution": 0.057748628207231284,
+                "direction": "unidentified",
+                "positive_lakes_robust": 2,
+                "negative_lakes_robust": 0
+              },
+              "volume": {
+                "lower": -0.9752229965546908,
+                "upper": 0.8235468689265881,
+                "width": 1.798769865481279,
+                "known_contribution": -0.3239292981699799,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 1
+              },
+              "volume_minus_count": {
+                "lower": -1.0937809942813028,
+                "upper": 0.3511523757829784,
+                "width": 1.4449333700642812,
+                "known_contribution": -0.381677926377211,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 2
+              }
+            }
+          },
+          "other_colonial_or_filament": {
+            "domain_labels": 354,
+            "known_domain_labels": 100,
+            "positive_domain_labels": 42,
+            "unknown_domain_labels": 254,
+            "domain_mean_count_volume_share": [
+              0.19460407984891728,
+              0.45931900495794503
+            ],
+            "within_domain_known_mass_fraction": [
+              0.17503025985265389,
+              0.2285590366855906
+            ],
+            "scales": {
+              "count": {
+                "lower": -1.0089176260505153,
+                "upper": 2.4330597223603028,
+                "width": 3.441977348410818,
+                "known_contribution": 0.6173543855957474,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              },
+              "volume": {
+                "lower": -1.5715320718845838,
+                "upper": 3.1729541954354215,
+                "width": 4.7444862673200054,
+                "known_contribution": 0.4327647613698853,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              },
+              "volume_minus_count": {
+                "lower": -2.2130800425208124,
+                "upper": 2.390360069761864,
+                "width": 4.6034401122826765,
+                "known_contribution": -0.1845896242258622,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              }
+            }
+          },
+          "other_neither": {
+            "domain_labels": 354,
+            "known_domain_labels": 100,
+            "positive_domain_labels": 58,
+            "unknown_domain_labels": 254,
+            "domain_mean_count_volume_share": [
+              0.19460407984891728,
+              0.45931900495794503
+            ],
+            "within_domain_known_mass_fraction": [
+              0.17503025985265389,
+              0.2285590366855906
+            ],
+            "scales": {
+              "count": {
+                "lower": -1.5725831377901653,
+                "upper": 1.8693942106206527,
+                "width": 3.441977348410818,
+                "known_contribution": 0.05368887385609733,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              },
+              "volume": {
+                "lower": -1.9411219474794985,
+                "upper": 2.803364319840507,
+                "width": 4.7444862673200054,
+                "known_contribution": 0.0631748857749706,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 0
+              },
+              "volume_minus_count": {
+                "lower": -2.019004406376077,
+                "upper": 2.5844357059065994,
+                "width": 4.6034401122826765,
+                "known_contribution": 0.009486011918873227,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 0
+              }
+            }
+          }
+        }
+      },
+      "both_references_only": {
+        "source_disposition": {
+          "filament": {
+            "unknown": 375,
+            "single_source_held": 79,
+            "known": 95,
+            "conflict": 2
+          },
+          "organized": {
+            "unknown": 375,
+            "single_source_held": 79,
+            "known": 90,
+            "conflict": 7
+          }
+        },
+        "cyano_filament_minus_diatom_organized": {
+          "count": {
+            "lower": -9.267920816447749,
+            "upper": -2.2582781631421254,
+            "direction": "negative"
+          },
+          "volume": {
+            "lower": -8.426049098688685,
+            "upper": -2.5731504856022958,
+            "direction": "negative"
+          },
+          "volume_minus_count": {
+            "lower": -2.6166368609097455,
+            "upper": 3.1436362562086373,
+            "direction": "unidentified"
+          }
+        },
+        "groups": {
+          "cyano_filament": {
+            "domain_labels": 87,
+            "known_domain_labels": 13,
+            "positive_domain_labels": 7,
+            "unknown_domain_labels": 74,
+            "domain_mean_count_volume_share": [
+              0.7179852117119416,
+              0.37608027826691304
+            ],
+            "within_domain_known_mass_fraction": [
+              0.531700985768634,
+              0.6406935935168974
+            ],
+            "scales": {
+              "count": {
+                "lower": -6.7655232539425425,
+                "upper": -2.170586502416846,
+                "width": 4.5949367515256965,
+                "known_contribution": -5.323275360210826,
+                "direction": "negative",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 2
+              },
+              "volume": {
+                "lower": -5.514486003952307,
+                "upper": -2.4178436130348295,
+                "width": 3.096642390917477,
+                "known_contribution": -4.653388359340128,
+                "direction": "negative",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 3
+              },
+              "volume_minus_count": {
+                "lower": -1.2717135986750212,
+                "upper": 2.275493738047272,
+                "width": 3.5472073367222934,
+                "known_contribution": 0.6698870008706976,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 1
+              }
+            }
+          },
+          "cyano_not_filament": {
+            "domain_labels": 87,
+            "known_domain_labels": 13,
+            "positive_domain_labels": 6,
+            "unknown_domain_labels": 74,
+            "domain_mean_count_volume_share": [
+              0.7179852117119416,
+              0.37608027826691304
+            ],
+            "within_domain_known_mass_fraction": [
+              0.531700985768634,
+              0.6406935935168974
+            ],
+            "scales": {
+              "count": {
+                "lower": -1.0495099774100507,
+                "upper": 3.5454267741156458,
+                "width": 4.5949367515256965,
+                "known_contribution": 0.39273791632166544,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              },
+              "volume": {
+                "lower": -0.7467585466689117,
+                "upper": 2.349883844248565,
+                "width": 3.0966423909174767,
+                "known_contribution": 0.11433909794326669,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              },
+              "volume_minus_count": {
+                "lower": -2.2199994179241176,
+                "upper": 1.327207918798176,
+                "width": 3.547207336722294,
+                "known_contribution": -0.27839881837839875,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              }
+            }
+          },
+          "diatom_colonial_or_filament": {
+            "domain_labels": 110,
+            "known_domain_labels": 21,
+            "positive_domain_labels": 12,
+            "unknown_domain_labels": 89,
+            "domain_mean_count_volume_share": [
+              0.0874107084391412,
+              0.1646007167751417
+            ],
+            "within_domain_known_mass_fraction": [
+              0.5223006591497127,
+              0.6475232732626165
+            ],
+            "scales": {
+              "count": {
+                "lower": 0.08769166072527951,
+                "upper": 2.5023975625052053,
+                "width": 2.414705901779926,
+                "known_contribution": 0.40930448428626903,
+                "direction": "positive",
+                "positive_lakes_robust": 3,
+                "negative_lakes_robust": 0
+              },
+              "volume": {
+                "lower": 0.15530687256746623,
+                "upper": 2.911563094736378,
+                "width": 2.7562562221689118,
+                "known_contribution": 0.9422312179728252,
+                "direction": "positive",
+                "positive_lakes_robust": 4,
+                "negative_lakes_robust": 0
+              },
+              "volume_minus_count": {
+                "lower": -0.8681425181613649,
+                "upper": 1.3449232622347242,
+                "width": 2.2130657803960894,
+                "known_contribution": 0.5329267336865562,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 0
+              }
+            }
+          },
+          "diatom_neither": {
+            "domain_labels": 110,
+            "known_domain_labels": 21,
+            "positive_domain_labels": 9,
+            "unknown_domain_labels": 89,
+            "domain_mean_count_volume_share": [
+              0.0874107084391412,
+              0.1646007167751417
+            ],
+            "within_domain_known_mass_fraction": [
+              0.5223006591497127,
+              0.6475232732626165
+            ],
+            "scales": {
+              "count": {
+                "lower": -0.14277766724844682,
+                "upper": 2.271928234531479,
+                "width": 2.414705901779926,
+                "known_contribution": 0.1788351563125427,
+                "direction": "unidentified",
+                "positive_lakes_robust": 2,
+                "negative_lakes_robust": 0
+              },
+              "volume": {
+                "lower": -0.9787931829885614,
+                "upper": 1.7774630391803505,
+                "width": 2.756256222168912,
+                "known_contribution": -0.19186883758320256,
+                "direction": "unidentified",
+                "positive_lakes_robust": 1,
+                "negative_lakes_robust": 1
+              },
+              "volume_minus_count": {
+                "lower": -1.7717732457436661,
+                "upper": 0.4412925346524231,
+                "width": 2.2130657803960894,
+                "known_contribution": -0.3707039938957451,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 2
+              }
+            }
+          },
+          "other_colonial_or_filament": {
+            "domain_labels": 354,
+            "known_domain_labels": 56,
+            "positive_domain_labels": 25,
+            "unknown_domain_labels": 298,
+            "domain_mean_count_volume_share": [
+              0.19460407984891728,
+              0.45931900495794503
+            ],
+            "within_domain_known_mass_fraction": [
+              0.08778316304682485,
+              0.07390873316117696
+            ],
+            "scales": {
+              "count": {
+                "lower": -1.5801252086749868,
+                "upper": 2.6657550306384583,
+                "width": 4.245880239313445,
+                "known_contribution": 0.3880414865771679,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              },
+              "volume": {
+                "lower": -2.205964603734515,
+                "upper": 3.4659557836859545,
+                "width": 5.671920387420469,
+                "known_contribution": 0.16917043431561968,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              },
+              "volume_minus_count": {
+                "lower": -2.482429688821511,
+                "upper": 2.6567910468094795,
+                "width": 5.139220735630991,
+                "known_contribution": -0.2188710522615482,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              }
+            }
+          },
+          "other_neither": {
+            "domain_labels": 354,
+            "known_domain_labels": 56,
+            "positive_domain_labels": 31,
+            "unknown_domain_labels": 298,
+            "domain_mean_count_volume_share": [
+              0.19460407984891728,
+              0.45931900495794503
+            ],
+            "within_domain_known_mass_fraction": [
+              0.08778316304682485,
+              0.07390873316117696
+            ],
+            "scales": {
+              "count": {
+                "lower": -1.805278446068321,
+                "upper": 2.4406017932451243,
+                "width": 4.245880239313445,
+                "known_contribution": 0.16288824918383363,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              },
+              "volume": {
+                "lower": -2.234123535730031,
+                "upper": 3.4377968516904387,
+                "width": 5.671920387420469,
+                "known_contribution": 0.14101150232010415,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              },
+              "volume_minus_count": {
+                "lower": -2.2854353834236925,
+                "upper": 2.8537853522072982,
+                "width": 5.139220735630991,
+                "known_contribution": -0.0218767468637295,
+                "direction": "unidentified",
+                "positive_lakes_robust": 0,
+                "negative_lakes_robust": 0
+              }
+            }
+          }
+        }
+      },
+      "mucilage_french_only": {
+        "domain_labels": 551,
+        "known_domain_labels": 137,
+        "positive_domain_labels": 53,
+        "unknown_domain_labels": 414,
+        "domain_mean_count_volume_share": [
+          0.9999999999999998,
+          1.0000000000000002
+        ],
+        "within_domain_known_mass_fraction": [
+          0.4973593772203335,
+          0.46374296226881817
+        ],
+        "scales": {
+          "count": {
+            "lower": -2.5488535366907707,
+            "upper": 7.737516246471295,
+            "width": 10.286369783162066,
+            "known_contribution": 0.9034986193466846,
+            "direction": "unidentified",
+            "positive_lakes_robust": 0,
+            "negative_lakes_robust": 0
+          },
+          "volume": {
+            "lower": -3.1582178684381317,
+            "upper": 7.11893449471108,
+            "width": 10.277152363149213,
+            "known_contribution": 0.5875680970688968,
+            "direction": "unidentified",
+            "positive_lakes_robust": 0,
+            "negative_lakes_robust": 0
+          },
+          "volume_minus_count": {
+            "lower": -5.452335552726057,
+            "upper": 4.2243894692184805,
+            "width": 9.676725021944538,
+            "known_contribution": -0.31593052227778773,
+            "direction": "unidentified",
+            "positive_lakes_robust": 0,
+            "negative_lakes_robust": 0
+          }
+        }
+      },
+      "mucilage_and_colonial_french_only": {
+        "domain_labels": 551,
+        "known_domain_labels": 137,
+        "positive_domain_labels": 41,
+        "unknown_domain_labels": 414,
+        "domain_mean_count_volume_share": [
+          0.9999999999999998,
+          1.0000000000000002
+        ],
+        "within_domain_known_mass_fraction": [
+          0.4973593772203335,
+          0.46374296226881817
+        ],
+        "scales": {
+          "count": {
+            "lower": -2.5965299819179415,
+            "upper": 7.6898398012441245,
+            "width": 10.286369783162066,
+            "known_contribution": 0.8558221741195138,
+            "direction": "unidentified",
+            "positive_lakes_robust": 0,
+            "negative_lakes_robust": 0
+          },
+          "volume": {
+            "lower": -3.168123487019684,
+            "upper": 7.1090288761295275,
+            "width": 10.277152363149211,
+            "known_contribution": 0.5776624784873441,
+            "direction": "unidentified",
+            "positive_lakes_robust": 0,
+            "negative_lakes_robust": 0
+          },
+          "volume_minus_count": {
+            "lower": -5.414564726080439,
+            "upper": 4.262160295864099,
+            "width": 9.676725021944538,
+            "known_contribution": -0.2781596956321697,
+            "direction": "unidentified",
+            "positive_lakes_robust": 0,
+            "negative_lakes_robust": 0
+          }
+        }
+      }
+    },
+    "limits": "Same 997-pair parent cohort, finite-sample identification conditional on fixed reference flags. Taxonomy constrains group membership; six exhaustive categories use filament for cyanobacteria, colonial OR filament for diatoms and others. The latter are not strict chain or actual solitary measurements. French field-specific extension uses pinned original file; morphology and mucilage can be known without all six parent traits. Single reference and literature scenarios conditional; both-reference sensitivity excludes those. Conflicts remain unknown. Complement intervals linked, not summed as independent. Mucilage separate overlapping trait. No observed ingestion, actual colony dimensions, nutrient causal effect, wastewater attribution, new grazer fit, or statistical CI."
+  },
+  "note": "Console aggregate; full per-lake intervals and remaining priorities in CI artifact."
+}
