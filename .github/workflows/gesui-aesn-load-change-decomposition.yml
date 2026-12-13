@@ -1,0 +1,68 @@
+name: AESN paired source mass accounting and registry repair
+on:
+  pull_request:
+    branches: ["source/gesui-aesn-sandre-yearly-outfall-audit-20261211"]
+    paths:
+      - "analysis/20261213_aesn_load_change_decomposition/**"
+      - ".github/workflows/gesui-aesn-load-change-decomposition.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  accounting:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.5"
+      - name: Replay signed monthly source and exact mass accounting
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/aesn_inputs"
+          mkdir -p "$root"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16026307564/zip > "$root/prior233.zip"
+          python -m py_compile analysis/20261213_aesn_load_change_decomposition/account.py
+          python -u analysis/20261213_aesn_load_change_decomposition/account.py --source "$root/prior233.zip" --out "$RUNNER_TEMP/aesn_accounting"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-aesn-paired-load-accounting
+          path: ${{ runner.temp }}/aesn_accounting/
+          if-no-files-found: warn
+          retention-days: 90
+  registry:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13.5"
+      - run: pip install -q requests==2.32.5
+      - name: Restore receipts and audit official national identifier and discharge map source
+        shell: bash
+        run: |
+          set -euo pipefail
+          root="$RUNNER_TEMP/registry_inputs"
+          mkdir -p "$root"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16026307564/zip > "$root/prior233.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16031188704/zip > "$root/prior234.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16483441180/zip > "$root/prior244_sandre.zip"
+          gh api repos/$GITHUB_REPOSITORY/actions/artifacts/16483019492/zip > "$root/prior244_eea.zip"
+          python -m py_compile analysis/20261213_aesn_load_change_decomposition/registry.py
+          python -u analysis/20261213_aesn_load_change_decomposition/registry.py --work "$root" --out "$RUNNER_TEMP/aesn_registry"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: gesui-aesn-facility-code-repair
+          path: ${{ runner.temp }}/aesn_registry/
+          if-no-files-found: warn
+          retention-days: 90
