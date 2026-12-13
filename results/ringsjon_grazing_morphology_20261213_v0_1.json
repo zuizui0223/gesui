@@ -1,0 +1,945 @@
+{
+  "run_id": 49087220413,
+  "job_id": 150995413206,
+  "source_commit": "d6e774d31a2ab77a9960195757344e5d238cd366",
+  "artifact_id": 16664483886,
+  "reported_artifact_digest": "sha256:f33d7f2b4d1919ad304ad3b89fb40b71a713a0cac4a1e9f5170f07a9c37db147",
+  "result": {
+    "status": "COMPLETE",
+    "source_DOI": "10.1371/journal.pone.0153032.s001",
+    "source_sha256": "a959a4fac5a7162fad3a80ad8934c978979e56bacfc3d69fce143124aa21a069",
+    "receipt": {
+      "June": {
+        "source_header_row": 6,
+        "enclosure_count": 6,
+        "complete_native_series": [
+          "Aph. gracile",
+          "Aph. klebanhii",
+          "Aphanizomenon",
+          "Chlorophyll-a",
+          "D. crassum",
+          "D. flos-aquae",
+          "D. lemmermanii",
+          "Dolichospermum",
+          "M. botrys",
+          "M. viridis",
+          "M. wesenbergii",
+          "Microcystis",
+          "P. agardhii",
+          "Planktothrix",
+          "Total Cyano"
+        ],
+        "excluded_series": {},
+        "replayed_positive_cells": 90,
+        "max_replay_error": 2.220446049250313e-16
+      },
+      "July": {
+        "source_header_row": 16,
+        "enclosure_count": 6,
+        "complete_native_series": [
+          "Aph. gracile",
+          "Aph. klebanhii",
+          "Aphanizomenon",
+          "Chlorophyll-a",
+          "D. crassum",
+          "D. flos-aquae",
+          "D. lemmermanii",
+          "Dolichospermum",
+          "M. botrys",
+          "M. viridis",
+          "M. wesenbergii",
+          "Microcystis",
+          "P. agardhii",
+          "Planktothrix",
+          "Total Cyano"
+        ],
+        "excluded_series": {},
+        "replayed_positive_cells": 90,
+        "max_replay_error": 1.3183898417423734e-16
+      },
+      "August": {
+        "source_header_row": 26,
+        "enclosure_count": 6,
+        "complete_native_series": [
+          "Aph. gracile",
+          "Aph. klebanhii",
+          "Aphanizomenon",
+          "Chlorophyll-a",
+          "D. crassum",
+          "D. flos-aquae",
+          "D. lemmermanii",
+          "Dolichospermum",
+          "M. botrys",
+          "M. viridis",
+          "M. wesenbergii",
+          "Microcystis",
+          "P. agardhii",
+          "Planktothrix",
+          "Total Cyano"
+        ],
+        "excluded_series": {},
+        "replayed_positive_cells": 90,
+        "max_replay_error": 1.1102230246251565e-16
+      }
+    },
+    "months": {
+      "June": {
+        "Daphnia_biomass_ug_L": [
+          73.10677,
+          141.4948,
+          266.0436,
+          455.1205,
+          990.6273,
+          1427.566
+        ],
+        "slopes_per_SD_grazer": {
+          "Chlorophyll-a": -0.05998842438051124,
+          "Total Cyano": -0.05287525912090564,
+          "Aphanizomenon": -0.10544447937597026,
+          "Dolichospermum": -0.048773134581710335,
+          "Microcystis": -0.0735428121998475,
+          "Planktothrix": 0.028107867129788043,
+          "Aph. gracile": -0.12936038699371047,
+          "Aph. klebanhii": -0.10011579707260952,
+          "D. crassum": -0.033814378057451466,
+          "D. flos-aquae": -0.20852164219611885,
+          "D. lemmermanii": -0.2634202298933305,
+          "M. viridis": -0.055739108162325864,
+          "M. wesenbergii": -0.061481692327075656,
+          "M. botrys": -0.42049080835790686,
+          "P. agardhii": 0.028107867129788043
+        },
+        "leave_one_enclosure_slope_range": {
+          "Chlorophyll-a": [
+            -0.06814420236089531,
+            -0.03509549496709255
+          ],
+          "Total Cyano": [
+            -0.08444006551892243,
+            -0.040555794601719646
+          ],
+          "Aphanizomenon": [
+            -0.12791947426228778,
+            -0.09317992157022291
+          ],
+          "Dolichospermum": [
+            -0.07885138825045608,
+            -0.02439330134300827
+          ],
+          "Microcystis": [
+            -0.10077753782743257,
+            -0.06612560404015358
+          ],
+          "Planktothrix": [
+            0.0007684170054205998,
+            0.13108011768035976
+          ],
+          "Aph. gracile": [
+            -0.1791593200093403,
+            -0.0820391656175598
+          ],
+          "Aph. klebanhii": [
+            -0.1727036755132174,
+            -0.059027536963913545
+          ],
+          "D. crassum": [
+            -0.06540995058691883,
+            -0.01570540869212809
+          ],
+          "D. flos-aquae": [
+            -0.282719267623733,
+            -0.17030833184282562
+          ],
+          "D. lemmermanii": [
+            -0.5012450812607853,
+            -0.1755175157859549
+          ],
+          "M. viridis": [
+            -0.11385315942023168,
+            -0.04439479608390305
+          ],
+          "M. wesenbergii": [
+            -0.14995236167329679,
+            -0.03346651773977692
+          ],
+          "M. botrys": [
+            -0.5378409083477671,
+            -0.033441663171984846
+          ],
+          "P. agardhii": [
+            0.0007684170054205998,
+            0.13108011768035976
+          ]
+        },
+        "groups": {
+          "filament": {
+            "status": "COMPLETE",
+            "labels": [
+              "Aph. gracile",
+              "Aph. klebanhii",
+              "D. crassum",
+              "D. flos-aquae",
+              "D. lemmermanii",
+              "P. agardhii"
+            ],
+            "species_slopes_per_SD_grazer": {
+              "Aph. gracile": -0.12936038699371047,
+              "Aph. klebanhii": -0.10011579707260952,
+              "D. crassum": -0.033814378057451466,
+              "D. flos-aquae": -0.20852164219611885,
+              "D. lemmermanii": -0.2634202298933305,
+              "P. agardhii": 0.028107867129788043
+            },
+            "aggregate_subset_slope": -0.040055481033922494,
+            "min_species_slope": -0.2634202298933305,
+            "max_species_slope": 0.028107867129788043,
+            "mean_observed_biomass_cancellation": 0.3075966081601121,
+            "six_enclosure_cancellation": [
+              0.2336510593497112,
+              0.05345277042244714,
+              0.5122501946222193,
+              0.12402474829960122,
+              0.0337051999663191,
+              0.8884956763003744
+            ],
+            "opposite_pair_count": 5,
+            "all_pairs": 15
+          },
+          "colonial": {
+            "status": "COMPLETE",
+            "labels": [
+              "M. viridis",
+              "M. wesenbergii",
+              "M. botrys"
+            ],
+            "species_slopes_per_SD_grazer": {
+              "M. viridis": -0.055739108162325864,
+              "M. wesenbergii": -0.061481692327075656,
+              "M. botrys": -0.42049080835790686
+            },
+            "aggregate_subset_slope": -0.06879630085743754,
+            "min_species_slope": -0.42049080835790686,
+            "max_species_slope": -0.055739108162325864,
+            "mean_observed_biomass_cancellation": 0.03695114160319083,
+            "six_enclosure_cancellation": [
+              0,
+              0,
+              0.221706849619145,
+              0,
+              0,
+              0
+            ],
+            "opposite_pair_count": 0,
+            "all_pairs": 3
+          }
+        },
+        "same_morphology_pairs": [
+          {
+            "a": "Aph. gracile",
+            "b": "Aph. klebanhii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": -0.029244589921100923
+          },
+          {
+            "a": "Aph. gracile",
+            "b": "D. crassum",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": -0.09554600893625893
+          },
+          {
+            "a": "Aph. gracile",
+            "b": "D. flos-aquae",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.07916125520240845
+          },
+          {
+            "a": "Aph. gracile",
+            "b": "D. lemmermanii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.13405984289962009
+          },
+          {
+            "a": "Aph. gracile",
+            "b": "P. agardhii",
+            "morphology": "filament",
+            "opposite_sign": true,
+            "slope_difference": -0.15746825412349846
+          },
+          {
+            "a": "Aph. klebanhii",
+            "b": "D. crassum",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": -0.06630141901515803
+          },
+          {
+            "a": "Aph. klebanhii",
+            "b": "D. flos-aquae",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.10840584512350933
+          },
+          {
+            "a": "Aph. klebanhii",
+            "b": "D. lemmermanii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.16330443282072102
+          },
+          {
+            "a": "Aph. klebanhii",
+            "b": "P. agardhii",
+            "morphology": "filament",
+            "opposite_sign": true,
+            "slope_difference": -0.12822366420239759
+          },
+          {
+            "a": "D. crassum",
+            "b": "D. flos-aquae",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.1747072641386674
+          },
+          {
+            "a": "D. crassum",
+            "b": "D. lemmermanii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.2296058518358791
+          },
+          {
+            "a": "D. crassum",
+            "b": "P. agardhii",
+            "morphology": "filament",
+            "opposite_sign": true,
+            "slope_difference": -0.061922245187239544
+          },
+          {
+            "a": "D. flos-aquae",
+            "b": "D. lemmermanii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.054898587697211634
+          },
+          {
+            "a": "D. flos-aquae",
+            "b": "P. agardhii",
+            "morphology": "filament",
+            "opposite_sign": true,
+            "slope_difference": -0.23662950932590693
+          },
+          {
+            "a": "D. lemmermanii",
+            "b": "P. agardhii",
+            "morphology": "filament",
+            "opposite_sign": true,
+            "slope_difference": -0.2915280970231186
+          },
+          {
+            "a": "M. botrys",
+            "b": "M. viridis",
+            "morphology": "colonial",
+            "opposite_sign": false,
+            "slope_difference": -0.364751700195581
+          },
+          {
+            "a": "M. botrys",
+            "b": "M. wesenbergii",
+            "morphology": "colonial",
+            "opposite_sign": false,
+            "slope_difference": -0.35900911603083124
+          },
+          {
+            "a": "M. viridis",
+            "b": "M. wesenbergii",
+            "morphology": "colonial",
+            "opposite_sign": false,
+            "slope_difference": 0.0057425841647497766
+          }
+        ]
+      },
+      "July": {
+        "Daphnia_biomass_ug_L": [
+          58.23856,
+          101.5858,
+          167.1704,
+          337.5883,
+          589.7938,
+          1118.998
+        ],
+        "slopes_per_SD_grazer": {
+          "Chlorophyll-a": -0.01851025816182375,
+          "Total Cyano": -0.005312169033964778,
+          "Aphanizomenon": -0.011976164948239547,
+          "Dolichospermum": 0.04707875090878842,
+          "Microcystis": -0.053545746643839404,
+          "Planktothrix": -0.029701924087613015,
+          "Aph. gracile": -0.08392205374737532,
+          "Aph. klebanhii": 0.018154788845205688,
+          "D. crassum": 0.05218317744830586,
+          "D. flos-aquae": 0.03880540603126737,
+          "D. lemmermanii": -0.10768444979043476,
+          "M. viridis": -0.042451036882649625,
+          "M. wesenbergii": 0.04225167154105143,
+          "M. botrys": -0.37310680153455916,
+          "P. agardhii": -0.029701924087613015
+        },
+        "leave_one_enclosure_slope_range": {
+          "Chlorophyll-a": [
+            -0.021517426028252348,
+            -0.011053867283206769
+          ],
+          "Total Cyano": [
+            -0.009942536422723317,
+            -0.001818282333737918
+          ],
+          "Aphanizomenon": [
+            -0.033565055631493666,
+            -0.006585104965904604
+          ],
+          "Dolichospermum": [
+            0.035740516753687133,
+            0.05830873049530751
+          ],
+          "Microcystis": [
+            -0.08577199592018667,
+            -0.043824350681556
+          ],
+          "Planktothrix": [
+            -0.049780421792205314,
+            -0.01999960386615655
+          ],
+          "Aph. gracile": [
+            -0.09280186348264119,
+            -0.07044598811863466
+          ],
+          "Aph. klebanhii": [
+            -0.032903496217029864,
+            0.027941638440840563
+          ],
+          "D. crassum": [
+            0.04151282338465593,
+            0.0737979106607418
+          ],
+          "D. flos-aquae": [
+            0.026608941721445872,
+            0.1206933686400164
+          ],
+          "D. lemmermanii": [
+            -0.35919916236481414,
+            -0.07852561465392686
+          ],
+          "M. viridis": [
+            -0.1006189686336907,
+            -0.028245513503219303
+          ],
+          "M. wesenbergii": [
+            0.0304239612082003,
+            0.12676064982698598
+          ],
+          "M. botrys": [
+            -0.41176228881838295,
+            -0.16945082756181815
+          ],
+          "P. agardhii": [
+            -0.049780421792205314,
+            -0.01999960386615655
+          ]
+        },
+        "groups": {
+          "filament": {
+            "status": "COMPLETE",
+            "labels": [
+              "Aph. gracile",
+              "Aph. klebanhii",
+              "D. crassum",
+              "D. flos-aquae",
+              "D. lemmermanii",
+              "P. agardhii"
+            ],
+            "species_slopes_per_SD_grazer": {
+              "Aph. gracile": -0.08392205374737532,
+              "Aph. klebanhii": 0.018154788845205688,
+              "D. crassum": 0.05218317744830586,
+              "D. flos-aquae": 0.03880540603126737,
+              "D. lemmermanii": -0.10768444979043476,
+              "P. agardhii": -0.029701924087613015
+            },
+            "aggregate_subset_slope": 0.04179911133158429,
+            "min_species_slope": -0.10768444979043476,
+            "max_species_slope": 0.05218317744830586,
+            "mean_observed_biomass_cancellation": 0.15902915181002727,
+            "six_enclosure_cancellation": [
+              0.18411637263266975,
+              0.14441382590088203,
+              0.07753882991552893,
+              0.16389556279615528,
+              0.11765703576861355,
+              0.26655328384631416
+            ],
+            "opposite_pair_count": 9,
+            "all_pairs": 15
+          },
+          "colonial": {
+            "status": "COMPLETE",
+            "labels": [
+              "M. viridis",
+              "M. wesenbergii",
+              "M. botrys"
+            ],
+            "species_slopes_per_SD_grazer": {
+              "M. viridis": -0.042451036882649625,
+              "M. wesenbergii": 0.04225167154105143,
+              "M. botrys": -0.37310680153455916
+            },
+            "aggregate_subset_slope": -0.035557743578486456,
+            "min_species_slope": -0.37310680153455916,
+            "max_species_slope": 0.04225167154105143,
+            "mean_observed_biomass_cancellation": 0.41377185925279414,
+            "six_enclosure_cancellation": [
+              0.7652402035852309,
+              0,
+              0.13293131409803555,
+              0,
+              0.7103677113240837,
+              0.8740919265094145
+            ],
+            "opposite_pair_count": 2,
+            "all_pairs": 3
+          }
+        },
+        "same_morphology_pairs": [
+          {
+            "a": "Aph. gracile",
+            "b": "Aph. klebanhii",
+            "morphology": "filament",
+            "opposite_sign": true,
+            "slope_difference": -0.10207684259258097
+          },
+          {
+            "a": "Aph. gracile",
+            "b": "D. crassum",
+            "morphology": "filament",
+            "opposite_sign": true,
+            "slope_difference": -0.13610523119568116
+          },
+          {
+            "a": "Aph. gracile",
+            "b": "D. flos-aquae",
+            "morphology": "filament",
+            "opposite_sign": true,
+            "slope_difference": -0.12272745977864265
+          },
+          {
+            "a": "Aph. gracile",
+            "b": "D. lemmermanii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.02376239604305943
+          },
+          {
+            "a": "Aph. gracile",
+            "b": "P. agardhii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": -0.0542201296597623
+          },
+          {
+            "a": "Aph. klebanhii",
+            "b": "D. crassum",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": -0.0340283886031002
+          },
+          {
+            "a": "Aph. klebanhii",
+            "b": "D. flos-aquae",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": -0.020650617186061707
+          },
+          {
+            "a": "Aph. klebanhii",
+            "b": "D. lemmermanii",
+            "morphology": "filament",
+            "opposite_sign": true,
+            "slope_difference": 0.1258392386356404
+          },
+          {
+            "a": "Aph. klebanhii",
+            "b": "P. agardhii",
+            "morphology": "filament",
+            "opposite_sign": true,
+            "slope_difference": 0.04785671293281868
+          },
+          {
+            "a": "D. crassum",
+            "b": "D. flos-aquae",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.013377771417038482
+          },
+          {
+            "a": "D. crassum",
+            "b": "D. lemmermanii",
+            "morphology": "filament",
+            "opposite_sign": true,
+            "slope_difference": 0.15986762723874065
+          },
+          {
+            "a": "D. crassum",
+            "b": "P. agardhii",
+            "morphology": "filament",
+            "opposite_sign": true,
+            "slope_difference": 0.0818851015359189
+          },
+          {
+            "a": "D. flos-aquae",
+            "b": "D. lemmermanii",
+            "morphology": "filament",
+            "opposite_sign": true,
+            "slope_difference": 0.14648985582170215
+          },
+          {
+            "a": "D. flos-aquae",
+            "b": "P. agardhii",
+            "morphology": "filament",
+            "opposite_sign": true,
+            "slope_difference": 0.06850733011888038
+          },
+          {
+            "a": "D. lemmermanii",
+            "b": "P. agardhii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": -0.0779825257028217
+          },
+          {
+            "a": "M. botrys",
+            "b": "M. viridis",
+            "morphology": "colonial",
+            "opposite_sign": false,
+            "slope_difference": -0.3306557646519095
+          },
+          {
+            "a": "M. botrys",
+            "b": "M. wesenbergii",
+            "morphology": "colonial",
+            "opposite_sign": true,
+            "slope_difference": -0.4153584730756105
+          },
+          {
+            "a": "M. viridis",
+            "b": "M. wesenbergii",
+            "morphology": "colonial",
+            "opposite_sign": true,
+            "slope_difference": -0.084702708423701
+          }
+        ]
+      },
+      "August": {
+        "Daphnia_biomass_ug_L": [
+          45.44138,
+          173.3853,
+          261.1564,
+          338.671,
+          841.6402,
+          2017.518
+        ],
+        "slopes_per_SD_grazer": {
+          "Chlorophyll-a": -0.04192964881788311,
+          "Total Cyano": -0.07549995314879131,
+          "Aphanizomenon": -0.09414128292187615,
+          "Dolichospermum": -0.0396096639398395,
+          "Microcystis": -0.0555905420445385,
+          "Planktothrix": -0.05600025025901354,
+          "Aph. gracile": -0.11056027934153476,
+          "Aph. klebanhii": -0.0223751323046911,
+          "D. crassum": -0.06155309913582951,
+          "D. flos-aquae": -0.11979225450479863,
+          "D. lemmermanii": -0.21107966009213114,
+          "M. viridis": -0.03711573008640831,
+          "M. wesenbergii": -0.01939792560631204,
+          "M. botrys": -0.18366973392170724,
+          "P. agardhii": -0.05600025025901354
+        },
+        "leave_one_enclosure_slope_range": {
+          "Chlorophyll-a": [
+            -0.05858168857331068,
+            -0.0391526316814566
+          ],
+          "Total Cyano": [
+            -0.09290354255742164,
+            -0.06883569105856152
+          ],
+          "Aphanizomenon": [
+            -0.10812201058916593,
+            -0.08423380299757866
+          ],
+          "Dolichospermum": [
+            -0.04666537796333523,
+            -0.022299839125123008
+          ],
+          "Microcystis": [
+            -0.07630858409556743,
+            -0.047098673680696555
+          ],
+          "Planktothrix": [
+            -0.10901259732280937,
+            -0.049439956837956205
+          ],
+          "Aph. gracile": [
+            -0.12453553867793363,
+            -0.09709968795930743
+          ],
+          "Aph. klebanhii": [
+            -0.024947425705032895,
+            -0.009962241713721998
+          ],
+          "D. crassum": [
+            -0.07025230695925504,
+            -0.020674424175368862
+          ],
+          "D. flos-aquae": [
+            -0.13377071741300198,
+            -0.09698586480591141
+          ],
+          "D. lemmermanii": [
+            -0.23666184676335242,
+            -0.1905202150790022
+          ],
+          "M. viridis": [
+            -0.07062798503973464,
+            -0.02746803066691851
+          ],
+          "M. wesenbergii": [
+            -0.028473514543811997,
+            0.0021114416340995298
+          ],
+          "M. botrys": [
+            -0.37621094243074116,
+            -0.13904570846768535
+          ],
+          "P. agardhii": [
+            -0.10901259732280937,
+            -0.049439956837956205
+          ]
+        },
+        "groups": {
+          "filament": {
+            "status": "COMPLETE",
+            "labels": [
+              "Aph. gracile",
+              "Aph. klebanhii",
+              "D. crassum",
+              "D. flos-aquae",
+              "D. lemmermanii",
+              "P. agardhii"
+            ],
+            "species_slopes_per_SD_grazer": {
+              "Aph. gracile": -0.11056027934153476,
+              "Aph. klebanhii": -0.0223751323046911,
+              "D. crassum": -0.06155309913582951,
+              "D. flos-aquae": -0.11979225450479863,
+              "D. lemmermanii": -0.21107966009213114,
+              "P. agardhii": -0.05600025025901354
+            },
+            "aggregate_subset_slope": -0.0715687952475817,
+            "min_species_slope": -0.21107966009213114,
+            "max_species_slope": -0.0223751323046911,
+            "mean_observed_biomass_cancellation": 0.462147447366745,
+            "six_enclosure_cancellation": [
+              0.12460868571786367,
+              0.8195675821889117,
+              0.13871947527098666,
+              0.8474366826963725,
+              0.8425522583263356,
+              0
+            ],
+            "opposite_pair_count": 0,
+            "all_pairs": 15
+          },
+          "colonial": {
+            "status": "COMPLETE",
+            "labels": [
+              "M. viridis",
+              "M. wesenbergii",
+              "M. botrys"
+            ],
+            "species_slopes_per_SD_grazer": {
+              "M. viridis": -0.03711573008640831,
+              "M. wesenbergii": -0.01939792560631204,
+              "M. botrys": -0.18366973392170724
+            },
+            "aggregate_subset_slope": -0.04836290323382603,
+            "min_species_slope": -0.18366973392170724,
+            "max_species_slope": -0.01939792560631204,
+            "mean_observed_biomass_cancellation": 0.24123076276749011,
+            "six_enclosure_cancellation": [
+              0,
+              0,
+              0,
+              0.36967438535866964,
+              0.18123953497056994,
+              0.8964706562757012
+            ],
+            "opposite_pair_count": 0,
+            "all_pairs": 3
+          }
+        },
+        "same_morphology_pairs": [
+          {
+            "a": "Aph. gracile",
+            "b": "Aph. klebanhii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": -0.08818514703684367
+          },
+          {
+            "a": "Aph. gracile",
+            "b": "D. crassum",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": -0.049007180205705256
+          },
+          {
+            "a": "Aph. gracile",
+            "b": "D. flos-aquae",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.00923197516326388
+          },
+          {
+            "a": "Aph. gracile",
+            "b": "D. lemmermanii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.10051938075059645
+          },
+          {
+            "a": "Aph. gracile",
+            "b": "P. agardhii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": -0.05456002908252123
+          },
+          {
+            "a": "Aph. klebanhii",
+            "b": "D. crassum",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.0391779668311384
+          },
+          {
+            "a": "Aph. klebanhii",
+            "b": "D. flos-aquae",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.09741712220010755
+          },
+          {
+            "a": "Aph. klebanhii",
+            "b": "D. lemmermanii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.1887045277874401
+          },
+          {
+            "a": "Aph. klebanhii",
+            "b": "P. agardhii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.03362511795432245
+          },
+          {
+            "a": "D. crassum",
+            "b": "D. flos-aquae",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.05823915536896915
+          },
+          {
+            "a": "D. crassum",
+            "b": "D. lemmermanii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.1495265609563017
+          },
+          {
+            "a": "D. crassum",
+            "b": "P. agardhii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": -0.005552848876815969
+          },
+          {
+            "a": "D. flos-aquae",
+            "b": "D. lemmermanii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": 0.09128740558733255
+          },
+          {
+            "a": "D. flos-aquae",
+            "b": "P. agardhii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": -0.06379200424578511
+          },
+          {
+            "a": "D. lemmermanii",
+            "b": "P. agardhii",
+            "morphology": "filament",
+            "opposite_sign": false,
+            "slope_difference": -0.15507940983311766
+          },
+          {
+            "a": "M. botrys",
+            "b": "M. viridis",
+            "morphology": "colonial",
+            "opposite_sign": false,
+            "slope_difference": -0.14655400383529893
+          },
+          {
+            "a": "M. botrys",
+            "b": "M. wesenbergii",
+            "morphology": "colonial",
+            "opposite_sign": false,
+            "slope_difference": -0.16427180831539523
+          },
+          {
+            "a": "M. viridis",
+            "b": "M. wesenbergii",
+            "morphology": "colonial",
+            "opposite_sign": false,
+            "slope_difference": -0.01771780448009628
+          }
+        ]
+      }
+    },
+    "group_summary": {
+      "filament": {
+        "eligible_months": 3,
+        "opposite_slope_pairs": 14,
+        "pairs": 45,
+        "month_equal_mean_cancellation": 0.3095910691122948
+      },
+      "colonial": {
+        "eligible_months": 3,
+        "opposite_slope_pairs": 2,
+        "pairs": 9,
+        "month_equal_mean_cancellation": 0.2306512545411584
+      }
+    },
+    "table1_audit": {
+      "status": "MORPHOLOGY_TABLE_HOLD",
+      "type": "TimeoutError",
+      "reason": "The read operation timed out"
+    },
+    "limits": "Original experimental net growth T0/T1 over 3 days, standardized on final measured Daphnia biomass within month, not independent randomized zero-grazer treatment or direct ingestion; six enclosures per month, one lake, pair and taxon dependence. Only complete positive native species series, no genus imputation. Species subsets vary by month; signed biomass compensation is descriptive and contains growth/recycling. Morphology categories are original paper species-level filament/colonial descriptions, not measured lengths in fitted models. No causal wastewater, phosphate, field transport or general edible-biomass inference. Prior Swiss results unchanged."
+  }
+}
