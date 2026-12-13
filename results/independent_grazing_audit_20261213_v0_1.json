@@ -1,0 +1,1559 @@
+{
+  "run_id": 49087044215,
+  "job_id": 150994817921,
+  "source_commit": "7b1a165a58796275126604e578ce5385f003b7f0",
+  "artifact_id": 16664832611,
+  "reported_artifact_sha256": "6d1fd10252edfadf99a7ee43cf92e3f598550a6bb9a4b0abcb9c5e34532866d3",
+  "result": {
+    "status": "COMPLETE",
+    "mandal": {
+      "source_DOI": "10.1002/ecs2.2537",
+      "status": "COMPLETE_PUBLISHED_SUMMARY_DIAGNOSTIC",
+      "n": 14,
+      "source_grain": "Published rounded treatment means, not replicates; table3 grazing includes negative value and is retained. Table1 chain length describes fatty acids.",
+      "panels": {
+        "all_published_means": {
+          "n": 14,
+          "pearson": -0.37800690160267847,
+          "spearman": -0.3397335445549563,
+          "pairs": {
+            "all": {
+              "pairs": 91,
+              "ties": 14,
+              "discordant": 49,
+              "concordant": 28,
+              "discordant_fraction_strict": 0.6363636363636364,
+              "largest_growth_loss_examples": [
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "BLO 910",
+                  "grazing_difference_native": 1.5899999999999999,
+                  "growth_difference_mm_day": -0.07999999999999999
+                },
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "Synechocystis sp.",
+                  "grazing_difference_native": 0.1,
+                  "growth_difference_mm_day": -0.07999999999999999
+                },
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "Synechococcus elongatus",
+                  "grazing_difference_native": 0.19999999999999998,
+                  "growth_difference_mm_day": -0.06999999999999999
+                }
+              ]
+            },
+            "within_published_group": {
+              "pairs": 39,
+              "ties": 8,
+              "discordant": 20,
+              "concordant": 11,
+              "discordant_fraction_strict": 0.6451612903225806,
+              "largest_growth_loss_examples": [
+                {
+                  "from_lower_grazing": "Chlorococcoum sp.",
+                  "to_higher_grazing": "BLO 910",
+                  "grazing_difference_native": 1.06,
+                  "growth_difference_mm_day": -0.060000000000000005
+                },
+                {
+                  "from_lower_grazing": "Chlamydomonas reinhardtii",
+                  "to_higher_grazing": "BLO 910",
+                  "grazing_difference_native": 1.29,
+                  "growth_difference_mm_day": -0.049999999999999996
+                },
+                {
+                  "from_lower_grazing": "Chlorella vulgaris",
+                  "to_higher_grazing": "BLO 910",
+                  "grazing_difference_native": 1.54,
+                  "growth_difference_mm_day": -0.049999999999999996
+                }
+              ]
+            },
+            "between_published_groups": {
+              "pairs": 52,
+              "ties": 6,
+              "discordant": 29,
+              "concordant": 17,
+              "discordant_fraction_strict": 0.6304347826086957,
+              "largest_growth_loss_examples": [
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "BLO 910",
+                  "grazing_difference_native": 1.5899999999999999,
+                  "growth_difference_mm_day": -0.07999999999999999
+                },
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "Synechocystis sp.",
+                  "grazing_difference_native": 0.1,
+                  "growth_difference_mm_day": -0.07999999999999999
+                },
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "Synechococcus elongatus",
+                  "grazing_difference_native": 0.19999999999999998,
+                  "growth_difference_mm_day": -0.06999999999999999
+                }
+              ]
+            }
+          },
+          "held_genus": {
+            "status": "COMPLETE",
+            "groups": 12,
+            "models": {
+              "intercept": {
+                "equal_group_MSE": 0.0006559178446197676,
+                "gain_over_intercept": 0,
+                "improved_groups_over_intercept": 0
+              },
+              "volume": {
+                "equal_group_MSE": 0.0004797856711420015,
+                "gain_over_intercept": 0.2685277964649202,
+                "improved_groups_over_intercept": 8
+              },
+              "volume_plus_grazing": {
+                "equal_group_MSE": 0.00045027906371730383,
+                "gain_over_intercept": 0.31351301476127935,
+                "improved_groups_over_intercept": 9
+              },
+              "volume_plus_FA": {
+                "equal_group_MSE": 0.0003624168528214894,
+                "gain_over_intercept": 0.4474660877208171,
+                "improved_groups_over_intercept": 8
+              },
+              "volume_plus_grazing_and_FA": {
+                "equal_group_MSE": 0.0005027706392554832,
+                "gain_over_intercept": 0.23348534670994203,
+                "improved_groups_over_intercept": 7
+              },
+              "FA_over_volume": {
+                "gain": 0.2446276022398648,
+                "improved_groups": 7
+              },
+              "grazing_over_volume": {
+                "gain": 0.06149955948968855,
+                "improved_groups": 6
+              }
+            }
+          },
+          "held_phylum": {
+            "status": "COMPLETE",
+            "groups": 4,
+            "models": {
+              "intercept": {
+                "equal_group_MSE": 0.0009279092702169622,
+                "gain_over_intercept": 0,
+                "improved_groups_over_intercept": 0
+              },
+              "volume": {
+                "equal_group_MSE": 0.0010491758449697787,
+                "gain_over_intercept": -0.13068796556420015,
+                "improved_groups_over_intercept": 1
+              },
+              "volume_plus_grazing": {
+                "equal_group_MSE": 0.0010596258316116537,
+                "gain_over_intercept": -0.14194982809460854,
+                "improved_groups_over_intercept": 1
+              },
+              "volume_plus_FA": {
+                "equal_group_MSE": 0.0007105847793629957,
+                "gain_over_intercept": 0.23420877216061442,
+                "improved_groups_over_intercept": 3
+              },
+              "volume_plus_grazing_and_FA": {
+                "equal_group_MSE": 0.0015955757980333845,
+                "gain_over_intercept": -0.7195385898669917,
+                "improved_groups_over_intercept": 2
+              },
+              "FA_over_volume": {
+                "gain": 0.3227209883168213,
+                "improved_groups": 2
+              },
+              "grazing_over_volume": {
+                "gain": -0.009960186075553379,
+                "improved_groups": 1
+              }
+            }
+          }
+        },
+        "exclude_negative_reported_grazing": {
+          "n": 13,
+          "pearson": -0.40780533316609074,
+          "spearman": -0.39720831396450235,
+          "pairs": {
+            "all": {
+              "pairs": 78,
+              "ties": 12,
+              "discordant": 44,
+              "concordant": 22,
+              "discordant_fraction_strict": 0.6666666666666666,
+              "largest_growth_loss_examples": [
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "BLO 910",
+                  "grazing_difference_native": 1.5899999999999999,
+                  "growth_difference_mm_day": -0.07999999999999999
+                },
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "Synechocystis sp.",
+                  "grazing_difference_native": 0.1,
+                  "growth_difference_mm_day": -0.07999999999999999
+                },
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "Synechococcus elongatus",
+                  "grazing_difference_native": 0.19999999999999998,
+                  "growth_difference_mm_day": -0.06999999999999999
+                }
+              ]
+            },
+            "within_published_group": {
+              "pairs": 37,
+              "ties": 8,
+              "discordant": 18,
+              "concordant": 11,
+              "discordant_fraction_strict": 0.6206896551724138,
+              "largest_growth_loss_examples": [
+                {
+                  "from_lower_grazing": "Chlorococcoum sp.",
+                  "to_higher_grazing": "BLO 910",
+                  "grazing_difference_native": 1.06,
+                  "growth_difference_mm_day": -0.060000000000000005
+                },
+                {
+                  "from_lower_grazing": "Chlamydomonas reinhardtii",
+                  "to_higher_grazing": "BLO 910",
+                  "grazing_difference_native": 1.29,
+                  "growth_difference_mm_day": -0.049999999999999996
+                },
+                {
+                  "from_lower_grazing": "Chlorella vulgaris",
+                  "to_higher_grazing": "BLO 910",
+                  "grazing_difference_native": 1.54,
+                  "growth_difference_mm_day": -0.049999999999999996
+                }
+              ]
+            },
+            "between_published_groups": {
+              "pairs": 41,
+              "ties": 4,
+              "discordant": 26,
+              "concordant": 11,
+              "discordant_fraction_strict": 0.7027027027027027,
+              "largest_growth_loss_examples": [
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "BLO 910",
+                  "grazing_difference_native": 1.5899999999999999,
+                  "growth_difference_mm_day": -0.07999999999999999
+                },
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "Synechocystis sp.",
+                  "grazing_difference_native": 0.1,
+                  "growth_difference_mm_day": -0.07999999999999999
+                },
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "Synechococcus elongatus",
+                  "grazing_difference_native": 0.19999999999999998,
+                  "growth_difference_mm_day": -0.06999999999999999
+                }
+              ]
+            }
+          },
+          "held_genus": {
+            "status": "COMPLETE",
+            "groups": 11,
+            "models": {
+              "intercept": {
+                "equal_group_MSE": 0.000721354036230069,
+                "gain_over_intercept": 0,
+                "improved_groups_over_intercept": 0
+              },
+              "volume": {
+                "equal_group_MSE": 0.0005263773789096403,
+                "gain_over_intercept": 0.27029259909518655,
+                "improved_groups_over_intercept": 8
+              },
+              "volume_plus_grazing": {
+                "equal_group_MSE": 0.0005407211946726252,
+                "gain_over_intercept": 0.25040802779931026,
+                "improved_groups_over_intercept": 8
+              },
+              "volume_plus_FA": {
+                "equal_group_MSE": 0.0004130612807023381,
+                "gain_over_intercept": 0.42738064811964793,
+                "improved_groups_over_intercept": 7
+              },
+              "volume_plus_grazing_and_FA": {
+                "equal_group_MSE": 0.0006156999172792589,
+                "gain_over_intercept": 0.14646638632948983,
+                "improved_groups_over_intercept": 6
+              },
+              "FA_over_volume": {
+                "gain": 0.2152753950825732,
+                "improved_groups": 6
+              },
+              "grazing_over_volume": {
+                "gain": -0.02725006114946904,
+                "improved_groups": 4
+              }
+            }
+          },
+          "held_phylum": {
+            "status": "TRAINING_SUPPORT_HOLD",
+            "held_group": "Chlorophyta",
+            "training_rows": 4
+          }
+        },
+        "exclude_BLO910": {
+          "n": 13,
+          "pearson": 0.009171025425166911,
+          "spearman": -0.18645927780353128,
+          "pairs": {
+            "all": {
+              "pairs": 78,
+              "ties": 13,
+              "discordant": 37,
+              "concordant": 28,
+              "discordant_fraction_strict": 0.5692307692307692,
+              "largest_growth_loss_examples": [
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "Synechocystis sp.",
+                  "grazing_difference_native": 0.1,
+                  "growth_difference_mm_day": -0.07999999999999999
+                },
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "Synechococcus elongatus",
+                  "grazing_difference_native": 0.19999999999999998,
+                  "growth_difference_mm_day": -0.06999999999999999
+                },
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "Chlorella minutissima",
+                  "grazing_difference_native": 0.30000000000000004,
+                  "growth_difference_mm_day": -0.06
+                }
+              ]
+            },
+            "within_published_group": {
+              "pairs": 31,
+              "ties": 8,
+              "discordant": 12,
+              "concordant": 11,
+              "discordant_fraction_strict": 0.5217391304347826,
+              "largest_growth_loss_examples": [
+                {
+                  "from_lower_grazing": "BLO 902",
+                  "to_higher_grazing": "Synechocystis sp.",
+                  "grazing_difference_native": 0.24000000000000002,
+                  "growth_difference_mm_day": -0.030000000000000006
+                },
+                {
+                  "from_lower_grazing": "Chlorella vulgaris",
+                  "to_higher_grazing": "Chlorella minutissima",
+                  "grazing_difference_native": 0.25,
+                  "growth_difference_mm_day": -0.03
+                },
+                {
+                  "from_lower_grazing": "Neochloris oleoabundans",
+                  "to_higher_grazing": "Chlorella minutissima",
+                  "grazing_difference_native": 0.24000000000000002,
+                  "growth_difference_mm_day": -0.03
+                }
+              ]
+            },
+            "between_published_groups": {
+              "pairs": 47,
+              "ties": 5,
+              "discordant": 25,
+              "concordant": 17,
+              "discordant_fraction_strict": 0.5952380952380952,
+              "largest_growth_loss_examples": [
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "Synechocystis sp.",
+                  "grazing_difference_native": 0.1,
+                  "growth_difference_mm_day": -0.07999999999999999
+                },
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "Synechococcus elongatus",
+                  "grazing_difference_native": 0.19999999999999998,
+                  "growth_difference_mm_day": -0.06999999999999999
+                },
+                {
+                  "from_lower_grazing": "Nannochloropsis oculata",
+                  "to_higher_grazing": "Chlorella minutissima",
+                  "grazing_difference_native": 0.30000000000000004,
+                  "growth_difference_mm_day": -0.06
+                }
+              ]
+            }
+          },
+          "held_genus": {
+            "status": "COMPLETE",
+            "groups": 11,
+            "models": {
+              "intercept": {
+                "equal_group_MSE": 0.0005837976876200015,
+                "gain_over_intercept": 0,
+                "improved_groups_over_intercept": 0
+              },
+              "volume": {
+                "equal_group_MSE": 0.0004585875016325368,
+                "gain_over_intercept": 0.2144753030761659,
+                "improved_groups_over_intercept": 8
+              },
+              "volume_plus_grazing": {
+                "equal_group_MSE": 0.0004376781865704402,
+                "gain_over_intercept": 0.2502913323368139,
+                "improved_groups_over_intercept": 8
+              },
+              "volume_plus_FA": {
+                "equal_group_MSE": 0.0004323470506340497,
+                "gain_over_intercept": 0.2594231532560166,
+                "improved_groups_over_intercept": 7
+              },
+              "volume_plus_grazing_and_FA": {
+                "equal_group_MSE": 0.00039265697013014474,
+                "gain_over_intercept": 0.3274091719497726,
+                "improved_groups_over_intercept": 7
+              },
+              "FA_over_volume": {
+                "gain": 0.05722016170321498,
+                "improved_groups": 6
+              },
+              "grazing_over_volume": {
+                "gain": 0.04559503908776641,
+                "improved_groups": 7
+              }
+            }
+          },
+          "held_phylum": {
+            "status": "COMPLETE",
+            "groups": 4,
+            "models": {
+              "intercept": {
+                "equal_group_MSE": 0.0009168819444444438,
+                "gain_over_intercept": 0,
+                "improved_groups_over_intercept": 0
+              },
+              "volume": {
+                "equal_group_MSE": 0.0011495670681903455,
+                "gain_over_intercept": -0.2537787172664743,
+                "improved_groups_over_intercept": 1
+              },
+              "volume_plus_grazing": {
+                "equal_group_MSE": 0.0009561868519723643,
+                "gain_over_intercept": -0.04286801345154223,
+                "improved_groups_over_intercept": 2
+              },
+              "volume_plus_FA": {
+                "equal_group_MSE": 0.0008277965957743691,
+                "gain_over_intercept": 0.09716119857072025,
+                "improved_groups_over_intercept": 3
+              },
+              "volume_plus_grazing_and_FA": {
+                "equal_group_MSE": 0.0010917994176536912,
+                "gain_over_intercept": -0.19077425863722652,
+                "improved_groups_over_intercept": 2
+              },
+              "FA_over_volume": {
+                "gain": 0.27990578481211126,
+                "improved_groups": 3
+              },
+              "grazing_over_volume": {
+                "gain": 0.1682200382813691,
+                "improved_groups": 3
+              }
+            }
+          }
+        }
+      },
+      "limits": "One D. pulex clone, fixed lab conditions, no independence of pairwise contrasts; rank discordance describes single-food treatment means, not equal biomass mixture predictions, grazing flux or uncertainty. Source paper reports lack of grazing-growth correlation; new diagnostic measures strict pair rank reversals and fixed held-label predictive comparison, not novel proof of the known trade-off. Neither phylum morphology nor trophic transfer to Swiss lakes inferred."
+    },
+    "ringsjon": {
+      "status": "SOURCE_SCHEMA_AUDIT_COMPLETE",
+      "source_DOI": "10.1371/journal.pone.0153032.s001",
+      "license": "CC BY (publisher article)",
+      "source_url": "https://journals.plos.org/plosone/article/file?id=10.1371%2Fjournal.pone.0153032.s001&type=supplementary",
+      "bytes": 91124,
+      "sha256": "a959a4fac5a7162fad3a80ad8934c978979e56bacfc3d69fce143124aa21a069",
+      "sheets": [
+        {
+          "sheet": "Experimental data",
+          "rows": 33,
+          "columns": 47,
+          "top_rows": [
+            {
+              "row": 1,
+              "cells": [
+                [
+                  1,
+                  "Experimental data"
+                ]
+              ]
+            },
+            {
+              "row": 2,
+              "cells": [
+                [
+                  1,
+                  "Controlling harmful cyanobacteria: Taxa-specific responses of cyanobacteria to grazing by large-bodied Daphnia in a biom"
+                ]
+              ]
+            },
+            {
+              "row": 3,
+              "cells": [
+                [
+                  1,
+                  "Urrutia-Cordero et al. 2016."
+                ]
+              ]
+            },
+            {
+              "row": 4,
+              "cells": []
+            },
+            {
+              "row": 5,
+              "cells": [
+                [
+                  1,
+                  "June experiment"
+                ]
+              ]
+            },
+            {
+              "row": 6,
+              "cells": [
+                [
+                  1,
+                  "Gradient"
+                ],
+                [
+                  2,
+                  "Daphnia biomass (µg L-1)"
+                ],
+                [
+                  3,
+                  "Chlorophyll-a (µg L-1)"
+                ],
+                [
+                  6,
+                  "Total Cyano (mg L-1) "
+                ],
+                [
+                  9,
+                  "Aphanizomenon (mg L-1) "
+                ],
+                [
+                  12,
+                  "Dolichospermum (mg L-1) "
+                ],
+                [
+                  15,
+                  "Microcystis (mg L-1) "
+                ],
+                [
+                  18,
+                  "Planktothrix (mg L-1) "
+                ],
+                [
+                  21,
+                  "Aph. gracile (mg L-1) "
+                ],
+                [
+                  24,
+                  "Aph. klebanhii (mg L-1) "
+                ],
+                [
+                  27,
+                  "D. crassum (mg L-1) "
+                ],
+                [
+                  30,
+                  "D. flos-aquae (mg L-1) "
+                ],
+                [
+                  33,
+                  "D. lemmermanii (mg L-1) "
+                ],
+                [
+                  36,
+                  "M. viridis (mg L-1) "
+                ],
+                [
+                  39,
+                  "M. wesenbergii (mg L-1) "
+                ],
+                [
+                  42,
+                  "M. botrys (mg L-1) "
+                ],
+                [
+                  45,
+                  "P. agardhii (mg L-1) "
+                ]
+              ]
+            },
+            {
+              "row": 7,
+              "cells": [
+                [
+                  2,
+                  "T1"
+                ],
+                [
+                  3,
+                  "T0"
+                ],
+                [
+                  4,
+                  "T1"
+                ],
+                [
+                  5,
+                  " r day-1"
+                ],
+                [
+                  6,
+                  "T0"
+                ],
+                [
+                  7,
+                  "T1"
+                ],
+                [
+                  8,
+                  " r day-1"
+                ],
+                [
+                  9,
+                  "T0"
+                ],
+                [
+                  10,
+                  "T1"
+                ],
+                [
+                  11,
+                  " r day-1"
+                ],
+                [
+                  12,
+                  "T0"
+                ],
+                [
+                  13,
+                  "T1"
+                ],
+                [
+                  14,
+                  " r day-1"
+                ],
+                [
+                  15,
+                  "T0"
+                ],
+                [
+                  16,
+                  "T1"
+                ],
+                [
+                  17,
+                  " r day-1"
+                ],
+                [
+                  18,
+                  "T0"
+                ],
+                [
+                  19,
+                  "T1"
+                ],
+                [
+                  20,
+                  " r day-1"
+                ],
+                [
+                  21,
+                  "T0"
+                ],
+                [
+                  22,
+                  "T1"
+                ],
+                [
+                  23,
+                  " r day-1"
+                ],
+                [
+                  24,
+                  "T0"
+                ],
+                [
+                  25,
+                  "T1"
+                ],
+                [
+                  26,
+                  " r day-1"
+                ],
+                [
+                  27,
+                  "T0"
+                ],
+                [
+                  28,
+                  "T1"
+                ],
+                [
+                  29,
+                  " r day-1"
+                ],
+                [
+                  30,
+                  "T0"
+                ],
+                [
+                  31,
+                  "T1"
+                ],
+                [
+                  32,
+                  " r day-1"
+                ],
+                [
+                  33,
+                  "T0"
+                ],
+                [
+                  34,
+                  "T1"
+                ],
+                [
+                  35,
+                  " r day-1"
+                ],
+                [
+                  36,
+                  "T0"
+                ]
+              ]
+            },
+            {
+              "row": 8,
+              "cells": [
+                [
+                  1,
+                  "0.25"
+                ],
+                [
+                  2,
+                  "73.10677"
+                ],
+                [
+                  3,
+                  "37.12230215827337"
+                ],
+                [
+                  4,
+                  "24.748201438848916"
+                ],
+                [
+                  5,
+                  "-0.13515503603605475"
+                ],
+                [
+                  6,
+                  "1.629472839673848"
+                ],
+                [
+                  7,
+                  "1.8865228239933525"
+                ],
+                [
+                  8,
+                  "0.0488262692246203"
+                ],
+                [
+                  9,
+                  "0.015552783475783476"
+                ],
+                [
+                  10,
+                  "0.018861220560303895"
+                ],
+                [
+                  11,
+                  "0.06428945590800011"
+                ],
+                [
+                  12,
+                  "0.9783470349869421"
+                ],
+                [
+                  13,
+                  "1.0423373215390552"
+                ],
+                [
+                  14,
+                  "0.021118815472572054"
+                ],
+                [
+                  15,
+                  "0.42855484163550567"
+                ],
+                [
+                  16,
+                  "0.5666530775166192"
+                ],
+                [
+                  17,
+                  "0.09310951508005184"
+                ],
+                [
+                  18,
+                  "0.01866853926222697"
+                ],
+                [
+                  19,
+                  "0.013334670901590693"
+                ],
+                [
+                  20,
+                  "-0.11215741220707097"
+                ],
+                [
+                  21,
+                  "0.006114043209876543"
+                ],
+                [
+                  22,
+                  "0.004703110161443495"
+                ],
+                [
+                  23,
+                  "-0.087454754822497"
+                ],
+                [
+                  24,
+                  "0.009438740265906933"
+                ],
+                [
+                  25,
+                  "0.0141581103988604"
+                ],
+                [
+                  26,
+                  "0.1351550360360548"
+                ],
+                [
+                  27,
+                  "0.9138514930555555"
+                ],
+                [
+                  28,
+                  "0.9456376319444445"
+                ],
+                [
+                  29,
+                  "0.011397121582759781"
+                ],
+                [
+                  30,
+                  "0.009919416304605888"
+                ],
+                [
+                  31,
+                  "0.01686300771783001"
+                ],
+                [
+                  32,
+                  "0.17687608368739013"
+                ],
+                [
+                  33,
+                  "0.018311589594017092"
+                ],
+                [
+                  34,
+                  "0.025851655897435894"
+                ],
+                [
+                  35,
+                  "0.11494682876390987"
+                ]
+              ]
+            },
+            {
+              "row": 9,
+              "cells": [
+                [
+                  1,
+                  "0.5"
+                ],
+                [
+                  2,
+                  "141.4948"
+                ],
+                [
+                  3,
+                  "36.69064748201439"
+                ],
+                [
+                  4,
+                  "28.201438848920855"
+                ],
+                [
+                  5,
+                  "-0.0877162953093031"
+                ],
+                [
+                  6,
+                  "1.1994476056772319"
+                ],
+                [
+                  7,
+                  "1.7523818637197293"
+                ],
+                [
+                  8,
+                  "0.12637160176695683"
+                ],
+                [
+                  9,
+                  "0.022631838675213678"
+                ],
+                [
+                  10,
+                  "0.024975263770180438"
+                ],
+                [
+                  11,
+                  "0.03284272668182221"
+                ],
+                [
+                  12,
+                  "0.5697098380709876"
+                ],
+                [
+                  13,
+                  "1.0658476426448242"
+                ],
+                [
+                  14,
+                  "0.20879949832105157"
+                ],
+                [
+                  15,
+                  "0.38478685927113004"
+                ],
+                [
+                  16,
+                  "0.44209367914589265"
+                ],
+                [
+                  17,
+                  "0.04627741156154497"
+                ],
+                [
+                  18,
+                  "0.02400240762286325"
+                ],
+                [
+                  19,
+                  "0.016001605081908832"
+                ],
+                [
+                  20,
+                  "-0.1351550360360548"
+                ],
+                [
+                  21,
+                  "0.006114043209876543"
+                ],
+                [
+                  22,
+                  "0.010817153371320037"
+                ],
+                [
+                  23,
+                  "0.1901816194892043"
+                ],
+                [
+                  24,
+                  "0.016517795465337135"
+                ],
+                [
+                  25,
+                  "0.0141581103988604"
+                ],
+                [
+                  26,
+                  "-0.05138355994241945"
+                ],
+                [
+                  27,
+                  "0.5363910937499999"
+                ],
+                [
+                  28,
+                  "0.8701455520833332"
+                ],
+                [
+                  29,
+                  "0.16126565045935712"
+                ],
+                [
+                  30,
+                  "0.005951649782763532"
+                ],
+                [
+                  31,
+                  "0.017854949348290596"
+                ],
+                [
+                  32,
+                  "0.3662040962227033"
+                ],
+                [
+                  33,
+                  "0.015080132606837606"
+                ],
+                [
+                  34,
+                  "0.04200894083333333"
+                ],
+                [
+                  35,
+                  "0.3415014388381292"
+                ]
+              ]
+            },
+            {
+              "row": 10,
+              "cells": [
+                [
+                  1,
+                  "1"
+                ],
+                [
+                  2,
+                  "266.0436"
+                ],
+                [
+                  3,
+                  "34.10071942446042"
+                ],
+                [
+                  4,
+                  "23.7410071942446"
+                ],
+                [
+                  5,
+                  "-0.1207048890781835"
+                ],
+                [
+                  6,
+                  "1.3850802098201564"
+                ],
+                [
+                  7,
+                  "1.5343155063948244"
+                ],
+                [
+                  8,
+                  "0.0341087687409038"
+                ],
+                [
+                  9,
+                  "0.026649807276828114"
+                ],
+                [
+                  10,
+                  "0.01814355905745489"
+                ],
+                [
+                  11,
+                  "-0.12815543136196714"
+                ],
+                [
+                  12,
+                  "0.7210291879297245"
+                ],
+                [
+                  13,
+                  "0.7852985922679249"
+                ],
+                [
+                  14,
+                  "0.028461466247991826"
+                ],
+                [
+                  15,
+                  "0.4039375333125593"
+                ],
+                [
+                  16,
+                  "0.5410775418447292"
+                ],
+                [
+                  17,
+                  "0.09743411788823016"
+                ],
+                [
+                  18,
+                  "0.02133547344254511"
+                ],
+                [
+                  19,
+                  "0.008000802540954416"
+                ],
+                [
+                  20,
+                  "-0.32694308433724206"
+                ],
+                [
+                  21,
+                  "0.004232799145299145"
+                ],
+                [
+                  22,
+                  "0.007524976258309591"
+                ],
+                [
+                  23,
+                  "0.19178804830118726"
+                ],
+                [
+                  24,
+                  "0.022417008131528967"
+                ],
+                [
+                  25,
+                  "0.0106185827991453"
+                ],
+                [
+                  26,
+                  "-0.24907146727674037"
+                ],
+                [
+                  27,
+                  "0.6476425798611111"
+                ],
+                [
+                  28,
+                  "0.6953217881944443"
+                ],
+                [
+                  29,
+                  "0.023678591038917247"
+                ],
+                [
+                  30,
+                  "0.009919416304605888"
+                ],
+                [
+                  31,
+                  "0.01686300771783001"
+                ],
+                [
+                  32,
+                  "0.17687608368739013"
+                ],
+                [
+                  33,
+                  "0.01184867561965812"
+                ],
+                [
+                  34,
+                  "0.026928808226495727"
+                ],
+                [
+                  35,
+                  "0.2736601840232768"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "sheet": "Field data",
+          "rows": 103,
+          "columns": 34,
+          "top_rows": [
+            {
+              "row": 1,
+              "cells": [
+                [
+                  1,
+                  "Experimental data"
+                ]
+              ]
+            },
+            {
+              "row": 2,
+              "cells": [
+                [
+                  1,
+                  "Controlling harmful cyanobacteria: Taxa-specific responses of cyanobacteria to grazing by large-bodied Daphnia in a biom"
+                ]
+              ]
+            },
+            {
+              "row": 3,
+              "cells": [
+                [
+                  1,
+                  "Urrutia-Cordero et al. 2016."
+                ]
+              ]
+            },
+            {
+              "row": 4,
+              "cells": [
+                [
+                  1,
+                  "Note 1: Empty cells indicate missing data due to the absence of monitoring in Lake Rinsgjön"
+                ]
+              ]
+            },
+            {
+              "row": 5,
+              "cells": [
+                [
+                  1,
+                  "Note 2: Cyanobacterial biomass are given here in micrograms per liter "
+                ]
+              ]
+            },
+            {
+              "row": 6,
+              "cells": []
+            },
+            {
+              "row": 7,
+              "cells": [
+                [
+                  1,
+                  "Total zooplankton abundance (ind L-1)"
+                ],
+                [
+                  2,
+                  "1996"
+                ],
+                [
+                  3,
+                  "1997"
+                ],
+                [
+                  4,
+                  "1998"
+                ],
+                [
+                  5,
+                  "1999"
+                ],
+                [
+                  6,
+                  "2000"
+                ],
+                [
+                  7,
+                  "2001"
+                ],
+                [
+                  8,
+                  "2002"
+                ],
+                [
+                  9,
+                  "2003"
+                ],
+                [
+                  10,
+                  "2004"
+                ],
+                [
+                  11,
+                  "2005"
+                ],
+                [
+                  12,
+                  "2006"
+                ],
+                [
+                  13,
+                  "2007"
+                ],
+                [
+                  14,
+                  "2008"
+                ],
+                [
+                  15,
+                  "2009"
+                ],
+                [
+                  16,
+                  "2010"
+                ],
+                [
+                  17,
+                  "2011"
+                ],
+                [
+                  18,
+                  "2012"
+                ],
+                [
+                  19,
+                  "2013"
+                ],
+                [
+                  20,
+                  "2014"
+                ]
+              ]
+            },
+            {
+              "row": 8,
+              "cells": [
+                [
+                  1,
+                  "April"
+                ],
+                [
+                  3,
+                  "128.95999999999998"
+                ],
+                [
+                  4,
+                  "138.66666666666666"
+                ],
+                [
+                  5,
+                  "103.2"
+                ],
+                [
+                  6,
+                  "396"
+                ],
+                [
+                  7,
+                  "150"
+                ],
+                [
+                  9,
+                  "464"
+                ],
+                [
+                  10,
+                  "467.5"
+                ],
+                [
+                  11,
+                  "167.5"
+                ],
+                [
+                  12,
+                  "70"
+                ],
+                [
+                  13,
+                  "82.5"
+                ],
+                [
+                  14,
+                  "145"
+                ],
+                [
+                  15,
+                  "202.5"
+                ],
+                [
+                  16,
+                  "180"
+                ],
+                [
+                  17,
+                  "130"
+                ],
+                [
+                  19,
+                  "82"
+                ],
+                [
+                  20,
+                  "100.28999999999999"
+                ]
+              ]
+            },
+            {
+              "row": 9,
+              "cells": [
+                [
+                  1,
+                  "May"
+                ],
+                [
+                  2,
+                  "121.6"
+                ],
+                [
+                  3,
+                  "218.4"
+                ],
+                [
+                  4,
+                  "599.0933333333332"
+                ],
+                [
+                  5,
+                  "159.46000000000004"
+                ],
+                [
+                  6,
+                  "340"
+                ],
+                [
+                  7,
+                  "592"
+                ],
+                [
+                  9,
+                  "950"
+                ],
+                [
+                  10,
+                  "152.5"
+                ],
+                [
+                  11,
+                  "267.5"
+                ],
+                [
+                  12,
+                  "120"
+                ],
+                [
+                  13,
+                  "333.75"
+                ],
+                [
+                  14,
+                  "160"
+                ],
+                [
+                  15,
+                  "162.5"
+                ],
+                [
+                  16,
+                  "205"
+                ],
+                [
+                  17,
+                  "232.5"
+                ],
+                [
+                  19,
+                  "188"
+                ],
+                [
+                  20,
+                  "112.5"
+                ]
+              ]
+            },
+            {
+              "row": 10,
+              "cells": [
+                [
+                  1,
+                  "June"
+                ],
+                [
+                  2,
+                  "75.2"
+                ],
+                [
+                  3,
+                  "69.44"
+                ],
+                [
+                  4,
+                  "84.18666666666668"
+                ],
+                [
+                  6,
+                  "28"
+                ],
+                [
+                  7,
+                  "104"
+                ],
+                [
+                  9,
+                  "60"
+                ],
+                [
+                  10,
+                  "60"
+                ],
+                [
+                  11,
+                  "107.5"
+                ],
+                [
+                  12,
+                  "48.75"
+                ],
+                [
+                  13,
+                  "172.5"
+                ],
+                [
+                  14,
+                  "47.5"
+                ],
+                [
+                  15,
+                  "255"
+                ],
+                [
+                  16,
+                  "50"
+                ],
+                [
+                  17,
+                  "45"
+                ],
+                [
+                  19,
+                  "48.4"
+                ],
+                [
+                  20,
+                  "17.5"
+                ]
+              ]
+            }
+          ]
+        }
+      ],
+      "model_fitted": false,
+      "limits": "2012 June/July/August six-enclosure gradients; source endpoint algal net growth includes nutrient recycling and grazing. Not direct ingestion. Further source-specific reconstruction and measured morphology table join required."
+    }
+  }
+}

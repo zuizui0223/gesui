@@ -1,0 +1,28 @@
+name: Independent grazing and consumer performance source audit
+on:
+  push:
+    branches: [analysis/gesui-turnover-independent-grazing-20261213]
+    paths:
+      - 'analysis/20261213_independent_grazing/**'
+      - '.github/workflows/gesui-independent-grazing.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  grazing:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -q openpyxl==3.1.5 numpy==1.26.4
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/20261213_independent_grazing/audit.py "${{ runner.temp }}/grazing"
+      - run: OPENBLAS_NUM_THREADS=1 python -u analysis/20261213_independent_grazing/ringsjon.py "${{ runner.temp }}/grazing"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: independent-grazing-audit
+          path: ${{ runner.temp }}/grazing/
+          retention-days: 90
