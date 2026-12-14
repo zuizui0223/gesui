@@ -68,18 +68,22 @@ def main():
                     deltas.append(u[m]-v[m])
                 z["family_comparisons"][m]={"n_families":len(deltas),"family_equal_mean_difference":st.mean(deltas) if deltas else None,"descriptive_family_bootstrap_95":bootstrap(deltas)}
             comparisons[key]=z
-    # The nutrition subset is an identity-linked selected final-instar sample;
-    # audit actual fate and labels rather than treating it as a random cohort.
+    # Only literal ID/label consistency can be audited. The biological join is
+    # unresolved: never attach main-cohort family, survival or mass outcomes.
     ds={"low":"Low N","mid":"Medium N","high":"High N"}
-    ns=defaultdict(list);identity_discordance=[];identity=[]
+    identity_discordance=[];identity=[];link_counts=Counter()
     for r in nut:
         x=lookup[r["Larvae.sample.number"]]
+        link_counts["literal_id_match"]+=1
         k=(r["Plant.temperature"],ds[r["Plant.nitrogen"]])
+        link_counts["treatment_match" if k==x["cell"] else "treatment_mismatch"]+=1
+        nsx,csx=r["Sexes"].strip().lower(),x["sex"].strip().lower()
+        link_counts["cohort_sex_missing" if absent(csx) else "sex_agreement" if nsx==csx else "observed_sex_disagreement"]+=1
         if k!=x["cell"] or r["Sexes"].strip().lower()!=x["sex"].strip().lower():identity_discordance.append({"id":x["sample"],"nutrition_cell":k,"cohort_cell":x["cell"],"nutrition_sex":r["Sexes"],"cohort_sex":x["sex"]})
-        ns[k].append(x)
         gi,co,ad,eci,ecd=[num(r[m]) for m in ("GrowthIncr","CON","ApproxDigest","ECI","ECD")]
         if all(v is not None and v>0 for v in (gi,co,ad,eci,ecd)):
             identity.append({"id":x["sample"],"ECI_times_CON_over_GI":eci*co/gi,"ECD_times_CON_times_AD_over_GI":ecd*co*ad/gi})
-    result={"status":"SOURCE_SURVIVAL_RECONCILED","cells":cells,"comparisons":comparisons,"nutrition_link":{"n":len(nut),"literal_discordance":identity_discordance,"cells":{str(k):metrics(v) for k,v in ns.items()},"families":len({x["family"] for v in ns.values() for x in v})},"index_scale_audit":{"n":len(identity),"median_ECI_times_CON_over_GI":st.median(x["ECI_times_CON_over_GI"] for x in identity),"median_ECD_times_CON_times_AD_over_GI":st.median(x["ECD_times_CON_times_AD_over_GI"] for x in identity),"ECI_deviation_gt5pct_from_0p1":[x for x in identity if abs(x["ECI_times_CON_over_GI"]/.1-1)>.05],"ECD_deviation_gt5pct_from_0p1":[x for x in identity if abs(x["ECD_times_CON_times_AD_over_GI"]/.1-1)>.05]},"boundary":["Raw treatment labels retained: butterfly 18/25 versus host plant 18/20 discrepancy.","Adult output is fresh measured adult mass within observed study per initially assigned larva, not lifetime reproductive output; diapause not death.","One unweighed eclosed adult makes recorded mass a lower bound in affected cell, family output comparison excludes affected family pair.","Split-brood family-equal contrasts; descriptive bootstrap not confirmatory adjustment.","ECI/ECD formula and unit discrepancy in README; retain source indices and separate relative ratio-of-means."]}
+    result={"status":"SOURCE_SURVIVAL_RECONCILED","cells":cells,"comparisons":comparisons,"nutrition_link":{"status":"HOLD_BIOLOGICAL_INDIVIDUAL_LINKAGE","n":len(nut),"literal_counts":dict(link_counts),"literal_discordance":identity_discordance,"prohibited_use":"No nutrition-cohort joint outcomes, selected-sample fates or family assignment; literal string equality is insufficient."},"index_scale_audit":{"n":len(identity),"median_ECI_times_CON_over_GI":st.median(x["ECI_times_CON_over_GI"] for x in identity),"median_ECD_times_CON_times_AD_over_GI":st.median(x["ECD_times_CON_times_AD_over_GI"] for x in identity),"ECI_deviation_gt5pct_from_0p1":[x for x in identity if abs(x["ECI_times_CON_over_GI"]/.1-1)>.05],"ECD_deviation_gt5pct_from_0p1":[x for x in identity if abs(x["ECD_times_CON_times_AD_over_GI"]/.1-1)>.05]},"boundary":["Raw treatment labels retained: butterfly 18/25 versus host plant 18/20 discrepancy.","Adult output is fresh measured adult mass within observed study per initially assigned larva, not lifetime reproductive output; diapause not death.","One unweighed eclosed adult makes recorded mass a lower bound in affected cell, family output comparison excludes affected family pair.","Split-brood family-equal contrasts; descriptive bootstrap conditional on realized host treatments, not confirmatory adjustment.","ECI/ECD formula inconsistency occurs in article and README; units unresolved. Source indices are fresh-mass equivalent, not dry-mass efficiency.","Article describes a nutrition subset; a separately added cohort is not established. Nutrition-to-cohort biological linkage remains unresolved."]}
     a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(result,indent=2)+"\n");print("LYCAENA_COHORT_REPLAY",json.dumps(result))
 if __name__=="__main__":main()
+

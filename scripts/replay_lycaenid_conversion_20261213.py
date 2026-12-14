@@ -4,7 +4,7 @@
 Tityrus: source nutrition subset; algebraic decomposition of mean gain into
 reported intake and gain/intake. Cohort dates are separate record endpoints.
 Helle: source pupation and max larval mass; repeated feeding measurements
-summarized at individual level. No inferred ECD from fecal pellet counts.
+summarized at individual level. No inferred ECD under unresolved frass units.
 """
 import argparse,csv,hashlib,io,json,math,random,statistics as st,zipfile
 from collections import defaultdict,Counter
@@ -120,21 +120,21 @@ def helle(root):
         i=r["Sample ID"]
         if i not in cohort:raise ValueError("Unmatched feeding individual")
         raw_treat[r["Treat"]].add(cohort[i]["Treat"])
-        per[i].append({"measurement":num(r["No (measurement)"]),"food":num(r["Food m [mg] (food intake)"]),"pellets":num(r["Fecal pel [#]"]),"mass":num(r["Mass [mg] (caterpillar body mass)"])})
+        per[i].append({"measurement":num(r["No (measurement)"]),"food":num(r["Food m [mg] (food intake)"]),"frass_source_value":num(r["Fecal pel [#]"]),"mass":num(r["Mass [mg] (caterpillar body mass)"])})
     if any(len(v)!=1 for v in raw_treat.values()):raise ValueError("Inconsistent treatment crosswalk")
     for i,v in per.items():
         if len({r["measurement"] for r in v})!=len(v):raise ValueError("Duplicate individual measurement")
     # Mean per observed visit, then equal weight per individual. No total intake
-    # or efficiency from uneven observed visits, fecal pellet counts, or
+    # or efficiency from uneven observed visits, unresolved frass units, or
     # undocumented alignment of food intake with body mass intervals.
     fr=[]
     for i,v in per.items():
-        fr.append({"id":i,"treatment":cohort[i]["Treat"],"observed_visits":len(v),**{m:mean([r[m] for r in v if r[m] is not None]) for m in ("food","pellets","mass")}})
-    fg,fs=groupstats(fr,lambda r:r["treatment"],("observed_visits","food","pellets","mass"))
+        fr.append({"id":i,"treatment":cohort[i]["Treat"],"observed_visits":len(v),**{m:mean([r[m] for r in v if r[m] is not None]) for m in ("food","frass_source_value","mass")}})
+    fg,fs=groupstats(fr,lambda r:r["treatment"],("observed_visits","food","frass_source_value","mass"))
     fc={}
     for a,b in (("T1","C"),("T2","T1"),("T2","C")):
-        if a in fg and b in fg:fc[f"{a}-{b}"]={m:diff([r[m] for r in fg[a] if r[m] is not None],[r[m] for r in fg[b] if r[m] is not None]) for m in ("food","pellets","mass")}
-    return {"status":"EXECUTED_COHORT_AND_REPEATED_FEEDING_DESCRIPTIVE","cohort":summary,"cohort_contrasts":contrasts,"treatment_crosswalk":{k:sorted(v) for k,v in raw_treat.items()},"feeding_per_individual":fs,"feeding_contrasts":fc,"feeding_n_individuals":len(per),"all_treatment_labels":sorted(groups),"boundary":["PANGAEA survival=survived to pupation; not adult emergence.","Maximum observed mass is not final pupal biomass or growth efficiency.","Feeding table contains uneven repeated measures; each individual contributes observed-visit mean. Pellet counts are not frass dry mass; no ECD estimate."]}
+        if a in fg and b in fg:fc[f"{a}-{b}"]={m:diff([r[m] for r in fg[a] if r[m] is not None],[r[m] for r in fg[b] if r[m] is not None]) for m in ("food","frass_source_value","mass")}
+    return {"status":"EXECUTED_COHORT_AND_REPEATED_FEEDING_DESCRIPTIVE","cohort":summary,"cohort_contrasts":contrasts,"treatment_crosswalk":{k:sorted(v) for k,v in raw_treat.items()},"feeding_per_individual":fs,"feeding_contrasts":fc,"feeding_n_individuals":len(per),"all_treatment_labels":sorted(groups),"boundary":["PANGAEA survival=survived to pupation; not adult emergence.","Maximum observed mass is not final pupal biomass or growth efficiency.","Feeding table contains uneven repeated measures; each individual contributes observed-visit mean. PANGAEA labels frass counts, while the article describes dried/weighed mass; unresolved source metadata, no ECD estimate."]}
 def main():
     p=argparse.ArgumentParser();p.add_argument("--root",type=Path,required=True);p.add_argument("--out",type=Path,required=True);a=p.parse_args()
     out={}
@@ -143,4 +143,7 @@ def main():
         except Exception as e:out[k]={"status":"HOLD_SOURCE_OR_SCHEMA","error":repr(e)}
         print("LYCAENA_REPLAY",k,json.dumps(out[k],ensure_ascii=False),flush=True)
     a.out.parent.mkdir(parents=True,exist_ok=True);a.out.write_text(json.dumps(out,indent=2,ensure_ascii=False)+"\n")
+    if any(result["status"].startswith("HOLD_") for result in out.values()):
+        raise SystemExit("Source or schema audit failed; inspect written HOLD receipt")
 if __name__=="__main__":main()
+

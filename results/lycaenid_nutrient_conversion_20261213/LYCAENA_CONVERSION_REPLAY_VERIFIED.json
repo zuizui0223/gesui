@@ -1,6 +1,4 @@
 {
-  "source_run": 49098480776,
-  "replay_run": 49098757887,
   "tityrus": {
     "status": "EXECUTED_SOURCE_INDEX_COMPARISON",
     "codebook": [
@@ -1786,7 +1784,7 @@
       "T1": {
         "pupation": {
           "n": 15,
-          "mean": 1
+          "mean": 1.0
         },
         "max_mass": {
           "n": 15,
@@ -1820,12 +1818,12 @@
             12
           ],
           "means": [
-            1,
+            1.0,
             0.9166666666666666
           ],
           "difference": 0.08333333333333337,
           "bootstrap_descriptive_95": [
-            0,
+            0.0,
             0.25
           ],
           "logRR": 0.0870113769896299
@@ -1871,12 +1869,12 @@
           ],
           "means": [
             0.9333333333333333,
-            1
+            1.0
           ],
           "difference": -0.06666666666666665,
           "bootstrap_descriptive_95": [
             -0.19999999999999996,
-            0
+            0.0
           ],
           "logRR": -0.06899287148695143
         },
@@ -1985,7 +1983,7 @@
           "n": 11,
           "mean": 8.24310606060606
         },
-        "pellets": {
+        "frass_source_value": {
           "n": 11,
           "mean": 12.440909090909091
         },
@@ -2003,7 +2001,7 @@
           "n": 15,
           "mean": 10.467517777777777
         },
-        "pellets": {
+        "frass_source_value": {
           "n": 15,
           "mean": 11.037777777777778
         },
@@ -2021,7 +2019,7 @@
           "n": 14,
           "mean": 9.638467857142857
         },
-        "pellets": {
+        "frass_source_value": {
           "n": 14,
           "mean": 9.611904761904762
         },
@@ -2049,7 +2047,7 @@
           ],
           "logRR": 0.23889969529170513
         },
-        "pellets": {
+        "frass_source_value": {
           "n": [
             15,
             11
@@ -2099,7 +2097,7 @@
           ],
           "logRR": -0.082514757278537
         },
-        "pellets": {
+        "frass_source_value": {
           "n": [
             14,
             15
@@ -2149,7 +2147,7 @@
           ],
           "logRR": 0.1563849380131683
         },
-        "pellets": {
+        "frass_source_value": {
           "n": [
             14,
             11
@@ -2192,7 +2190,7 @@
     "boundary": [
       "PANGAEA survival=survived to pupation; not adult emergence.",
       "Maximum observed mass is not final pupal biomass or growth efficiency.",
-      "Feeding table contains uneven repeated measures; each individual contributes observed-visit mean. Pellet counts are not frass dry mass; no ECD estimate."
+      "Feeding table contains uneven repeated measures; each individual contributes observed-visit mean. PANGAEA labels frass counts, while the article describes dried/weighed mass; unresolved source metadata, no ECD estimate."
     ]
   }
 }

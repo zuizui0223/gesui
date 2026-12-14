@@ -1,0 +1,74 @@
+name: Lycaena endpoint accounting and source sensitivity
+on:
+  push:
+    branches: [analysis/lycaenid-nutrient-conversion-20261213]
+    paths:
+      - scripts/audit_tityrus_nutrition_identity_20261214.py
+      - scripts/replay_tityrus_output_components_20261214.py
+      - scripts/replay_helle_feeding_windows_20261214.py
+      - scripts/plot_lycaena_endpoint_audit_20261214.py
+      - scripts/replay_lycaenid_conversion_20261213.py
+      - .github/workflows/gesui-lycaena-endpoint-audit.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install numerical and plotting dependencies
+        run: python -m pip install numpy==2.3.5 matplotlib==3.10.8
+      - name: Retrieve previously verified original data
+        uses: actions/download-artifact@v4
+        with:
+          name: lycaenid-conversion-sources
+          github-token: ${{ github.token }}
+          run-id: 49098480776
+          path: work/lycaenid_conversion_sources
+      - name: Audit nutrition identities without a biological cohort join
+        run: python scripts/audit_tityrus_nutrition_identity_20261214.py --root work/lycaenid_conversion_sources --out work/lycaena_endpoint_audit/TITYRUS_NUTRITION_IDENTITY_VERIFIED.json
+      - name: Decompose adult output within matched maternal families
+        run: python scripts/replay_tityrus_output_components_20261214.py --root work/lycaenid_conversion_sources --out work/lycaena_endpoint_audit/TITYRUS_OUTPUT_COMPONENTS_VERIFIED.json
+      - name: Align Helle feeding windows and audit source units
+        run: python scripts/replay_helle_feeding_windows_20261214.py --root work/lycaenid_conversion_sources --out work/lycaena_endpoint_audit/HELLE_FEEDING_WINDOWS_VERIFIED.json
+      - name: Compare independent runtime replay with committed numerical receipts
+        run: |
+          python - <<'PY'
+          import json, math
+          from pathlib import Path
+          expected = Path('results/lycaenid_nutrient_conversion_20261214')
+          actual = Path('work/lycaena_endpoint_audit')
+          def same(a, b, path=''):
+              if path == '/software':
+                  return
+              if isinstance(a, dict):
+                  assert isinstance(b, dict) and a.keys() == b.keys(), path
+                  for key in a:
+                      same(a[key], b[key], path + '/' + key)
+              elif isinstance(a, list):
+                  assert isinstance(b, list) and len(a) == len(b), path
+                  for index, (x, y) in enumerate(zip(a, b)):
+                      same(x, y, path + '/' + str(index))
+              elif isinstance(a, float):
+                  assert math.isfinite(a) and math.isfinite(b) and math.isclose(a, b, rel_tol=1e-10, abs_tol=1e-10), (path, a, b)
+              else:
+                  assert a == b, (path, a, b)
+          for name in ('TITYRUS_NUTRITION_IDENTITY_VERIFIED.json', 'TITYRUS_OUTPUT_COMPONENTS_VERIFIED.json', 'HELLE_FEEDING_WINDOWS_VERIFIED.json'):
+              same(json.loads((expected/name).read_text()), json.loads((actual/name).read_text()))
+              print('VERIFIED_RUNTIME_REPLAY', name)
+          PY
+      - name: Render scientific figure from replayed results
+        run: python scripts/plot_lycaena_endpoint_audit_20261214.py --root work/lycaena_endpoint_audit --out work/lycaena_endpoint_audit/lycaena_endpoint_audit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lycaena-endpoint-audit-20261214
+          path: work/lycaena_endpoint_audit/
+          if-no-files-found: error
+          retention-days: 90

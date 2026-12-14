@@ -23,8 +23,9 @@ def pangaea(n,out):
 def main():
     p=argparse.ArgumentParser();p.add_argument("--out",type=Path,required=True);a=p.parse_args();a.out.mkdir(exist_ok=True,parents=True)
     with ThreadPoolExecutor(max_workers=4) as ex:
-        t=ex.submit(audit,"tityrus2021",{"doi":"10.5061/dryad.7m0cfxpvs","paper":"10.1002/ecs2.3891","design":"Three nitrogen doses, two host-plant growing temperatures, Lycaena tityrus; nutrition-index subset separate from cohort."},a.out)
+        t=ex.submit(audit,"tityrus2021",{"doi":"10.5061/dryad.7m0cfxpvs","paper":"10.1002/ecs2.3891","design":"Three nitrogen doses, two host-plant growing temperatures, Lycaena tityrus; nutrition-index subset described in article; biological link to cohort unresolved."},a.out)
         h=list(ex.map(lambda n:pangaea(n,a.out),IDS))
         d=t.result()
     (a.out/"receipt.json").write_text(json.dumps({"tityrus":d,"helle":h},ensure_ascii=False,indent=2)+"\n")
 if __name__=="__main__":main()
+

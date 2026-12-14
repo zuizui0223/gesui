@@ -1,0 +1,3846 @@
+{
+  "status": "EXECUTED_FIXED_SOURCE_IDENTITY_AND_SENSITIVITY_AUDIT",
+  "source": {
+    "doi": "10.5061/dryad.7m0cfxpvs",
+    "version": 3,
+    "member_sha256": {
+      "1_Butterfly_Species_performance.csv": "9b298e8b95a661cdd5d9b0d80cd5a1a92ecbacca638d8ff55cf8cd45b9dae3f7",
+      "2_Butterfly_nutritional_indices.csv": "17eae8bfa22f9d62d07df4343ed3c4e8e942490779a389244194777267c34e3f"
+    }
+  },
+  "bootstrap_replicates": 4999,
+  "seed": 20261214,
+  "flag_relative_threshold": 0.05,
+  "literal_linkage": {
+    "status": "HOLD_BIOLOGICAL_INDIVIDUAL_LINKAGE",
+    "counts": {
+      "literal_id_match": 60,
+      "treatment_match": 60,
+      "cohort_sex_missing": 14,
+      "sex_agreement": 26,
+      "observed_sex_disagreement": 20
+    },
+    "discordances": [
+      {
+        "id": "601",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "na",
+        "same_literal_treatment": true,
+        "reason": "cohort_sex_missing"
+      },
+      {
+        "id": "613",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "na",
+        "same_literal_treatment": true,
+        "reason": "cohort_sex_missing"
+      },
+      {
+        "id": "619",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "na",
+        "same_literal_treatment": true,
+        "reason": "cohort_sex_missing"
+      },
+      {
+        "id": "637",
+        "nutrition_sex": "m",
+        "cohort_literal_sex": "f",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "643",
+        "nutrition_sex": "m",
+        "cohort_literal_sex": "f",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "649",
+        "nutrition_sex": "m",
+        "cohort_literal_sex": "f",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "655",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "m",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "661",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "m",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "608",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "m",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "614",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "m",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "638",
+        "nutrition_sex": "m",
+        "cohort_literal_sex": "f",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "644",
+        "nutrition_sex": "m",
+        "cohort_literal_sex": "na",
+        "same_literal_treatment": true,
+        "reason": "cohort_sex_missing"
+      },
+      {
+        "id": "656",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "na",
+        "same_literal_treatment": true,
+        "reason": "cohort_sex_missing"
+      },
+      {
+        "id": "662",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "m",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "615",
+        "nutrition_sex": "m",
+        "cohort_literal_sex": "na",
+        "same_literal_treatment": true,
+        "reason": "cohort_sex_missing"
+      },
+      {
+        "id": "621",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "na",
+        "same_literal_treatment": true,
+        "reason": "cohort_sex_missing"
+      },
+      {
+        "id": "627",
+        "nutrition_sex": "m",
+        "cohort_literal_sex": "na",
+        "same_literal_treatment": true,
+        "reason": "cohort_sex_missing"
+      },
+      {
+        "id": "633",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "m",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "645",
+        "nutrition_sex": "m",
+        "cohort_literal_sex": "f",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "663",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "m",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "604",
+        "nutrition_sex": "m",
+        "cohort_literal_sex": "na",
+        "same_literal_treatment": true,
+        "reason": "cohort_sex_missing"
+      },
+      {
+        "id": "610",
+        "nutrition_sex": "m",
+        "cohort_literal_sex": "na",
+        "same_literal_treatment": true,
+        "reason": "cohort_sex_missing"
+      },
+      {
+        "id": "616",
+        "nutrition_sex": "m",
+        "cohort_literal_sex": "na",
+        "same_literal_treatment": true,
+        "reason": "cohort_sex_missing"
+      },
+      {
+        "id": "628",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "m",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "634",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "m",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "664",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "m",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "611",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "na",
+        "same_literal_treatment": true,
+        "reason": "cohort_sex_missing"
+      },
+      {
+        "id": "623",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "m",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "629",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "na",
+        "same_literal_treatment": true,
+        "reason": "cohort_sex_missing"
+      },
+      {
+        "id": "641",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "na",
+        "same_literal_treatment": true,
+        "reason": "cohort_sex_missing"
+      },
+      {
+        "id": "630",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "m",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "636",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "m",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "648",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "m",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      },
+      {
+        "id": "666",
+        "nutrition_sex": "f",
+        "cohort_literal_sex": "m",
+        "same_literal_treatment": true,
+        "reason": "observed_sex_disagreement"
+      }
+    ],
+    "permitted_use": "Literal ID/treatment/sex consistency only; no cohort outcomes or family attached to nutrition rows.",
+    "article_subset_description": "Initially 12 larvae per treatment; a separately added cohort is not established."
+  },
+  "identity_summary": {
+    "n": 60,
+    "median_ECI_scale": 0.0999952792829295,
+    "median_ECD_scale": 0.09999245608148141,
+    "median_daily_scale": 1000.0526190154068,
+    "maximum_daily_relative_discrepancy": 0.00100934240631112,
+    "flags": {
+      "ECI": [
+        "645"
+      ],
+      "ECD": [
+        "607",
+        "619",
+        "631",
+        "643",
+        "667",
+        "614",
+        "645",
+        "629",
+        "642"
+      ],
+      "daily_consumption": []
+    }
+  },
+  "row_identity_audit": [
+    {
+      "id": "601",
+      "cell": [
+        "18",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.09998844731977818,
+      "ECD_CON_AD_over_GI": 0.09999567848428836,
+      "DCON_GI_over_DGR_CON": 1000.0693240901214,
+      "duration_from_GI_over_DGR": 10.0,
+      "duration_candidate_from_1000CON_over_DCON": 9.99930680715375,
+      "relative_errors": {
+        "ECI": -0.0001155268022181577,
+        "ECD": -4.3215157116360814e-05,
+        "daily_consumption": 6.932409012150309e-05
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "607",
+      "cell": [
+        "18",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.10000090512540893,
+      "ECD_CON_AD_over_GI": 0.10590079053435113,
+      "DCON_GI_over_DGR_CON": 999.987538756633,
+      "duration_from_GI_over_DGR": 7.999651051208236,
+      "duration_candidate_from_1000CON_over_DCON": 7.999750738049058,
+      "relative_errors": {
+        "ECI": 9.05125408934282e-06,
+        "ECD": 0.0590079053435113,
+        "daily_consumption": -1.2461243367067887e-05
+      },
+      "flags_gt_5pct": [
+        "ECD"
+      ]
+    },
+    {
+      "id": "613",
+      "cell": [
+        "18",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.09995478260869566,
+      "ECD_CON_AD_over_GI": 0.09998941500000001,
+      "DCON_GI_over_DGR_CON": 1000.4733623241458,
+      "duration_from_GI_over_DGR": 9.000195656427314,
+      "duration_candidate_from_1000CON_over_DCON": 8.995937318630297,
+      "relative_errors": {
+        "ECI": -0.00045217391304352983,
+        "ECD": -0.00010584999999996292,
+        "daily_consumption": 0.000473362324145743
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "619",
+      "cell": [
+        "18",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.09999466789667896,
+      "ECD_CON_AD_over_GI": 0.11539428553505533,
+      "DCON_GI_over_DGR_CON": 1000.0987995660014,
+      "duration_from_GI_over_DGR": 12.000442820768296,
+      "duration_candidate_from_1000CON_over_DCON": 11.99925729935478,
+      "relative_errors": {
+        "ECI": -5.332103321042947e-05,
+        "ECD": 0.1539428553505533,
+        "daily_consumption": 9.879956600133966e-05
+      },
+      "flags_gt_5pct": [
+        "ECD"
+      ]
+    },
+    {
+      "id": "625",
+      "cell": [
+        "18",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.10001590827338129,
+      "ECD_CON_AD_over_GI": 0.10001991392985612,
+      "DCON_GI_over_DGR_CON": 999.7936371453137,
+      "duration_from_GI_over_DGR": 8.0,
+      "duration_candidate_from_1000CON_over_DCON": 8.00165124359283,
+      "relative_errors": {
+        "ECI": 0.00015908273381293192,
+        "ECD": 0.00019913929856119061,
+        "daily_consumption": -0.0002063628546863372
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "631",
+      "cell": [
+        "18",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.09997141119221412,
+      "ECD_CON_AD_over_GI": 0.17491125828467155,
+      "DCON_GI_over_DGR_CON": 1000.3164176049991,
+      "duration_from_GI_over_DGR": 9.000328479141576,
+      "duration_candidate_from_1000CON_over_DCON": 8.997481517588756,
+      "relative_errors": {
+        "ECI": -0.0002858880778588979,
+        "ECD": 0.7491125828467153,
+        "daily_consumption": 0.0003164176049990086
+      },
+      "flags_gt_5pct": [
+        "ECD"
+      ]
+    },
+    {
+      "id": "637",
+      "cell": [
+        "18",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.10001031539888683,
+      "ECD_CON_AD_over_GI": 0.100039093135436,
+      "DCON_GI_over_DGR_CON": 999.8840579710142,
+      "duration_from_GI_over_DGR": 7.0,
+      "duration_candidate_from_1000CON_over_DCON": 7.000811688311688,
+      "relative_errors": {
+        "ECI": 0.00010315398886828753,
+        "ECD": 0.00039093135435996906,
+        "daily_consumption": -0.00011594202898579375
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "643",
+      "cell": [
+        "18",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.09994454148471614,
+      "ECD_CON_AD_over_GI": 0.11067774759825326,
+      "DCON_GI_over_DGR_CON": 1000.4866750369576,
+      "duration_from_GI_over_DGR": 7.999534233814626,
+      "duration_candidate_from_1000CON_over_DCON": 7.995642953984496,
+      "relative_errors": {
+        "ECI": -0.0005545851528386825,
+        "ECD": 0.10677747598253262,
+        "daily_consumption": 0.00048667503695765113
+      },
+      "flags_gt_5pct": [
+        "ECD"
+      ]
+    },
+    {
+      "id": "649",
+      "cell": [
+        "18",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.10001426105717368,
+      "ECD_CON_AD_over_GI": 0.10005215249190938,
+      "DCON_GI_over_DGR_CON": 999.9015025041737,
+      "duration_from_GI_over_DGR": 9.0,
+      "duration_candidate_from_1000CON_over_DCON": 9.000886564786848,
+      "relative_errors": {
+        "ECI": 0.00014261057173658997,
+        "ECD": 0.000521524919093741,
+        "daily_consumption": -9.849749582635514e-05
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "655",
+      "cell": [
+        "18",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.10000588235294118,
+      "ECD_CON_AD_over_GI": 0.10128841411764705,
+      "DCON_GI_over_DGR_CON": 999.9597423510465,
+      "duration_from_GI_over_DGR": 10.0,
+      "duration_candidate_from_1000CON_over_DCON": 10.000402592696968,
+      "relative_errors": {
+        "ECI": 5.88235294116668e-05,
+        "ECD": 0.01288414117647041,
+        "daily_consumption": -4.025764895343453e-05
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "661",
+      "cell": [
+        "18",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.09999589066918003,
+      "ECD_CON_AD_over_GI": 0.09997636037700283,
+      "DCON_GI_over_DGR_CON": 1000.066413662239,
+      "duration_from_GI_over_DGR": 10.0,
+      "duration_candidate_from_1000CON_over_DCON": 9.999335907482426,
+      "relative_errors": {
+        "ECI": -4.1093308199680045e-05,
+        "ECD": -0.00023639622997173593,
+        "daily_consumption": 6.641366223902878e-05
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "667",
+      "cell": [
+        "18",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.10001824591573517,
+      "ECD_CON_AD_over_GI": 0.10533700292347377,
+      "DCON_GI_over_DGR_CON": 999.8293590185164,
+      "duration_from_GI_over_DGR": 7.999724858990232,
+      "duration_candidate_from_1000CON_over_DCON": 8.001090172870269,
+      "relative_errors": {
+        "ECI": 0.0001824591573515999,
+        "ECD": 0.05337002923473766,
+        "daily_consumption": -0.0001706409814836718
+      },
+      "flags_gt_5pct": [
+        "ECD"
+      ]
+    },
+    {
+      "id": "608",
+      "cell": [
+        "18",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.09997566666666667,
+      "ECD_CON_AD_over_GI": 0.09992689783333335,
+      "DCON_GI_over_DGR_CON": 1000.2716981132075,
+      "duration_from_GI_over_DGR": 8.0,
+      "duration_candidate_from_1000CON_over_DCON": 7.997827005492847,
+      "relative_errors": {
+        "ECI": -0.00024333333333337315,
+        "ECD": -0.0007310216666666092,
+        "daily_consumption": 0.00027169811320759685
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "614",
+      "cell": [
+        "18",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.10005581132075472,
+      "ECD_CON_AD_over_GI": 0.0907965951509434,
+      "DCON_GI_over_DGR_CON": 999.4548551959114,
+      "duration_from_GI_over_DGR": 8.0,
+      "duration_candidate_from_1000CON_over_DCON": 8.004363537192337,
+      "relative_errors": {
+        "ECI": 0.0005581132075471729,
+        "ECD": -0.09203404849056596,
+        "daily_consumption": -0.0005451448040886264
+      },
+      "flags_gt_5pct": [
+        "ECD"
+      ]
+    },
+    {
+      "id": "626",
+      "cell": [
+        "18",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.09990197384066589,
+      "ECD_CON_AD_over_GI": 0.09985084594530322,
+      "DCON_GI_over_DGR_CON": 1001.0093424063111,
+      "duration_from_GI_over_DGR": 7.00016647244881,
+      "duration_candidate_from_1000CON_over_DCON": 6.9931080319602374,
+      "relative_errors": {
+        "ECI": -0.0009802615933411918,
+        "ECD": -0.0014915405469678733,
+        "daily_consumption": 0.00100934240631112
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "638",
+      "cell": [
+        "18",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.10003138218923932,
+      "ECD_CON_AD_over_GI": 0.10007811272727274,
+      "DCON_GI_over_DGR_CON": 999.6883629191321,
+      "duration_from_GI_over_DGR": 7.0,
+      "duration_candidate_from_1000CON_over_DCON": 7.00218213960169,
+      "relative_errors": {
+        "ECI": 0.00031382189239304026,
+        "ECD": 0.0007811272727273888,
+        "daily_consumption": -0.0003116370808678992
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "644",
+      "cell": [
+        "18",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.09996180943214629,
+      "ECD_CON_AD_over_GI": 0.09994196327237728,
+      "DCON_GI_over_DGR_CON": 1000.383936022114,
+      "duration_from_GI_over_DGR": 6.999932628174897,
+      "duration_candidate_from_1000CON_over_DCON": 6.997246133328715,
+      "relative_errors": {
+        "ECI": -0.0003819056785371311,
+        "ECD": -0.0005803672762272338,
+        "daily_consumption": 0.00038393602211406197
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "650",
+      "cell": [
+        "18",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.1000475486052409,
+      "ECD_CON_AD_over_GI": 0.10001303296703296,
+      "DCON_GI_over_DGR_CON": 999.5324137931036,
+      "duration_from_GI_over_DGR": 7.0,
+      "duration_candidate_from_1000CON_over_DCON": 7.003274634622258,
+      "relative_errors": {
+        "ECI": 0.000475486052408991,
+        "ECD": 0.0001303296703294432,
+        "daily_consumption": -0.0004675862068963532
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "656",
+      "cell": [
+        "18",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.10002886345053147,
+      "ECD_CON_AD_over_GI": 0.10001973226492232,
+      "DCON_GI_over_DGR_CON": 999.725272150987,
+      "duration_from_GI_over_DGR": 8.999926411067776,
+      "duration_candidate_from_1000CON_over_DCON": 9.002399620951595,
+      "relative_errors": {
+        "ECI": 0.0002886345053145778,
+        "ECD": 0.00019732264922311948,
+        "daily_consumption": -0.00027472784901294567
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "662",
+      "cell": [
+        "18",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.09995617816091955,
+      "ECD_CON_AD_over_GI": 0.09991308139367816,
+      "DCON_GI_over_DGR_CON": 1000.4467532467532,
+      "duration_from_GI_over_DGR": 8.0,
+      "duration_candidate_from_1000CON_over_DCON": 7.996427570020666,
+      "relative_errors": {
+        "ECI": -0.0004382183908046011,
+        "ECD": -0.0008691860632183968,
+        "daily_consumption": 0.0004467532467531399
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "668",
+      "cell": [
+        "18",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.10005078585461691,
+      "ECD_CON_AD_over_GI": 0.1000727804518664,
+      "DCON_GI_over_DGR_CON": 999.4834022309062,
+      "duration_from_GI_over_DGR": 6.99993123839648,
+      "duration_candidate_from_1000CON_over_DCON": 7.003549256318033,
+      "relative_errors": {
+        "ECI": 0.0005078585461690821,
+        "ECD": 0.0007278045186640547,
+        "daily_consumption": -0.0005165977690937407
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "609",
+      "cell": [
+        "18",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.09993652173913045,
+      "ECD_CON_AD_over_GI": 0.09998070260869567,
+      "DCON_GI_over_DGR_CON": 1000.6245210727967,
+      "duration_from_GI_over_DGR": 6.999999999999999,
+      "duration_candidate_from_1000CON_over_DCON": 6.99563108097242,
+      "relative_errors": {
+        "ECI": -0.0006347826086955388,
+        "ECD": -0.00019297391304340383,
+        "daily_consumption": 0.0006245210727966466
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "615",
+      "cell": [
+        "18",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.10000314000000002,
+      "ECD_CON_AD_over_GI": 0.100054152,
+      "DCON_GI_over_DGR_CON": 999.9633027522934,
+      "duration_from_GI_over_DGR": 8.0,
+      "duration_candidate_from_1000CON_over_DCON": 8.00029358875555,
+      "relative_errors": {
+        "ECI": 3.140000000012577e-05,
+        "ECD": 0.000541519999999851,
+        "daily_consumption": -3.669724770660743e-05
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "621",
+      "cell": [
+        "18",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.09997881904761903,
+      "ECD_CON_AD_over_GI": 0.10002909516190477,
+      "DCON_GI_over_DGR_CON": 1000.2112676056338,
+      "duration_from_GI_over_DGR": 7.0,
+      "duration_candidate_from_1000CON_over_DCON": 6.998521439132578,
+      "relative_errors": {
+        "ECI": -0.00021180952380972506,
+        "ECD": 0.00029095161904768574,
+        "daily_consumption": 0.00021126760563383584
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "627",
+      "cell": [
+        "18",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.09995018691588785,
+      "ECD_CON_AD_over_GI": 0.09998093397196262,
+      "DCON_GI_over_DGR_CON": 1000.453002882595,
+      "duration_from_GI_over_DGR": 5.9998598163594306,
+      "duration_candidate_from_1000CON_over_DCON": 5.997143093250854,
+      "relative_errors": {
+        "ECI": -0.0004981308411216023,
+        "ECD": -0.00019066028037384442,
+        "daily_consumption": 0.00045300288259508825
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "633",
+      "cell": [
+        "18",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.10000064102564105,
+      "ECD_CON_AD_over_GI": 0.09996589115384616,
+      "DCON_GI_over_DGR_CON": 999.9944212461262,
+      "duration_from_GI_over_DGR": 9.000203624516391,
+      "duration_candidate_from_1000CON_over_DCON": 9.000253834717338,
+      "relative_errors": {
+        "ECI": 6.410256410349646e-06,
+        "ECD": -0.0003410884615384635,
+        "daily_consumption": -5.578753873858311e-06
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "639",
+      "cell": [
+        "18",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.10001884816753927,
+      "ECD_CON_AD_over_GI": 0.10007091319371728,
+      "DCON_GI_over_DGR_CON": 999.7981744463226,
+      "duration_from_GI_over_DGR": 5.99987434818119,
+      "duration_candidate_from_1000CON_over_DCON": 6.001085520589048,
+      "relative_errors": {
+        "ECI": 0.0001884816753925378,
+        "ECD": 0.0007091319371725913,
+        "daily_consumption": -0.00020182555367742605
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "645",
+      "cell": [
+        "18",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.049633538611925716,
+      "ECD_CON_AD_over_GI": 0.04962572762463343,
+      "DCON_GI_over_DGR_CON": 999.946737683089,
+      "duration_from_GI_over_DGR": 6.0,
+      "duration_candidate_from_1000CON_over_DCON": 6.000319590923618,
+      "relative_errors": {
+        "ECI": -0.5036646138807428,
+        "ECD": -0.5037427237536658,
+        "daily_consumption": -5.32623169109403e-05
+      },
+      "flags_gt_5pct": [
+        "ECI",
+        "ECD"
+      ]
+    },
+    {
+      "id": "657",
+      "cell": [
+        "18",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.09995435331230286,
+      "ECD_CON_AD_over_GI": 0.09995959059936907,
+      "DCON_GI_over_DGR_CON": 1000.4248472121119,
+      "duration_from_GI_over_DGR": 7.9996635262449525,
+      "duration_candidate_from_1000CON_over_DCON": 7.9962663347853145,
+      "relative_errors": {
+        "ECI": -0.0004564668769714286,
+        "ECD": -0.00040409400630936343,
+        "daily_consumption": 0.0004248472121120006
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "663",
+      "cell": [
+        "18",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.0999713913751017,
+      "ECD_CON_AD_over_GI": 0.09992374239218875,
+      "DCON_GI_over_DGR_CON": 1000.2707712114386,
+      "duration_from_GI_over_DGR": 8.999707088459285,
+      "duration_candidate_from_1000CON_over_DCON": 8.9972708865217,
+      "relative_errors": {
+        "ECI": -0.0002860862489829641,
+        "ECD": -0.0007625760781125868,
+        "daily_consumption": 0.00027077121143870286
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "669",
+      "cell": [
+        "18",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.09995276363636366,
+      "ECD_CON_AD_over_GI": 0.09992046560000001,
+      "DCON_GI_over_DGR_CON": 1000.4999505648442,
+      "duration_from_GI_over_DGR": 7.000127275041364,
+      "duration_candidate_from_1000CON_over_DCON": 6.996629306267689,
+      "relative_errors": {
+        "ECI": -0.0004723636363634931,
+        "ECD": -0.0007953439999999201,
+        "daily_consumption": 0.0004999505648441982
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "604",
+      "cell": [
+        "25",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.10000165170556552,
+      "ECD_CON_AD_over_GI": 0.0999673129443447,
+      "DCON_GI_over_DGR_CON": 1000.0230753745685,
+      "duration_from_GI_over_DGR": 7.000125675505845,
+      "duration_candidate_from_1000CON_over_DCON": 6.999964148711146,
+      "relative_errors": {
+        "ECI": 1.6517055655196344e-05,
+        "ECD": -0.000326870556553005,
+        "daily_consumption": 2.3075374568470863e-05
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "610",
+      "cell": [
+        "25",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.10002517073170732,
+      "ECD_CON_AD_over_GI": 0.09998707603902439,
+      "DCON_GI_over_DGR_CON": 999.7137270290766,
+      "duration_from_GI_over_DGR": 6.999931707983336,
+      "duration_candidate_from_1000CON_over_DCON": 7.001936173053813,
+      "relative_errors": {
+        "ECI": 0.00025170731707313543,
+        "ECD": -0.0001292396097561932,
+        "daily_consumption": -0.00028627297092342907
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "616",
+      "cell": [
+        "25",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.09995701522842641,
+      "ECD_CON_AD_over_GI": 0.09999462335025382,
+      "DCON_GI_over_DGR_CON": 1000.4589951233904,
+      "duration_from_GI_over_DGR": 9.000365497076023,
+      "duration_candidate_from_1000CON_over_DCON": 8.996236268499914,
+      "relative_errors": {
+        "ECI": -0.0004298477157359537,
+        "ECD": -5.376649746191564e-05,
+        "daily_consumption": 0.0004589951233904266
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "622",
+      "cell": [
+        "25",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.10005117948717948,
+      "ECD_CON_AD_over_GI": 0.100098768,
+      "DCON_GI_over_DGR_CON": 999.4794520547945,
+      "duration_from_GI_over_DGR": 8.0,
+      "duration_candidate_from_1000CON_over_DCON": 8.004166552451961,
+      "relative_errors": {
+        "ECI": 0.0005117948717947574,
+        "ECD": 0.0009876799999999353,
+        "daily_consumption": -0.0005205479452055073
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "628",
+      "cell": [
+        "25",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.0999916,
+      "ECD_CON_AD_over_GI": 0.10000419913846154,
+      "DCON_GI_over_DGR_CON": 1000.1467474878708,
+      "duration_from_GI_over_DGR": 9.000276931597895,
+      "duration_candidate_from_1000CON_over_DCON": 8.998956357358994,
+      "relative_errors": {
+        "ECI": -8.400000000008401e-05,
+        "ECD": 4.199138461524754e-05,
+        "daily_consumption": 0.00014674748787091296
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "634",
+      "cell": [
+        "25",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.10001466555183947,
+      "ECD_CON_AD_over_GI": 0.09999028881270902,
+      "DCON_GI_over_DGR_CON": 999.8576651526207,
+      "duration_from_GI_over_DGR": 8.999924749793061,
+      "duration_candidate_from_1000CON_over_DCON": 9.001205935066059,
+      "relative_errors": {
+        "ECI": 0.00014665551839465607,
+        "ECD": -9.711187290983858e-05,
+        "daily_consumption": -0.00014233484737924407
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "640",
+      "cell": [
+        "25",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.09998168706293704,
+      "ECD_CON_AD_over_GI": 0.09992814270104894,
+      "DCON_GI_over_DGR_CON": 1000.1484713737805,
+      "duration_from_GI_over_DGR": 6.999938811723674,
+      "duration_candidate_from_1000CON_over_DCON": 6.998899675473905,
+      "relative_errors": {
+        "ECI": -0.00018312937062958667,
+        "ECD": -0.000718572989510613,
+        "daily_consumption": 0.0001484713737804899
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "646",
+      "cell": [
+        "25",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.10001261343012705,
+      "ECD_CON_AD_over_GI": 0.09999499724137931,
+      "DCON_GI_over_DGR_CON": 999.8353601496726,
+      "duration_from_GI_over_DGR": 8.0,
+      "duration_candidate_from_1000CON_over_DCON": 8.001317335688569,
+      "relative_errors": {
+        "ECI": 0.00012613430127039749,
+        "ECD": -5.002758620697989e-05,
+        "daily_consumption": -0.00016463985032733053
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "652",
+      "cell": [
+        "25",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.10000115044247788,
+      "ECD_CON_AD_over_GI": 0.10003469522123895,
+      "DCON_GI_over_DGR_CON": 999.9236833208448,
+      "duration_from_GI_over_DGR": 6.999793516415445,
+      "duration_candidate_from_1000CON_over_DCON": 7.000327758182947,
+      "relative_errors": {
+        "ECI": 1.1504424778818745e-05,
+        "ECD": 0.0003469522123893398,
+        "daily_consumption": -7.631667915519724e-05
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "664",
+      "cell": [
+        "25",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.10002075313807532,
+      "ECD_CON_AD_over_GI": 0.10001613506276152,
+      "DCON_GI_over_DGR_CON": 999.772271867328,
+      "duration_from_GI_over_DGR": 8.999849374905859,
+      "duration_candidate_from_1000CON_over_DCON": 9.001899360637758,
+      "relative_errors": {
+        "ECI": 0.00020753138075302324,
+        "ECD": 0.0001613506276152421,
+        "daily_consumption": -0.00022772813267202263
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "670",
+      "cell": [
+        "25",
+        "low"
+      ],
+      "ECI_CON_over_GI": 0.10000825997952917,
+      "ECD_CON_AD_over_GI": 0.10002558848515863,
+      "DCON_GI_over_DGR_CON": 999.9412948581402,
+      "duration_from_GI_over_DGR": 7.000071648635093,
+      "duration_candidate_from_1000CON_over_DCON": 7.000482612959974,
+      "relative_errors": {
+        "ECI": 8.259979529157135e-05,
+        "ECD": 0.000255884851586341,
+        "daily_consumption": -5.870514185979392e-05
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "611",
+      "cell": [
+        "25",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.09994681175190424,
+      "ECD_CON_AD_over_GI": 0.09997652428726876,
+      "DCON_GI_over_DGR_CON": 1000.5114004299803,
+      "duration_from_GI_over_DGR": 6.99977149821007,
+      "duration_candidate_from_1000CON_over_DCON": 6.996193641773441,
+      "relative_errors": {
+        "ECI": -0.0005318824809575906,
+        "ECD": -0.00023475712731246823,
+        "daily_consumption": 0.0005114004299802133
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "623",
+      "cell": [
+        "25",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.10000758017492711,
+      "ECD_CON_AD_over_GI": 0.10005984419825073,
+      "DCON_GI_over_DGR_CON": 999.882797690469,
+      "duration_from_GI_over_DGR": 10.999759480477831,
+      "duration_candidate_from_1000CON_over_DCON": 11.00104882880783,
+      "relative_errors": {
+        "ECI": 7.580174927102057e-05,
+        "ECD": 0.0005984419825071363,
+        "daily_consumption": -0.00011720230953093935
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "629",
+      "cell": [
+        "25",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.10001664031620552,
+      "ECD_CON_AD_over_GI": 0.07694630716205533,
+      "DCON_GI_over_DGR_CON": 999.7878501887852,
+      "duration_from_GI_over_DGR": 7.999747043571745,
+      "duration_candidate_from_1000CON_over_DCON": 8.00144454852216,
+      "relative_errors": {
+        "ECI": 0.00016640316205518424,
+        "ECD": -0.23053692837944673,
+        "daily_consumption": -0.00021214981121475684
+      },
+      "flags_gt_5pct": [
+        "ECD"
+      ]
+    },
+    {
+      "id": "635",
+      "cell": [
+        "25",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.09999669740150878,
+      "ECD_CON_AD_over_GI": 0.09998922907795474,
+      "DCON_GI_over_DGR_CON": 1000.0388243685745,
+      "duration_from_GI_over_DGR": 6.999941324884117,
+      "duration_candidate_from_1000CON_over_DCON": 6.999669567132944,
+      "relative_errors": {
+        "ECI": -3.30259849122827e-05,
+        "ECD": -0.00010770922045266751,
+        "daily_consumption": 3.8824368574497115e-05
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "641",
+      "cell": [
+        "25",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.09991776315789473,
+      "ECD_CON_AD_over_GI": 0.0999603947368421,
+      "DCON_GI_over_DGR_CON": 1000.8000000000001,
+      "duration_from_GI_over_DGR": 8.0,
+      "duration_candidate_from_1000CON_over_DCON": 7.993605115907274,
+      "relative_errors": {
+        "ECI": -0.000822368421052766,
+        "ECD": -0.0003960526315790469,
+        "daily_consumption": 0.0008000000000001339
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "647",
+      "cell": [
+        "25",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.10003620689655174,
+      "ECD_CON_AD_over_GI": 0.10006660758620689,
+      "DCON_GI_over_DGR_CON": 999.635294117647,
+      "duration_from_GI_over_DGR": 9.0,
+      "duration_candidate_from_1000CON_over_DCON": 9.003283550471348,
+      "relative_errors": {
+        "ECI": 0.0003620689655172704,
+        "ECD": 0.0006660758620689045,
+        "daily_consumption": -0.00036470588235293366
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "659",
+      "cell": [
+        "25",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.09997026798307476,
+      "ECD_CON_AD_over_GI": 0.09993272970380818,
+      "DCON_GI_over_DGR_CON": 1000.2769927898893,
+      "duration_from_GI_over_DGR": 7.00004936565138,
+      "duration_candidate_from_1000CON_over_DCON": 6.998110939378327,
+      "relative_errors": {
+        "ECI": -0.0002973201692524352,
+        "ECD": -0.0006727029619182368,
+        "daily_consumption": 0.00027699278988935205
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "665",
+      "cell": [
+        "25",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.09996692371475956,
+      "ECD_CON_AD_over_GI": 0.10001753666666668,
+      "DCON_GI_over_DGR_CON": 1000.3126593033135,
+      "duration_from_GI_over_DGR": 8.0,
+      "duration_candidate_from_1000CON_over_DCON": 7.997499507375774,
+      "relative_errors": {
+        "ECI": -0.0003307628524045203,
+        "ECD": 0.00017536666666684297,
+        "daily_consumption": 0.00031265930331336733
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "671",
+      "cell": [
+        "25",
+        "mid"
+      ],
+      "ECI_CON_over_GI": 0.0999650122850123,
+      "ECD_CON_AD_over_GI": 0.09997322473382475,
+      "DCON_GI_over_DGR_CON": 1000.3210200643306,
+      "duration_from_GI_over_DGR": 7.9997379283233965,
+      "duration_candidate_from_1000CON_over_DCON": 7.997170676078499,
+      "relative_errors": {
+        "ECI": -0.00034987714987710916,
+        "ECD": -0.0002677526617524961,
+        "daily_consumption": 0.0003210200643306571
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "612",
+      "cell": [
+        "25",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.09996640332640333,
+      "ECD_CON_AD_over_GI": 0.0999772913097713,
+      "DCON_GI_over_DGR_CON": 1000.3734763567996,
+      "duration_from_GI_over_DGR": 6.0001247427181434,
+      "duration_candidate_from_1000CON_over_DCON": 5.9978846746013685,
+      "relative_errors": {
+        "ECI": -0.00033596673596669735,
+        "ECD": -0.00022708690228701034,
+        "daily_consumption": 0.0003734763567997401
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "618",
+      "cell": [
+        "25",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.09999411206896551,
+      "ECD_CON_AD_over_GI": 0.09994769014655172,
+      "DCON_GI_over_DGR_CON": 1000.0746962725278,
+      "duration_from_GI_over_DGR": 7.000181039164805,
+      "duration_candidate_from_1000CON_over_DCON": 6.999658190788985,
+      "relative_errors": {
+        "ECI": -5.8879310344983615e-05,
+        "ECD": -0.0005230985344828465,
+        "daily_consumption": 7.469627252776334e-05
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "624",
+      "cell": [
+        "25",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.10004154343807764,
+      "ECD_CON_AD_over_GI": 0.1000502453327172,
+      "DCON_GI_over_DGR_CON": 999.586391081591,
+      "duration_from_GI_over_DGR": 6.00011090778018,
+      "duration_candidate_from_1000CON_over_DCON": 6.002593634040805,
+      "relative_errors": {
+        "ECI": 0.0004154343807762917,
+        "ECD": 0.0005024533271718035,
+        "daily_consumption": -0.00041360891840891423
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "630",
+      "cell": [
+        "25",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.10003889923793395,
+      "ECD_CON_AD_over_GI": 0.10006224885690093,
+      "DCON_GI_over_DGR_CON": 999.6268726387012,
+      "duration_from_GI_over_DGR": 7.0001778199276865,
+      "duration_candidate_from_1000CON_over_DCON": 7.002790752762993,
+      "relative_errors": {
+        "ECI": 0.00038899237933942565,
+        "ECD": 0.0006224885690091497,
+        "daily_consumption": -0.0003731273612987973
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "636",
+      "cell": [
+        "25",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.09998519337016577,
+      "ECD_CON_AD_over_GI": 0.0999843129281768,
+      "DCON_GI_over_DGR_CON": 1000.1566265060242,
+      "duration_from_GI_over_DGR": 8.0,
+      "duration_candidate_from_1000CON_over_DCON": 7.998747184175972,
+      "relative_errors": {
+        "ECI": -0.00014806629834229756,
+        "ECD": -0.00015687071823200505,
+        "daily_consumption": 0.00015662650602421557
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "642",
+      "cell": [
+        "25",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.10000263409961685,
+      "ECD_CON_AD_over_GI": 0.09065110938697317,
+      "DCON_GI_over_DGR_CON": 1000.0221095411976,
+      "duration_from_GI_over_DGR": 7.000134102185866,
+      "duration_candidate_from_1000CON_over_DCON": 6.999979335854359,
+      "relative_errors": {
+        "ECI": 2.6340996168494613e-05,
+        "ECD": -0.09348890613026839,
+        "daily_consumption": 2.210954119763464e-05
+      },
+      "flags_gt_5pct": [
+        "ECD"
+      ]
+    },
+    {
+      "id": "648",
+      "cell": [
+        "25",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.09995425837320573,
+      "ECD_CON_AD_over_GI": 0.09995912514012303,
+      "DCON_GI_over_DGR_CON": 1000.4209232735994,
+      "duration_from_GI_over_DGR": 8.999753937007874,
+      "duration_candidate_from_1000CON_over_DCON": 8.995967324992245,
+      "relative_errors": {
+        "ECI": -0.00045741626794271184,
+        "ECD": -0.0004087485987697148,
+        "daily_consumption": 0.0004209232735994384
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "660",
+      "cell": [
+        "25",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.09998009650180939,
+      "ECD_CON_AD_over_GI": 0.0999392144752714,
+      "DCON_GI_over_DGR_CON": 1000.2145863230755,
+      "duration_from_GI_over_DGR": 9.000108565845185,
+      "duration_candidate_from_1000CON_over_DCON": 8.998177679982458,
+      "relative_errors": {
+        "ECI": -0.0001990349819060988,
+        "ECD": -0.0006078552472860155,
+        "daily_consumption": 0.0002145863230755829
+      },
+      "flags_gt_5pct": []
+    },
+    {
+      "id": "666",
+      "cell": [
+        "25",
+        "high"
+      ],
+      "ECI_CON_over_GI": 0.09998560456273764,
+      "ECD_CON_AD_over_GI": 0.10000570600760458,
+      "DCON_GI_over_DGR_CON": 1000.0888963325987,
+      "duration_from_GI_over_DGR": 9.000068441585107,
+      "duration_candidate_from_1000CON_over_DCON": 8.999268439624753,
+      "relative_errors": {
+        "ECI": -0.00014395437262360034,
+        "ECD": 5.706007604566743e-05,
+        "daily_consumption": 8.88963325986758e-05
+      },
+      "flags_gt_5pct": []
+    }
+  ],
+  "sensitivity": {
+    "all_recorded_rows": {
+      "excluded_ids": [],
+      "n": 60,
+      "contrasts": {
+        "18:mid-low": {
+          "record_equal": {
+            "n": [
+              9,
+              12
+            ],
+            "sex_counts": [
+              {
+                "f": 4,
+                "m": 5
+              },
+              {
+                "f": 6,
+                "m": 6
+              }
+            ],
+            "means": [
+              {
+                "gain": 111.48888888888888,
+                "intake": 0.5762222222222222,
+                "ratio_of_means": 193.48245275742383,
+                "mean_individual_ratio": 197.18780095793244
+              },
+              {
+                "gain": 100.21666666666665,
+                "intake": 0.9766666666666667,
+                "ratio_of_means": 102.61092150170647,
+                "mean_individual_ratio": 110.8036324993392
+              }
+            ],
+            "logRR": {
+              "gain": 0.10659042589646518,
+              "intake": -0.5276520245806131,
+              "ratio_of_means": 0.6342424504770783,
+              "mean_individual_ratio": 0.5763970209211015
+            },
+            "percent_change": {
+              "gain": 11.247851876489822,
+              "intake": -41.001137656427765,
+              "ratio_of_means": 88.55931700623711,
+              "mean_individual_ratio": 77.96149504314165
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -1.2988412826731244,
+                25.304204400460595
+              ],
+              "intake": [
+                -50.90469440506963,
+                -27.502218716102945
+              ],
+              "ratio_of_means": [
+                59.89717539909982,
+                116.6746791879465
+              ],
+              "mean_individual_ratio": [
+                43.560172733742554,
+                116.63708153212924
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              83.31500207656866,
+              97.37048158521272
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              9,
+              12
+            ],
+            "sex_counts": [
+              {
+                "f": 4,
+                "m": 5
+              },
+              {
+                "f": 6,
+                "m": 6
+              }
+            ],
+            "means": [
+              {
+                "gain": 112.5275,
+                "intake": 0.5805,
+                "ratio_of_means": 193.8458225667528,
+                "mean_individual_ratio": 197.35436084676178
+              },
+              {
+                "gain": 100.21666666666667,
+                "intake": 0.9766666666666667,
+                "ratio_of_means": 102.61092150170649,
+                "mean_individual_ratio": 110.80363249933922
+              }
+            ],
+            "logRR": {
+              "gain": 0.11586312739977597,
+              "intake": -0.520255612205057,
+              "ratio_of_means": 0.6361187396048329,
+              "mean_individual_ratio": 0.5772413408181799
+            },
+            "percent_change": {
+              "gain": 12.284217528687847,
+              "intake": -40.56313993174061,
+              "ratio_of_means": 88.91344091820575,
+              "mean_individual_ratio": 78.11181492442381
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                2.4632265246084195,
+                23.31462107680531
+              ],
+              "intake": [
+                -49.53629828580457,
+                -28.890096857086377
+              ],
+              "ratio_of_means": [
+                62.78956580279416,
+                116.71713767495034
+              ],
+              "mean_individual_ratio": [
+                47.64123483314495,
+                115.88846432806025
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              82.22383722719826,
+              97.68963317691774
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        },
+        "18:high-mid": {
+          "record_equal": {
+            "n": [
+              10,
+              9
+            ],
+            "sex_counts": [
+              {
+                "m": 6,
+                "f": 4
+              },
+              {
+                "f": 4,
+                "m": 5
+              }
+            ],
+            "means": [
+              {
+                "gain": 104.55999999999999,
+                "intake": 0.7555,
+                "ratio_of_means": 138.39841164791528,
+                "mean_individual_ratio": 145.8989193528878
+              },
+              {
+                "gain": 111.48888888888888,
+                "intake": 0.5762222222222222,
+                "ratio_of_means": 193.48245275742383,
+                "mean_individual_ratio": 197.18780095793244
+              }
+            ],
+            "logRR": {
+              "gain": -0.06416386539796669,
+              "intake": 0.270886392950404,
+              "ratio_of_means": -0.3350502583483706,
+              "mean_individual_ratio": -0.3012425302513236
+            },
+            "percent_change": {
+              "gain": -6.21486944389077,
+              "intake": 31.112610875433866,
+              "ratio_of_means": -28.469786445476508,
+              "mean_individual_ratio": -26.010169673724636
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -16.31830537070016,
+                5.619991564740601
+              ],
+              "intake": [
+                4.121082343780391,
+                63.09672230042227
+              ],
+              "ratio_of_means": [
+                -38.132837664465235,
+                -16.40504733321373
+              ],
+              "mean_individual_ratio": [
+                -36.44173841456904,
+                -14.316753034304153
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              -30.421886895561233,
+              -25.26490073124201
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              10,
+              9
+            ],
+            "sex_counts": [
+              {
+                "m": 6,
+                "f": 4
+              },
+              {
+                "f": 4,
+                "m": 5
+              }
+            ],
+            "means": [
+              {
+                "gain": 106.11666666666667,
+                "intake": 0.7796666666666667,
+                "ratio_of_means": 136.1051731509192,
+                "mean_individual_ratio": 143.8869818203703
+              },
+              {
+                "gain": 112.5275,
+                "intake": 0.5805,
+                "ratio_of_means": 193.8458225667528,
+                "mean_individual_ratio": 197.35436084676178
+              }
+            ],
+            "logRR": {
+              "gain": -0.05865851842231928,
+              "intake": 0.2949766767781232,
+              "ratio_of_means": -0.3536351952004424,
+              "mean_individual_ratio": -0.3159727559324927
+            },
+            "percent_change": {
+              "gain": -5.697125887745957,
+              "intake": 34.30950330175138,
+              "ratio_of_means": -29.78689385784933,
+              "mean_individual_ratio": -27.092068701692828
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -14.552889405513113,
+                4.078858957913378
+              ],
+              "intake": [
+                7.607883246135083,
+                64.14231145065294
+              ],
+              "ratio_of_means": [
+                -38.82349799166877,
+                -17.785840909916317
+              ],
+              "mean_individual_ratio": [
+                -37.13583381842949,
+                -15.522170881085506
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              -33.52994946199836,
+              -26.499119619622924
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        },
+        "18:high-low": {
+          "record_equal": {
+            "n": [
+              10,
+              12
+            ],
+            "sex_counts": [
+              {
+                "m": 6,
+                "f": 4
+              },
+              {
+                "f": 6,
+                "m": 6
+              }
+            ],
+            "means": [
+              {
+                "gain": 104.55999999999999,
+                "intake": 0.7555,
+                "ratio_of_means": 138.39841164791528,
+                "mean_individual_ratio": 145.8989193528878
+              },
+              {
+                "gain": 100.21666666666665,
+                "intake": 0.9766666666666667,
+                "ratio_of_means": 102.61092150170647,
+                "mean_individual_ratio": 110.8036324993392
+              }
+            ],
+            "logRR": {
+              "gain": 0.04242656049849843,
+              "intake": -0.25676563163020916,
+              "ratio_of_means": 0.29919219212870773,
+              "mean_individual_ratio": 0.2751544906697778
+            },
+            "percent_change": {
+              "gain": 4.333943123232986,
+              "intake": -22.64505119453926,
+              "ratio_of_means": 34.876882131512346,
+              "mean_individual_ratio": 31.67340822852345
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -6.3572241183162514,
+                17.373246024321798
+              ],
+              "intake": [
+                -39.080713947243716,
+                -0.21017699115043476
+              ],
+              "ratio_of_means": [
+                13.159259621264518,
+                59.642502100476506
+              ],
+              "mean_individual_ratio": [
+                5.430424064976536,
+                62.78364993071672
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              31.196014855556903,
+              41.17952697149412
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              10,
+              12
+            ],
+            "sex_counts": [
+              {
+                "m": 6,
+                "f": 4
+              },
+              {
+                "f": 6,
+                "m": 6
+              }
+            ],
+            "means": [
+              {
+                "gain": 106.11666666666667,
+                "intake": 0.7796666666666667,
+                "ratio_of_means": 136.1051731509192,
+                "mean_individual_ratio": 143.8869818203703
+              },
+              {
+                "gain": 100.21666666666667,
+                "intake": 0.9766666666666667,
+                "ratio_of_means": 102.61092150170649,
+                "mean_individual_ratio": 110.80363249933922
+              }
+            ],
+            "logRR": {
+              "gain": 0.05720460897745681,
+              "intake": -0.22527893542693395,
+              "ratio_of_means": 0.2824835444043906,
+              "mean_individual_ratio": 0.2612685848856872
+            },
+            "percent_change": {
+              "gain": 5.887244304007999,
+              "intake": -20.170648464163822,
+              "ratio_of_means": 32.64199478868892,
+              "mean_individual_ratio": 29.857639659266933
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -4.443554843875097,
+                17.049399198931916
+              ],
+              "intake": [
+                -36.51817116060961,
+                -0.550431419220454
+              ],
+              "ratio_of_means": [
+                12.134937913682386,
+                57.774518857836995
+              ],
+              "mean_individual_ratio": [
+                5.440429853947193,
+                60.49310514823123
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              25.57085965140924,
+              38.85304223174475
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        },
+        "25:mid-low": {
+          "record_equal": {
+            "n": [
+              9,
+              11
+            ],
+            "sex_counts": [
+              {
+                "f": 7,
+                "m": 2
+              },
+              {
+                "m": 7,
+                "f": 4
+              }
+            ],
+            "means": [
+              {
+                "gain": 121.8111111111111,
+                "intake": 0.9166666666666666,
+                "ratio_of_means": 132.88484848484848,
+                "mean_individual_ratio": 146.9014990386252
+              },
+              {
+                "gain": 108.18181818181819,
+                "intake": 1.1181818181818182,
+                "ratio_of_means": 96.7479674796748,
+                "mean_individual_ratio": 101.7165591338165
+              }
+            ],
+            "logRR": {
+              "gain": 0.11865826203707035,
+              "intake": -0.19871536656963107,
+              "ratio_of_means": 0.3173736286067013,
+              "mean_individual_ratio": 0.367572174469665
+            },
+            "percent_change": {
+              "gain": 12.598506069094295,
+              "intake": -18.02168021680217,
+              "ratio_of_means": 37.351566080977825,
+              "mean_individual_ratio": 44.422403087155324
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                2.17296113847838,
+                22.43362449191386
+              ],
+              "intake": [
+                -37.76967110052279,
+                3.5438150676161406
+              ],
+              "ratio_of_means": [
+                10.292660773194218,
+                73.96069220479656
+              ],
+              "mean_individual_ratio": [
+                12.821922847315136,
+                82.57619330080323
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              31.176147382029733,
+              44.69699615051637
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              9,
+              11
+            ],
+            "sex_counts": [
+              {
+                "f": 7,
+                "m": 2
+              },
+              {
+                "m": 7,
+                "f": 4
+              }
+            ],
+            "means": [
+              {
+                "gain": 124.93214285714286,
+                "intake": 1.0491071428571428,
+                "ratio_of_means": 119.08425531914895,
+                "mean_individual_ratio": 130.61621924084216
+              },
+              {
+                "gain": 108.48035714285714,
+                "intake": 1.1731607142857143,
+                "ratio_of_means": 92.46845365846234,
+                "mean_individual_ratio": 97.03589011549715
+              }
+            ],
+            "logRR": {
+              "gain": 0.14120161632639,
+              "intake": -0.11176210932329447,
+              "ratio_of_means": 0.2529637256496845,
+              "mean_individual_ratio": 0.29718248807638076
+            },
+            "percent_change": {
+              "gain": 15.16568173961712,
+              "intake": -10.574303240635041,
+              "ratio_of_means": 28.78365605527875,
+              "mean_individual_ratio": 34.606091710372276
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                4.8105094036480445,
+                25.664628700968596
+              ],
+              "intake": [
+                -19.934412908468268,
+                -0.8559791255648097
+              ],
+              "ratio_of_means": [
+                13.496972287215737,
+                46.69870351096941
+              ],
+              "mean_individual_ratio": [
+                15.162260171791209,
+                57.70023123059151
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              23.960044513768032,
+              33.531995404254864
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        },
+        "25:high-mid": {
+          "record_equal": {
+            "n": [
+              9,
+              9
+            ],
+            "sex_counts": [
+              {
+                "m": 4,
+                "f": 5
+              },
+              {
+                "f": 7,
+                "m": 2
+              }
+            ],
+            "means": [
+              {
+                "gain": 121.67777777777776,
+                "intake": 0.9695555555555556,
+                "ratio_of_means": 125.49851019940405,
+                "mean_individual_ratio": 144.47170441599974
+              },
+              {
+                "gain": 121.8111111111111,
+                "intake": 0.9166666666666666,
+                "ratio_of_means": 132.88484848484848,
+                "mean_individual_ratio": 146.9014990386252
+              }
+            ],
+            "logRR": {
+              "gain": -0.0010951903987809187,
+              "intake": 0.05609387435482834,
+              "ratio_of_means": -0.057189064753609305,
+              "mean_individual_ratio": -0.016678616423775258
+            },
+            "percent_change": {
+              "gain": -0.10945908966524254,
+              "intake": 5.76969696969698,
+              "ratio_of_means": -5.558450319704145,
+              "mean_individual_ratio": -1.6540298353160954
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -12.471375726616172,
+                15.153519130845527
+              ],
+              "intake": [
+                -25.14316585629389,
+                49.36157864190365
+              ],
+              "ratio_of_means": [
+                -29.295500038346844,
+                26.219988593714906
+              ],
+              "mean_individual_ratio": [
+                -29.3012096097348,
+                33.622641050288095
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              -10.744598606634192,
+              2.8128603799493668
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              9,
+              9
+            ],
+            "sex_counts": [
+              {
+                "m": 4,
+                "f": 5
+              },
+              {
+                "f": 7,
+                "m": 2
+              }
+            ],
+            "means": [
+              {
+                "gain": 120.13,
+                "intake": 0.952825,
+                "ratio_of_means": 126.07771626479153,
+                "mean_individual_ratio": 146.3691974627025
+              },
+              {
+                "gain": 124.93214285714286,
+                "intake": 1.0491071428571428,
+                "ratio_of_means": 119.08425531914895,
+                "mean_individual_ratio": 130.61621924084216
+              }
+            ],
+            "logRR": {
+              "gain": -0.03919624302587426,
+              "intake": -0.09626348511930823,
+              "ratio_of_means": 0.05706724209343397,
+              "mean_individual_ratio": 0.11386878020823514
+            },
+            "percent_change": {
+              "gain": -3.843800920499707,
+              "intake": -9.17753191489361,
+              "ratio_of_means": 5.872699902182643,
+              "mean_individual_ratio": 12.060506967219386
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -13.7108901968515,
+                7.159107188905756
+              ],
+              "intake": [
+                -31.36500239054708,
+                16.64172456796722
+              ],
+              "ratio_of_means": [
+                -17.194544466067075,
+                37.936208021755704
+              ],
+              "mean_individual_ratio": [
+                -17.851970471112644,
+                44.561781519248235
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              -1.2864216989171284,
+              17.49747618972508
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        },
+        "25:high-low": {
+          "record_equal": {
+            "n": [
+              9,
+              11
+            ],
+            "sex_counts": [
+              {
+                "m": 4,
+                "f": 5
+              },
+              {
+                "m": 7,
+                "f": 4
+              }
+            ],
+            "means": [
+              {
+                "gain": 121.67777777777776,
+                "intake": 0.9695555555555556,
+                "ratio_of_means": 125.49851019940405,
+                "mean_individual_ratio": 144.47170441599974
+              },
+              {
+                "gain": 108.18181818181819,
+                "intake": 1.1181818181818182,
+                "ratio_of_means": 96.7479674796748,
+                "mean_individual_ratio": 101.7165591338165
+              }
+            ],
+            "logRR": {
+              "gain": 0.1175630716382894,
+              "intake": -0.1426214922148027,
+              "ratio_of_means": 0.260184563853092,
+              "mean_individual_ratio": 0.35089355804588973
+            },
+            "percent_change": {
+              "gain": 12.475256769374399,
+              "intake": -13.291779584462503,
+              "ratio_of_means": 29.716947517031066,
+              "mean_individual_ratio": 42.033613451213306
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -0.0018917359514980525,
+                26.793893129770986
+              ],
+              "intake": [
+                -36.76697530864197,
+                14.098069461973562
+              ],
+              "ratio_of_means": [
+                -0.8739958245935542,
+                70.95013420934704
+              ],
+              "mean_individual_ratio": [
+                4.95705165430298,
+                85.16555230040998
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              22.59369162565086,
+              41.21507386450964
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              9,
+              11
+            ],
+            "sex_counts": [
+              {
+                "m": 4,
+                "f": 5
+              },
+              {
+                "m": 7,
+                "f": 4
+              }
+            ],
+            "means": [
+              {
+                "gain": 120.13,
+                "intake": 0.952825,
+                "ratio_of_means": 126.07771626479153,
+                "mean_individual_ratio": 146.3691974627025
+              },
+              {
+                "gain": 108.48035714285714,
+                "intake": 1.1731607142857143,
+                "ratio_of_means": 92.46845365846234,
+                "mean_individual_ratio": 97.03589011549715
+              }
+            ],
+            "logRR": {
+              "gain": 0.10200537330051573,
+              "intake": -0.20802559444260274,
+              "ratio_of_means": 0.3100309677431184,
+              "mean_individual_ratio": 0.41105126828461586
+            },
+            "percent_change": {
+              "gain": 10.738942204809954,
+              "intake": -18.781375100841746,
+              "ratio_of_means": 36.34673369846432,
+              "mean_individual_ratio": 50.840268779403445
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                0.6743607150939246,
+                21.813079464317454
+              ],
+              "intake": [
+                -38.01473263004729,
+                3.0728106301965985
+              ],
+              "ratio_of_means": [
+                6.79742017977516,
+                77.29284508725567
+              ],
+              "mean_individual_ratio": [
+                12.024989544250687,
+                91.38796717385969
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              27.126955159124844,
+              51.31754560980859
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        }
+      }
+    },
+    "exclude_ECI_identity_gt5pct": {
+      "excluded_ids": [
+        "645"
+      ],
+      "n": 59,
+      "contrasts": {
+        "18:mid-low": {
+          "record_equal": {
+            "n": [
+              9,
+              12
+            ],
+            "sex_counts": [
+              {
+                "f": 4,
+                "m": 5
+              },
+              {
+                "f": 6,
+                "m": 6
+              }
+            ],
+            "means": [
+              {
+                "gain": 111.48888888888888,
+                "intake": 0.5762222222222222,
+                "ratio_of_means": 193.48245275742383,
+                "mean_individual_ratio": 197.18780095793244
+              },
+              {
+                "gain": 100.21666666666665,
+                "intake": 0.9766666666666667,
+                "ratio_of_means": 102.61092150170647,
+                "mean_individual_ratio": 110.8036324993392
+              }
+            ],
+            "logRR": {
+              "gain": 0.10659042589646518,
+              "intake": -0.5276520245806131,
+              "ratio_of_means": 0.6342424504770783,
+              "mean_individual_ratio": 0.5763970209211015
+            },
+            "percent_change": {
+              "gain": 11.247851876489822,
+              "intake": -41.001137656427765,
+              "ratio_of_means": 88.55931700623711,
+              "mean_individual_ratio": 77.96149504314165
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -1.2988412826731244,
+                25.304204400460595
+              ],
+              "intake": [
+                -50.90469440506963,
+                -27.502218716102945
+              ],
+              "ratio_of_means": [
+                59.89717539909982,
+                116.6746791879465
+              ],
+              "mean_individual_ratio": [
+                43.560172733742554,
+                116.63708153212924
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              83.31500207656866,
+              97.37048158521272
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              9,
+              12
+            ],
+            "sex_counts": [
+              {
+                "f": 4,
+                "m": 5
+              },
+              {
+                "f": 6,
+                "m": 6
+              }
+            ],
+            "means": [
+              {
+                "gain": 112.5275,
+                "intake": 0.5805,
+                "ratio_of_means": 193.8458225667528,
+                "mean_individual_ratio": 197.35436084676178
+              },
+              {
+                "gain": 100.21666666666667,
+                "intake": 0.9766666666666667,
+                "ratio_of_means": 102.61092150170649,
+                "mean_individual_ratio": 110.80363249933922
+              }
+            ],
+            "logRR": {
+              "gain": 0.11586312739977597,
+              "intake": -0.520255612205057,
+              "ratio_of_means": 0.6361187396048329,
+              "mean_individual_ratio": 0.5772413408181799
+            },
+            "percent_change": {
+              "gain": 12.284217528687847,
+              "intake": -40.56313993174061,
+              "ratio_of_means": 88.91344091820575,
+              "mean_individual_ratio": 78.11181492442381
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                2.4632265246084195,
+                23.31462107680531
+              ],
+              "intake": [
+                -49.53629828580457,
+                -28.890096857086377
+              ],
+              "ratio_of_means": [
+                62.78956580279416,
+                116.71713767495034
+              ],
+              "mean_individual_ratio": [
+                47.64123483314495,
+                115.88846432806025
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              82.22383722719826,
+              97.68963317691774
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        },
+        "18:high-mid": {
+          "record_equal": {
+            "n": [
+              9,
+              9
+            ],
+            "sex_counts": [
+              {
+                "m": 5,
+                "f": 4
+              },
+              {
+                "f": 4,
+                "m": 5
+              }
+            ],
+            "means": [
+              {
+                "gain": 104.8111111111111,
+                "intake": 0.756,
+                "ratio_of_means": 138.63903586125807,
+                "mean_individual_ratio": 146.974535336616
+              },
+              {
+                "gain": 111.48888888888888,
+                "intake": 0.5762222222222222,
+                "ratio_of_means": 193.48245275742383,
+                "mean_individual_ratio": 197.18780095793244
+              }
+            ],
+            "logRR": {
+              "gain": -0.0617651463943451,
+              "intake": 0.27154798741714276,
+              "ratio_of_means": -0.3333131338114878,
+              "mean_individual_ratio": -0.2938972362167095
+            },
+            "percent_change": {
+              "gain": -5.989635240183377,
+              "intake": 31.199382954107218,
+              "ratio_of_means": -28.345421569016903,
+              "mean_individual_ratio": -25.464691718951126
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -16.432151117964533,
+                6.44403594771239
+              ],
+              "intake": [
+                2.939177709819907,
+                65.98837209302326
+              ],
+              "ratio_of_means": [
+                -38.47808644850228,
+                -15.21360164308414
+              ],
+              "mean_individual_ratio": [
+                -36.76009300431505,
+                -13.003041516768876
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              -30.521285359092754,
+              -24.680135714017236
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              9,
+              9
+            ],
+            "sex_counts": [
+              {
+                "m": 5,
+                "f": 4
+              },
+              {
+                "f": 4,
+                "m": 5
+              }
+            ],
+            "means": [
+              {
+                "gain": 105.72,
+                "intake": 0.7704500000000001,
+                "ratio_of_means": 137.21850866376792,
+                "mean_individual_ratio": 145.65981121873267
+              },
+              {
+                "gain": 112.5275,
+                "intake": 0.5805,
+                "ratio_of_means": 193.8458225667528,
+                "mean_individual_ratio": 197.35436084676178
+              }
+            ],
+            "logRR": {
+              "gain": -0.062403546481155564,
+              "intake": 0.28308495858991634,
+              "ratio_of_means": -0.3454885050710717,
+              "mean_individual_ratio": -0.3037270561356618
+            },
+            "percent_change": {
+              "gain": -6.049632312101494,
+              "intake": 32.72179155900088,
+              "ratio_of_means": -29.21255312762011,
+              "mean_individual_ratio": -26.193771146596546
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -15.102623670581206,
+                4.265672252666053
+              ],
+              "intake": [
+                5.756309406751869,
+                64.85090942922267
+              ],
+              "ratio_of_means": [
+                -38.80504412298139,
+                -16.783196778938468
+              ],
+              "mean_individual_ratio": [
+                -36.97180348506696,
+                -14.49954855855885
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              -33.035920175850244,
+              -25.836652007413186
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        },
+        "18:high-low": {
+          "record_equal": {
+            "n": [
+              9,
+              12
+            ],
+            "sex_counts": [
+              {
+                "m": 5,
+                "f": 4
+              },
+              {
+                "f": 6,
+                "m": 6
+              }
+            ],
+            "means": [
+              {
+                "gain": 104.8111111111111,
+                "intake": 0.756,
+                "ratio_of_means": 138.63903586125807,
+                "mean_individual_ratio": 146.974535336616
+              },
+              {
+                "gain": 100.21666666666665,
+                "intake": 0.9766666666666667,
+                "ratio_of_means": 102.61092150170647,
+                "mean_individual_ratio": 110.8036324993392
+              }
+            ],
+            "logRR": {
+              "gain": 0.044825279502120265,
+              "intake": -0.2561040371634703,
+              "ratio_of_means": 0.30092931666559053,
+              "mean_individual_ratio": 0.2824997847043919
+            },
+            "percent_change": {
+              "gain": 4.584511336548602,
+              "intake": -22.5938566552901,
+              "ratio_of_means": 35.11138369316023,
+              "mean_individual_ratio": 32.64414895196914
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -6.908285194270802,
+                18.09176542084474
+              ],
+              "intake": [
+                -40.06905710491368,
+                0.6327131491574489
+              ],
+              "ratio_of_means": [
+                11.813295285654046,
+                61.92461312986974
+              ],
+              "mean_individual_ratio": [
+                5.0264612067359105,
+                64.52114661103836
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              31.008589791607164,
+              42.02262166767381
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              9,
+              12
+            ],
+            "sex_counts": [
+              {
+                "m": 5,
+                "f": 4
+              },
+              {
+                "f": 6,
+                "m": 6
+              }
+            ],
+            "means": [
+              {
+                "gain": 105.72,
+                "intake": 0.7704500000000001,
+                "ratio_of_means": 137.21850866376792,
+                "mean_individual_ratio": 145.65981121873267
+              },
+              {
+                "gain": 100.21666666666667,
+                "intake": 0.9766666666666667,
+                "ratio_of_means": 102.61092150170649,
+                "mean_individual_ratio": 110.80363249933922
+              }
+            ],
+            "logRR": {
+              "gain": 0.05345958091862052,
+              "intake": -0.2371706536151409,
+              "ratio_of_means": 0.29063023453376124,
+              "mean_individual_ratio": 0.27351428468251815
+            },
+            "percent_change": {
+              "gain": 5.4914352236820285,
+              "intake": -21.11433447098976,
+              "ratio_of_means": 33.72700162475968,
+              "mean_individual_ratio": 31.457613738070656
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -4.674556213017745,
+                16.807146520772797
+              ],
+              "intake": [
+                -38.058794946550044,
+                -1.579515353674088
+              ],
+              "ratio_of_means": [
+                13.284445209591244,
+                60.51633365203279
+              ],
+              "mean_individual_ratio": [
+                7.329677545988189,
+                62.02485123514219
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              26.504147375015318,
+              40.104532592938845
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        },
+        "25:mid-low": {
+          "record_equal": {
+            "n": [
+              9,
+              11
+            ],
+            "sex_counts": [
+              {
+                "f": 7,
+                "m": 2
+              },
+              {
+                "m": 7,
+                "f": 4
+              }
+            ],
+            "means": [
+              {
+                "gain": 121.8111111111111,
+                "intake": 0.9166666666666666,
+                "ratio_of_means": 132.88484848484848,
+                "mean_individual_ratio": 146.9014990386252
+              },
+              {
+                "gain": 108.18181818181819,
+                "intake": 1.1181818181818182,
+                "ratio_of_means": 96.7479674796748,
+                "mean_individual_ratio": 101.7165591338165
+              }
+            ],
+            "logRR": {
+              "gain": 0.11865826203707035,
+              "intake": -0.19871536656963107,
+              "ratio_of_means": 0.3173736286067013,
+              "mean_individual_ratio": 0.367572174469665
+            },
+            "percent_change": {
+              "gain": 12.598506069094295,
+              "intake": -18.02168021680217,
+              "ratio_of_means": 37.351566080977825,
+              "mean_individual_ratio": 44.422403087155324
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                2.17296113847838,
+                22.43362449191386
+              ],
+              "intake": [
+                -37.76967110052279,
+                3.5438150676161406
+              ],
+              "ratio_of_means": [
+                10.292660773194218,
+                73.96069220479656
+              ],
+              "mean_individual_ratio": [
+                12.821922847315136,
+                82.57619330080323
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              31.176147382029733,
+              44.69699615051637
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              9,
+              11
+            ],
+            "sex_counts": [
+              {
+                "f": 7,
+                "m": 2
+              },
+              {
+                "m": 7,
+                "f": 4
+              }
+            ],
+            "means": [
+              {
+                "gain": 124.93214285714286,
+                "intake": 1.0491071428571428,
+                "ratio_of_means": 119.08425531914895,
+                "mean_individual_ratio": 130.61621924084216
+              },
+              {
+                "gain": 108.48035714285714,
+                "intake": 1.1731607142857143,
+                "ratio_of_means": 92.46845365846234,
+                "mean_individual_ratio": 97.03589011549715
+              }
+            ],
+            "logRR": {
+              "gain": 0.14120161632639,
+              "intake": -0.11176210932329447,
+              "ratio_of_means": 0.2529637256496845,
+              "mean_individual_ratio": 0.29718248807638076
+            },
+            "percent_change": {
+              "gain": 15.16568173961712,
+              "intake": -10.574303240635041,
+              "ratio_of_means": 28.78365605527875,
+              "mean_individual_ratio": 34.606091710372276
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                4.8105094036480445,
+                25.664628700968596
+              ],
+              "intake": [
+                -19.934412908468268,
+                -0.8559791255648097
+              ],
+              "ratio_of_means": [
+                13.496972287215737,
+                46.69870351096941
+              ],
+              "mean_individual_ratio": [
+                15.162260171791209,
+                57.70023123059151
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              23.960044513768032,
+              33.531995404254864
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        },
+        "25:high-mid": {
+          "record_equal": {
+            "n": [
+              9,
+              9
+            ],
+            "sex_counts": [
+              {
+                "m": 4,
+                "f": 5
+              },
+              {
+                "f": 7,
+                "m": 2
+              }
+            ],
+            "means": [
+              {
+                "gain": 121.67777777777776,
+                "intake": 0.9695555555555556,
+                "ratio_of_means": 125.49851019940405,
+                "mean_individual_ratio": 144.47170441599974
+              },
+              {
+                "gain": 121.8111111111111,
+                "intake": 0.9166666666666666,
+                "ratio_of_means": 132.88484848484848,
+                "mean_individual_ratio": 146.9014990386252
+              }
+            ],
+            "logRR": {
+              "gain": -0.0010951903987809187,
+              "intake": 0.05609387435482834,
+              "ratio_of_means": -0.057189064753609305,
+              "mean_individual_ratio": -0.016678616423775258
+            },
+            "percent_change": {
+              "gain": -0.10945908966524254,
+              "intake": 5.76969696969698,
+              "ratio_of_means": -5.558450319704145,
+              "mean_individual_ratio": -1.6540298353160954
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -12.471375726616172,
+                15.153519130845527
+              ],
+              "intake": [
+                -25.14316585629389,
+                49.36157864190365
+              ],
+              "ratio_of_means": [
+                -29.295500038346844,
+                26.219988593714906
+              ],
+              "mean_individual_ratio": [
+                -29.3012096097348,
+                33.622641050288095
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              -10.744598606634192,
+              2.8128603799493668
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              9,
+              9
+            ],
+            "sex_counts": [
+              {
+                "m": 4,
+                "f": 5
+              },
+              {
+                "f": 7,
+                "m": 2
+              }
+            ],
+            "means": [
+              {
+                "gain": 120.13,
+                "intake": 0.952825,
+                "ratio_of_means": 126.07771626479153,
+                "mean_individual_ratio": 146.3691974627025
+              },
+              {
+                "gain": 124.93214285714286,
+                "intake": 1.0491071428571428,
+                "ratio_of_means": 119.08425531914895,
+                "mean_individual_ratio": 130.61621924084216
+              }
+            ],
+            "logRR": {
+              "gain": -0.03919624302587426,
+              "intake": -0.09626348511930823,
+              "ratio_of_means": 0.05706724209343397,
+              "mean_individual_ratio": 0.11386878020823514
+            },
+            "percent_change": {
+              "gain": -3.843800920499707,
+              "intake": -9.17753191489361,
+              "ratio_of_means": 5.872699902182643,
+              "mean_individual_ratio": 12.060506967219386
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -13.7108901968515,
+                7.159107188905756
+              ],
+              "intake": [
+                -31.36500239054708,
+                16.64172456796722
+              ],
+              "ratio_of_means": [
+                -17.194544466067075,
+                37.936208021755704
+              ],
+              "mean_individual_ratio": [
+                -17.851970471112644,
+                44.561781519248235
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              -1.2864216989171284,
+              17.49747618972508
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        },
+        "25:high-low": {
+          "record_equal": {
+            "n": [
+              9,
+              11
+            ],
+            "sex_counts": [
+              {
+                "m": 4,
+                "f": 5
+              },
+              {
+                "m": 7,
+                "f": 4
+              }
+            ],
+            "means": [
+              {
+                "gain": 121.67777777777776,
+                "intake": 0.9695555555555556,
+                "ratio_of_means": 125.49851019940405,
+                "mean_individual_ratio": 144.47170441599974
+              },
+              {
+                "gain": 108.18181818181819,
+                "intake": 1.1181818181818182,
+                "ratio_of_means": 96.7479674796748,
+                "mean_individual_ratio": 101.7165591338165
+              }
+            ],
+            "logRR": {
+              "gain": 0.1175630716382894,
+              "intake": -0.1426214922148027,
+              "ratio_of_means": 0.260184563853092,
+              "mean_individual_ratio": 0.35089355804588973
+            },
+            "percent_change": {
+              "gain": 12.475256769374399,
+              "intake": -13.291779584462503,
+              "ratio_of_means": 29.716947517031066,
+              "mean_individual_ratio": 42.033613451213306
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -0.0018917359514980525,
+                26.793893129770986
+              ],
+              "intake": [
+                -36.76697530864197,
+                14.098069461973562
+              ],
+              "ratio_of_means": [
+                -0.8739958245935542,
+                70.95013420934704
+              ],
+              "mean_individual_ratio": [
+                4.95705165430298,
+                85.16555230040998
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              22.59369162565086,
+              41.21507386450964
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              9,
+              11
+            ],
+            "sex_counts": [
+              {
+                "m": 4,
+                "f": 5
+              },
+              {
+                "m": 7,
+                "f": 4
+              }
+            ],
+            "means": [
+              {
+                "gain": 120.13,
+                "intake": 0.952825,
+                "ratio_of_means": 126.07771626479153,
+                "mean_individual_ratio": 146.3691974627025
+              },
+              {
+                "gain": 108.48035714285714,
+                "intake": 1.1731607142857143,
+                "ratio_of_means": 92.46845365846234,
+                "mean_individual_ratio": 97.03589011549715
+              }
+            ],
+            "logRR": {
+              "gain": 0.10200537330051573,
+              "intake": -0.20802559444260274,
+              "ratio_of_means": 0.3100309677431184,
+              "mean_individual_ratio": 0.41105126828461586
+            },
+            "percent_change": {
+              "gain": 10.738942204809954,
+              "intake": -18.781375100841746,
+              "ratio_of_means": 36.34673369846432,
+              "mean_individual_ratio": 50.840268779403445
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                0.6743607150939246,
+                21.813079464317454
+              ],
+              "intake": [
+                -38.01473263004729,
+                3.0728106301965985
+              ],
+              "ratio_of_means": [
+                6.79742017977516,
+                77.29284508725567
+              ],
+              "mean_individual_ratio": [
+                12.024989544250687,
+                91.38796717385969
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              27.126955159124844,
+              51.31754560980859
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        }
+      }
+    },
+    "exclude_any_index_identity_gt5pct": {
+      "excluded_ids": [
+        "607",
+        "614",
+        "619",
+        "629",
+        "631",
+        "642",
+        "643",
+        "645",
+        "667"
+      ],
+      "n": 51,
+      "contrasts": {
+        "18:mid-low": {
+          "record_equal": {
+            "n": [
+              8,
+              7
+            ],
+            "sex_counts": [
+              {
+                "f": 3,
+                "m": 5
+              },
+              {
+                "f": 5,
+                "m": 2
+              }
+            ],
+            "means": [
+              {
+                "gain": 112.175,
+                "intake": 0.574875,
+                "ratio_of_means": 195.12937595129375,
+                "mean_individual_ratio": 199.26387403338097
+              },
+              {
+                "gain": 105.04285714285713,
+                "intake": 1.0418571428571428,
+                "ratio_of_means": 100.82270670505964,
+                "mean_individual_ratio": 108.01110764152352
+              }
+            ],
+            "logRR": {
+              "gain": 0.06569172171518396,
+              "intake": -0.5946074880688319,
+              "ratio_of_means": 0.6602992097840156,
+              "mean_individual_ratio": 0.6123958761621027
+            },
+            "percent_change": {
+              "gain": 6.789745682034565,
+              "intake": -44.82208967503085,
+              "ratio_of_means": 93.53713298147494,
+              "mean_individual_ratio": 84.48461309619648
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -5.160611726993469,
+                19.647083391340647
+              ],
+              "intake": [
+                -54.68666666666666,
+                -30.62004530011325
+              ],
+              "ratio_of_means": [
+                55.495659104243856,
+                129.44825353258048
+              ],
+              "mean_individual_ratio": [
+                39.93126168104515,
+                133.6689023043998
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              85.078360787914,
+              109.62025869126234
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              8,
+              7
+            ],
+            "sex_counts": [
+              {
+                "f": 3,
+                "m": 5
+              },
+              {
+                "f": 5,
+                "m": 2
+              }
+            ],
+            "means": [
+              {
+                "gain": 115.17333333333333,
+                "intake": 0.5858333333333334,
+                "ratio_of_means": 196.59743954480794,
+                "mean_individual_ratio": 200.40005809540867
+              },
+              {
+                "gain": 103.60499999999999,
+                "intake": 0.9918,
+                "ratio_of_means": 104.46158499697519,
+                "mean_individual_ratio": 116.50809835117143
+              }
+            ],
+            "logRR": {
+              "gain": 0.10585264877529009,
+              "intake": -0.5264861390383231,
+              "ratio_of_means": 0.6323387878136132,
+              "mean_individual_ratio": 0.5423548747741689
+            },
+            "percent_change": {
+              "gain": 11.165806026092696,
+              "intake": -40.93231162196679,
+              "ratio_of_means": 88.20070512093096,
+              "mean_individual_ratio": 72.00526051963816
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                2.0650060190758435,
+                21.36578080982927
+              ],
+              "intake": [
+                -53.755806819177856,
+                -22.730739893211293
+              ],
+              "ratio_of_means": [
+                43.642620218111894,
+                140.99379246348565
+              ],
+              "mean_individual_ratio": [
+                29.649001922912,
+                144.55941495624893
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              52.016068219458056,
+              127.12193431536312
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        },
+        "18:high-mid": {
+          "record_equal": {
+            "n": [
+              9,
+              8
+            ],
+            "sex_counts": [
+              {
+                "m": 5,
+                "f": 4
+              },
+              {
+                "f": 3,
+                "m": 5
+              }
+            ],
+            "means": [
+              {
+                "gain": 104.8111111111111,
+                "intake": 0.756,
+                "ratio_of_means": 138.63903586125807,
+                "mean_individual_ratio": 146.974535336616
+              },
+              {
+                "gain": 112.175,
+                "intake": 0.574875,
+                "ratio_of_means": 195.12937595129375,
+                "mean_individual_ratio": 199.26387403338097
+              }
+            ],
+            "logRR": {
+              "gain": -0.06790036354245897,
+              "intake": 0.27388875031944504,
+              "ratio_of_means": -0.34178911386190414,
+              "mean_individual_ratio": -0.30437060376015246
+            },
+            "percent_change": {
+              "gain": -6.564643538122484,
+              "intake": 31.506849315068486,
+              "ratio_of_means": -28.95019769044731,
+              "mean_individual_ratio": -26.241253689570144
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -17.546505781799894,
+                6.975184439973159
+              ],
+              "intake": [
+                2.2833408655605014,
+                67.92442983142841
+              ],
+              "ratio_of_means": [
+                -39.40870313081363,
+                -15.263614043367147
+              ],
+              "mean_individual_ratio": [
+                -37.69772228079731,
+                -13.11671783921441
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              -31.107696841549103,
+              -25.31584743526357
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              9,
+              8
+            ],
+            "sex_counts": [
+              {
+                "m": 5,
+                "f": 4
+              },
+              {
+                "f": 3,
+                "m": 5
+              }
+            ],
+            "means": [
+              {
+                "gain": 105.72,
+                "intake": 0.7704500000000001,
+                "ratio_of_means": 137.21850866376792,
+                "mean_individual_ratio": 145.65981121873267
+              },
+              {
+                "gain": 115.17333333333333,
+                "intake": 0.5858333333333334,
+                "ratio_of_means": 196.59743954480794,
+                "mean_individual_ratio": 200.40005809540867
+              }
+            ],
+            "logRR": {
+              "gain": -0.08564415024824756,
+              "intake": 0.273939424711152,
+              "ratio_of_means": -0.3595835749593996,
+              "mean_individual_ratio": -0.3190418163595429
+            },
+            "percent_change": {
+              "gain": -8.207918499652699,
+              "intake": 31.5135135135135,
+              "ratio_of_means": -30.203308353620006,
+              "mean_individual_ratio": -27.315484534747313
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -16.54640773415259,
+                1.0390292101525311
+              ],
+              "intake": [
+                3.534613573334733,
+                64.05924005816527
+              ],
+              "ratio_of_means": [
+                -39.869129686042285,
+                -17.33585572323023
+              ],
+              "mean_individual_ratio": [
+                -37.86096911192871,
+                -14.815867097139767
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              -33.973162794017576,
+              -26.874657018863513
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        },
+        "18:high-low": {
+          "record_equal": {
+            "n": [
+              9,
+              7
+            ],
+            "sex_counts": [
+              {
+                "m": 5,
+                "f": 4
+              },
+              {
+                "f": 5,
+                "m": 2
+              }
+            ],
+            "means": [
+              {
+                "gain": 104.8111111111111,
+                "intake": 0.756,
+                "ratio_of_means": 138.63903586125807,
+                "mean_individual_ratio": 146.974535336616
+              },
+              {
+                "gain": 105.04285714285713,
+                "intake": 1.0418571428571428,
+                "ratio_of_means": 100.82270670505964,
+                "mean_individual_ratio": 108.01110764152352
+              }
+            ],
+            "logRR": {
+              "gain": -0.0022086418272750843,
+              "intake": -0.3207187377493867,
+              "ratio_of_means": 0.31851009592211144,
+              "mean_individual_ratio": 0.3080252724019501
+            },
+            "percent_change": {
+              "gain": -0.22062045725855794,
+              "intake": -27.437268613739196,
+              "ratio_of_means": 37.507750378914054,
+              "mean_individual_ratio": 36.07353775540161
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -10.051229941995842,
+                10.988706097401746
+              ],
+              "intake": [
+                -43.844668089864804,
+                -4.874701210579069
+              ],
+              "ratio_of_means": [
+                8.81050350262289,
+                68.84484839490574
+              ],
+              "mean_individual_ratio": [
+                1.6872149408567072,
+                73.91619904418296
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              31.497809457573588,
+              48.93477940091484
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              9,
+              7
+            ],
+            "sex_counts": [
+              {
+                "m": 5,
+                "f": 4
+              },
+              {
+                "f": 5,
+                "m": 2
+              }
+            ],
+            "means": [
+              {
+                "gain": 105.72,
+                "intake": 0.7704500000000001,
+                "ratio_of_means": 137.21850866376792,
+                "mean_individual_ratio": 145.65981121873267
+              },
+              {
+                "gain": 103.60499999999999,
+                "intake": 0.9918,
+                "ratio_of_means": 104.46158499697519,
+                "mean_individual_ratio": 116.50809835117143
+              }
+            ],
+            "logRR": {
+              "gain": 0.0202084985270426,
+              "intake": -0.25254671432717096,
+              "ratio_of_means": 0.2727552128542137,
+              "mean_individual_ratio": 0.22331305841462604
+            },
+            "percent_change": {
+              "gain": 2.041407267989004,
+              "intake": -22.31800766283524,
+              "ratio_of_means": 31.357865829569075,
+              "mean_individual_ratio": 25.021190183444574
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -7.3309692671394755,
+                12.246405357494595
+              ],
+              "intake": [
+                -41.683583406884374,
+                4.42216262343047
+              ],
+              "ratio_of_means": [
+                -1.9892126639679653,
+                74.40942033873104
+              ],
+              "mean_individual_ratio": [
+                -8.1080509354157,
+                82.32143962492312
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              6.102186388085795,
+              58.523596155387715
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        },
+        "25:mid-low": {
+          "record_equal": {
+            "n": [
+              8,
+              11
+            ],
+            "sex_counts": [
+              {
+                "f": 6,
+                "m": 2
+              },
+              {
+                "m": 7,
+                "f": 4
+              }
+            ],
+            "means": [
+              {
+                "gain": 121.225,
+                "intake": 0.942625,
+                "ratio_of_means": 128.603633470362,
+                "mean_individual_ratio": 142.96164763142937
+              },
+              {
+                "gain": 108.18181818181819,
+                "intake": 1.1181818181818182,
+                "ratio_of_means": 96.7479674796748,
+                "mean_individual_ratio": 101.7165591338165
+              }
+            ],
+            "logRR": {
+              "gain": 0.11383500968421142,
+              "intake": -0.1707907320393272,
+              "ratio_of_means": 0.28462574172353855,
+              "mean_individual_ratio": 0.34038628276508215
+            },
+            "percent_change": {
+              "gain": 12.056722689075627,
+              "intake": -15.70020325203252,
+              "ratio_of_means": 32.9264446794498,
+              "mean_individual_ratio": 40.549040243635815
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                0.5622097286727135,
+                22.965788771242956
+              ],
+              "intake": [
+                -36.00318030973452,
+                7.874501992031879
+              ],
+              "ratio_of_means": [
+                6.072462342390117,
+                68.58439853343035
+              ],
+              "mean_individual_ratio": [
+                6.722854990423621,
+                80.0665632336283
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              25.852749786982887,
+              40.20546017450041
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              8,
+              11
+            ],
+            "sex_counts": [
+              {
+                "f": 6,
+                "m": 2
+              },
+              {
+                "m": 7,
+                "f": 4
+              }
+            ],
+            "means": [
+              {
+                "gain": 124.33333333333334,
+                "intake": 1.0575833333333333,
+                "ratio_of_means": 117.5636277677094,
+                "mean_individual_ratio": 129.07533695589714
+              },
+              {
+                "gain": 108.48035714285714,
+                "intake": 1.1731607142857143,
+                "ratio_of_means": 92.46845365846234,
+                "mean_individual_ratio": 97.03589011549715
+              }
+            ],
+            "logRR": {
+              "gain": 0.13639701454293784,
+              "intake": -0.10371514057238652,
+              "ratio_of_means": 0.24011215511532433,
+              "mean_individual_ratio": 0.2853153300452512
+            },
+            "percent_change": {
+              "gain": 14.613683627165328,
+              "intake": -9.851794348803345,
+              "ratio_of_means": 27.139173541213914,
+              "mean_individual_ratio": 33.018140816006294
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                4.070246143179057,
+                25.99470245054023
+              ],
+              "intake": [
+                -20.365481473159953,
+                0.9546760589489445
+              ],
+              "ratio_of_means": [
+                11.631108573436455,
+                46.01304629009111
+              ],
+              "mean_individual_ratio": [
+                11.895897317254466,
+                57.40150871878438
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              22.341596500466878,
+              31.86248003824963
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        },
+        "25:high-mid": {
+          "record_equal": {
+            "n": [
+              8,
+              8
+            ],
+            "sex_counts": [
+              {
+                "m": 3,
+                "f": 5
+              },
+              {
+                "f": 6,
+                "m": 2
+              }
+            ],
+            "means": [
+              {
+                "gain": 123.8375,
+                "intake": 0.921375,
+                "ratio_of_means": 134.40510107176775,
+                "mean_individual_ratio": 152.8996711580366
+              },
+              {
+                "gain": 121.225,
+                "intake": 0.942625,
+                "ratio_of_means": 128.603633470362,
+                "mean_individual_ratio": 142.96164763142937
+              }
+            ],
+            "logRR": {
+              "gain": 0.021321899307732848,
+              "intake": -0.02280141701335823,
+              "ratio_of_means": 0.044123316321090914,
+              "mean_individual_ratio": 0.06720556632646273
+            },
+            "percent_change": {
+              "gain": 2.155083522375767,
+              "intake": -2.254342925341468,
+              "ratio_of_means": 4.51112262138591,
+              "mean_individual_ratio": 6.951531191238458
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -11.41896709789142,
+                18.433451118963482
+              ],
+              "intake": [
+                -33.01657458563536,
+                42.02798410779063
+              ],
+              "ratio_of_means": [
+                -22.991395679186542,
+                40.58569818809754
+              ],
+              "mean_individual_ratio": [
+                -23.14716355379326,
+                48.24313289829472
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              -1.4272672387254381,
+              17.251547814550516
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              8,
+              8
+            ],
+            "sex_counts": [
+              {
+                "m": 3,
+                "f": 5
+              },
+              {
+                "f": 6,
+                "m": 2
+              }
+            ],
+            "means": [
+              {
+                "gain": 120.43,
+                "intake": 0.8607,
+                "ratio_of_means": 139.92099453932846,
+                "mean_individual_ratio": 160.7689748632562
+              },
+              {
+                "gain": 124.33333333333334,
+                "intake": 1.0575833333333333,
+                "ratio_of_means": 117.5636277677094,
+                "mean_individual_ratio": 129.07533695589714
+              }
+            ],
+            "logRR": {
+              "gain": -0.031897459703317296,
+              "intake": -0.20599569836673517,
+              "ratio_of_means": 0.17409823866341786,
+              "mean_individual_ratio": 0.21957215443063702
+            },
+            "percent_change": {
+              "gain": -3.1394101876675573,
+              "intake": -18.616342289811673,
+              "ratio_of_means": 19.017248103124484,
+              "mean_individual_ratio": 24.55437162111631
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                -13.75593137851322,
+                9.029139621599235
+              ],
+              "intake": [
+                -36.9413654618474,
+                3.376297887576097
+              ],
+              "ratio_of_means": [
+                -5.1364455326400105,
+                50.21558537845152
+              ],
+              "mean_individual_ratio": [
+                -5.890900672032551,
+                57.589743793192525
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              11.96362810507039,
+              30.70629511338392
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        },
+        "25:high-low": {
+          "record_equal": {
+            "n": [
+              8,
+              11
+            ],
+            "sex_counts": [
+              {
+                "m": 3,
+                "f": 5
+              },
+              {
+                "m": 7,
+                "f": 4
+              }
+            ],
+            "means": [
+              {
+                "gain": 123.8375,
+                "intake": 0.921375,
+                "ratio_of_means": 134.40510107176775,
+                "mean_individual_ratio": 152.8996711580366
+              },
+              {
+                "gain": 108.18181818181819,
+                "intake": 1.1181818181818182,
+                "ratio_of_means": 96.7479674796748,
+                "mean_individual_ratio": 101.7165591338165
+              }
+            ],
+            "logRR": {
+              "gain": 0.13515690899194419,
+              "intake": -0.19359214905268532,
+              "ratio_of_means": 0.3287490580446295,
+              "mean_individual_ratio": 0.40759184909154483
+            },
+            "percent_change": {
+              "gain": 14.471638655462193,
+              "intake": -17.60060975609755,
+              "ratio_of_means": 38.922919595188496,
+              "mean_individual_ratio": 50.31935061515844
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                0.8189974483496565,
+                30.370459729777167
+              ],
+              "intake": [
+                -41.13858630834062,
+                11.438123752494999
+              ],
+              "ratio_of_means": [
+                6.3427201610632755,
+                83.11823697753086
+              ],
+              "mean_individual_ratio": [
+                13.539037763448047,
+                95.0899836111727
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              31.029229082937526,
+              55.858313841507126
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          },
+          "equal_sex_source_labels": {
+            "n": [
+              8,
+              11
+            ],
+            "sex_counts": [
+              {
+                "m": 3,
+                "f": 5
+              },
+              {
+                "m": 7,
+                "f": 4
+              }
+            ],
+            "means": [
+              {
+                "gain": 120.43,
+                "intake": 0.8607,
+                "ratio_of_means": 139.92099453932846,
+                "mean_individual_ratio": 160.7689748632562
+              },
+              {
+                "gain": 108.48035714285714,
+                "intake": 1.1731607142857143,
+                "ratio_of_means": 92.46845365846234,
+                "mean_individual_ratio": 97.03589011549715
+              }
+            ],
+            "logRR": {
+              "gain": 0.10449955483962056,
+              "intake": -0.3097108389391219,
+              "ratio_of_means": 0.41421039377874236,
+              "mean_individual_ratio": 0.5048874844758884
+            },
+            "percent_change": {
+              "gain": 11.015489966913039,
+              "intake": -26.634092880953474,
+              "ratio_of_means": 51.31754560980859,
+              "mean_individual_ratio": 65.6799094354683
+            },
+            "conditional_individual_bootstrap_95_pct": {
+              "gain": [
+                0.6681402749690424,
+                22.050188672859882
+              ],
+              "intake": [
+                -42.01053799223515,
+                -8.326014475075205
+              ],
+              "ratio_of_means": [
+                20.608513468065954,
+                90.7718414848024
+              ],
+              "mean_individual_ratio": [
+                26.65890571964571,
+                102.65978893477366
+              ]
+            },
+            "leave_one_record_out_ratio_pct_range": [
+              42.34963143954482,
+              66.17890337349641
+            ],
+            "leave_one_record_out_note": "Finite observed sensitivity range, not confidence interval.",
+            "bootstrap_basis": "Independent recorded rows; sex-stratified only for equal-sex sensitivity; not family/plant-level uncertainty."
+          }
+        }
+      }
+    }
+  },
+  "interpretation_limits": [
+    "Source CON unit says mg, candidate scales suggest a 1000-fold difference relative to GI and DCON. No value or source unit is repaired.",
+    "Paper and README reverse ECI/ECD denominator definitions; observed identities are not a new absolute efficiency measurement.",
+    "The paper bases all nutritional indices on fresh-equivalent masses, not common dry masses.",
+    "Identity-flag exclusions are sensitivity scenarios, not proof other columns in those rows are invalid; no anomaly is silently dropped.",
+    "Equal-sex sensitivity uses only the nutrition table's own labels. Small sex cells remain; initial-instar mass is unavailable.",
+    "Intervals describe conditional row-resampling uncertainty; family and plant dependence cannot be estimated from this table.",
+    "Literal temperature groups 18 and 25 are retained; the paper labels plant regimes 18/20. No temperature contrast or relabeling.",
+    "Mid-dose conversion pattern was discussed by original authors; this is a reproducibility and robustness analysis, not an independent experiment.",
+    "Arithmetic gain/intake decomposition cannot identify causal mediation or whole-cohort conversion."
+  ]
+}
