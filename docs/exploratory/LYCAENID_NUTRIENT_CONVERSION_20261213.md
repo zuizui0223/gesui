@@ -1,6 +1,6 @@
 # Lycaenidae: nutrient dose, ingestion, and conversion (2026-12-13)
 
-**Updated 2026-12-14:** [Current adult sex/allocation and source-consistency report](TITYRUS_ADULT_ALLOCATION_20261214.md); [earlier endpoint accounting](LYCAENA_ENDPOINT_ACCOUNTING_20261214.md). Low-to-medium adult output and within-sex size increases persist. The extra group-25 high-dose output gain becomes uncertain under whole/part-mass flagged-family omissions. Source-method corrections below supersede the initial descriptions.
+**Updated 2026-12-14:** [Current body-proportion and development-time report](TITYRUS_SIZE_TIME_ALLOCATION_20261214.md); [adult sex/allocation and source-consistency report](TITYRUS_ADULT_ALLOCATION_20261214.md); [earlier endpoint accounting](LYCAENA_ENDPOINT_ACCOUNTING_20261214.md). Low-to-medium adult output and within-sex size increases persist, and matched surviving adults have shorter post-allocation development. Relative thorax proportions show no uniform increase. The extra group-25 high-dose output gain becomes uncertain under whole/part-mass flagged-family omissions. Source-method corrections below supersede the initial descriptions.
 
 Continuation of gesui PR #259; motivated by the author's plant--consumer matching analyses, not a claim that basin EQR transfers nutrients into terrestrial larvae. The existing basin result is an association in potential host records, not observed diet, and the catalogue legume-only versus mixed/non-legume comparison is not a randomized nutrition experiment.
 

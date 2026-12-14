@@ -2,6 +2,8 @@
 
 Date: 2026-12-14. Further analysis on draft gesui PR #261, using the same pinned Dryad main-cohort file. This report updates the interpretation of the earlier adult-output accounting; it does not modify source measurements or merge the branch.
 
+**Further analysis:** [Matched development time and relative body proportions](TITYRUS_SIZE_TIME_ALLOCATION_20261214.md) finds heavier adults after shorter post-allocation development at low-to-medium dose. Relative thorax proportions do not increase uniformly; direct common-family sex-response contrasts remain uncertain. The absolute-mass and high-dose-output qualifications below still apply.
+
 ## Current conclusion
 
 The low-to-medium nitrogen contrast remains positive for recorded adult size **within both sexes**, including after omitting families implicated by incompatible whole/part mass tuples. Thorax fresh mass increases within both sexes and both literal source groups. A clear low-to-medium increase in abdominal fat fraction is not established.
