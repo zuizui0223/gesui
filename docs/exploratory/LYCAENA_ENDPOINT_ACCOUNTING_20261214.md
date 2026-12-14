@@ -2,6 +2,8 @@
 
 Date: 2026-12-14. Continuation of [draft PR #261](https://github.com/zuizui0223/gesui/pull/261), based on the original source artifact from [run 49098480776](https://github.com/zuizui0223/gesui/actions/runs/49098480776). Post-result exploratory reanalysis; no new experimental replication or pooled meta-effect.
 
+**Later 2026-12-14 update:** [Adult size, allocation, and source-consistency sensitivity](TITYRUS_ADULT_ALLOCATION_20261214.md) retains the low-to-medium benefit within both sexes but weakens the extra group-25 high-dose output result after whole/part-mass flagged-family omissions. The original all-recorded accounting below remains numerically reproducible; its high-dose interpretation is provisional.
+
 ## What the additional analysis establishes
 
 1. In the 660-larva **L. tityrus** cohort, the low-to-medium dose increase in adult mass per assigned larva is accounted for chiefly by heavier eclosed adults. The further medium-to-high increase in literal group 25 is accounted for chiefly by a greater fraction eclosing. These are exact, matched-family accounting components, not causal mediation.

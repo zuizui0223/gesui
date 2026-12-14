@@ -1,0 +1,2345 @@
+{
+  "status": "EXECUTED_WHOLE_PART_MASS_FAMILY_OMISSION_SENSITIVITY",
+  "source": {
+    "doi": "10.5061/dryad.7m0cfxpvs",
+    "version": 3,
+    "archive_sha256": "d871ff0aa2092ca205665c0254aa61bb047a3da8cf53819bb96ed9f44f25eb2a",
+    "member_sha256": {
+      "1_Butterfly_Species_performance.csv": "9b298e8b95a661cdd5d9b0d80cd5a1a92ecbacca638d8ff55cf8cd45b9dae3f7",
+      "5_Survival_data.csv": "ad239370996643a195ed8d2f9fbaa604ee85f17ac21b1202b641d8572999a131"
+    }
+  },
+  "audit": {
+    "assigned_larvae": 660,
+    "eclosed": 521,
+    "maternal_families": 23,
+    "survival_tables_reconciled": true,
+    "flag_rule": "abdomen fresh mass + thorax fresh mass exceeds whole-adult fresh mass by more than 0.15 mg",
+    "rounding_allowance_mg": 0.15,
+    "rounding_note": "Three masses recorded to one decimal allow at most 3*0.05 mg discrepancy from rounding alone; observed minimum excess is 1.9 mg.",
+    "flagged_eclosed_rows": [
+      {
+        "id": "14",
+        "family": "1",
+        "cell": [
+          "18",
+          "Medium N"
+        ],
+        "whole_fresh_mg": 36.8,
+        "abdomen_fresh_mg": 124.0,
+        "thorax_fresh_mg": 18.5,
+        "parts_minus_whole_mg": 105.7
+      },
+      {
+        "id": "15",
+        "family": "1",
+        "cell": [
+          "18",
+          "High N"
+        ],
+        "whole_fresh_mg": 39.0,
+        "abdomen_fresh_mg": 140.0,
+        "thorax_fresh_mg": 18.0,
+        "parts_minus_whole_mg": 119.0
+      },
+      {
+        "id": "17",
+        "family": "1",
+        "cell": [
+          "25",
+          "Medium N"
+        ],
+        "whole_fresh_mg": 38.4,
+        "abdomen_fresh_mg": 102.0,
+        "thorax_fresh_mg": 21.5,
+        "parts_minus_whole_mg": 85.1
+      },
+      {
+        "id": "21",
+        "family": "8",
+        "cell": [
+          "18",
+          "High N"
+        ],
+        "whole_fresh_mg": 34.5,
+        "abdomen_fresh_mg": 107.0,
+        "thorax_fresh_mg": 18.1,
+        "parts_minus_whole_mg": 90.6
+      },
+      {
+        "id": "42",
+        "family": "1",
+        "cell": [
+          "25",
+          "High N"
+        ],
+        "whole_fresh_mg": 39.9,
+        "abdomen_fresh_mg": 85.0,
+        "thorax_fresh_mg": 22.8,
+        "parts_minus_whole_mg": 67.9
+      },
+      {
+        "id": "125",
+        "family": "16",
+        "cell": [
+          "25",
+          "Medium N"
+        ],
+        "whole_fresh_mg": 20.1,
+        "abdomen_fresh_mg": 7.4,
+        "thorax_fresh_mg": 17.9,
+        "parts_minus_whole_mg": 5.199999999999996
+      },
+      {
+        "id": "205",
+        "family": "17",
+        "cell": [
+          "18",
+          "Low N"
+        ],
+        "whole_fresh_mg": 35.5,
+        "abdomen_fresh_mg": 20.5,
+        "thorax_fresh_mg": 16.9,
+        "parts_minus_whole_mg": 1.8999999999999986
+      },
+      {
+        "id": "413",
+        "family": "53",
+        "cell": [
+          "25",
+          "Medium N"
+        ],
+        "whole_fresh_mg": 37.2,
+        "abdomen_fresh_mg": 126.0,
+        "thorax_fresh_mg": 17.2,
+        "parts_minus_whole_mg": 105.99999999999999
+      },
+      {
+        "id": "510",
+        "family": "48",
+        "cell": [
+          "25",
+          "High N"
+        ],
+        "whole_fresh_mg": 39.8,
+        "abdomen_fresh_mg": 139.0,
+        "thorax_fresh_mg": 18.3,
+        "parts_minus_whole_mg": 117.50000000000001
+      },
+      {
+        "id": "586",
+        "family": "37",
+        "cell": [
+          "25",
+          "Low N"
+        ],
+        "whole_fresh_mg": 25.5,
+        "abdomen_fresh_mg": 14.8,
+        "thorax_fresh_mg": 14.8,
+        "parts_minus_whole_mg": 4.100000000000001
+      }
+    ],
+    "flagged_individual_n": 10,
+    "flagged_families": [
+      "1",
+      "16",
+      "17",
+      "37",
+      "48",
+      "53",
+      "8"
+    ],
+    "flagged_families_by_cell": {
+      "('18', 'Medium N')": [
+        "1"
+      ],
+      "('18', 'High N')": [
+        "1",
+        "8"
+      ],
+      "('25', 'Medium N')": [
+        "1",
+        "16",
+        "53"
+      ],
+      "('25', 'High N')": [
+        "1",
+        "48"
+      ],
+      "('18', 'Low N')": [
+        "17"
+      ],
+      "('25', 'Low N')": [
+        "37"
+      ]
+    }
+  },
+  "contrasts": {
+    "18:Medium N-Low N": {
+      "literal_group": "18",
+      "target": "Medium N",
+      "reference": "Low N",
+      "unweighed_adult_family_exclusions": [
+        {
+          "family": "37",
+          "ids": [
+            "475"
+          ]
+        }
+      ],
+      "scenarios": {
+        "all_recorded_complete_pairs": {
+          "excluded_flagged_families": [],
+          "retained_families": [
+            "1",
+            "11",
+            "13",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "4",
+            "48",
+            "50",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "7",
+            "8",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 22,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 4.742803030303031,
+                "descriptive_paired_family_bootstrap_95": [
+                  1.8118181818181818,
+                  7.698787878787879
+                ],
+                "leave_one_family_out_range": [
+                  4.166269841269842,
+                  5.310555555555556
+                ],
+                "leave_one_family_out_positive_n": 22,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 14,
+                "observed_family_pair_negative_n": 8,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": -0.44601767676767695,
+                "descriptive_paired_family_bootstrap_95": [
+                  -3.197401515151516,
+                  2.2968169191919188
+                ],
+                "leave_one_family_out_range": [
+                  -0.9333280423280426,
+                  0.16950529100529094
+                ],
+                "leave_one_family_out_positive_n": 2,
+                "leave_one_family_out_negative_n": 20,
+                "observed_family_pair_positive_n": 8,
+                "observed_family_pair_negative_n": 8,
+                "observed_family_pair_zero_n": 6
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 5.1888207070707075,
+                "descriptive_paired_family_bootstrap_95": [
+                  3.857996212121212,
+                  6.726310606060608
+                ],
+                "leave_one_family_out_range": [
+                  4.754955026455026,
+                  5.43312962962963
+                ],
+                "leave_one_family_out_positive_n": 22,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 22,
+                "observed_family_pair_negative_n": 0,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": -0.006060606060606067,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.09318181818181817,
+                  0.08257575757575757
+                ],
+                "leave_one_family_out_range": [
+                  -0.02222222222222223,
+                  0.012698412698412693
+                ],
+                "leave_one_family_out_positive_n": 8,
+                "leave_one_family_out_negative_n": 14,
+                "observed_family_pair_positive_n": 8,
+                "observed_family_pair_negative_n": 8,
+                "observed_family_pair_zero_n": 6
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 6.4602272727272725,
+                "descriptive_paired_family_bootstrap_95": [
+                  4.925303030303031,
+                  8.080681818181818
+                ],
+                "leave_one_family_out_range": [
+                  6.086904761904761,
+                  6.76404761904762
+                ],
+                "leave_one_family_out_positive_n": 22,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 22,
+                "observed_family_pair_negative_n": 0,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 2.6645352591003757e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 4.440892098500626e-15
+          }
+        },
+        "omit_families_flagged_in_compared_cells": {
+          "excluded_flagged_families": [
+            "1",
+            "17"
+          ],
+          "retained_families": [
+            "11",
+            "13",
+            "15",
+            "16",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "4",
+            "48",
+            "50",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "7",
+            "8",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 20,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 4.861083333333333,
+                "descriptive_paired_family_bootstrap_95": [
+                  1.64125,
+                  7.9911666666666665
+                ],
+                "leave_one_family_out_range": [
+                  4.230087719298246,
+                  5.494824561403509
+                ],
+                "leave_one_family_out_positive_n": 20,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 13,
+                "observed_family_pair_negative_n": 7,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": -0.4297666666666669,
+                "descriptive_paired_family_bootstrap_95": [
+                  -3.348675000000001,
+                  2.2330291666666664
+                ],
+                "leave_one_family_out_range": [
+                  -0.9675175438596494,
+                  0.25140350877192974
+                ],
+                "leave_one_family_out_positive_n": 2,
+                "leave_one_family_out_negative_n": 18,
+                "observed_family_pair_positive_n": 7,
+                "observed_family_pair_negative_n": 7,
+                "observed_family_pair_zero_n": 6
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 5.290850000000001,
+                "descriptive_paired_family_bootstrap_95": [
+                  3.791216666666667,
+                  6.894704166666666
+                ],
+                "leave_one_family_out_range": [
+                  4.816684210526316,
+                  5.566245614035088
+                ],
+                "leave_one_family_out_positive_n": 20,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 20,
+                "observed_family_pair_negative_n": 0,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": -0.005000000000000007,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.09833333333333336,
+                  0.08166666666666668
+                ],
+                "leave_one_family_out_range": [
+                  -0.022807017543859658,
+                  0.01578947368421052
+                ],
+                "leave_one_family_out_positive_n": 7,
+                "leave_one_family_out_negative_n": 13,
+                "observed_family_pair_positive_n": 7,
+                "observed_family_pair_negative_n": 7,
+                "observed_family_pair_zero_n": 6
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 6.646083333333334,
+                "descriptive_paired_family_bootstrap_95": [
+                  4.908916666666668,
+                  8.318666666666667
+                ],
+                "leave_one_family_out_range": [
+                  6.243245614035088,
+                  6.991666666666668
+                ],
+                "leave_one_family_out_positive_n": 20,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 20,
+                "observed_family_pair_negative_n": 0,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 2.6645352591003757e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 4.440892098500626e-15
+          }
+        },
+        "omit_families_flagged_in_any_of_six_cells": {
+          "excluded_flagged_families": [
+            "1",
+            "16",
+            "17",
+            "48",
+            "53",
+            "8"
+          ],
+          "retained_families": [
+            "11",
+            "13",
+            "15",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "4",
+            "50",
+            "52",
+            "54",
+            "55",
+            "56",
+            "7",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 16,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 4.644895833333333,
+                "descriptive_paired_family_bootstrap_95": [
+                  1.331041666666666,
+                  7.8038541666666665
+                ],
+                "leave_one_family_out_range": [
+                  4.001222222222221,
+                  5.433222222222223
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 11,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": -0.49929166666666686,
+                "descriptive_paired_family_bootstrap_95": [
+                  -3.386395833333334,
+                  2.2028125000000003
+                ],
+                "leave_one_family_out_range": [
+                  -0.9943833333333335,
+                  0.3588888888888889
+                ],
+                "leave_one_family_out_positive_n": 1,
+                "leave_one_family_out_negative_n": 15,
+                "observed_family_pair_positive_n": 5,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 6
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 5.1441875,
+                "descriptive_paired_family_bootstrap_95": [
+                  3.5195052083333334,
+                  6.961843750000001
+                ],
+                "leave_one_family_out_range": [
+                  4.5338,
+                  5.481800000000001
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 16,
+                "observed_family_pair_negative_n": 0,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": -0.006250000000000002,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.10104166666666667,
+                  0.08333333333333334
+                ],
+                "leave_one_family_out_range": [
+                  -0.023333333333333334,
+                  0.02
+                ],
+                "leave_one_family_out_positive_n": 5,
+                "leave_one_family_out_negative_n": 11,
+                "observed_family_pair_positive_n": 5,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 6
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 6.577395833333334,
+                "descriptive_paired_family_bootstrap_95": [
+                  4.734166666666667,
+                  8.436875000000002
+                ],
+                "leave_one_family_out_range": [
+                  6.062555555555556,
+                  7.010555555555556
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 16,
+                "observed_family_pair_negative_n": 0,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 2.6645352591003757e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 4.440892098500626e-15
+          }
+        }
+      }
+    },
+    "18:High N-Medium N": {
+      "literal_group": "18",
+      "target": "High N",
+      "reference": "Medium N",
+      "unweighed_adult_family_exclusions": [],
+      "scenarios": {
+        "all_recorded_complete_pairs": {
+          "excluded_flagged_families": [],
+          "retained_families": [
+            "1",
+            "11",
+            "13",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "37",
+            "4",
+            "48",
+            "50",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "7",
+            "8",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 23,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 1.610579710144927,
+                "descriptive_paired_family_bootstrap_95": [
+                  -2.0449275362318846,
+                  5.4093478260869565
+                ],
+                "leave_one_family_out_range": [
+                  0.5437878787878784,
+                  2.393636363636363
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 10,
+                "observed_family_pair_negative_n": 13,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": 0.8614722222222224,
+                "descriptive_paired_family_bootstrap_95": [
+                  -2.537851449275362,
+                  4.3164420289855085
+                ],
+                "leave_one_family_out_range": [
+                  0.036766414141414246,
+                  1.6911603535353537
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 6,
+                "observed_family_pair_negative_n": 6,
+                "observed_family_pair_zero_n": 11
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 0.749107487922705,
+                "descriptive_paired_family_bootstrap_95": [
+                  -1.1791268115942029,
+                  2.512216183574879
+                ],
+                "leave_one_family_out_range": [
+                  0.42056313131313094,
+                  1.2349760101010099
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 14,
+                "observed_family_pair_negative_n": 9,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": 0.021739130434782615,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.07681159420289854,
+                  0.12318840579710146
+                ],
+                "leave_one_family_out_range": [
+                  -0.004545454545454544,
+                  0.045454545454545456
+                ],
+                "leave_one_family_out_positive_n": 22,
+                "leave_one_family_out_negative_n": 1,
+                "observed_family_pair_positive_n": 6,
+                "observed_family_pair_negative_n": 6,
+                "observed_family_pair_zero_n": 11
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 1.4275362318840579,
+                "descriptive_paired_family_bootstrap_95": [
+                  -1.0402898550724635,
+                  3.7628260869565224
+                ],
+                "leave_one_family_out_range": [
+                  0.940151515151515,
+                  1.9825757575757572
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 14,
+                "observed_family_pair_negative_n": 9,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 2.220446049250313e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 3.9968028886505635e-15
+          }
+        },
+        "omit_families_flagged_in_compared_cells": {
+          "excluded_flagged_families": [
+            "1",
+            "8"
+          ],
+          "retained_families": [
+            "11",
+            "13",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "37",
+            "4",
+            "48",
+            "50",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "7",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 21,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 1.484920634920634,
+                "descriptive_paired_family_bootstrap_95": [
+                  -2.332539682539684,
+                  5.702936507936507
+                ],
+                "leave_one_family_out_range": [
+                  0.30516666666666586,
+                  2.339999999999999
+                ],
+                "leave_one_family_out_positive_n": 21,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 9,
+                "observed_family_pair_negative_n": 12,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": 0.579421957671958,
+                "descriptive_paired_family_bootstrap_95": [
+                  -3.021373015873016,
+                  4.409703703703705
+                ],
+                "leave_one_family_out_range": [
+                  -0.3418569444444442,
+                  1.4779763888888893
+                ],
+                "leave_one_family_out_positive_n": 18,
+                "leave_one_family_out_negative_n": 3,
+                "observed_family_pair_positive_n": 5,
+                "observed_family_pair_negative_n": 6,
+                "observed_family_pair_zero_n": 10
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 0.9054986772486766,
+                "descriptive_paired_family_bootstrap_95": [
+                  -1.177719576719578,
+                  2.8145317460317463
+                ],
+                "leave_one_family_out_range": [
+                  0.5519194444444437,
+                  1.4477736111111106
+                ],
+                "leave_one_family_out_positive_n": 21,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 13,
+                "observed_family_pair_negative_n": 8,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": 0.014285714285714294,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.08888888888888889,
+                  0.1277777777777778
+                ],
+                "leave_one_family_out_range": [
+                  -0.014999999999999996,
+                  0.04000000000000001
+                ],
+                "leave_one_family_out_positive_n": 17,
+                "leave_one_family_out_negative_n": 4,
+                "observed_family_pair_positive_n": 5,
+                "observed_family_pair_negative_n": 6,
+                "observed_family_pair_zero_n": 10
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 1.6387301587301577,
+                "descriptive_paired_family_bootstrap_95": [
+                  -1.052857142857145,
+                  4.166428571428572
+                ],
+                "leave_one_family_out_range": [
+                  1.1131666666666657,
+                  2.259833333333332
+                ],
+                "leave_one_family_out_positive_n": 21,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 13,
+                "observed_family_pair_negative_n": 8,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 3.1086244689504383e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 3.9968028886505635e-15
+          }
+        },
+        "omit_families_flagged_in_any_of_six_cells": {
+          "excluded_flagged_families": [
+            "1",
+            "16",
+            "17",
+            "37",
+            "48",
+            "53",
+            "8"
+          ],
+          "retained_families": [
+            "11",
+            "13",
+            "15",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "4",
+            "50",
+            "52",
+            "54",
+            "55",
+            "56",
+            "7",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 16,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 1.4422916666666659,
+                "descriptive_paired_family_bootstrap_95": [
+                  -2.3206250000000015,
+                  5.497604166666665
+                ],
+                "leave_one_family_out_range": [
+                  0.13177777777777683,
+                  2.210666666666666
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 7,
+                "observed_family_pair_negative_n": 9,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": 0.3161510416666667,
+                "descriptive_paired_family_bootstrap_95": [
+                  -3.100546875000001,
+                  3.8179583333333333
+                ],
+                "leave_one_family_out_range": [
+                  -0.668727777777778,
+                  1.0725611111111113
+                ],
+                "leave_one_family_out_positive_n": 13,
+                "leave_one_family_out_negative_n": 3,
+                "observed_family_pair_positive_n": 3,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 9
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 1.1261406249999992,
+                "descriptive_paired_family_bootstrap_95": [
+                  -1.0835208333333342,
+                  3.1609583333333333
+                ],
+                "leave_one_family_out_range": [
+                  0.6694111111111103,
+                  1.863883333333333
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 10,
+                "observed_family_pair_negative_n": 6,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": 0.004166666666666666,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.09166666666666667,
+                  0.10104166666666667
+                ],
+                "leave_one_family_out_range": [
+                  -0.022222222222222223,
+                  0.02666666666666667
+                ],
+                "leave_one_family_out_positive_n": 13,
+                "leave_one_family_out_negative_n": 3,
+                "observed_family_pair_positive_n": 3,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 9
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 1.5414583333333325,
+                "descriptive_paired_family_bootstrap_95": [
+                  -1.074583333333334,
+                  4.113645833333333
+                ],
+                "leave_one_family_out_range": [
+                  0.9842222222222209,
+                  2.306888888888888
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 10,
+                "observed_family_pair_negative_n": 6,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 2.220446049250313e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 3.9968028886505635e-15
+          }
+        }
+      }
+    },
+    "18:High N-Low N": {
+      "literal_group": "18",
+      "target": "High N",
+      "reference": "Low N",
+      "unweighed_adult_family_exclusions": [
+        {
+          "family": "37",
+          "ids": [
+            "475"
+          ]
+        }
+      ],
+      "scenarios": {
+        "all_recorded_complete_pairs": {
+          "excluded_flagged_families": [],
+          "retained_families": [
+            "1",
+            "11",
+            "13",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "4",
+            "48",
+            "50",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "7",
+            "8",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 22,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 5.28659090909091,
+                "descriptive_paired_family_bootstrap_95": [
+                  2.2591666666666668,
+                  8.354166666666666
+                ],
+                "leave_one_family_out_range": [
+                  4.604047619047619,
+                  5.949761904761905
+                ],
+                "leave_one_family_out_positive_n": 22,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 17,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": -0.40869633838383856,
+                "descriptive_paired_family_bootstrap_95": [
+                  -2.9596963383838384,
+                  2.033667929292929
+                ],
+                "leave_one_family_out_range": [
+                  -0.7968584656084658,
+                  0.24993716931216922
+                ],
+                "leave_one_family_out_positive_n": 3,
+                "leave_one_family_out_negative_n": 19,
+                "observed_family_pair_positive_n": 7,
+                "observed_family_pair_negative_n": 6,
+                "observed_family_pair_zero_n": 9
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 5.695287247474748,
+                "descriptive_paired_family_bootstrap_95": [
+                  4.319782828282828,
+                  7.166989267676768
+                ],
+                "leave_one_family_out_range": [
+                  5.349824735449736,
+                  5.93474537037037
+                ],
+                "leave_one_family_out_positive_n": 22,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 22,
+                "observed_family_pair_negative_n": 0,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": -0.010606060606060612,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.09015151515151516,
+                  0.06666666666666667
+                ],
+                "leave_one_family_out_range": [
+                  -0.02301587301587302,
+                  0.007936507936507933
+                ],
+                "leave_one_family_out_positive_n": 3,
+                "leave_one_family_out_negative_n": 19,
+                "observed_family_pair_positive_n": 7,
+                "observed_family_pair_negative_n": 6,
+                "observed_family_pair_zero_n": 9
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 7.400378787878788,
+                "descriptive_paired_family_bootstrap_95": [
+                  5.433712121212122,
+                  9.533257575757576
+                ],
+                "leave_one_family_out_range": [
+                  6.7218253968253965,
+                  7.681666666666667
+                ],
+                "leave_one_family_out_positive_n": 22,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 22,
+                "observed_family_pair_negative_n": 0,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 2.6645352591003757e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 3.552713678800501e-15
+          }
+        },
+        "omit_families_flagged_in_compared_cells": {
+          "excluded_flagged_families": [
+            "1",
+            "17",
+            "8"
+          ],
+          "retained_families": [
+            "11",
+            "13",
+            "15",
+            "16",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "4",
+            "48",
+            "50",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "7",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 19,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 4.856578947368421,
+                "descriptive_paired_family_bootstrap_95": [
+                  1.1799122807017532,
+                  8.408947368421053
+                ],
+                "leave_one_family_out_range": [
+                  4.036388888888888,
+                  5.606388888888889
+                ],
+                "leave_one_family_out_positive_n": 19,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 14,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": -1.0953121345029242,
+                "descriptive_paired_family_bootstrap_95": [
+                  -4.0086666666666675,
+                  1.601358187134503
+                ],
+                "leave_one_family_out_range": [
+                  -1.5863132716049384,
+                  -0.3650516975308642
+                ],
+                "leave_one_family_out_positive_n": 0,
+                "leave_one_family_out_negative_n": 19,
+                "observed_family_pair_positive_n": 5,
+                "observed_family_pair_negative_n": 6,
+                "observed_family_pair_zero_n": 8
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 5.951891081871345,
+                "descriptive_paired_family_bootstrap_95": [
+                  4.450131578947369,
+                  7.511010233918127
+                ],
+                "leave_one_family_out_range": [
+                  5.563107253086421,
+                  6.245514660493828
+                ],
+                "leave_one_family_out_positive_n": 19,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 19,
+                "observed_family_pair_negative_n": 0,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": -0.03157894736842106,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.12280701754385966,
+                  0.05263157894736842
+                ],
+                "leave_one_family_out_range": [
+                  -0.047222222222222235,
+                  -0.01111111111111112
+                ],
+                "leave_one_family_out_positive_n": 0,
+                "leave_one_family_out_negative_n": 19,
+                "observed_family_pair_positive_n": 5,
+                "observed_family_pair_negative_n": 6,
+                "observed_family_pair_zero_n": 8
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 7.903157894736842,
+                "descriptive_paired_family_bootstrap_95": [
+                  5.812543859649122,
+                  10.262105263157894
+                ],
+                "leave_one_family_out_range": [
+                  7.139444444444444,
+                  8.255185185185185
+                ],
+                "leave_one_family_out_positive_n": 19,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 19,
+                "observed_family_pair_negative_n": 0,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 2.6645352591003757e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 3.552713678800501e-15
+          }
+        },
+        "omit_families_flagged_in_any_of_six_cells": {
+          "excluded_flagged_families": [
+            "1",
+            "16",
+            "17",
+            "48",
+            "53",
+            "8"
+          ],
+          "retained_families": [
+            "11",
+            "13",
+            "15",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "4",
+            "50",
+            "52",
+            "54",
+            "55",
+            "56",
+            "7",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 16,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 6.087187499999999,
+                "descriptive_paired_family_bootstrap_95": [
+                  2.0477083333333335,
+                  9.934791666666666
+                ],
+                "leave_one_family_out_range": [
+                  5.184999999999999,
+                  7.068999999999999
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 12,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": -0.19312239583333352,
+                "descriptive_paired_family_bootstrap_95": [
+                  -3.3744921875,
+                  2.600520833333333
+                ],
+                "leave_one_family_out_range": [
+                  -0.7221777777777779,
+                  0.7433361111111111
+                ],
+                "leave_one_family_out_positive_n": 4,
+                "leave_one_family_out_negative_n": 12,
+                "observed_family_pair_positive_n": 5,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 7
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 6.280309895833333,
+                "descriptive_paired_family_bootstrap_95": [
+                  4.605442708333332,
+                  8.07684375
+                ],
+                "leave_one_family_out_range": [
+                  5.835663888888888,
+                  6.654552777777777
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 16,
+                "observed_family_pair_negative_n": 0,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": -0.0020833333333333363,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.1,
+                  0.08645833333333333
+                ],
+                "leave_one_family_out_range": [
+                  -0.018888888888888893,
+                  0.024444444444444442
+                ],
+                "leave_one_family_out_positive_n": 4,
+                "leave_one_family_out_negative_n": 12,
+                "observed_family_pair_positive_n": 5,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 7
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 8.118854166666667,
+                "descriptive_paired_family_bootstrap_95": [
+                  5.6701041666666665,
+                  10.848750000000003
+                ],
+                "leave_one_family_out_range": [
+                  7.216777777777778,
+                  8.553444444444445
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 16,
+                "observed_family_pair_negative_n": 0,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 1.7763568394002505e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 3.552713678800501e-15
+          }
+        }
+      }
+    },
+    "25:Medium N-Low N": {
+      "literal_group": "25",
+      "target": "Medium N",
+      "reference": "Low N",
+      "unweighed_adult_family_exclusions": [],
+      "scenarios": {
+        "all_recorded_complete_pairs": {
+          "excluded_flagged_families": [],
+          "retained_families": [
+            "1",
+            "11",
+            "13",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "37",
+            "4",
+            "48",
+            "50",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "7",
+            "8",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 23,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 5.319782608695654,
+                "descriptive_paired_family_bootstrap_95": [
+                  1.6294927536231893,
+                  9.053260869565218
+                ],
+                "leave_one_family_out_range": [
+                  4.264318181818184,
+                  6.271590909090912
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 17,
+                "observed_family_pair_negative_n": 6,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": 1.0376727053140093,
+                "descriptive_paired_family_bootstrap_95": [
+                  -2.356398550724638,
+                  4.479055555555555
+                ],
+                "leave_one_family_out_range": [
+                  0.28143055555555513,
+                  1.7179911616161612
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 7,
+                "observed_family_pair_negative_n": 6,
+                "observed_family_pair_zero_n": 10
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 4.282109903381643,
+                "descriptive_paired_family_bootstrap_95": [
+                  2.6052548309178754,
+                  6.064311594202899
+                ],
+                "leave_one_family_out_range": [
+                  3.803539141414143,
+                  4.649478535353537
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 19,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": 0.023188405797101443,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.0782608695652174,
+                  0.12463768115942031
+                ],
+                "leave_one_family_out_range": [
+                  0.0015151515151515097,
+                  0.04242424242424242
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 7,
+                "observed_family_pair_negative_n": 6,
+                "observed_family_pair_zero_n": 10
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 5.023913043478262,
+                "descriptive_paired_family_bootstrap_95": [
+                  2.525652173913045,
+                  7.405652173913044
+                ],
+                "leave_one_family_out_range": [
+                  4.410757575757577,
+                  5.770454545454546
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 19,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 2.6645352591003757e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 7.105427357601002e-15
+          }
+        },
+        "omit_families_flagged_in_compared_cells": {
+          "excluded_flagged_families": [
+            "1",
+            "16",
+            "37",
+            "53"
+          ],
+          "retained_families": [
+            "11",
+            "13",
+            "15",
+            "17",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "4",
+            "48",
+            "50",
+            "52",
+            "54",
+            "55",
+            "56",
+            "7",
+            "8",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 19,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 4.671315789473685,
+                "descriptive_paired_family_bootstrap_95": [
+                  0.8061403508771943,
+                  8.325964912280703
+                ],
+                "leave_one_family_out_range": [
+                  3.812777777777779,
+                  5.7986111111111125
+                ],
+                "leave_one_family_out_positive_n": 19,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 14,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": 0.45693274853801175,
+                "descriptive_paired_family_bootstrap_95": [
+                  -3.3815087719298247,
+                  4.32840350877193
+                ],
+                "leave_one_family_out_range": [
+                  -0.49962654320987654,
+                  1.25616975308642
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 3,
+                "observed_family_pair_positive_n": 5,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 9
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 4.214383040935673,
+                "descriptive_paired_family_bootstrap_95": [
+                  2.6456695906432746,
+                  5.723903508771931
+                ],
+                "leave_one_family_out_range": [
+                  3.9318487654320995,
+                  4.659626543209877
+                ],
+                "leave_one_family_out_positive_n": 19,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 17,
+                "observed_family_pair_negative_n": 2,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": 0.005263157894736841,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.1087719298245614,
+                  0.11929824561403508
+                ],
+                "leave_one_family_out_range": [
+                  -0.022222222222222223,
+                  0.027777777777777776
+                ],
+                "leave_one_family_out_positive_n": 14,
+                "leave_one_family_out_negative_n": 5,
+                "observed_family_pair_positive_n": 5,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 9
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 4.916228070175439,
+                "descriptive_paired_family_bootstrap_95": [
+                  2.4395614035087725,
+                  7.0879824561403515
+                ],
+                "leave_one_family_out_range": [
+                  4.500462962962964,
+                  5.822685185185185
+                ],
+                "leave_one_family_out_positive_n": 19,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 17,
+                "observed_family_pair_negative_n": 2,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 2.6645352591003757e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 7.105427357601002e-15
+          }
+        },
+        "omit_families_flagged_in_any_of_six_cells": {
+          "excluded_flagged_families": [
+            "1",
+            "16",
+            "17",
+            "37",
+            "48",
+            "53",
+            "8"
+          ],
+          "retained_families": [
+            "11",
+            "13",
+            "15",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "4",
+            "50",
+            "52",
+            "54",
+            "55",
+            "56",
+            "7",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 16,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 4.5853125000000015,
+                "descriptive_paired_family_bootstrap_95": [
+                  0.19208333333333383,
+                  8.774687500000002
+                ],
+                "leave_one_family_out_range": [
+                  3.549333333333335,
+                  5.932333333333335
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 12,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": 0.9191875000000002,
+                "descriptive_paired_family_bootstrap_95": [
+                  -3.2767916666666665,
+                  5.304854166666667
+                ],
+                "leave_one_family_out_range": [
+                  -0.19786666666666655,
+                  1.9090888888888893
+                ],
+                "leave_one_family_out_positive_n": 14,
+                "leave_one_family_out_negative_n": 2,
+                "observed_family_pair_positive_n": 4,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 8
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 3.666125000000001,
+                "descriptive_paired_family_bootstrap_95": [
+                  1.9721041666666677,
+                  5.347677083333333
+                ],
+                "leave_one_family_out_range": [
+                  3.2905333333333346,
+                  4.163866666666667
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 14,
+                "observed_family_pair_negative_n": 2,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": 0.020833333333333336,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.10416666666666666,
+                  0.15
+                ],
+                "leave_one_family_out_range": [
+                  -0.011111111111111108,
+                  0.04888888888888889
+                ],
+                "leave_one_family_out_positive_n": 13,
+                "leave_one_family_out_negative_n": 2,
+                "observed_family_pair_positive_n": 4,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 8
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 4.161979166666668,
+                "descriptive_paired_family_bootstrap_95": [
+                  1.450937500000001,
+                  6.417500000000001
+                ],
+                "leave_one_family_out_range": [
+                  3.751111111111112,
+                  5.1994444444444445
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 14,
+                "observed_family_pair_negative_n": 2,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 3.1086244689504383e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 7.105427357601002e-15
+          }
+        }
+      }
+    },
+    "25:High N-Medium N": {
+      "literal_group": "25",
+      "target": "High N",
+      "reference": "Medium N",
+      "unweighed_adult_family_exclusions": [],
+      "scenarios": {
+        "all_recorded_complete_pairs": {
+          "excluded_flagged_families": [],
+          "retained_families": [
+            "1",
+            "11",
+            "13",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "37",
+            "4",
+            "48",
+            "50",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "7",
+            "8",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 23,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 3.5143478260869556,
+                "descriptive_paired_family_bootstrap_95": [
+                  0.3712318840579704,
+                  6.596304347826086
+                ],
+                "leave_one_family_out_range": [
+                  2.9386363636363626,
+                  4.363181818181817
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 15,
+                "observed_family_pair_negative_n": 8,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": 3.001720410628019,
+                "descriptive_paired_family_bootstrap_95": [
+                  0.3531865942028989,
+                  5.627042270531401
+                ],
+                "leave_one_family_out_range": [
+                  2.2350258838383836,
+                  3.5766092171717165
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 10,
+                "observed_family_pair_negative_n": 3,
+                "observed_family_pair_zero_n": 10
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 0.512627415458937,
+                "descriptive_paired_family_bootstrap_95": [
+                  -1.3909999999999998,
+                  2.5510006038647335
+                ],
+                "leave_one_family_out_range": [
+                  0.043504419191919184,
+                  0.8726104797979798
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 10,
+                "observed_family_pair_negative_n": 13,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": 0.08478260869565218,
+                "descriptive_paired_family_bootstrap_95": [
+                  0.01086956521739131,
+                  0.16014492753623188
+                ],
+                "leave_one_family_out_range": [
+                  0.06136363636363637,
+                  0.1
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 10,
+                "observed_family_pair_negative_n": 3,
+                "observed_family_pair_zero_n": 10
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 0.8852898550724632,
+                "descriptive_paired_family_bootstrap_95": [
+                  -1.405289855072464,
+                  3.3484057971014494
+                ],
+                "leave_one_family_out_range": [
+                  0.4096212121212118,
+                  1.2996212121212116
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 10,
+                "observed_family_pair_negative_n": 13,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 2.4424906541753444e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 3.552713678800501e-15
+          }
+        },
+        "omit_families_flagged_in_compared_cells": {
+          "excluded_flagged_families": [
+            "1",
+            "16",
+            "48",
+            "53"
+          ],
+          "retained_families": [
+            "11",
+            "13",
+            "15",
+            "17",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "37",
+            "4",
+            "50",
+            "52",
+            "54",
+            "55",
+            "56",
+            "7",
+            "8",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 19,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 2.5,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.8992105263157907,
+                  5.810087719298245
+                ],
+                "leave_one_family_out_range": [
+                  1.7638888888888888,
+                  3.4811111111111113
+                ],
+                "leave_one_family_out_positive_n": 19,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 12,
+                "observed_family_pair_negative_n": 7,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": 1.9641673976608183,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.5656681286549707,
+                  4.311413011695906
+                ],
+                "leave_one_family_out_range": [
+                  1.548287808641975,
+                  2.6091674382716046
+                ],
+                "leave_one_family_out_positive_n": 19,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 8,
+                "observed_family_pair_negative_n": 3,
+                "observed_family_pair_zero_n": 8
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 0.5358326023391815,
+                "descriptive_paired_family_bootstrap_95": [
+                  -1.4380548245614035,
+                  2.5607251461988323
+                ],
+                "leave_one_family_out_range": [
+                  0.06560108024691343,
+                  0.977101080246914
+                ],
+                "leave_one_family_out_positive_n": 19,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 9,
+                "observed_family_pair_negative_n": 10,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": 0.05350877192982456,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.014912280701754373,
+                  0.11666666666666667
+                ],
+                "leave_one_family_out_range": [
+                  0.04259259259259259,
+                  0.07037037037037036
+                ],
+                "leave_one_family_out_positive_n": 19,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 8,
+                "observed_family_pair_negative_n": 3,
+                "observed_family_pair_zero_n": 8
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 1.1073684210526316,
+                "descriptive_paired_family_bootstrap_95": [
+                  -1.3637719298245603,
+                  3.6524561403508775
+                ],
+                "leave_one_family_out_range": [
+                  0.5383333333333336,
+                  1.6261111111111113
+                ],
+                "leave_one_family_out_positive_n": 19,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 9,
+                "observed_family_pair_negative_n": 10,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 2.220446049250313e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 3.552713678800501e-15
+          }
+        },
+        "omit_families_flagged_in_any_of_six_cells": {
+          "excluded_flagged_families": [
+            "1",
+            "16",
+            "17",
+            "37",
+            "48",
+            "53",
+            "8"
+          ],
+          "retained_families": [
+            "11",
+            "13",
+            "15",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "4",
+            "50",
+            "52",
+            "54",
+            "55",
+            "56",
+            "7",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 16,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 2.869999999999999,
+                "descriptive_paired_family_bootstrap_95": [
+                  -1.2196875000000016,
+                  6.839062499999999
+                ],
+                "leave_one_family_out_range": [
+                  2.0113333333333325,
+                  4.071999999999999
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 11,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": 2.3324487847222217,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.5822144097222224,
+                  5.150203993055555
+                ],
+                "leave_one_family_out_range": [
+                  1.8579453703703699,
+                  3.1310009259259255
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 8,
+                "observed_family_pair_negative_n": 3,
+                "observed_family_pair_zero_n": 5
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 0.5375512152777773,
+                "descriptive_paired_family_bootstrap_95": [
+                  -1.816623263888889,
+                  2.8561744791666666
+                ],
+                "leave_one_family_out_range": [
+                  -0.02661203703703805,
+                  1.0671879629629626
+                ],
+                "leave_one_family_out_positive_n": 15,
+                "leave_one_family_out_negative_n": 1,
+                "observed_family_pair_positive_n": 8,
+                "observed_family_pair_negative_n": 8,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": 0.06354166666666666,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.015624999999999993,
+                  0.140625
+                ],
+                "leave_one_family_out_range": [
+                  0.05111111111111111,
+                  0.08444444444444445
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 8,
+                "observed_family_pair_negative_n": 3,
+                "observed_family_pair_zero_n": 5
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 1.0404166666666659,
+                "descriptive_paired_family_bootstrap_95": [
+                  -1.8328125000000002,
+                  3.8734374999999983
+                ],
+                "leave_one_family_out_range": [
+                  0.35311111111111065,
+                  1.658444444444444
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 8,
+                "observed_family_pair_negative_n": 8,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 1.9984014443252818e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 3.552713678800501e-15
+          }
+        }
+      }
+    },
+    "25:High N-Low N": {
+      "literal_group": "25",
+      "target": "High N",
+      "reference": "Low N",
+      "unweighed_adult_family_exclusions": [],
+      "scenarios": {
+        "all_recorded_complete_pairs": {
+          "excluded_flagged_families": [],
+          "retained_families": [
+            "1",
+            "11",
+            "13",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "37",
+            "4",
+            "48",
+            "50",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "7",
+            "8",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 23,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 8.834130434782608,
+                "descriptive_paired_family_bootstrap_95": [
+                  5.12449275362319,
+                  12.81144927536232
+                ],
+                "leave_one_family_out_range": [
+                  7.908409090909092,
+                  9.592954545454546
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 18,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": 3.7837922705314004,
+                "descriptive_paired_family_bootstrap_95": [
+                  0.3252373188405792,
+                  7.563964975845409
+                ],
+                "leave_one_family_out_range": [
+                  2.757061237373737,
+                  4.363690025252525
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 11,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 7
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 5.050338164251208,
+                "descriptive_paired_family_bootstrap_95": [
+                  2.980492753623188,
+                  7.264628019323673
+                ],
+                "leave_one_family_out_range": [
+                  4.4480808080808085,
+                  5.533535353535354
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 19,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": 0.10797101449275362,
+                "descriptive_paired_family_bootstrap_95": [
+                  0.011594202898550713,
+                  0.21231884057971012
+                ],
+                "leave_one_family_out_range": [
+                  0.0787878787878788,
+                  0.12424242424242425
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 11,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 7
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 5.909202898550726,
+                "descriptive_paired_family_bootstrap_95": [
+                  3.460289855072464,
+                  8.406086956521738
+                ],
+                "leave_one_family_out_range": [
+                  5.345984848484849,
+                  6.494848484848486
+                ],
+                "leave_one_family_out_positive_n": 23,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 19,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 3.552713678800501e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 7.105427357601002e-15
+          }
+        },
+        "omit_families_flagged_in_compared_cells": {
+          "excluded_flagged_families": [
+            "1",
+            "37",
+            "48"
+          ],
+          "retained_families": [
+            "11",
+            "13",
+            "15",
+            "16",
+            "17",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "4",
+            "50",
+            "52",
+            "53",
+            "54",
+            "55",
+            "56",
+            "7",
+            "8",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 20,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 7.77825,
+                "descriptive_paired_family_bootstrap_95": [
+                  4.056166666666667,
+                  11.93875
+                ],
+                "leave_one_family_out_range": [
+                  6.650789473684211,
+                  8.601315789473684
+                ],
+                "leave_one_family_out_positive_n": 20,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 15,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": 3.0275777777777777,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.7017388888888886,
+                  7.3026784722222216
+                ],
+                "leave_one_family_out_range": [
+                  1.7989305555555557,
+                  3.6592375730994147
+                ],
+                "leave_one_family_out_positive_n": 20,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 8,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 7
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 4.750672222222223,
+                "descriptive_paired_family_bootstrap_95": [
+                  2.5193,
+                  7.169107638888891
+                ],
+                "leave_one_family_out_range": [
+                  4.037549707602339,
+                  5.294391812865497
+                ],
+                "leave_one_family_out_positive_n": 20,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 16,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": 0.08416666666666667,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.019166666666666665,
+                  0.20249999999999999
+                ],
+                "leave_one_family_out_range": [
+                  0.04912280701754386,
+                  0.10175438596491228
+                ],
+                "leave_one_family_out_positive_n": 20,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 8,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 7
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 5.46175,
+                "descriptive_paired_family_bootstrap_95": [
+                  2.7678333333333347,
+                  8.151166666666667
+                ],
+                "leave_one_family_out_range": [
+                  4.786052631578947,
+                  6.116315789473685
+                ],
+                "leave_one_family_out_positive_n": 20,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 16,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 3.552713678800501e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 7.105427357601002e-15
+          }
+        },
+        "omit_families_flagged_in_any_of_six_cells": {
+          "excluded_flagged_families": [
+            "1",
+            "16",
+            "17",
+            "37",
+            "48",
+            "53",
+            "8"
+          ],
+          "retained_families": [
+            "11",
+            "13",
+            "15",
+            "18",
+            "19",
+            "22",
+            "3",
+            "36",
+            "4",
+            "50",
+            "52",
+            "54",
+            "55",
+            "56",
+            "7",
+            "9"
+          ],
+          "paired_family_accounting": {
+            "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+            "n_families": 16,
+            "metrics": {
+              "output_difference_mg_per_assigned": {
+                "family_equal_mean": 7.455312500000001,
+                "descriptive_paired_family_bootstrap_95": [
+                  2.699479166666667,
+                  12.671979166666668
+                ],
+                "leave_one_family_out_range": [
+                  6.005666666666667,
+                  8.476333333333335
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 11,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_component_mg_per_assigned": {
+                "family_equal_mean": 3.1050451388888884,
+                "descriptive_paired_family_bootstrap_95": [
+                  -1.5350937499999997,
+                  8.406573784722221
+                ],
+                "leave_one_family_out_range": [
+                  1.553923148148148,
+                  3.910312037037037
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 6,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 5
+              },
+              "conditional_mass_component_mg_per_assigned": {
+                "family_equal_mean": 4.350267361111111,
+                "descriptive_paired_family_bootstrap_95": [
+                  1.7482161458333332,
+                  7.1571475694444455
+                ],
+                "leave_one_family_out_range": [
+                  3.420285185185185,
+                  5.012285185185186
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 12,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 0
+              },
+              "eclosion_probability_difference": {
+                "family_equal_mean": 0.084375,
+                "descriptive_paired_family_bootstrap_95": [
+                  -0.044791666666666674,
+                  0.23125
+                ],
+                "leave_one_family_out_range": [
+                  0.04000000000000001,
+                  0.10666666666666667
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 6,
+                "observed_family_pair_negative_n": 5,
+                "observed_family_pair_zero_n": 5
+              },
+              "conditional_adult_mass_difference_mg": {
+                "family_equal_mean": 5.202395833333334,
+                "descriptive_paired_family_bootstrap_95": [
+                  1.9914583333333336,
+                  8.340520833333333
+                ],
+                "leave_one_family_out_range": [
+                  4.3292222222222225,
+                  6.014222222222222
+                ],
+                "leave_one_family_out_positive_n": 16,
+                "leave_one_family_out_negative_n": 0,
+                "observed_family_pair_positive_n": 12,
+                "observed_family_pair_negative_n": 4,
+                "observed_family_pair_zero_n": 0
+              }
+            },
+            "max_bootstrap_identity_error_mg_per_assigned": 2.6645352591003757e-15,
+            "max_observed_family_identity_error_mg_per_assigned": 7.105427357601002e-15
+          }
+        }
+      }
+    }
+  },
+  "boundary": [
+    "A whole/part inconsistency identifies an incompatible tuple, not which measurement is wrong. These omissions are diagnostic sensitivities, not repaired or validated data.",
+    "All-recorded results are retained. Removal operates on both cells of a maternal-family contrast; assigned denominators within retained cells are unchanged.",
+    "Incomplete adult-mass family pairs remain excluded independently of the source inconsistency flags. No unweighed adult is assigned zero mass.",
+    "The six-cell omission scenario fixes a common family set across contrasts. It is more restrictive and changes the sampled family population.",
+    "Chemical percent errors are not used to exclude unrelated body-mass outcomes; this sensitivity is specific to whole/part fresh-mass inconsistencies.",
+    "Intervals are descriptive paired-family bootstraps conditional on the observed host-plant/greenhouse realization, not independent treatment replication or multiplicity-adjusted tests.",
+    "Accounting components are not causal mediation; conditional adult mass can include survivor and sex composition.",
+    "Literal 18/25 source groups are unchanged; no absolute temperature contrast, individual nutrition join, fecundity, lifetime fitness, or wastewater causal claim."
+  ]
+}
