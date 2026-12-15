@@ -1,0 +1,42 @@
+name: Tityrus cumulative emergence
+on:
+  push:
+    branches: [analysis/lycaenid-nutrient-conversion-20261213]
+    paths: ['scripts/tityrus_emergence.py', '.github/workflows/tityrus-emergence.yml', 'results/tityrus_emergence/*.csv']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 matplotlib==3.10.8
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49098480776
+          name: lycaenid-conversion-sources
+          path: work
+      - run: python scripts/tityrus_emergence.py work/tityrus2021/source.zip replay
+      - run: |
+          python - <<'PY'
+          import csv, numpy as np
+          for file in ['counts.csv','curves.csv']:
+              a,b=[list(csv.reader(open(root+'/'+file))) for root in ['results/tityrus_emergence','replay']]
+              assert len(a)==len(b) and a[0]==b[0]
+              if file=='counts.csv':
+                  assert a==b
+              else:
+                  for x,y in zip(a[1:],b[1:]):
+                      assert x[:8]==y[:8] and np.allclose(list(map(float,x[8:])),list(map(float,y[8:])),atol=1.1e-6,rtol=0)
+              print(file,len(a)-1)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tityrus-emergence
+          path: replay/
