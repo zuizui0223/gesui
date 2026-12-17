@@ -26,14 +26,15 @@ jobs:
       - run: |
           python - <<'PY'
           import csv, numpy as np
-          for file in ['counts.csv','curves.csv']:
+          for file in ['counts.csv','curves.csv','partition.csv']:
               a,b=[list(csv.reader(open(root+'/'+file))) for root in ['results/tityrus_emergence','replay']]
               assert len(a)==len(b) and a[0]==b[0]
               if file=='counts.csv':
                   assert a==b
               else:
                   for x,y in zip(a[1:],b[1:]):
-                      assert x[:8]==y[:8] and np.allclose(list(map(float,x[8:])),list(map(float,y[8:])),atol=1.1e-6,rtol=0)
+                      j=6 if file=="partition.csv" else 8
+                      assert x[:j]==y[:j] and np.allclose(list(map(float,x[j:])),list(map(float,y[j:])),atol=1.1e-6,rtol=0)
               print(file,len(a)-1)
           PY
       - uses: actions/upload-artifact@v4

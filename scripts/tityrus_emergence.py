@@ -95,3 +95,50 @@ axes[0,1].legend(frameon=False,loc='upper right')
 fig.suptitle('Lycaena tityrus   /   Emergence from the initial cohort',weight='bold',fontsize=16)
 fig.supxlabel('Equal family weights   •   95% bootstrap bands across days per curve\nEclosion uses all families. Mass excludes families with missing or inconsistent mass in either arm.',size=10)
 fig.savefig(out/'emergence.png',dpi=165)
+
+# Separate the scale of final recorded output from its temporal distribution.
+def partition(a,b):
+    # Rows are equal-family aggregate curves (one per resample).
+    A,B=a[:,[-1]],b[:,[-1]]
+    assert np.all(A>0) and np.all(B>0)
+    u,v=a/A,b/B
+    timing=(v-u)*(A+B)/2
+    amount=(B-A)*(v+u)/2
+    assert np.allclose(timing+amount,b-a,atol=1e-10,rtol=0)
+    day_a=(1-u[:,:-1]).sum(1)
+    day_b=(1-v[:,:-1]).sum(1)
+    for curve,mean_day in [(u,day_a),(v,day_b)]:
+        assert np.allclose(np.diff(curve,axis=1)@days[1:],mean_day)
+    stats={'lower_day':day_a,'higher_day':day_b,'day_shift':day_b-day_a,
+           'final_difference':(B-A).ravel()}
+    for t in [28,35]:
+        for name,arr in [('lower_fraction',u),('higher_fraction',v),('total',b-a),
+                         ('timing',timing),('amount',amount),('timing_minus_amount',timing-amount)]:
+            stats[f'{name}_{t}']=arr[:,t]
+    return stats
+
+shared={}
+summary=[['group','contrast','panel','measure','families','statistic','estimate','lo','hi']]
+for g,d in np.ndindex(2,2):
+    pair=slice(d,d+2)
+    valid=~missing[g,pair].any(0)
+    for label,keep in [('recorded',valid),('pair_screen',valid & ~flags[g,pair].any(0)),
+                       ('common16',valid & ~flags.any((0,1))),('all_counts',np.ones(23,bool))]:
+        n=int(keep.sum())
+        w=np.vstack([np.ones(n)/n,np.random.default_rng(20261215).multinomial(n,np.ones(n)/n,size=4999)/n])
+        for k in ([0] if label=='all_counts' else [1]):
+            a,b=y[g,pair][:,keep,k,:]
+            stats=partition(w@a,w@b)
+            if label=="common16":
+                shared[g,d]=stats["day_shift"]
+            for name,x in stats.items():
+                lo,hi=np.quantile(x[1:],[.025,.975])
+                summary.append([groups[g],['medium-low','high-medium'][d],label,
+                                ['eclosed_pp','mass_mg'][k],n,name,
+                                *[f'{v:.6f}' for v in (x[0],lo,hi)]])
+# Identical bootstrap weights and family ordering across all common panels.
+for d in range(2):
+    x=shared[0,d]-shared[1,d]
+    summary.append(['18-minus-25',['medium-low','high-medium'][d],'common16','mass_mg',16,
+                    'day_shift_difference',*[f'{v:.6f}' for v in (x[0],*np.quantile(x[1:],[.025,.975]))]])
+write('partition.csv',summary)
