@@ -16,6 +16,7 @@ doses=['Low N','Medium N','High N']
 den=np.zeros((2,3,23))
 flags=np.zeros_like(den,bool)
 events={}
+calendar={}
 def date(s):
     return datetime.strptime(s,'%m/%d/%Y')
 for r in rows:
@@ -27,6 +28,7 @@ for r in rows:
     assert t==int(r['Pupal.time'])+int(r['Larval.time']) and t in days
     m=float(r['Adult.mass_mg']) if r['Adult.mass_mg']!='NA' else np.nan
     flags[key] |= not np.isfinite(m) or float(r['Ab.fresh.mass_mg'])+float(r['Th.fresh.mass_mg'])>m+.150000001
+    calendar.setdefault(key,[]).append(date(r['Day.of.adult.eclosion']).toordinal())
     events.setdefault(key,[]).append((t,m,r['Sexes']))
 assert len(events)==138 and sum(map(len,events.values()))==521
 table=[['group','contrast','panel','families','endpoint','family_ids','low_arm','high_arm','delta','lo','hi','loo_min','loo_max']]
@@ -79,10 +81,19 @@ for g,d in np.ndindex(2,2):
         for mass in ([False,True] if label in ('screen','common16') else [False]):
             summarize(label+('_mass' if mass else '_count'),ids,
                       *[components(j,ids,mass) for j in (d,d+1)])
+        def calendar_metrics(j,eligible):
+            def gap(i):
+                times=calendar[g,j,i]
+                return np.mean([abs(t-u) for h,t in enumerate(times) for u in times[:h]])
+            observed=w@np.array([gap(i) for i in eligible])
+            duration=w@np.array([np.mean(pairs(j,i,False)) for i in eligible])
+            return dict(calendar_gap=observed,calendar_minus_duration_gap=observed-duration)
         for same in (False,True):
             eligible=[i for i in ids if all(pairs(j,i,same) for j in (d,d+1))]
             w=weights(len(eligible))
             w/=w.sum(1,keepdims=True)
+            if not same:
+                summarize(label+"_calendar",eligible,*[calendar_metrics(j,eligible) for j in (d,d+1)])
             summarize(label+('_same_sex' if same else '_siblings'),eligible,
                       *[dict(distinct_gap=w@np.array([np.mean(pairs(j,i,same)) for i in eligible])) for j in (d,d+1)])
     # Hold sex-pair types fixed inside each family across both doses.

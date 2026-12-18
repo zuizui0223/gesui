@@ -6,7 +6,7 @@ In group 18, earlier emergence under medium versus low host-plant N came with cl
 
 ## Distinct offspring
 
-Within each maternal family and dose we averaged absolute day gaps across all distinct pairs of recorded adults. Families with eligible pairs in both arms receive equal weight. Days begin at individual treatment assignment, so the comparisons describe developmental durations. Calendar co-occurrence requires separate evidence.
+Within each maternal family and dose we averaged absolute day gaps across all distinct pairs of recorded adults. Families with eligible pairs in both arms receive equal weight. Days begin at individual treatment assignment, so the comparisons describe developmental durations. Within 21 of 23 families, assignments spanned multiple calendar dates across the experiment. We therefore checked actual calendar eclosion dates for the same distinct pairs in a follow-up sensitivity. The table below uses durations.
 
 | Medium minus low | Families | Low gap | Medium gap | Change in days [95%] |
 |---|---:|---:|---:|---:|
@@ -16,6 +16,10 @@ Within each maternal family and dose we averaged absolute day gaps across all di
 | 25 excluding family 37 with day 44 event | 19 | 3.96 | 3.44 | −0.52 [−1.94, 0.18] |
 
 In group 18 every leave-one-family-out estimate falls between −2.11 and −1.41 days. High minus medium yields +0.43 [−0.64, 1.64] and −0.64 [−1.93, 0.55] days in groups 18 and 25 respectively.
+
+## Calendar check
+
+Mean absolute differences between recorded eclosion dates fell from 5.12 to 3.42 days in group 18 (−1.70 [−3.12, −0.50]). Omitting family 48 leaves −1.22 [−2.19, −0.27]. Group 25 changed from 4.35 to 3.78 days (−0.57 [−2.13, 0.97]). The calendar_minus_duration_gap rows compare the two absolute-gap metrics on identical families. Sex-specific analyses below use post-assignment durations. Calendar proximity alone cannot identify actual adult encounters.
 
 ## Separating spread within and between families
 
