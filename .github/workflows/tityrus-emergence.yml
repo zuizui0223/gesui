@@ -2,7 +2,7 @@ name: Tityrus cumulative emergence
 on:
   push:
     branches: [analysis/lycaenid-nutrient-conversion-20261213]
-    paths: ['scripts/tityrus_sex_calendar.py', 'scripts/tityrus_family_timing.py', 'scripts/tityrus_emergence.py', '.github/workflows/tityrus-emergence.yml', 'results/tityrus_emergence/*.csv']
+    paths: ['scripts/tityrus_cohort.py', 'scripts/tityrus_sex_calendar.py', 'scripts/tityrus_family_timing.py', 'scripts/tityrus_emergence.py', '.github/workflows/tityrus-emergence.yml', 'results/tityrus_emergence/*.csv']
   workflow_dispatch:
 permissions:
   contents: read
@@ -25,10 +25,11 @@ jobs:
       - run: python scripts/tityrus_emergence.py work/tityrus2021/source.zip replay
       - run: python scripts/tityrus_family_timing.py work/tityrus2021/source.zip replay
       - run: python scripts/tityrus_sex_calendar.py work/tityrus2021/source.zip replay
+      - run: python scripts/tityrus_cohort.py work/tityrus2021/source.zip replay
       - run: |
           python - <<'PY'
           import csv, numpy as np
-          for file in ['counts.csv','curves.csv','partition.csv','shape.csv','families.csv','sex_calendar.csv']:
+          for file in ['counts.csv','curves.csv','partition.csv','shape.csv','families.csv','sex_calendar.csv','cohort.csv']:
               a,b=[list(csv.reader(open(root+'/'+file))) for root in ['results/tityrus_emergence','replay']]
               assert len(a)==len(b) and a[0]==b[0]
               if file=='counts.csv':
@@ -36,7 +37,7 @@ jobs:
               else:
                   for x,y in zip(a[1:],b[1:]):
                       j=8 if file=="curves.csv" else 6
-                      assert x[:j]==y[:j] and np.allclose(list(map(float,x[j:])),list(map(float,y[j:])),atol=1.1e-6,rtol=0)
+                      assert x[:j]==y[:j] and np.allclose(list(map(float,x[j:])),list(map(float,y[j:])),atol=1.1e-6,rtol=0,equal_nan=True)
               print(file,len(a)-1)
           PY
       - uses: actions/upload-artifact@v4
