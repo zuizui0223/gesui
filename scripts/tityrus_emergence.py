@@ -142,3 +142,49 @@ for d in range(2):
     summary.append(['18-minus-25',['medium-low','high-medium'][d],'common16','mass_mg',16,
                     'day_shift_difference',*[f'{v:.6f}' for v in (x[0],*np.quantile(x[1:],[.025,.975]))]])
 write('partition.csv',summary)
+
+# Exact integrals of the discrete quantile function over thirds.
+def shape(x):
+    F=x/x[:,[-1]]
+    assert np.min(np.diff(F,axis=1))>-1e-10
+    def third(i):
+        return np.clip(i+1-3*F[:,:-1],0,1).sum(axis=1)
+    early,mid,late=map(third,range(3))
+    assert np.allclose((early+mid+late)/3,(1-F[:,:-1]).sum(1))
+    stats=dict(early=early,middle=mid,late=late,late_minus_early=late-early,
+               mean_pair_gap=(2*F*(1-F)).sum(1),after35=x[:,-1]-x[:,35],
+               share_after35=100*(1-F[:,35]))
+    for q in [10,50,90]:
+        stats[f'p{q}']=np.argmax(F>=q/100-1e-12,axis=1)
+    stats['width80']=stats['p90']-stats['p10']
+    return stats
+
+matched={}
+result=[['group','contrast','panel','measure','families','statistic','lower_arm','higher_arm','difference','lo','hi']]
+for g,d in np.ndindex(2,2):
+    pair=slice(d,d+2)
+    valid=~missing[g,pair].any(0)
+    for label,keep in [('recorded',valid),('pair_screen',valid & ~flags[g,pair].any(0)),
+                       ('common16',valid & ~flags.any((0,1))),('count16',~flags.any((0,1))),
+                       ('mass22',~missing.any((0,1))),('count22',~missing.any((0,1))),
+                       ('all_counts',np.ones(23,bool))]:
+        n=int(keep.sum())
+        w=np.vstack([np.ones(n)/n,np.random.default_rng(20261215).multinomial(n,np.ones(n)/n,size=4999)/n])
+        k=int('count' not in label)
+        a,b=[shape(w@v) for v in y[g,pair][:,keep,k,:]]
+        for name,x in a.items():
+            z=b[name]-x
+            if label in ('common16','all_counts','count16','mass22','count22') and name in ('late_minus_early','mean_pair_gap'):
+                key=(d,label,name)
+                if g==0:
+                    matched[key]=z
+                else:
+                    diff=matched[key]-z
+                    bounds=np.quantile(diff[1:],[.025,.975])
+                    result.append(['18-minus-25',['medium-low','high-medium'][d],label,
+                                   ['count','mass'][k],n,name,
+                                   *[f'{v:.6f}' for v in (z[0],matched[key][0],diff[0],*bounds)]])
+            lo,hi=np.quantile(z[1:],[.025,.975])
+            result.append([groups[g],['medium-low','high-medium'][d],label,['count','mass'][k],n,name,
+                           *[f'{v:.6f}' for v in (x[0],b[name][0],z[0],lo,hi)]])
+write('shape.csv',result)
