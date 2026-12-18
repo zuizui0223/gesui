@@ -2,7 +2,7 @@ name: Tityrus cumulative emergence
 on:
   push:
     branches: [analysis/lycaenid-nutrient-conversion-20261213]
-    paths: ['scripts/tityrus_stages.py', 'scripts/tityrus_mechanisms.py', 'scripts/tityrus_overlap.py', 'scripts/tityrus_cohort.py', 'scripts/tityrus_sex_calendar.py', 'scripts/tityrus_family_timing.py', 'scripts/tityrus_emergence.py', '.github/workflows/tityrus-emergence.yml', 'results/tityrus_emergence/*.csv']
+    paths: ['scripts/tityrus_tails.py', 'scripts/tityrus_stages.py', 'scripts/tityrus_mechanisms.py', 'scripts/tityrus_overlap.py', 'scripts/tityrus_cohort.py', 'scripts/tityrus_sex_calendar.py', 'scripts/tityrus_family_timing.py', 'scripts/tityrus_emergence.py', '.github/workflows/tityrus-emergence.yml', 'results/tityrus_emergence/*.csv']
   workflow_dispatch:
 permissions:
   contents: read
@@ -29,10 +29,11 @@ jobs:
       - run: python scripts/tityrus_overlap.py work/tityrus2021/source.zip replay
       - run: python scripts/tityrus_mechanisms.py work/tityrus2021/source.zip replay
       - run: python scripts/tityrus_stages.py work/tityrus2021/source.zip replay
+      - run: OPENBLAS_NUM_THREADS=1 python scripts/tityrus_tails.py work/tityrus2021/source.zip replay
       - run: |
           python - <<'PY'
           import csv, numpy as np
-          for file in ['counts.csv','curves.csv','partition.csv','shape.csv','families.csv','sex_calendar.csv','cohort.csv','overlap.csv','mechanisms.csv','stages.csv']:
+          for file in ['counts.csv','curves.csv','partition.csv','shape.csv','families.csv','sex_calendar.csv','cohort.csv','overlap.csv','mechanisms.csv','stages.csv','tails.csv']:
               a,b=[list(csv.reader(open(root+'/'+file))) for root in ['results/tityrus_emergence','replay']]
               assert len(a)==len(b) and a[0]==b[0]
               if file=='counts.csv':
