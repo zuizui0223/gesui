@@ -1,0 +1,884 @@
+{
+  "status": "SOURCE_SURVIVAL_RECONCILED",
+  "cells": {
+    "('18', 'Low N')": {
+      "n": 110,
+      "pupation": 0.8363636363636363,
+      "eclosion": 0.8,
+      "n_eclosed": 88,
+      "diapause": 0.01818181818181818,
+      "adult_mass_n": 87,
+      "mean_measured_adult_mass": 28.282758620689656,
+      "unweighed_adults": 1,
+      "recorded_adult_mass_per_assigned": 22.369090909090907,
+      "complete_adult_output": false
+    },
+    "('18', 'Medium N')": {
+      "n": 110,
+      "pupation": 0.8181818181818182,
+      "eclosion": 0.7818181818181819,
+      "n_eclosed": 86,
+      "diapause": 0.045454545454545456,
+      "adult_mass_n": 86,
+      "mean_measured_adult_mass": 33.9593023255814,
+      "unweighed_adults": 0,
+      "recorded_adult_mass_per_assigned": 26.55,
+      "complete_adult_output": true
+    },
+    "('18', 'High N')": {
+      "n": 110,
+      "pupation": 0.8090909090909091,
+      "eclosion": 0.7909090909090909,
+      "n_eclosed": 87,
+      "diapause": 0.02727272727272727,
+      "adult_mass_n": 87,
+      "mean_measured_adult_mass": 35.160919540229884,
+      "unweighed_adults": 0,
+      "recorded_adult_mass_per_assigned": 27.80909090909091,
+      "complete_adult_output": true
+    },
+    "('25', 'Low N')": {
+      "n": 110,
+      "pupation": 0.7545454545454545,
+      "eclosion": 0.7454545454545455,
+      "n_eclosed": 82,
+      "diapause": 0.00909090909090909,
+      "adult_mass_n": 82,
+      "mean_measured_adult_mass": 31.460975609756098,
+      "unweighed_adults": 0,
+      "recorded_adult_mass_per_assigned": 23.452727272727273,
+      "complete_adult_output": true
+    },
+    "('25', 'Medium N')": {
+      "n": 110,
+      "pupation": 0.7818181818181819,
+      "eclosion": 0.7636363636363637,
+      "n_eclosed": 84,
+      "diapause": 0.02727272727272727,
+      "adult_mass_n": 84,
+      "mean_measured_adult_mass": 37.44642857142857,
+      "unweighed_adults": 0,
+      "recorded_adult_mass_per_assigned": 28.595454545454544,
+      "complete_adult_output": true
+    },
+    "('25', 'High N')": {
+      "n": 110,
+      "pupation": 0.8818181818181818,
+      "eclosion": 0.8545454545454545,
+      "n_eclosed": 94,
+      "diapause": 0.045454545454545456,
+      "adult_mass_n": 94,
+      "mean_measured_adult_mass": 37.21808510638298,
+      "unweighed_adults": 0,
+      "recorded_adult_mass_per_assigned": 31.804545454545455,
+      "complete_adult_output": true
+    }
+  },
+  "comparisons": {
+    "18:Medium N-Low N": {
+      "cell_differences": {
+        "pupation": -0.018181818181818077,
+        "eclosion": -0.018181818181818188,
+        "recorded_adult_mass_per_assigned": 4.180909090909093,
+        "mean_measured_adult_mass": 5.676543704891742
+      },
+      "recorded_output_logRR": 0.17134961185429567,
+      "unweighed_adults": [
+        0,
+        1
+      ],
+      "family_comparisons": {
+        "pupation": {
+          "n_families": 23,
+          "family_equal_mean_difference": -0.021739130434782622,
+          "descriptive_family_bootstrap_95": [
+            -0.11086956521739133,
+            0.06014492753623188
+          ]
+        },
+        "eclosion": {
+          "n_families": 23,
+          "family_equal_mean_difference": -0.023188405797101453,
+          "descriptive_family_bootstrap_95": [
+            -0.11231884057971016,
+            0.06376811594202898
+          ]
+        },
+        "recorded_adult_mass_per_assigned": {
+          "n_families": 22,
+          "family_equal_mean_difference": 4.742803030303031,
+          "descriptive_family_bootstrap_95": [
+            1.7758333333333332,
+            7.5785606060606066
+          ]
+        },
+        "mean_measured_adult_mass": {
+          "n_families": 23,
+          "family_equal_mean_difference": 5.9902173913043475,
+          "descriptive_family_bootstrap_95": [
+            4.25608695652174,
+            7.711594202898551
+          ]
+        }
+      }
+    },
+    "18:High N-Medium N": {
+      "cell_differences": {
+        "pupation": -0.00909090909090915,
+        "eclosion": 0.009090909090909038,
+        "recorded_adult_mass_per_assigned": 1.259090909090908,
+        "mean_measured_adult_mass": 1.2016172146484863
+      },
+      "recorded_output_logRR": 0.04633323067053942,
+      "unweighed_adults": [
+        0,
+        0
+      ],
+      "family_comparisons": {
+        "pupation": {
+          "n_families": 23,
+          "family_equal_mean_difference": 0.0007246376811594226,
+          "descriptive_family_bootstrap_95": [
+            -0.08623188405797103,
+            0.09565217391304348
+          ]
+        },
+        "eclosion": {
+          "n_families": 23,
+          "family_equal_mean_difference": 0.021739130434782615,
+          "descriptive_family_bootstrap_95": [
+            -0.07536231884057971,
+            0.12391304347826088
+          ]
+        },
+        "recorded_adult_mass_per_assigned": {
+          "n_families": 23,
+          "family_equal_mean_difference": 1.6105797101449273,
+          "descriptive_family_bootstrap_95": [
+            -1.9411594202898559,
+            5.541376811594203
+          ]
+        },
+        "mean_measured_adult_mass": {
+          "n_families": 23,
+          "family_equal_mean_difference": 1.4275362318840579,
+          "descriptive_family_bootstrap_95": [
+            -0.959855072463769,
+            3.8211594202898556
+          ]
+        }
+      }
+    },
+    "18:High N-Low N": {
+      "cell_differences": {
+        "pupation": -0.027272727272727226,
+        "eclosion": -0.00909090909090915,
+        "recorded_adult_mass_per_assigned": 5.440000000000001,
+        "mean_measured_adult_mass": 6.878160919540228
+      },
+      "recorded_output_logRR": 0.21768284252483502,
+      "unweighed_adults": [
+        0,
+        1
+      ],
+      "family_comparisons": {
+        "pupation": {
+          "n_families": 23,
+          "family_equal_mean_difference": -0.021014492753623198,
+          "descriptive_family_bootstrap_95": [
+            -0.09420289855072464,
+            0.05072463768115941
+          ]
+        },
+        "eclosion": {
+          "n_families": 23,
+          "family_equal_mean_difference": -0.0014492753623188428,
+          "descriptive_family_bootstrap_95": [
+            -0.08188405797101449,
+            0.07391304347826086
+          ]
+        },
+        "recorded_adult_mass_per_assigned": {
+          "n_families": 22,
+          "family_equal_mean_difference": 5.28659090909091,
+          "descriptive_family_bootstrap_95": [
+            2.025833333333333,
+            8.360378787878789
+          ]
+        },
+        "mean_measured_adult_mass": {
+          "n_families": 23,
+          "family_equal_mean_difference": 7.417753623188405,
+          "descriptive_family_bootstrap_95": [
+            5.56231884057971,
+            9.51927536231884
+          ]
+        }
+      }
+    },
+    "25:Medium N-Low N": {
+      "cell_differences": {
+        "pupation": 0.027272727272727337,
+        "eclosion": 0.018181818181818188,
+        "recorded_adult_mass_per_assigned": 5.142727272727271,
+        "mean_measured_adult_mass": 5.985452961672472
+      },
+      "recorded_output_logRR": 0.19826098347904847,
+      "unweighed_adults": [
+        0,
+        0
+      ],
+      "family_comparisons": {
+        "pupation": {
+          "n_families": 23,
+          "family_equal_mean_difference": 0.03405797101449275,
+          "descriptive_family_bootstrap_95": [
+            -0.0782608695652174,
+            0.13840579710144926
+          ]
+        },
+        "eclosion": {
+          "n_families": 23,
+          "family_equal_mean_difference": 0.023188405797101443,
+          "descriptive_family_bootstrap_95": [
+            -0.07681159420289857,
+            0.12318840579710144
+          ]
+        },
+        "recorded_adult_mass_per_assigned": {
+          "n_families": 23,
+          "family_equal_mean_difference": 5.319782608695653,
+          "descriptive_family_bootstrap_95": [
+            1.6764492753623192,
+            8.9286231884058
+          ]
+        },
+        "mean_measured_adult_mass": {
+          "n_families": 23,
+          "family_equal_mean_difference": 5.023913043478262,
+          "descriptive_family_bootstrap_95": [
+            2.657826086956522,
+            7.416884057971016
+          ]
+        }
+      }
+    },
+    "25:High N-Medium N": {
+      "cell_differences": {
+        "pupation": 0.09999999999999998,
+        "eclosion": 0.09090909090909083,
+        "recorded_adult_mass_per_assigned": 3.2090909090909108,
+        "mean_measured_adult_mass": -0.22834346504559022
+      },
+      "recorded_output_logRR": 0.1063614451758671,
+      "unweighed_adults": [
+        0,
+        0
+      ],
+      "family_comparisons": {
+        "pupation": {
+          "n_families": 23,
+          "family_equal_mean_difference": 0.09347826086956522,
+          "descriptive_family_bootstrap_95": [
+            0.015217391304347839,
+            0.17681159420289855
+          ]
+        },
+        "eclosion": {
+          "n_families": 23,
+          "family_equal_mean_difference": 0.08478260869565217,
+          "descriptive_family_bootstrap_95": [
+            0.012318840579710144,
+            0.1608695652173913
+          ]
+        },
+        "recorded_adult_mass_per_assigned": {
+          "n_families": 23,
+          "family_equal_mean_difference": 3.5143478260869556,
+          "descriptive_family_bootstrap_95": [
+            0.278768115942028,
+            6.58463768115942
+          ]
+        },
+        "mean_measured_adult_mass": {
+          "n_families": 23,
+          "family_equal_mean_difference": 0.8852898550724634,
+          "descriptive_family_bootstrap_95": [
+            -1.433115942028987,
+            3.1596376811594205
+          ]
+        }
+      }
+    },
+    "25:High N-Low N": {
+      "cell_differences": {
+        "pupation": 0.12727272727272732,
+        "eclosion": 0.10909090909090902,
+        "recorded_adult_mass_per_assigned": 8.351818181818182,
+        "mean_measured_adult_mass": 5.757109496626882
+      },
+      "recorded_output_logRR": 0.30462242865491573,
+      "unweighed_adults": [
+        0,
+        0
+      ],
+      "family_comparisons": {
+        "pupation": {
+          "n_families": 23,
+          "family_equal_mean_difference": 0.12753623188405797,
+          "descriptive_family_bootstrap_95": [
+            0.0391304347826087,
+            0.22318840579710145
+          ]
+        },
+        "eclosion": {
+          "n_families": 23,
+          "family_equal_mean_difference": 0.10797101449275362,
+          "descriptive_family_bootstrap_95": [
+            0.010144927536231887,
+            0.21014492753623187
+          ]
+        },
+        "recorded_adult_mass_per_assigned": {
+          "n_families": 23,
+          "family_equal_mean_difference": 8.83413043478261,
+          "descriptive_family_bootstrap_95": [
+            5.115797101449276,
+            12.704057971014493
+          ]
+        },
+        "mean_measured_adult_mass": {
+          "n_families": 23,
+          "family_equal_mean_difference": 5.909202898550725,
+          "descriptive_family_bootstrap_95": [
+            3.414347826086957,
+            8.295579710144928
+          ]
+        }
+      }
+    }
+  },
+  "nutrition_link": {
+    "status": "HOLD_BIOLOGICAL_INDIVIDUAL_LINKAGE",
+    "n": 60,
+    "literal_counts": {
+      "literal_id_match": 60,
+      "treatment_match": 60,
+      "cohort_sex_missing": 14,
+      "sex_agreement": 26,
+      "observed_sex_disagreement": 20
+    },
+    "literal_discordance": [
+      {
+        "id": "601",
+        "nutrition_cell": [
+          "18",
+          "Low N"
+        ],
+        "cohort_cell": [
+          "18",
+          "Low N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "NA"
+      },
+      {
+        "id": "613",
+        "nutrition_cell": [
+          "18",
+          "Low N"
+        ],
+        "cohort_cell": [
+          "18",
+          "Low N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "NA"
+      },
+      {
+        "id": "619",
+        "nutrition_cell": [
+          "18",
+          "Low N"
+        ],
+        "cohort_cell": [
+          "18",
+          "Low N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "NA"
+      },
+      {
+        "id": "637",
+        "nutrition_cell": [
+          "18",
+          "Low N"
+        ],
+        "cohort_cell": [
+          "18",
+          "Low N"
+        ],
+        "nutrition_sex": "m",
+        "cohort_sex": "F"
+      },
+      {
+        "id": "643",
+        "nutrition_cell": [
+          "18",
+          "Low N"
+        ],
+        "cohort_cell": [
+          "18",
+          "Low N"
+        ],
+        "nutrition_sex": "m",
+        "cohort_sex": "F"
+      },
+      {
+        "id": "649",
+        "nutrition_cell": [
+          "18",
+          "Low N"
+        ],
+        "cohort_cell": [
+          "18",
+          "Low N"
+        ],
+        "nutrition_sex": "m",
+        "cohort_sex": "F"
+      },
+      {
+        "id": "655",
+        "nutrition_cell": [
+          "18",
+          "Low N"
+        ],
+        "cohort_cell": [
+          "18",
+          "Low N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "M"
+      },
+      {
+        "id": "661",
+        "nutrition_cell": [
+          "18",
+          "Low N"
+        ],
+        "cohort_cell": [
+          "18",
+          "Low N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "M"
+      },
+      {
+        "id": "608",
+        "nutrition_cell": [
+          "18",
+          "Medium N"
+        ],
+        "cohort_cell": [
+          "18",
+          "Medium N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "M"
+      },
+      {
+        "id": "614",
+        "nutrition_cell": [
+          "18",
+          "Medium N"
+        ],
+        "cohort_cell": [
+          "18",
+          "Medium N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "M"
+      },
+      {
+        "id": "638",
+        "nutrition_cell": [
+          "18",
+          "Medium N"
+        ],
+        "cohort_cell": [
+          "18",
+          "Medium N"
+        ],
+        "nutrition_sex": "m",
+        "cohort_sex": "F"
+      },
+      {
+        "id": "644",
+        "nutrition_cell": [
+          "18",
+          "Medium N"
+        ],
+        "cohort_cell": [
+          "18",
+          "Medium N"
+        ],
+        "nutrition_sex": "m",
+        "cohort_sex": "NA"
+      },
+      {
+        "id": "656",
+        "nutrition_cell": [
+          "18",
+          "Medium N"
+        ],
+        "cohort_cell": [
+          "18",
+          "Medium N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "NA"
+      },
+      {
+        "id": "662",
+        "nutrition_cell": [
+          "18",
+          "Medium N"
+        ],
+        "cohort_cell": [
+          "18",
+          "Medium N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "M"
+      },
+      {
+        "id": "615",
+        "nutrition_cell": [
+          "18",
+          "High N"
+        ],
+        "cohort_cell": [
+          "18",
+          "High N"
+        ],
+        "nutrition_sex": "m",
+        "cohort_sex": "NA"
+      },
+      {
+        "id": "621",
+        "nutrition_cell": [
+          "18",
+          "High N"
+        ],
+        "cohort_cell": [
+          "18",
+          "High N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "NA"
+      },
+      {
+        "id": "627",
+        "nutrition_cell": [
+          "18",
+          "High N"
+        ],
+        "cohort_cell": [
+          "18",
+          "High N"
+        ],
+        "nutrition_sex": "m",
+        "cohort_sex": "NA"
+      },
+      {
+        "id": "633",
+        "nutrition_cell": [
+          "18",
+          "High N"
+        ],
+        "cohort_cell": [
+          "18",
+          "High N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "M"
+      },
+      {
+        "id": "645",
+        "nutrition_cell": [
+          "18",
+          "High N"
+        ],
+        "cohort_cell": [
+          "18",
+          "High N"
+        ],
+        "nutrition_sex": "m",
+        "cohort_sex": "F"
+      },
+      {
+        "id": "663",
+        "nutrition_cell": [
+          "18",
+          "High N"
+        ],
+        "cohort_cell": [
+          "18",
+          "High N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "M"
+      },
+      {
+        "id": "604",
+        "nutrition_cell": [
+          "25",
+          "Low N"
+        ],
+        "cohort_cell": [
+          "25",
+          "Low N"
+        ],
+        "nutrition_sex": "m",
+        "cohort_sex": "NA"
+      },
+      {
+        "id": "610",
+        "nutrition_cell": [
+          "25",
+          "Low N"
+        ],
+        "cohort_cell": [
+          "25",
+          "Low N"
+        ],
+        "nutrition_sex": "m",
+        "cohort_sex": "NA"
+      },
+      {
+        "id": "616",
+        "nutrition_cell": [
+          "25",
+          "Low N"
+        ],
+        "cohort_cell": [
+          "25",
+          "Low N"
+        ],
+        "nutrition_sex": "m",
+        "cohort_sex": "NA"
+      },
+      {
+        "id": "628",
+        "nutrition_cell": [
+          "25",
+          "Low N"
+        ],
+        "cohort_cell": [
+          "25",
+          "Low N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "M"
+      },
+      {
+        "id": "634",
+        "nutrition_cell": [
+          "25",
+          "Low N"
+        ],
+        "cohort_cell": [
+          "25",
+          "Low N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "M"
+      },
+      {
+        "id": "664",
+        "nutrition_cell": [
+          "25",
+          "Low N"
+        ],
+        "cohort_cell": [
+          "25",
+          "Low N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "M"
+      },
+      {
+        "id": "611",
+        "nutrition_cell": [
+          "25",
+          "Medium N"
+        ],
+        "cohort_cell": [
+          "25",
+          "Medium N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "NA"
+      },
+      {
+        "id": "623",
+        "nutrition_cell": [
+          "25",
+          "Medium N"
+        ],
+        "cohort_cell": [
+          "25",
+          "Medium N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "M"
+      },
+      {
+        "id": "629",
+        "nutrition_cell": [
+          "25",
+          "Medium N"
+        ],
+        "cohort_cell": [
+          "25",
+          "Medium N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "NA"
+      },
+      {
+        "id": "641",
+        "nutrition_cell": [
+          "25",
+          "Medium N"
+        ],
+        "cohort_cell": [
+          "25",
+          "Medium N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "NA"
+      },
+      {
+        "id": "630",
+        "nutrition_cell": [
+          "25",
+          "High N"
+        ],
+        "cohort_cell": [
+          "25",
+          "High N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "M"
+      },
+      {
+        "id": "636",
+        "nutrition_cell": [
+          "25",
+          "High N"
+        ],
+        "cohort_cell": [
+          "25",
+          "High N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "M"
+      },
+      {
+        "id": "648",
+        "nutrition_cell": [
+          "25",
+          "High N"
+        ],
+        "cohort_cell": [
+          "25",
+          "High N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "M"
+      },
+      {
+        "id": "666",
+        "nutrition_cell": [
+          "25",
+          "High N"
+        ],
+        "cohort_cell": [
+          "25",
+          "High N"
+        ],
+        "nutrition_sex": "f",
+        "cohort_sex": "M"
+      }
+    ],
+    "prohibited_use": "No nutrition-cohort joint outcomes, selected-sample fates or family assignment; literal string equality is insufficient."
+  },
+  "index_scale_audit": {
+    "n": 60,
+    "median_ECI_times_CON_over_GI": 0.0999952792829295,
+    "median_ECD_times_CON_times_AD_over_GI": 0.09999245608148141,
+    "ECI_deviation_gt5pct_from_0p1": [
+      {
+        "id": "645",
+        "ECI_times_CON_over_GI": 0.049633538611925716,
+        "ECD_times_CON_times_AD_over_GI": 0.04962572762463343
+      }
+    ],
+    "ECD_deviation_gt5pct_from_0p1": [
+      {
+        "id": "607",
+        "ECI_times_CON_over_GI": 0.10000090512540893,
+        "ECD_times_CON_times_AD_over_GI": 0.10590079053435113
+      },
+      {
+        "id": "619",
+        "ECI_times_CON_over_GI": 0.09999466789667896,
+        "ECD_times_CON_times_AD_over_GI": 0.11539428553505533
+      },
+      {
+        "id": "631",
+        "ECI_times_CON_over_GI": 0.09997141119221412,
+        "ECD_times_CON_times_AD_over_GI": 0.17491125828467155
+      },
+      {
+        "id": "643",
+        "ECI_times_CON_over_GI": 0.09994454148471614,
+        "ECD_times_CON_times_AD_over_GI": 0.11067774759825326
+      },
+      {
+        "id": "667",
+        "ECI_times_CON_over_GI": 0.10001824591573517,
+        "ECD_times_CON_times_AD_over_GI": 0.10533700292347377
+      },
+      {
+        "id": "614",
+        "ECI_times_CON_over_GI": 0.10005581132075472,
+        "ECD_times_CON_times_AD_over_GI": 0.0907965951509434
+      },
+      {
+        "id": "645",
+        "ECI_times_CON_over_GI": 0.049633538611925716,
+        "ECD_times_CON_times_AD_over_GI": 0.04962572762463343
+      },
+      {
+        "id": "629",
+        "ECI_times_CON_over_GI": 0.10001664031620552,
+        "ECD_times_CON_times_AD_over_GI": 0.07694630716205533
+      },
+      {
+        "id": "642",
+        "ECI_times_CON_over_GI": 0.10000263409961685,
+        "ECD_times_CON_times_AD_over_GI": 0.09065110938697317
+      }
+    ]
+  },
+  "boundary": [
+    "Raw treatment labels retained: butterfly 18/25 versus host plant 18/20 discrepancy.",
+    "Adult output is fresh measured adult mass within observed study per initially assigned larva, not lifetime reproductive output; diapause not death.",
+    "One unweighed eclosed adult makes recorded mass a lower bound in affected cell, family output comparison excludes affected family pair.",
+    "Split-brood family-equal contrasts; descriptive bootstrap conditional on realized host treatments, not confirmatory adjustment.",
+    "ECI/ECD formula inconsistency occurs in article and README; units unresolved. Source indices are fresh-mass equivalent, not dry-mass efficiency.",
+    "Article describes a nutrition subset; a separately added cohort is not established. Nutrition-to-cohort biological linkage remains unresolved."
+  ]
+}

@@ -1,0 +1,2196 @@
+{
+  "tityrus": {
+    "status": "EXECUTED_SOURCE_INDEX_COMPARISON",
+    "codebook": [
+      "Butterfly species performance",
+      "From left to right, columns are listed as following:",
+      "- Sample number of each larvae",
+      "- Family is the ID given to the larva from the same mother",
+      "- Plant temperature is the temperature treatment applied to the host-plant (in °C)",
+      "- Plant nitrogen is the nitrogen treatment applied to the host-plant",
+      "- Day of allocation to the treatment",
+      "- Day of pupation ",
+      "- Larval development time is the day of pupation subtracted by the day of allocation to the treatment",
+      "- Day of larval death ",
+      "- Day of diapause",
+      "- Age when it died",
+      "- Pre-pupal mass is the mass taken when the larvae took a fixed place which is basically the day before it will turn into a pupae (in mg). ",
+      "- Pupal mass (in mg)",
+      "- Weight loss at metamorphosis (=1 - [adult body mass/pupal mass], in %)",
+      "- Day of adult eclosion",
+      "- Pupal development time is the day of adult eclosion subtracted by the day of pupation",
+      "- Larval growth rate is the mean weight gain per day (= ln [pupal mass] divided by larval time)",
+      "- Day of pupal death",
+      "- Adult mass is the body mass on the day after the day of eclosion (in mg)",
+      "- Abdomen fresh mass (in mg)",
+      "- Abdomen dry mass (in mg)",
+      "- Abdomen dry mass fat free (in mg) is the mass after the fat was extracted",
+      "- Thorax fresh mass (in mg)",
+      "- Th/Ab is the thorax-abdomen ratio",
+      "- Wing length is the length of the right forewing from basis to apex",
+      "- Sexes",
+      "- Fat content is the “abdomen dry mass” subtracted by the “abdomen dry mass fat free”",
+      "- Abdomen fat content in %",
+      "- Thorax nitrogen content (%)",
+      "- Thorax carbon content (%)",
+      "- CN ratio is the carbon-nitrogen ratio ",
+      "",
+      "Butterfly nutritional indices",
+      "From left to right, columns in the data sheet are listed as following:",
+      "- Sample number",
+      "- Plant growing temperature (in °C)",
+      "- Plant nitrogen treatment ",
+      "- Sexes",
+      "- Growth increment (GI, in mg): = maximum – initial larval mass  ",
+      "- Total consumption (CON, in mg) = sum of fresh food ingested during the last instar;",
+      "- Approximate digestibility (AD) = (CON – mass of frass) / CON;",
+      "- Efficiency of converting digested food (ECD) = (GI * 100) / CON;",
+      "- Efficiency of converting ingested food (ECI) = (GI * 100) / (CON – frass);",
+      "- Mean daily growth rate (DGR, in mg/d) = GI / duration of the last instar;",
+      "- Mean daily food consumption (DCON, mg) = CON / duration of the last instar.",
+      "",
+      "Plant data",
+      "From left to right, columns are listed as following:",
+      "- Plant sample number",
+      "- Plant growing temperature treatment",
+      "- Plant nitrogen treatment",
+      "- Leaf wet mass",
+      "- Leaf dry mass",
+      "- Leaf water content in %",
+      "- Leaf nitrogen content in %",
+      "- Leaf carbon content in %",
+      "- Leaf Carbon-Nitrogen ratio",
+      "",
+      "Data on plant collected from the field",
+      "From left to right, columns are listed as following:",
+      "- Grassland fertilization types",
+      "- Leaf nitrogen content in %",
+      "- Leaf carbon content in %",
+      "- Leaf Carbon-Nitrogen ratio",
+      "",
+      "Survival data (Butterfly)",
+      "From left to right, columns are listed as following:",
+      "- Life stage (larval survival for row 2:7 and pupal survival for row 9:14)",
+      "- Plant temperature treatment",
+      "- Plant nitrogen treatment",
+      "- Number of individual that are alive",
+      "- Number of individual that had a normal death",
+      "- Number of individuals in diapause",
+      "- Total number of dead individuals (normal death + individuals in diapause)",
+      "- Total initial number of individuals used ",
+      "- Survival rate",
+      "",
+      "Additionnal note:",
+      "NA are data that are not available i.e. generally individuals were dead or the trait could not be measured. "
+    ],
+    "source_rows": [
+      660,
+      60,
+      480,
+      25
+    ],
+    "nutrition_cells": {
+      "('18', 'low')": {
+        "GrowthIncr": {
+          "n": 12,
+          "mean": 100.21666666666667
+        },
+        "CON": {
+          "n": 12,
+          "mean": 0.9766666666666667
+        },
+        "ApproxDigest": {
+          "n": 12,
+          "mean": 0.9396666666666667
+        },
+        "ECD": {
+          "n": 12,
+          "mean": 13.601583333333334
+        },
+        "ECI": {
+          "n": 12,
+          "mean": 11.0795
+        },
+        "DGR": {
+          "n": 12,
+          "mean": 11.311416666666666
+        },
+        "DCON": {
+          "n": 12,
+          "mean": 109.15575
+        }
+      },
+      "('18', 'mid')": {
+        "GrowthIncr": {
+          "n": 9,
+          "mean": 111.48888888888888
+        },
+        "CON": {
+          "n": 9,
+          "mean": 0.5762222222222222
+        },
+        "ApproxDigest": {
+          "n": 9,
+          "mean": 0.9332222222222222
+        },
+        "ECD": {
+          "n": 9,
+          "mean": 20.957666666666665
+        },
+        "ECI": {
+          "n": 9,
+          "mean": 19.718666666666667
+        },
+        "DGR": {
+          "n": 9,
+          "mean": 14.770999999999999
+        },
+        "DCON": {
+          "n": 9,
+          "mean": 76.49366666666667
+        }
+      },
+      "('18', 'high')": {
+        "GrowthIncr": {
+          "n": 10,
+          "mean": 104.56
+        },
+        "CON": {
+          "n": 10,
+          "mean": 0.7555000000000001
+        },
+        "ApproxDigest": {
+          "n": 10,
+          "mean": 0.942
+        },
+        "ECD": {
+          "n": 10,
+          "mean": 14.8249
+        },
+        "ECI": {
+          "n": 10,
+          "mean": 13.9003
+        },
+        "DGR": {
+          "n": 10,
+          "mean": 14.4525
+        },
+        "DCON": {
+          "n": 10,
+          "mean": 102.6143
+        }
+      },
+      "('25', 'low')": {
+        "GrowthIncr": {
+          "n": 11,
+          "mean": 108.18181818181819
+        },
+        "CON": {
+          "n": 11,
+          "mean": 1.1181818181818182
+        },
+        "ApproxDigest": {
+          "n": 11,
+          "mean": 0.9173636363636364
+        },
+        "ECD": {
+          "n": 11,
+          "mean": 11.219818181818182
+        },
+        "ECI": {
+          "n": 11,
+          "mean": 10.172363636363636
+        },
+        "DGR": {
+          "n": 11,
+          "mean": 13.83
+        },
+        "DCON": {
+          "n": 11,
+          "mean": 142.28754545454547
+        }
+      },
+      "('25', 'mid')": {
+        "GrowthIncr": {
+          "n": 9,
+          "mean": 121.81111111111112
+        },
+        "CON": {
+          "n": 9,
+          "mean": 0.9166666666666666
+        },
+        "ApproxDigest": {
+          "n": 9,
+          "mean": 0.9106666666666666
+        },
+        "ECD": {
+          "n": 9,
+          "mean": 15.8
+        },
+        "ECI": {
+          "n": 9,
+          "mean": 14.68688888888889
+        },
+        "DGR": {
+          "n": 9,
+          "mean": 15.20588888888889
+        },
+        "DCON": {
+          "n": 9,
+          "mean": 115.99233333333333
+        }
+      },
+      "('25', 'high')": {
+        "GrowthIncr": {
+          "n": 9,
+          "mean": 121.67777777777778
+        },
+        "CON": {
+          "n": 9,
+          "mean": 0.9695555555555555
+        },
+        "ApproxDigest": {
+          "n": 9,
+          "mean": 0.9477777777777777
+        },
+        "ECD": {
+          "n": 9,
+          "mean": 15.186777777777777
+        },
+        "ECI": {
+          "n": 9,
+          "mean": 14.44588888888889
+        },
+        "DGR": {
+          "n": 9,
+          "mean": 16.14288888888889
+        },
+        "DCON": {
+          "n": 9,
+          "mean": 127.06966666666666
+        }
+      }
+    },
+    "contrasts": {
+      "18:mid-low": {
+        "decomposition": {
+          "n": [
+            9,
+            12
+          ],
+          "logRR": {
+            "gain": 0.10659042589646518,
+            "intake": -0.5276520245806131,
+            "aggregate_gain_per_intake": 0.6342424504770782
+          },
+          "bootstrap_descriptive_95": {
+            "gain": [
+              -0.0056581573850596764,
+              0.23056447910372485
+            ],
+            "intake": [
+              -0.7113165720912907,
+              -0.31152747168835465
+            ],
+            "aggregate_gain_per_intake": [
+              0.47737101871231125,
+              0.7732926965309403
+            ]
+          },
+          "bootstrap_valid": 3999
+        },
+        "metrics": {
+          "GrowthIncr": {
+            "n": [
+              9,
+              12
+            ],
+            "means": [
+              111.48888888888888,
+              100.21666666666667
+            ],
+            "difference": 11.272222222222211,
+            "bootstrap_descriptive_95": [
+              -0.3972222222222257,
+              24.983333333333334
+            ],
+            "logRR": 0.10659042589646518
+          },
+          "CON": {
+            "n": [
+              9,
+              12
+            ],
+            "means": [
+              0.5762222222222222,
+              0.9766666666666667
+            ],
+            "difference": -0.4004444444444445,
+            "bootstrap_descriptive_95": [
+              -0.5529166666666667,
+              -0.21872222222222215
+            ],
+            "logRR": -0.5276520245806131
+          },
+          "ApproxDigest": {
+            "n": [
+              9,
+              12
+            ],
+            "means": [
+              0.9332222222222222,
+              0.9396666666666667
+            ],
+            "difference": -0.006444444444444475,
+            "bootstrap_descriptive_95": [
+              -0.034361111111111065,
+              0.02069444444444446
+            ],
+            "logRR": -0.006881849656595202
+          },
+          "ECD": {
+            "n": [
+              9,
+              12
+            ],
+            "means": [
+              20.957666666666665,
+              13.601583333333334
+            ],
+            "difference": 7.356083333333331,
+            "bootstrap_descriptive_95": [
+              1.835111111111111,
+              11.855250000000002
+            ],
+            "logRR": 0.43231832256657377
+          },
+          "ECI": {
+            "n": [
+              9,
+              12
+            ],
+            "means": [
+              19.718666666666667,
+              11.0795
+            ],
+            "difference": 8.639166666666668,
+            "bootstrap_descriptive_95": [
+              5.838638888888887,
+              11.422888888888886
+            ],
+            "logRR": 0.5764691796892903
+          },
+          "DGR": {
+            "n": [
+              9,
+              12
+            ],
+            "means": [
+              14.770999999999999,
+              11.311416666666666
+            ],
+            "difference": 3.459583333333333,
+            "bootstrap_descriptive_95": [
+              1.8666388888888878,
+              5.035611111111111
+            ],
+            "logRR": 0.2668532588906687
+          },
+          "DCON": {
+            "n": [
+              9,
+              12
+            ],
+            "means": [
+              76.49366666666667,
+              109.15575
+            ],
+            "difference": -32.66208333333333,
+            "bootstrap_descriptive_95": [
+              -52.13966666666667,
+              -12.460027777777782
+            ],
+            "logRR": -0.3555678126725686
+          }
+        },
+        "sex_specific_decomposition": {
+          "f": {
+            "n": [
+              4,
+              6
+            ],
+            "logRR": {
+              "gain": 0.12829968068130956,
+              "intake": -0.5714692513887,
+              "aggregate_gain_per_intake": 0.6997689320700098
+            },
+            "bootstrap_descriptive_95": {
+              "gain": [
+                0.0172571970877627,
+                0.23710474705777992
+              ],
+              "intake": [
+                -0.7170126030464717,
+                -0.41201637159538634
+              ],
+              "aggregate_gain_per_intake": [
+                0.6088654982677989,
+                0.806443783244606
+              ]
+            },
+            "bootstrap_valid": 3999
+          },
+          "m": {
+            "n": [
+              5,
+              6
+            ],
+            "logRR": {
+              "gain": 0.10136972427669942,
+              "intake": -0.45836637510721495,
+              "aggregate_gain_per_intake": 0.5597360993839143
+            },
+            "bootstrap_descriptive_95": {
+              "gain": [
+                -0.057846433276478995,
+                0.2755830040816886
+              ],
+              "intake": [
+                -0.7687128361679073,
+                -0.08302168811774546
+              ],
+              "aggregate_gain_per_intake": [
+                0.21733558328009872,
+                0.8280746398680361
+              ]
+            },
+            "bootstrap_valid": 3999
+          }
+        }
+      },
+      "18:high-mid": {
+        "decomposition": {
+          "n": [
+            10,
+            9
+          ],
+          "logRR": {
+            "gain": -0.06416386539796656,
+            "intake": 0.2708863929504042,
+            "aggregate_gain_per_intake": -0.3350502583483706
+          },
+          "bootstrap_descriptive_95": {
+            "gain": [
+              -0.17662076406453245,
+              0.053972374678782915
+            ],
+            "intake": [
+              0.04190571871187524,
+              0.48931287084886593
+            ],
+            "aggregate_gain_per_intake": [
+              -0.4769682014520883,
+              -0.1857917481536462
+            ]
+          },
+          "bootstrap_valid": 3999
+        },
+        "metrics": {
+          "GrowthIncr": {
+            "n": [
+              10,
+              9
+            ],
+            "means": [
+              104.56,
+              111.48888888888888
+            ],
+            "difference": -6.928888888888878,
+            "bootstrap_descriptive_95": [
+              -19.054444444444442,
+              5.74666666666667
+            ],
+            "logRR": -0.06416386539796656
+          },
+          "CON": {
+            "n": [
+              10,
+              9
+            ],
+            "means": [
+              0.7555000000000001,
+              0.5762222222222222
+            ],
+            "difference": 0.17927777777777787,
+            "bootstrap_descriptive_95": [
+              0.02482222222222219,
+              0.34715555555555566
+            ],
+            "logRR": 0.2708863929504042
+          },
+          "ApproxDigest": {
+            "n": [
+              10,
+              9
+            ],
+            "means": [
+              0.942,
+              0.9332222222222222
+            ],
+            "difference": 0.008777777777777773,
+            "bootstrap_descriptive_95": [
+              -0.019233333333333325,
+              0.03558888888888889
+            ],
+            "logRR": 0.009361921786955352
+          },
+          "ECD": {
+            "n": [
+              10,
+              9
+            ],
+            "means": [
+              14.8249,
+              20.957666666666665
+            ],
+            "difference": -6.132766666666665,
+            "bootstrap_descriptive_95": [
+              -9.615088888888888,
+              -2.9458666666666637
+            ],
+            "logRR": -0.34619633060226696
+          },
+          "ECI": {
+            "n": [
+              10,
+              9
+            ],
+            "means": [
+              13.9003,
+              19.718666666666667
+            ],
+            "difference": -5.818366666666668,
+            "bootstrap_descriptive_95": [
+              -8.8735,
+              -3.0724333333333362
+            ],
+            "logRR": -0.3496553109988579
+          },
+          "DGR": {
+            "n": [
+              10,
+              9
+            ],
+            "means": [
+              14.4525,
+              14.770999999999999
+            ],
+            "difference": -0.31849999999999845,
+            "bootstrap_descriptive_95": [
+              -1.6839111111111116,
+              1.0184777777777771
+            ],
+            "logRR": -0.021798389083968556
+          },
+          "DCON": {
+            "n": [
+              10,
+              9
+            ],
+            "means": [
+              102.6143,
+              76.49366666666667
+            ],
+            "difference": 26.12063333333333,
+            "bootstrap_descriptive_95": [
+              9.919188888888897,
+              42.75919999999999
+            ],
+            "logRR": 0.293769350508735
+          }
+        },
+        "sex_specific_decomposition": {
+          "f": {
+            "n": [
+              4,
+              4
+            ],
+            "logRR": {
+              "gain": -0.06767505886487475,
+              "intake": 0.3748448919314148,
+              "aggregate_gain_per_intake": -0.44251995079628953
+            },
+            "bootstrap_descriptive_95": {
+              "gain": [
+                -0.23140518194113138,
+                0.08434114843375075
+              ],
+              "intake": [
+                0.036304764930435364,
+                0.6564479054249647
+              ],
+              "aggregate_gain_per_intake": [
+                -0.616774016664762,
+                -0.20974152835657855
+              ]
+            },
+            "bootstrap_valid": 3999
+          },
+          "m": {
+            "n": [
+              6,
+              5
+            ],
+            "logRR": {
+              "gain": -0.04811196814479364,
+              "intake": 0.19520459262898432,
+              "aggregate_gain_per_intake": -0.24331656077377792
+            },
+            "bootstrap_descriptive_95": {
+              "gain": [
+                -0.15834474170764565,
+                0.072560577469089
+              ],
+              "intake": [
+                -0.05478348371339987,
+                0.44555779665225037
+              ],
+              "aggregate_gain_per_intake": [
+                -0.4479319849518132,
+                -0.05928903548174673
+              ]
+            },
+            "bootstrap_valid": 3999
+          }
+        }
+      },
+      "18:high-low": {
+        "decomposition": {
+          "n": [
+            10,
+            12
+          ],
+          "logRR": {
+            "gain": 0.04242656049849843,
+            "intake": -0.256765631630209,
+            "aggregate_gain_per_intake": 0.29919219212870757
+          },
+          "bootstrap_descriptive_95": {
+            "gain": [
+              -0.06067032670000954,
+              0.15893435486864033
+            ],
+            "intake": [
+              -0.49019854662365037,
+              0.0014599406779608889
+            ],
+            "aggregate_gain_per_intake": [
+              0.11766186917963374,
+              0.4718596263482581
+            ]
+          },
+          "bootstrap_valid": 3999
+        },
+        "metrics": {
+          "GrowthIncr": {
+            "n": [
+              10,
+              12
+            ],
+            "means": [
+              104.56,
+              100.21666666666667
+            ],
+            "difference": 4.343333333333334,
+            "bootstrap_descriptive_95": [
+              -6.24166666666666,
+              16.813333333333333
+            ],
+            "logRR": 0.04242656049849843
+          },
+          "CON": {
+            "n": [
+              10,
+              12
+            ],
+            "means": [
+              0.7555000000000001,
+              0.9766666666666667
+            ],
+            "difference": -0.22116666666666662,
+            "bootstrap_descriptive_95": [
+              -0.40898333333333337,
+              0.0008833333333333471
+            ],
+            "logRR": -0.256765631630209
+          },
+          "ApproxDigest": {
+            "n": [
+              10,
+              12
+            ],
+            "means": [
+              0.942,
+              0.9396666666666667
+            ],
+            "difference": 0.0023333333333332984,
+            "bootstrap_descriptive_95": [
+              -0.026116666666666677,
+              0.030716666666666725
+            ],
+            "logRR": 0.002480072130360157
+          },
+          "ECD": {
+            "n": [
+              10,
+              12
+            ],
+            "means": [
+              14.8249,
+              13.601583333333334
+            ],
+            "difference": 1.2233166666666655,
+            "bootstrap_descriptive_95": [
+              -4.776966666666667,
+              5.715166666666667
+            ],
+            "logRR": 0.08612199196430696
+          },
+          "ECI": {
+            "n": [
+              10,
+              12
+            ],
+            "means": [
+              13.9003,
+              11.0795
+            ],
+            "difference": 2.8208,
+            "bootstrap_descriptive_95": [
+              -0.5650333333333322,
+              5.637749999999999
+            ],
+            "logRR": 0.22681386869043263
+          },
+          "DGR": {
+            "n": [
+              10,
+              12
+            ],
+            "means": [
+              14.4525,
+              11.311416666666666
+            ],
+            "difference": 3.1410833333333343,
+            "bootstrap_descriptive_95": [
+              1.6130999999999993,
+              4.644200000000001
+            ],
+            "logRR": 0.24505486980670024
+          },
+          "DCON": {
+            "n": [
+              10,
+              12
+            ],
+            "means": [
+              102.6143,
+              109.15575
+            ],
+            "difference": -6.5414499999999975,
+            "bootstrap_descriptive_95": [
+              -27.26610000000001,
+              15.797083333333333
+            ],
+            "logRR": -0.06179846216383351
+          }
+        },
+        "sex_specific_decomposition": {
+          "f": {
+            "n": [
+              4,
+              6
+            ],
+            "logRR": {
+              "gain": 0.06062462181643484,
+              "intake": -0.19662435945728518,
+              "aggregate_gain_per_intake": 0.2572489812737202
+            },
+            "bootstrap_descriptive_95": {
+              "gain": [
+                -0.08266053597862853,
+                0.19092384333522383
+              ],
+              "intake": [
+                -0.5259708091341687,
+                0.05900566495388385
+              ],
+              "aggregate_gain_per_intake": [
+                0.11303772023063861,
+                0.5032171221522667
+              ]
+            },
+            "bootstrap_valid": 3999
+          },
+          "m": {
+            "n": [
+              6,
+              6
+            ],
+            "logRR": {
+              "gain": 0.05325775613190576,
+              "intake": -0.26316178247823063,
+              "aggregate_gain_per_intake": 0.3164195386101364
+            },
+            "bootstrap_descriptive_95": {
+              "gain": [
+                -0.08479102379097314,
+                0.20582353072219028
+              ],
+              "intake": [
+                -0.579807405643352,
+                0.1050510618413387
+              ],
+              "aggregate_gain_per_intake": [
+                -0.008243187346816517,
+                0.5661209171620409
+              ]
+            },
+            "bootstrap_valid": 3999
+          }
+        }
+      },
+      "25:mid-low": {
+        "decomposition": {
+          "n": [
+            9,
+            11
+          ],
+          "logRR": {
+            "gain": 0.11865826203707035,
+            "intake": -0.19871536656963107,
+            "aggregate_gain_per_intake": 0.31737362860670165
+          },
+          "bootstrap_descriptive_95": {
+            "gain": [
+              0.02474812873147902,
+              0.2039269108499802
+            ],
+            "intake": [
+              -0.45976830308624556,
+              0.04292140783629936
+            ],
+            "aggregate_gain_per_intake": [
+              0.09032806198200277,
+              0.5530770663028541
+            ]
+          },
+          "bootstrap_valid": 3999
+        },
+        "metrics": {
+          "GrowthIncr": {
+            "n": [
+              9,
+              11
+            ],
+            "means": [
+              121.81111111111112,
+              108.18181818181819
+            ],
+            "difference": 13.62929292929293,
+            "bootstrap_descriptive_95": [
+              2.8181818181818272,
+              23.674747474747463
+            ],
+            "logRR": 0.11865826203707035
+          },
+          "CON": {
+            "n": [
+              9,
+              11
+            ],
+            "means": [
+              0.9166666666666666,
+              1.1181818181818182
+            ],
+            "difference": -0.20151515151515154,
+            "bootstrap_descriptive_95": [
+              -0.4446161616161616,
+              0.0463030303030304
+            ],
+            "logRR": -0.19871536656963107
+          },
+          "ApproxDigest": {
+            "n": [
+              9,
+              11
+            ],
+            "means": [
+              0.9106666666666666,
+              0.9173636363636364
+            ],
+            "difference": -0.006696969696969757,
+            "bootstrap_descriptive_95": [
+              -0.06754545454545458,
+              0.04139393939393943
+            ],
+            "logRR": -0.007327011643587289
+          },
+          "ECD": {
+            "n": [
+              9,
+              11
+            ],
+            "means": [
+              15.8,
+              11.219818181818182
+            ],
+            "difference": 4.580181818181819,
+            "bootstrap_descriptive_95": [
+              0.9017272727272729,
+              8.523191919191918
+            ],
+            "logRR": 0.3423282448987096
+          },
+          "ECI": {
+            "n": [
+              9,
+              11
+            ],
+            "means": [
+              14.68688888888889,
+              10.172363636363636
+            ],
+            "difference": 4.514525252525253,
+            "bootstrap_descriptive_95": [
+              1.3488585858585864,
+              7.887969696969696
+            ],
+            "logRR": 0.3672805877951149
+          },
+          "DGR": {
+            "n": [
+              9,
+              11
+            ],
+            "means": [
+              15.20588888888889,
+              13.83
+            ],
+            "difference": 1.3758888888888894,
+            "bootstrap_descriptive_95": [
+              -0.24151515151515213,
+              3.1671515151515166
+            ],
+            "logRR": 0.09484263404572554
+          },
+          "DCON": {
+            "n": [
+              9,
+              11
+            ],
+            "means": [
+              115.99233333333333,
+              142.28754545454547
+            ],
+            "difference": -26.29521212121213,
+            "bootstrap_descriptive_95": [
+              -61.05532323232323,
+              9.890666666666675
+            ],
+            "logRR": -0.20432588113875938
+          }
+        },
+        "sex_specific_decomposition": {
+          "f": {
+            "n": [
+              7,
+              4
+            ],
+            "logRR": {
+              "gain": 0.08515182176818818,
+              "intake": -0.528111482093634,
+              "aggregate_gain_per_intake": 0.6132633038618222
+            },
+            "bootstrap_descriptive_95": {
+              "gain": [
+                -0.044801604299234334,
+                0.20805603522512822
+              ],
+              "intake": [
+                -0.7972297813237553,
+                -0.3124556072741723
+              ],
+              "aggregate_gain_per_intake": [
+                0.4027074731721662,
+                0.8539358677866197
+              ]
+            },
+            "bootstrap_valid": 3999
+          },
+          "m": {
+            "status": "HOLD_LT3",
+            "n": [
+              2,
+              7
+            ]
+          }
+        }
+      },
+      "25:high-mid": {
+        "decomposition": {
+          "n": [
+            9,
+            9
+          ],
+          "logRR": {
+            "gain": -0.0010951903987809187,
+            "intake": 0.056093874354828134,
+            "aggregate_gain_per_intake": -0.057189064753609305
+          },
+          "bootstrap_descriptive_95": {
+            "gain": [
+              -0.13423953316410017,
+              0.1376759332497657
+            ],
+            "intake": [
+              -0.29139227293980413,
+              0.3780215920657652
+            ],
+            "aggregate_gain_per_intake": [
+              -0.34455012926855616,
+              0.2483946351264276
+            ]
+          },
+          "bootstrap_valid": 3999
+        },
+        "metrics": {
+          "GrowthIncr": {
+            "n": [
+              9,
+              9
+            ],
+            "means": [
+              121.67777777777778,
+              121.81111111111112
+            ],
+            "difference": -0.13333333333333997,
+            "bootstrap_descriptive_95": [
+              -16.03333333333333,
+              17.733333333333334
+            ],
+            "logRR": -0.0010951903987809187
+          },
+          "CON": {
+            "n": [
+              9,
+              9
+            ],
+            "means": [
+              0.9695555555555555,
+              0.9166666666666666
+            ],
+            "difference": 0.052888888888888874,
+            "bootstrap_descriptive_95": [
+              -0.2616666666666667,
+              0.36811111111111106
+            ],
+            "logRR": 0.056093874354828134
+          },
+          "ApproxDigest": {
+            "n": [
+              9,
+              9
+            ],
+            "means": [
+              0.9477777777777777,
+              0.9106666666666666
+            ],
+            "difference": 0.037111111111111095,
+            "bootstrap_descriptive_95": [
+              -0.007777777777777772,
+              0.09244444444444444
+            ],
+            "logRR": 0.03994313112693434
+          },
+          "ECD": {
+            "n": [
+              9,
+              9
+            ],
+            "means": [
+              15.186777777777777,
+              15.8
+            ],
+            "difference": -0.6132222222222232,
+            "bootstrap_descriptive_95": [
+              -5.706111111111111,
+              4.421888888888889
+            ],
+            "logRR": -0.039584773789434334
+          },
+          "ECI": {
+            "n": [
+              9,
+              9
+            ],
+            "means": [
+              14.44588888888889,
+              14.68688888888889
+            ],
+            "difference": -0.24099999999999966,
+            "bootstrap_descriptive_95": [
+              -4.788222222222222,
+              4.259444444444444
+            ],
+            "logRR": -0.01654531535405084
+          },
+          "DGR": {
+            "n": [
+              9,
+              9
+            ],
+            "means": [
+              16.14288888888889,
+              15.20588888888889
+            ],
+            "difference": 0.9370000000000012,
+            "bootstrap_descriptive_95": [
+              -0.7747777777777767,
+              2.538555555555556
+            ],
+            "logRR": 0.05979685650103941
+          },
+          "DCON": {
+            "n": [
+              9,
+              9
+            ],
+            "means": [
+              127.06966666666666,
+              115.99233333333333
+            ],
+            "difference": 11.077333333333328,
+            "bootstrap_descriptive_95": [
+              -32.981666666666655,
+              49.998111111111115
+            ],
+            "logRR": 0.0912113955187867
+          }
+        },
+        "sex_specific_decomposition": {
+          "f": {
+            "n": [
+              5,
+              7
+            ],
+            "logRR": {
+              "gain": 0.11652639285675068,
+              "intake": 0.3082359075440402,
+              "aggregate_gain_per_intake": -0.19170951468728953
+            },
+            "bootstrap_descriptive_95": {
+              "gain": [
+                -0.04274464541201511,
+                0.27302601488225076
+              ],
+              "intake": [
+                -0.03622038254042256,
+                0.6577071838682308
+              ],
+              "aggregate_gain_per_intake": [
+                -0.5034580249648991,
+                0.09047850145311762
+              ]
+            },
+            "bootstrap_valid": 3999
+          },
+          "m": {
+            "status": "HOLD_LT3",
+            "n": [
+              4,
+              2
+            ]
+          }
+        }
+      },
+      "25:high-low": {
+        "decomposition": {
+          "n": [
+            9,
+            11
+          ],
+          "logRR": {
+            "gain": 0.1175630716382896,
+            "intake": -0.14262149221480283,
+            "aggregate_gain_per_intake": 0.26018456385309235
+          },
+          "bootstrap_descriptive_95": {
+            "gain": [
+              -0.005974226231674176,
+              0.2425696394304756
+            ],
+            "intake": [
+              -0.45204968777445764,
+              0.12430364828026655
+            ],
+            "aggregate_gain_per_intake": [
+              -0.0035709227915338413,
+              0.5375089156097371
+            ]
+          },
+          "bootstrap_valid": 3999
+        },
+        "metrics": {
+          "GrowthIncr": {
+            "n": [
+              9,
+              11
+            ],
+            "means": [
+              121.67777777777778,
+              108.18181818181819
+            ],
+            "difference": 13.49595959595959,
+            "bootstrap_descriptive_95": [
+              -0.9343434343434325,
+              28.368686868686865
+            ],
+            "logRR": 0.1175630716382896
+          },
+          "CON": {
+            "n": [
+              9,
+              11
+            ],
+            "means": [
+              0.9695555555555555,
+              1.1181818181818182
+            ],
+            "difference": -0.14862626262626266,
+            "bootstrap_descriptive_95": [
+              -0.4297474747474749,
+              0.1415151515151516
+            ],
+            "logRR": -0.14262149221480283
+          },
+          "ApproxDigest": {
+            "n": [
+              9,
+              11
+            ],
+            "means": [
+              0.9477777777777777,
+              0.9173636363636364
+            ],
+            "difference": 0.030414141414141338,
+            "bootstrap_descriptive_95": [
+              -0.00047474747474751666,
+              0.05991919191919182
+            ],
+            "logRR": 0.032616119483347195
+          },
+          "ECD": {
+            "n": [
+              9,
+              11
+            ],
+            "means": [
+              15.186777777777777,
+              11.219818181818182
+            ],
+            "difference": 3.9669595959595956,
+            "bootstrap_descriptive_95": [
+              0.0358282828282821,
+              8.30071717171717
+            ],
+            "logRR": 0.3027434711092753
+          },
+          "ECI": {
+            "n": [
+              9,
+              11
+            ],
+            "means": [
+              14.44588888888889,
+              10.172363636363636
+            ],
+            "difference": 4.273525252525253,
+            "bootstrap_descriptive_95": [
+              0.768464646464647,
+              8.055979797979797
+            ],
+            "logRR": 0.3507352724410642
+          },
+          "DGR": {
+            "n": [
+              9,
+              11
+            ],
+            "means": [
+              16.14288888888889,
+              13.83
+            ],
+            "difference": 2.3128888888888905,
+            "bootstrap_descriptive_95": [
+              0.9460404040404047,
+              3.6890707070707087
+            ],
+            "logRR": 0.1546394905467651
+          },
+          "DCON": {
+            "n": [
+              9,
+              11
+            ],
+            "means": [
+              127.06966666666666,
+              142.28754545454547
+            ],
+            "difference": -15.217878787878803,
+            "bootstrap_descriptive_95": [
+              -49.115545454545455,
+              19.234101010101
+            ],
+            "logRR": -0.11311448561997271
+          }
+        },
+        "sex_specific_decomposition": {
+          "f": {
+            "n": [
+              5,
+              4
+            ],
+            "logRR": {
+              "gain": 0.20167821462493868,
+              "intake": -0.21987557454959386,
+              "aggregate_gain_per_intake": 0.4215537891745326
+            },
+            "bootstrap_descriptive_95": {
+              "gain": [
+                0.04199891052872046,
+                0.3573349202811847
+              ],
+              "intake": [
+                -0.500897180983736,
+                0.021187233219443845
+              ],
+              "aggregate_gain_per_intake": [
+                0.16118028852699354,
+                0.6660442933957469
+              ]
+            },
+            "bootstrap_valid": 3999
+          },
+          "m": {
+            "n": [
+              4,
+              7
+            ],
+            "logRR": {
+              "gain": -0.011103050320271375,
+              "intake": -0.19149451013035904,
+              "aggregate_gain_per_intake": 0.1803914598100876
+            },
+            "bootstrap_descriptive_95": {
+              "gain": [
+                -0.09170168102835116,
+                0.07050606295261844
+              ],
+              "intake": [
+                -0.7417655256215732,
+                0.2252558840194937
+              ],
+              "aggregate_gain_per_intake": [
+                -0.2568381459040839,
+                0.7291058993427622
+              ]
+            },
+            "bootstrap_valid": 3999
+          }
+        }
+      }
+    },
+    "ECI_TIMES_CON_OVER_GrowthIncr_identity_scale": {
+      "n": 60,
+      "median": 0.0999952792829295,
+      "range": [
+        0.049633538611925716,
+        0.10005581132075472
+      ]
+    },
+    "source_nutrition_sex_counts": {
+      "f": 30,
+      "m": 30
+    },
+    "cohort_date_fields": {
+      "('18', 'Low N')": {
+        "assigned_rows": 110,
+        "pupation_date_present": 92,
+        "eclosion_date_present": 88,
+        "larval_death_date_present": 16,
+        "pupal_death_date_present": 4,
+        "diapause_date_present": 2,
+        "adult_mass_present": 87
+      },
+      "('18', 'Medium N')": {
+        "assigned_rows": 110,
+        "pupation_date_present": 90,
+        "eclosion_date_present": 86,
+        "larval_death_date_present": 15,
+        "pupal_death_date_present": 4,
+        "diapause_date_present": 5,
+        "adult_mass_present": 86
+      },
+      "('18', 'High N')": {
+        "assigned_rows": 110,
+        "pupation_date_present": 89,
+        "eclosion_date_present": 87,
+        "larval_death_date_present": 18,
+        "pupal_death_date_present": 2,
+        "diapause_date_present": 3,
+        "adult_mass_present": 87
+      },
+      "('25', 'Low N')": {
+        "assigned_rows": 110,
+        "pupation_date_present": 83,
+        "eclosion_date_present": 82,
+        "larval_death_date_present": 26,
+        "pupal_death_date_present": 1,
+        "diapause_date_present": 1,
+        "adult_mass_present": 82
+      },
+      "('25', 'Medium N')": {
+        "assigned_rows": 110,
+        "pupation_date_present": 86,
+        "eclosion_date_present": 84,
+        "larval_death_date_present": 21,
+        "pupal_death_date_present": 2,
+        "diapause_date_present": 3,
+        "adult_mass_present": 84
+      },
+      "('25', 'High N')": {
+        "assigned_rows": 110,
+        "pupation_date_present": 97,
+        "eclosion_date_present": 94,
+        "larval_death_date_present": 8,
+        "pupal_death_date_present": 3,
+        "diapause_date_present": 5,
+        "adult_mass_present": 94
+      }
+    },
+    "source_survival_rows": [
+      {
+        "Life stage": "In general",
+        "Plant T": "",
+        "Plant N": "",
+        "Alive": "",
+        "Normal death": "",
+        "diapause": "",
+        "Total dead": "",
+        "Total": "",
+        "Survival rate": ""
+      },
+      {
+        "Life stage": "Larval survival",
+        "Plant T": "",
+        "Plant N": "",
+        "Alive": "537",
+        "Normal death": "104",
+        "diapause": "19",
+        "Total dead": "123",
+        "Total": "660",
+        "Survival rate": "81.36"
+      },
+      {
+        "Life stage": "pupal survival",
+        "Plant T": "",
+        "Plant N": "",
+        "Alive": "521",
+        "Normal death": "16",
+        "diapause": "",
+        "Total dead": "139",
+        "Total": "660",
+        "Survival rate": "78.94"
+      },
+      {
+        "Life stage": "Treated vs untreated",
+        "Plant T": "",
+        "Plant N": "",
+        "Alive": "",
+        "Normal death": "",
+        "diapause": "",
+        "Total dead": "",
+        "Total": "",
+        "Survival rate": ""
+      },
+      {
+        "Life stage": "Larval survival",
+        "Plant T": "",
+        "Plant N": "",
+        "Alive": "",
+        "Normal death": "",
+        "diapause": "",
+        "Total dead": "",
+        "Total": "",
+        "Survival rate": ""
+      },
+      {
+        "Life stage": "a",
+        "Plant T": "18",
+        "Plant N": "Low N",
+        "Alive": "92",
+        "Normal death": "16",
+        "diapause": "2",
+        "Total dead": "18",
+        "Total": "110",
+        "Survival rate": "83.64"
+      },
+      {
+        "Life stage": "b",
+        "Plant T": "18",
+        "Plant N": "Medium N",
+        "Alive": "90",
+        "Normal death": "15",
+        "diapause": "5",
+        "Total dead": "20",
+        "Total": "110",
+        "Survival rate": "81.82"
+      },
+      {
+        "Life stage": "c",
+        "Plant T": "18",
+        "Plant N": "High N",
+        "Alive": "89",
+        "Normal death": "18",
+        "diapause": "3",
+        "Total dead": "21",
+        "Total": "110",
+        "Survival rate": "80.91"
+      },
+      {
+        "Life stage": "d",
+        "Plant T": "25",
+        "Plant N": "Low N",
+        "Alive": "83",
+        "Normal death": "26",
+        "diapause": "1",
+        "Total dead": "27",
+        "Total": "110",
+        "Survival rate": "75.45"
+      },
+      {
+        "Life stage": "e",
+        "Plant T": "25",
+        "Plant N": "Medium N",
+        "Alive": "86",
+        "Normal death": "21",
+        "diapause": "3",
+        "Total dead": "24",
+        "Total": "110",
+        "Survival rate": "78.18"
+      },
+      {
+        "Life stage": "f",
+        "Plant T": "25",
+        "Plant N": "High N",
+        "Alive": "97",
+        "Normal death": "8",
+        "diapause": "5",
+        "Total dead": "13",
+        "Total": "110",
+        "Survival rate": "88.18"
+      },
+      {
+        "Life stage": "pupal survival",
+        "Plant T": "",
+        "Plant N": "",
+        "Alive": "",
+        "Normal death": "",
+        "diapause": "",
+        "Total dead": "",
+        "Total": "",
+        "Survival rate": ""
+      },
+      {
+        "Life stage": "a",
+        "Plant T": "18",
+        "Plant N": "Low N",
+        "Alive": "88",
+        "Normal death": "4",
+        "diapause": "",
+        "Total dead": "4",
+        "Total": "92",
+        "Survival rate": "95.65"
+      },
+      {
+        "Life stage": "b",
+        "Plant T": "18",
+        "Plant N": "Medium N",
+        "Alive": "86",
+        "Normal death": "4",
+        "diapause": "",
+        "Total dead": "4",
+        "Total": "90",
+        "Survival rate": "95.56"
+      },
+      {
+        "Life stage": "c",
+        "Plant T": "18",
+        "Plant N": "High N",
+        "Alive": "87",
+        "Normal death": "2",
+        "diapause": "",
+        "Total dead": "2",
+        "Total": "89",
+        "Survival rate": "97.75"
+      },
+      {
+        "Life stage": "d",
+        "Plant T": "25",
+        "Plant N": "Low N",
+        "Alive": "82",
+        "Normal death": "1",
+        "diapause": "",
+        "Total dead": "1",
+        "Total": "83",
+        "Survival rate": "98.8"
+      },
+      {
+        "Life stage": "e",
+        "Plant T": "25",
+        "Plant N": "Medium N",
+        "Alive": "84",
+        "Normal death": "2",
+        "diapause": "",
+        "Total dead": "2",
+        "Total": "86",
+        "Survival rate": "97.67"
+      },
+      {
+        "Life stage": "f",
+        "Plant T": "25",
+        "Plant N": "High N",
+        "Alive": "94",
+        "Normal death": "3",
+        "diapause": "",
+        "Total dead": "3",
+        "Total": "97",
+        "Survival rate": "96.91"
+      },
+      {
+        "Life stage": "Total survival rate",
+        "Plant T": "",
+        "Plant N": "",
+        "Alive": "",
+        "Normal death": "",
+        "diapause": "",
+        "Total dead": "",
+        "Total": "",
+        "Survival rate": ""
+      },
+      {
+        "Life stage": "a",
+        "Plant T": "18",
+        "Plant N": "Low N",
+        "Alive": "88",
+        "Normal death": "",
+        "diapause": "",
+        "Total dead": "22",
+        "Total": "110",
+        "Survival rate": "80"
+      },
+      {
+        "Life stage": "b",
+        "Plant T": "18",
+        "Plant N": "Medium N",
+        "Alive": "86",
+        "Normal death": "",
+        "diapause": "",
+        "Total dead": "24",
+        "Total": "110",
+        "Survival rate": "78.18"
+      },
+      {
+        "Life stage": "c",
+        "Plant T": "18",
+        "Plant N": "High N",
+        "Alive": "87",
+        "Normal death": "",
+        "diapause": "",
+        "Total dead": "23",
+        "Total": "110",
+        "Survival rate": "79.09"
+      },
+      {
+        "Life stage": "d",
+        "Plant T": "25",
+        "Plant N": "Low N",
+        "Alive": "82",
+        "Normal death": "",
+        "diapause": "",
+        "Total dead": "28",
+        "Total": "110",
+        "Survival rate": "74.55"
+      },
+      {
+        "Life stage": "e",
+        "Plant T": "25",
+        "Plant N": "Medium N",
+        "Alive": "84",
+        "Normal death": "",
+        "diapause": "",
+        "Total dead": "26",
+        "Total": "110",
+        "Survival rate": "76.36"
+      },
+      {
+        "Life stage": "f",
+        "Plant T": "25",
+        "Plant N": "High N",
+        "Alive": "94",
+        "Normal death": "",
+        "diapause": "",
+        "Total dead": "16",
+        "Total": "110",
+        "Survival rate": "85.45"
+      }
+    ],
+    "nutrition_id_overlap_main_literal": 60,
+    "boundary": [
+      "Source temperature labels 18/25 in butterfly files versus plant file 18/20 and original article 18/20; no temperature causal contrast or relabeling.",
+      "Nutrition subset of final instar; no whole-cohort efficiency, no multiplication by unmatched cohort survival.",
+      "Bootstrap resamples observed subset individuals, not family or plant blocks; exploratory only. Separate sex sensitivity; no formal causal model.",
+      "Mean gain = mean intake times ratio of means; decomposition is arithmetic, not independent mechanism or mediation."
+    ]
+  },
+  "helle": {
+    "status": "EXECUTED_COHORT_AND_REPEATED_FEEDING_DESCRIPTIVE",
+    "cohort": {
+      "C": {
+        "pupation": {
+          "n": 12,
+          "mean": 0.9166666666666666
+        },
+        "max_mass": {
+          "n": 11,
+          "mean": 87.25454545454545
+        },
+        "development_days": {
+          "n": 11,
+          "mean": 39.36363636363637
+        }
+      },
+      "T1": {
+        "pupation": {
+          "n": 15,
+          "mean": 1.0
+        },
+        "max_mass": {
+          "n": 15,
+          "mean": 98.44
+        },
+        "development_days": {
+          "n": 15,
+          "mean": 37.86666666666667
+        }
+      },
+      "T2": {
+        "pupation": {
+          "n": 15,
+          "mean": 0.9333333333333333
+        },
+        "max_mass": {
+          "n": 14,
+          "mean": 95.85
+        },
+        "development_days": {
+          "n": 14,
+          "mean": 38.714285714285715
+        }
+      }
+    },
+    "cohort_contrasts": {
+      "T1-C": {
+        "pupation": {
+          "n": [
+            15,
+            12
+          ],
+          "means": [
+            1.0,
+            0.9166666666666666
+          ],
+          "difference": 0.08333333333333337,
+          "bootstrap_descriptive_95": [
+            0.0,
+            0.25
+          ],
+          "logRR": 0.0870113769896299
+        },
+        "max_mass": {
+          "n": [
+            15,
+            11
+          ],
+          "means": [
+            98.44,
+            87.25454545454545
+          ],
+          "difference": 11.185454545454547,
+          "bootstrap_descriptive_95": [
+            4.579393939393938,
+            17.976363636363644
+          ],
+          "logRR": 0.12061756889708046
+        },
+        "development_days": {
+          "n": [
+            15,
+            11
+          ],
+          "means": [
+            37.86666666666667,
+            39.36363636363637
+          ],
+          "difference": -1.4969696969696997,
+          "bootstrap_descriptive_95": [
+            -2.8303030303030354,
+            -0.22424242424242635
+          ],
+          "logRR": -0.03877123758517808
+        }
+      },
+      "T2-T1": {
+        "pupation": {
+          "n": [
+            15,
+            15
+          ],
+          "means": [
+            0.9333333333333333,
+            1.0
+          ],
+          "difference": -0.06666666666666665,
+          "bootstrap_descriptive_95": [
+            -0.19999999999999996,
+            0.0
+          ],
+          "logRR": -0.06899287148695143
+        },
+        "max_mass": {
+          "n": [
+            14,
+            15
+          ],
+          "means": [
+            95.85,
+            98.44
+          ],
+          "difference": -2.5900000000000034,
+          "bootstrap_descriptive_95": [
+            -9.76428571428572,
+            4.852857142857147
+          ],
+          "logRR": -0.02666275603120163
+        },
+        "development_days": {
+          "n": [
+            14,
+            15
+          ],
+          "means": [
+            38.714285714285715,
+            37.86666666666667
+          ],
+          "difference": 0.8476190476190482,
+          "bootstrap_descriptive_95": [
+            -0.3857142857142861,
+            2.0333333333333314
+          ],
+          "logRR": 0.022137454205446414
+        }
+      },
+      "T2-C": {
+        "pupation": {
+          "n": [
+            15,
+            12
+          ],
+          "means": [
+            0.9333333333333333,
+            0.9166666666666666
+          ],
+          "difference": 0.01666666666666672,
+          "bootstrap_descriptive_95": [
+            -0.18333333333333335,
+            0.25
+          ],
+          "logRR": 0.01801850550267843
+        },
+        "max_mass": {
+          "n": [
+            14,
+            11
+          ],
+          "means": [
+            95.85,
+            87.25454545454545
+          ],
+          "difference": 8.595454545454544,
+          "bootstrap_descriptive_95": [
+            2.133116883116884,
+            14.898051948051958
+          ],
+          "logRR": 0.09395481286587894
+        },
+        "development_days": {
+          "n": [
+            14,
+            11
+          ],
+          "means": [
+            38.714285714285715,
+            39.36363636363637
+          ],
+          "difference": -0.6493506493506516,
+          "bootstrap_descriptive_95": [
+            -2.175324675324674,
+            0.8441558441558428
+          ],
+          "logRR": -0.016633783379731745
+        }
+      }
+    },
+    "treatment_crosswalk": {
+      "Contr": [
+        "C"
+      ],
+      "Treat1": [
+        "T1"
+      ],
+      "Treat2": [
+        "T2"
+      ]
+    },
+    "feeding_per_individual": {
+      "C": {
+        "observed_visits": {
+          "n": 11,
+          "mean": 4
+        },
+        "food": {
+          "n": 11,
+          "mean": 8.24310606060606
+        },
+        "frass_source_value": {
+          "n": 11,
+          "mean": 12.440909090909091
+        },
+        "mass": {
+          "n": 11,
+          "mean": 57.35287878787879
+        }
+      },
+      "T1": {
+        "observed_visits": {
+          "n": 15,
+          "mean": 4.4
+        },
+        "food": {
+          "n": 15,
+          "mean": 10.467517777777777
+        },
+        "frass_source_value": {
+          "n": 15,
+          "mean": 11.037777777777778
+        },
+        "mass": {
+          "n": 15,
+          "mean": 61.12833333333333
+        }
+      },
+      "T2": {
+        "observed_visits": {
+          "n": 14,
+          "mean": 4.5
+        },
+        "food": {
+          "n": 14,
+          "mean": 9.638467857142857
+        },
+        "frass_source_value": {
+          "n": 14,
+          "mean": 9.611904761904762
+        },
+        "mass": {
+          "n": 14,
+          "mean": 58.62083333333333
+        }
+      }
+    },
+    "feeding_contrasts": {
+      "T1-C": {
+        "food": {
+          "n": [
+            15,
+            11
+          ],
+          "means": [
+            10.467517777777777,
+            8.24310606060606
+          ],
+          "difference": 2.2244117171717175,
+          "bootstrap_descriptive_95": [
+            1.0160830303030313,
+            3.5579758585858583
+          ],
+          "logRR": 0.23889969529170513
+        },
+        "frass_source_value": {
+          "n": [
+            15,
+            11
+          ],
+          "means": [
+            11.037777777777778,
+            12.440909090909091
+          ],
+          "difference": -1.403131313131313,
+          "bootstrap_descriptive_95": [
+            -3.2839393939393933,
+            0.5883838383838373
+          ],
+          "logRR": -0.11966643034533249
+        },
+        "mass": {
+          "n": [
+            15,
+            11
+          ],
+          "means": [
+            61.12833333333333,
+            57.35287878787879
+          ],
+          "difference": 3.7754545454545436,
+          "bootstrap_descriptive_95": [
+            -0.9884848484848519,
+            8.784727272727274
+          ],
+          "logRR": 0.06375244022887916
+        }
+      },
+      "T2-T1": {
+        "food": {
+          "n": [
+            14,
+            15
+          ],
+          "means": [
+            9.638467857142857,
+            10.467517777777777
+          ],
+          "difference": -0.8290499206349207,
+          "bootstrap_descriptive_95": [
+            -1.964845476190476,
+            0.3753739682539692
+          ],
+          "logRR": -0.082514757278537
+        },
+        "frass_source_value": {
+          "n": [
+            14,
+            15
+          ],
+          "means": [
+            9.611904761904762,
+            11.037777777777778
+          ],
+          "difference": -1.425873015873016,
+          "bootstrap_descriptive_95": [
+            -3.086111111111112,
+            0.39150793650793503
+          ],
+          "logRR": -0.1383213227674583
+        },
+        "mass": {
+          "n": [
+            14,
+            15
+          ],
+          "means": [
+            58.62083333333333,
+            61.12833333333333
+          ],
+          "difference": -2.5075000000000003,
+          "bootstrap_descriptive_95": [
+            -7.826380952380951,
+            2.729857142857142
+          ],
+          "logRR": -0.04188532833360896
+        }
+      },
+      "T2-C": {
+        "food": {
+          "n": [
+            14,
+            11
+          ],
+          "means": [
+            9.638467857142857,
+            8.24310606060606
+          ],
+          "difference": 1.3953617965367968,
+          "bootstrap_descriptive_95": [
+            0.10371309523809558,
+            2.756452597402598
+          ],
+          "logRR": 0.1563849380131683
+        },
+        "frass_source_value": {
+          "n": [
+            14,
+            11
+          ],
+          "means": [
+            9.611904761904762,
+            12.440909090909091
+          ],
+          "difference": -2.829004329004329,
+          "bootstrap_descriptive_95": [
+            -4.827705627705626,
+            -0.7093073593073598
+          ],
+          "logRR": -0.2579877531127907
+        },
+        "mass": {
+          "n": [
+            14,
+            11
+          ],
+          "means": [
+            58.62083333333333,
+            57.35287878787879
+          ],
+          "difference": 1.2679545454545433,
+          "bootstrap_descriptive_95": [
+            -3.9863419913419875,
+            6.750216450216449
+          ],
+          "logRR": 0.02186711189527033
+        }
+      }
+    },
+    "feeding_n_individuals": 40,
+    "all_treatment_labels": [
+      "C",
+      "T1",
+      "T2"
+    ],
+    "boundary": [
+      "PANGAEA survival=survived to pupation; not adult emergence.",
+      "Maximum observed mass is not final pupal biomass or growth efficiency.",
+      "Feeding table contains uneven repeated measures; each individual contributes observed-visit mean. PANGAEA labels frass counts, while the article describes dried/weighed mass; unresolved source metadata, no ECD estimate."
+    ]
+  }
+}

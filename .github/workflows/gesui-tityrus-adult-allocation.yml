@@ -1,0 +1,71 @@
+name: Tityrus adult sex and body allocation audit
+on:
+  push:
+    branches: [analysis/lycaenid-nutrient-conversion-20261213]
+    paths:
+      - scripts/replay_tityrus_sex_composition_20261214.py
+      - scripts/replay_tityrus_adult_compartments_20261214.py
+      - scripts/replay_tityrus_mass_consistency_sensitivity_20261214.py
+      - scripts/plot_tityrus_adult_allocation_20261214.py
+      - .github/workflows/gesui-tityrus-adult-allocation.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5 matplotlib==3.10.8
+      - uses: actions/download-artifact@v4
+        with:
+          name: lycaenid-conversion-sources
+          github-token: ${{ github.token }}
+          run-id: 49098480776
+          path: work/lycaenid_conversion_sources
+      - name: Separate sex composition and within-sex adult mass
+        run: python scripts/replay_tityrus_sex_composition_20261214.py --root work/lycaenid_conversion_sources --out work/tityrus_adult_allocation/TITYRUS_SEX_COMPOSITION_VERIFIED.json
+      - name: Audit same-individual body compartments and extraction proxy
+        run: python scripts/replay_tityrus_adult_compartments_20261214.py --root work/lycaenid_conversion_sources --out work/tityrus_adult_allocation/TITYRUS_ADULT_COMPARTMENTS_VERIFIED.json
+      - name: Check whole-adult output against source mass contradictions
+        run: python scripts/replay_tityrus_mass_consistency_sensitivity_20261214.py --root work/lycaenid_conversion_sources --out work/tityrus_adult_allocation/TITYRUS_MASS_CONSISTENCY_VERIFIED.json
+      - name: Compare all replayed numerical fields with committed receipts
+        run: |
+          python - <<'PY'
+          import json, math
+          from pathlib import Path
+          def same(a, b, path=''):
+              if path == '/software':
+                  return
+              if isinstance(a, dict):
+                  assert isinstance(b, dict) and a.keys() == b.keys(), path
+                  for key in a:
+                      same(a[key], b[key], path + '/' + key)
+              elif isinstance(a, list):
+                  assert isinstance(b, list) and len(a) == len(b), path
+                  for i, (x, y) in enumerate(zip(a, b)):
+                      same(x, y, path + '/' + str(i))
+              elif isinstance(a, float):
+                  assert math.isfinite(a) and math.isfinite(b) and math.isclose(a, b, rel_tol=1e-10, abs_tol=1e-10), (path, a, b)
+              else:
+                  assert a == b, (path, a, b)
+          for name in ('TITYRUS_SEX_COMPOSITION_VERIFIED.json', 'TITYRUS_ADULT_COMPARTMENTS_VERIFIED.json', 'TITYRUS_MASS_CONSISTENCY_VERIFIED.json'):
+              expected = json.loads((Path('results/lycaenid_nutrient_conversion_20261214')/name).read_text())
+              observed = json.loads((Path('work/tityrus_adult_allocation')/name).read_text())
+              same(expected, observed)
+              print('VERIFIED_RUNTIME_REPLAY', name)
+          PY
+      - name: Render adult allocation figure
+        run: python scripts/plot_tityrus_adult_allocation_20261214.py --root work/tityrus_adult_allocation --out work/tityrus_adult_allocation/tityrus_adult_allocation
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tityrus-adult-allocation-20261214
+          path: work/tityrus_adult_allocation/
+          if-no-files-found: error
+          retention-days: 90

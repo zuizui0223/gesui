@@ -1,0 +1,32 @@
+name: Lycaena nutrient conversion replay
+on:
+  push:
+    branches: [analysis/lycaenid-nutrient-conversion-20261213]
+    paths:
+      - scripts/replay_lycaenid_conversion_20261213.py
+      - .github/workflows/gesui-lycaenid-conversion-replay.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          name: lycaenid-conversion-sources
+          github-token: ${{ github.token }}
+          run-id: 49098480776
+          path: work/lycaenid_conversion_sources
+      - run: python scripts/replay_lycaenid_conversion_20261213.py --root work/lycaenid_conversion_sources --out work/lycaenid_conversion_replay/result.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: lycaenid-conversion-replay
+          path: work/lycaenid_conversion_replay/
+          retention-days: 90

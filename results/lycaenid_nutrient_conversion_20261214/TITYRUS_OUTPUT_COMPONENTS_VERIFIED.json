@@ -1,0 +1,2647 @@
+{
+  "status": "SOURCE_RECONCILED_EXACT_OUTPUT_COMPONENTS_VERIFIED",
+  "source": {
+    "paper_doi": "10.1002/ecs2.3891",
+    "data_doi": "10.5061/dryad.7m0cfxpvs",
+    "dryad_version": 3,
+    "dryad_api_version": 146617,
+    "source_run": 49098480776,
+    "archive_sha256": "d871ff0aa2092ca205665c0254aa61bb047a3da8cf53819bb96ed9f44f25eb2a",
+    "member_sha256": {
+      "1_Butterfly_Species_performance.csv": "9b298e8b95a661cdd5d9b0d80cd5a1a92ecbacca638d8ff55cf8cd45b9dae3f7",
+      "5_Survival_data.csv": "ad239370996643a195ed8d2f9fbaa604ee85f17ac21b1202b641d8572999a131"
+    }
+  },
+  "design": {
+    "assigned_larvae": 660,
+    "assigned_per_cell": 110,
+    "maternal_families": 23,
+    "family_ids": [
+      "1",
+      "11",
+      "13",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "22",
+      "3",
+      "36",
+      "37",
+      "4",
+      "48",
+      "50",
+      "52",
+      "53",
+      "54",
+      "55",
+      "56",
+      "7",
+      "8",
+      "9"
+    ],
+    "source_survival_tables_reconciled": true,
+    "unweighed_adults": [
+      {
+        "id": "475",
+        "family": "37",
+        "cell": [
+          "18",
+          "Low N"
+        ]
+      }
+    ],
+    "family_cell_assigned_count_range": [
+      2,
+      6
+    ],
+    "family_counts_balanced_across_six_cells": true
+  },
+  "estimand": {
+    "primary": "Equal-weight mean of within-maternal-family dose differences in adult fresh mass per assigned larva, using complete same-family pairs only.",
+    "identity": "Delta Y_f = ((mu_Af+mu_Bf)/2)*(s_Af-s_Bf) + ((s_Af+s_Bf)/2)*(mu_Af-mu_Bf)",
+    "definitions": "s = eclosed / assigned; mu = mean measured fresh adult mass among eclosed; Y = total fresh adult mass / assigned. Non-eclosed adults contribute zero within the observed period; diapause is not death.",
+    "bootstrap": "Resample paired maternal families; use each same bootstrap draw for every component. Percentile intervals are descriptive, conditional on the realized plant and greenhouse treatment settings.",
+    "bootstrap_replicates": 4999,
+    "random_seed": 20261214
+  },
+  "cells": {
+    "('18', 'Low N')": {
+      "assigned": 110,
+      "pupated": 92,
+      "eclosed": 88,
+      "diapause": 2,
+      "measured_adults": 87,
+      "unweighed_adult_ids": [
+        "475"
+      ],
+      "complete_output": false,
+      "eclosion_probability": 0.8,
+      "recorded_adult_mass_sum_mg": 2460.6,
+      "recorded_output_lower_bound_mg_per_assigned": 22.369090909090907,
+      "adult_output_mg_per_assigned": null,
+      "conditional_adult_mean_mass_mg": null
+    },
+    "('18', 'Medium N')": {
+      "assigned": 110,
+      "pupated": 90,
+      "eclosed": 86,
+      "diapause": 5,
+      "measured_adults": 86,
+      "unweighed_adult_ids": [],
+      "complete_output": true,
+      "eclosion_probability": 0.7818181818181819,
+      "recorded_adult_mass_sum_mg": 2920.5,
+      "recorded_output_lower_bound_mg_per_assigned": 26.55,
+      "adult_output_mg_per_assigned": 26.55,
+      "conditional_adult_mean_mass_mg": 33.9593023255814
+    },
+    "('18', 'High N')": {
+      "assigned": 110,
+      "pupated": 89,
+      "eclosed": 87,
+      "diapause": 3,
+      "measured_adults": 87,
+      "unweighed_adult_ids": [],
+      "complete_output": true,
+      "eclosion_probability": 0.7909090909090909,
+      "recorded_adult_mass_sum_mg": 3059.0,
+      "recorded_output_lower_bound_mg_per_assigned": 27.80909090909091,
+      "adult_output_mg_per_assigned": 27.80909090909091,
+      "conditional_adult_mean_mass_mg": 35.160919540229884
+    },
+    "('25', 'Low N')": {
+      "assigned": 110,
+      "pupated": 83,
+      "eclosed": 82,
+      "diapause": 1,
+      "measured_adults": 82,
+      "unweighed_adult_ids": [],
+      "complete_output": true,
+      "eclosion_probability": 0.7454545454545455,
+      "recorded_adult_mass_sum_mg": 2579.8,
+      "recorded_output_lower_bound_mg_per_assigned": 23.452727272727273,
+      "adult_output_mg_per_assigned": 23.452727272727273,
+      "conditional_adult_mean_mass_mg": 31.4609756097561
+    },
+    "('25', 'Medium N')": {
+      "assigned": 110,
+      "pupated": 86,
+      "eclosed": 84,
+      "diapause": 3,
+      "measured_adults": 84,
+      "unweighed_adult_ids": [],
+      "complete_output": true,
+      "eclosion_probability": 0.7636363636363637,
+      "recorded_adult_mass_sum_mg": 3145.5,
+      "recorded_output_lower_bound_mg_per_assigned": 28.595454545454544,
+      "adult_output_mg_per_assigned": 28.595454545454544,
+      "conditional_adult_mean_mass_mg": 37.44642857142857
+    },
+    "('25', 'High N')": {
+      "assigned": 110,
+      "pupated": 97,
+      "eclosed": 94,
+      "diapause": 5,
+      "measured_adults": 94,
+      "unweighed_adult_ids": [],
+      "complete_output": true,
+      "eclosion_probability": 0.8545454545454545,
+      "recorded_adult_mass_sum_mg": 3498.5,
+      "recorded_output_lower_bound_mg_per_assigned": 31.804545454545455,
+      "adult_output_mg_per_assigned": 31.804545454545455,
+      "conditional_adult_mean_mass_mg": 37.21808510638298
+    }
+  },
+  "contrasts": {
+    "18:Medium N-Low N": {
+      "literal_temperature_group": "18",
+      "target_dose": "Medium N",
+      "reference_dose": "Low N",
+      "paired_family_accounting": {
+        "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+        "n_families": 22,
+        "metrics": {
+          "output_difference_mg_per_assigned": {
+            "family_equal_mean": 4.742803030303031,
+            "descriptive_paired_family_bootstrap_95": [
+              1.8118181818181818,
+              7.698787878787879
+            ],
+            "leave_one_family_out_range": [
+              4.166269841269842,
+              5.310555555555556
+            ],
+            "leave_one_family_out_positive_n": 22,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 14,
+            "observed_family_pair_negative_n": 8,
+            "observed_family_pair_zero_n": 0
+          },
+          "eclosion_component_mg_per_assigned": {
+            "family_equal_mean": -0.44601767676767695,
+            "descriptive_paired_family_bootstrap_95": [
+              -3.197401515151516,
+              2.2968169191919188
+            ],
+            "leave_one_family_out_range": [
+              -0.9333280423280426,
+              0.16950529100529094
+            ],
+            "leave_one_family_out_positive_n": 2,
+            "leave_one_family_out_negative_n": 20,
+            "observed_family_pair_positive_n": 8,
+            "observed_family_pair_negative_n": 8,
+            "observed_family_pair_zero_n": 6
+          },
+          "conditional_mass_component_mg_per_assigned": {
+            "family_equal_mean": 5.1888207070707075,
+            "descriptive_paired_family_bootstrap_95": [
+              3.857996212121212,
+              6.726310606060608
+            ],
+            "leave_one_family_out_range": [
+              4.754955026455026,
+              5.43312962962963
+            ],
+            "leave_one_family_out_positive_n": 22,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 22,
+            "observed_family_pair_negative_n": 0,
+            "observed_family_pair_zero_n": 0
+          },
+          "eclosion_probability_difference": {
+            "family_equal_mean": -0.006060606060606067,
+            "descriptive_paired_family_bootstrap_95": [
+              -0.09318181818181817,
+              0.08257575757575757
+            ],
+            "leave_one_family_out_range": [
+              -0.02222222222222223,
+              0.012698412698412693
+            ],
+            "leave_one_family_out_positive_n": 8,
+            "leave_one_family_out_negative_n": 14,
+            "observed_family_pair_positive_n": 8,
+            "observed_family_pair_negative_n": 8,
+            "observed_family_pair_zero_n": 6
+          },
+          "conditional_adult_mass_difference_mg": {
+            "family_equal_mean": 6.4602272727272725,
+            "descriptive_paired_family_bootstrap_95": [
+              4.925303030303031,
+              8.080681818181818
+            ],
+            "leave_one_family_out_range": [
+              6.086904761904761,
+              6.76404761904762
+            ],
+            "leave_one_family_out_positive_n": 22,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 22,
+            "observed_family_pair_negative_n": 0,
+            "observed_family_pair_zero_n": 0
+          }
+        },
+        "max_bootstrap_identity_error_mg_per_assigned": 2.6645352591003757e-15,
+        "max_observed_family_identity_error_mg_per_assigned": 4.440892098500626e-15
+      },
+      "excluded_family_pairs": [
+        {
+          "family": "37",
+          "reason": "UNWEIGHED_ECLOSED_ADULT",
+          "ids": [
+            "475"
+          ]
+        }
+      ],
+      "family_components": [
+        {
+          "family": "1",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -1.4799999999999969,
+          "eclosion_component_mg_per_assigned": -6.8439999999999985,
+          "conditional_mass_component_mg_per_assigned": 5.364000000000004,
+          "eclosion_probability_difference": -0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 5.960000000000004,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "11",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 14.300000000000004,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 14.300000000000004,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 14.300000000000004,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "13",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 11.199999999999996,
+          "eclosion_component_mg_per_assigned": 6.6549999999999985,
+          "conditional_mass_component_mg_per_assigned": 4.544999999999997,
+          "eclosion_probability_difference": 0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 5.049999999999997,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "15",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 0.0799999999999983,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 0.0799999999999983,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 0.0799999999999983,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "16",
+          "target_assigned": 3,
+          "reference_assigned": 3,
+          "target_eclosed": 2,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": -1.2666666666666657,
+          "eclosion_component_mg_per_assigned": -11.558333333333334,
+          "conditional_mass_component_mg_per_assigned": 10.291666666666666,
+          "eclosion_probability_difference": -0.33333333333333337,
+          "conditional_adult_mass_difference_mg": 12.350000000000001,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "17",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 6,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 8.600000000000001,
+          "eclosion_component_mg_per_assigned": 5.626944444444444,
+          "conditional_mass_component_mg_per_assigned": 2.973055555555555,
+          "eclosion_probability_difference": 0.16666666666666663,
+          "conditional_adult_mass_difference_mg": 3.2433333333333323,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "18",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 11.125,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 11.125,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 11.125,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "19",
+          "target_assigned": 2,
+          "reference_assigned": 2,
+          "target_eclosed": 2,
+          "reference_eclosed": 2,
+          "output_difference_mg_per_assigned": 8.649999999999999,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 8.649999999999999,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 8.649999999999999,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "22",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 4,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 10.675,
+          "eclosion_component_mg_per_assigned": 6.927083333333334,
+          "conditional_mass_component_mg_per_assigned": 3.747916666666668,
+          "eclosion_probability_difference": 0.25,
+          "conditional_adult_mass_difference_mg": 4.283333333333335,
+          "identity_error_mg_per_assigned": 1.3322676295501878e-15
+        },
+        {
+          "family": "3",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 3,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -7.18,
+          "eclosion_component_mg_per_assigned": -13.372000000000003,
+          "conditional_mass_component_mg_per_assigned": 6.192000000000002,
+          "eclosion_probability_difference": -0.4,
+          "conditional_adult_mass_difference_mg": 7.740000000000002,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "36",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 2.240000000000002,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 2.2400000000000007,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 2.8000000000000007,
+          "identity_error_mg_per_assigned": 1.3322676295501878e-15
+        },
+        {
+          "family": "4",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 3,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": -1.4799999999999969,
+          "eclosion_component_mg_per_assigned": -6.129166666666669,
+          "conditional_mass_component_mg_per_assigned": 4.649166666666668,
+          "eclosion_probability_difference": -0.20000000000000007,
+          "conditional_adult_mass_difference_mg": 6.641666666666669,
+          "identity_error_mg_per_assigned": 4.440892098500626e-15
+        },
+        {
+          "family": "48",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 3,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": -5.479999999999997,
+          "eclosion_component_mg_per_assigned": -5.538333333333335,
+          "conditional_mass_component_mg_per_assigned": 0.058333333333334986,
+          "eclosion_probability_difference": -0.20000000000000007,
+          "conditional_adult_mass_difference_mg": 0.0833333333333357,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "50",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 2,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": -1.5249999999999986,
+          "eclosion_component_mg_per_assigned": -7.525,
+          "conditional_mass_component_mg_per_assigned": 6.0000000000000036,
+          "eclosion_probability_difference": -0.25,
+          "conditional_adult_mass_difference_mg": 9.600000000000005,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "52",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 5,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 8.416666666666668,
+          "eclosion_component_mg_per_assigned": 4.790416666666669,
+          "conditional_mass_component_mg_per_assigned": 3.6262500000000033,
+          "eclosion_probability_difference": 0.16666666666666674,
+          "conditional_adult_mass_difference_mg": 4.835000000000004,
+          "identity_error_mg_per_assigned": 4.440892098500626e-15
+        },
+        {
+          "family": "53",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 6,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 16.85,
+          "eclosion_component_mg_per_assigned": 9.787500000000001,
+          "conditional_mass_component_mg_per_assigned": 7.062500000000001,
+          "eclosion_probability_difference": 0.33333333333333337,
+          "conditional_adult_mass_difference_mg": 8.475000000000001,
+          "identity_error_mg_per_assigned": 8.881784197001252e-16
+        },
+        {
+          "family": "54",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 2,
+          "reference_eclosed": 1,
+          "output_difference_mg_per_assigned": 10.0,
+          "eclosion_component_mg_per_assigned": 5.59375,
+          "conditional_mass_component_mg_per_assigned": 4.40625,
+          "eclosion_probability_difference": 0.25,
+          "conditional_adult_mass_difference_mg": 11.75,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "55",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 5,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 5.166666666666668,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 5.16666666666667,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 6.200000000000003,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "56",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 2,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": -2.450000000000003,
+          "eclosion_component_mg_per_assigned": -5.283333333333333,
+          "conditional_mass_component_mg_per_assigned": 2.8333333333333304,
+          "eclosion_probability_difference": -0.16666666666666669,
+          "conditional_adult_mass_difference_mg": 6.799999999999994,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "7",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 4,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 10.399999999999999,
+          "eclosion_component_mg_per_assigned": 6.914583333333333,
+          "conditional_mass_component_mg_per_assigned": 3.4854166666666644,
+          "eclosion_probability_difference": 0.25,
+          "conditional_adult_mass_difference_mg": 3.9833333333333307,
+          "identity_error_mg_per_assigned": 1.3322676295501878e-15
+        },
+        {
+          "family": "8",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 12.799999999999997,
+          "eclosion_component_mg_per_assigned": 6.702499999999999,
+          "conditional_mass_component_mg_per_assigned": 6.097499999999999,
+          "eclosion_probability_difference": 0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 6.774999999999999,
+          "identity_error_mg_per_assigned": 8.881784197001252e-16
+        },
+        {
+          "family": "9",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -5.300000000000001,
+          "eclosion_component_mg_per_assigned": -6.559999999999998,
+          "conditional_mass_component_mg_per_assigned": 1.2599999999999987,
+          "eclosion_probability_difference": -0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 1.3999999999999986,
+          "identity_error_mg_per_assigned": 1.5543122344752192e-15
+        }
+      ],
+      "pooled_assigned_individual_accounting": {
+        "status": "HOLD_UNWEIGHED_ECLOSED_ADULT",
+        "unweighed_ids": [
+          "475"
+        ]
+      },
+      "missing_mass_sensitivity": {
+        "status": "SCENARIO_ANALYSIS_NOT_AN_IDENTIFIED_FULL_COHORT_ESTIMATE",
+        "unknown_adult_id": "475",
+        "n_families": 23,
+        "affine_output_difference_intercept_mg_per_assigned_at_unknown_mass_zero": 4.238333333333333,
+        "affine_output_difference_slope_per_mg_unknown_mass": -0.008695652173913044,
+        "mass_mg_at_which_mean_contrast_is_zero": 487.4083333333333,
+        "observed_adult_mass_range_used_only_for_scenarios_mg": [
+          12.2,
+          57.6
+        ],
+        "scenarios": [
+          {
+            "assumed_missing_mass_mg": 12.2,
+            "all_family_mean_output_difference_mg_per_assigned": 4.132246376811594,
+            "descriptive_paired_family_bootstrap_95": [
+              1.0913043478260878,
+              7.196666666666665
+            ]
+          },
+          {
+            "assumed_missing_mass_mg": 57.6,
+            "all_family_mean_output_difference_mg_per_assigned": 3.737463768115942,
+            "descriptive_paired_family_bootstrap_95": [
+              0.2273188405797104,
+              7.087173913043478
+            ]
+          }
+        ],
+        "boundary": "The observed mass range is not a bound on the missing value; no finite upper bound is assumed. Primary decomposition omits the incomplete family pair."
+      }
+    },
+    "18:High N-Medium N": {
+      "literal_temperature_group": "18",
+      "target_dose": "High N",
+      "reference_dose": "Medium N",
+      "paired_family_accounting": {
+        "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+        "n_families": 23,
+        "metrics": {
+          "output_difference_mg_per_assigned": {
+            "family_equal_mean": 1.610579710144927,
+            "descriptive_paired_family_bootstrap_95": [
+              -2.0449275362318846,
+              5.4093478260869565
+            ],
+            "leave_one_family_out_range": [
+              0.5437878787878784,
+              2.393636363636363
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 10,
+            "observed_family_pair_negative_n": 13,
+            "observed_family_pair_zero_n": 0
+          },
+          "eclosion_component_mg_per_assigned": {
+            "family_equal_mean": 0.8614722222222224,
+            "descriptive_paired_family_bootstrap_95": [
+              -2.537851449275362,
+              4.3164420289855085
+            ],
+            "leave_one_family_out_range": [
+              0.036766414141414246,
+              1.6911603535353537
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 6,
+            "observed_family_pair_negative_n": 6,
+            "observed_family_pair_zero_n": 11
+          },
+          "conditional_mass_component_mg_per_assigned": {
+            "family_equal_mean": 0.749107487922705,
+            "descriptive_paired_family_bootstrap_95": [
+              -1.1791268115942029,
+              2.512216183574879
+            ],
+            "leave_one_family_out_range": [
+              0.42056313131313094,
+              1.2349760101010099
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 14,
+            "observed_family_pair_negative_n": 9,
+            "observed_family_pair_zero_n": 0
+          },
+          "eclosion_probability_difference": {
+            "family_equal_mean": 0.021739130434782615,
+            "descriptive_paired_family_bootstrap_95": [
+              -0.07681159420289854,
+              0.12318840579710146
+            ],
+            "leave_one_family_out_range": [
+              -0.004545454545454544,
+              0.045454545454545456
+            ],
+            "leave_one_family_out_positive_n": 22,
+            "leave_one_family_out_negative_n": 1,
+            "observed_family_pair_positive_n": 6,
+            "observed_family_pair_negative_n": 6,
+            "observed_family_pair_zero_n": 11
+          },
+          "conditional_adult_mass_difference_mg": {
+            "family_equal_mean": 1.4275362318840579,
+            "descriptive_paired_family_bootstrap_95": [
+              -1.0402898550724635,
+              3.7628260869565224
+            ],
+            "leave_one_family_out_range": [
+              0.940151515151515,
+              1.9825757575757572
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 14,
+            "observed_family_pair_negative_n": 9,
+            "observed_family_pair_zero_n": 0
+          }
+        },
+        "max_bootstrap_identity_error_mg_per_assigned": 2.220446049250313e-15,
+        "max_observed_family_identity_error_mg_per_assigned": 3.9968028886505635e-15
+      },
+      "excluded_family_pairs": [],
+      "family_components": [
+        {
+          "family": "1",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 9.500000000000004,
+          "eclosion_component_mg_per_assigned": 7.645999999999999,
+          "conditional_mass_component_mg_per_assigned": 1.854000000000002,
+          "eclosion_probability_difference": 0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 2.0600000000000023,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "11",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -9.940000000000005,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": -9.940000000000005,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": -9.940000000000005,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "13",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -0.6799999999999997,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": -0.6799999999999997,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": -0.6799999999999997,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "15",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -3.359999999999996,
+          "eclosion_component_mg_per_assigned": -6.631499999999998,
+          "conditional_mass_component_mg_per_assigned": 3.2715000000000045,
+          "eclosion_probability_difference": -0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 3.635000000000005,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "16",
+          "target_assigned": 3,
+          "reference_assigned": 3,
+          "target_eclosed": 3,
+          "reference_eclosed": 2,
+          "output_difference_mg_per_assigned": 2.833333333333332,
+          "eclosion_component_mg_per_assigned": 11.819444444444446,
+          "conditional_mass_component_mg_per_assigned": -8.986111111111112,
+          "eclosion_probability_difference": 0.33333333333333337,
+          "conditional_adult_mass_difference_mg": -10.783333333333335,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "17",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 6,
+          "reference_eclosed": 6,
+          "output_difference_mg_per_assigned": -1.75,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": -1.75,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": -1.75,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "18",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 1.8249999999999957,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 1.8249999999999957,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 1.8249999999999957,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "19",
+          "target_assigned": 2,
+          "reference_assigned": 2,
+          "target_eclosed": 2,
+          "reference_eclosed": 2,
+          "output_difference_mg_per_assigned": -4.100000000000001,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": -4.100000000000001,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": -4.100000000000001,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "22",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 3,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": -0.625,
+          "eclosion_component_mg_per_assigned": -8.602083333333333,
+          "conditional_mass_component_mg_per_assigned": 7.977083333333334,
+          "eclosion_probability_difference": -0.25,
+          "conditional_adult_mass_difference_mg": 9.116666666666667,
+          "identity_error_mg_per_assigned": 8.881784197001252e-16
+        },
+        {
+          "family": "3",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 13.699999999999996,
+          "eclosion_component_mg_per_assigned": 14.676,
+          "conditional_mass_component_mg_per_assigned": -0.9760000000000049,
+          "eclosion_probability_difference": 0.4,
+          "conditional_adult_mass_difference_mg": -1.220000000000006,
+          "identity_error_mg_per_assigned": 4.440892098500626e-16
+        },
+        {
+          "family": "36",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 1.5799999999999983,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 1.5800000000000012,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 1.9750000000000014,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "37",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 1,
+          "output_difference_mg_per_assigned": 25.08,
+          "eclosion_component_mg_per_assigned": 19.005000000000003,
+          "conditional_mass_component_mg_per_assigned": 6.074999999999999,
+          "eclosion_probability_difference": 0.6000000000000001,
+          "conditional_adult_mass_difference_mg": 12.149999999999999,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "4",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 21.1,
+          "eclosion_component_mg_per_assigned": 15.089333333333336,
+          "conditional_mass_component_mg_per_assigned": 6.010666666666669,
+          "eclosion_probability_difference": 0.4,
+          "conditional_adult_mass_difference_mg": 7.513333333333335,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "48",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 2,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": -2.4400000000000013,
+          "eclosion_component_mg_per_assigned": -6.323333333333332,
+          "conditional_mass_component_mg_per_assigned": 3.883333333333333,
+          "eclosion_probability_difference": -0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 7.766666666666666,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "50",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 3,
+          "reference_eclosed": 2,
+          "output_difference_mg_per_assigned": 9.274999999999999,
+          "eclosion_component_mg_per_assigned": 8.816666666666666,
+          "conditional_mass_component_mg_per_assigned": 0.4583333333333295,
+          "eclosion_probability_difference": 0.25,
+          "conditional_adult_mass_difference_mg": 0.7333333333333272,
+          "identity_error_mg_per_assigned": 2.6645352591003757e-15
+        },
+        {
+          "family": "52",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 5,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -2.1166666666666707,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": -2.116666666666672,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": -2.5400000000000063,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "53",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 3,
+          "reference_eclosed": 6,
+          "output_difference_mg_per_assigned": -15.616666666666667,
+          "eclosion_component_mg_per_assigned": -17.391666666666666,
+          "conditional_mass_component_mg_per_assigned": 1.7750000000000004,
+          "eclosion_probability_difference": -0.5,
+          "conditional_adult_mass_difference_mg": 2.366666666666667,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "54",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 2,
+          "reference_eclosed": 2,
+          "output_difference_mg_per_assigned": 4.950000000000003,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 4.950000000000003,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 9.900000000000006,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "55",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 3,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -10.083333333333336,
+          "eclosion_component_mg_per_assigned": -11.030000000000003,
+          "conditional_mass_component_mg_per_assigned": 0.9466666666666632,
+          "eclosion_probability_difference": -0.33333333333333337,
+          "conditional_adult_mass_difference_mg": 1.4199999999999946,
+          "identity_error_mg_per_assigned": 3.9968028886505635e-15
+        },
+        {
+          "family": "56",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 2,
+          "reference_eclosed": 2,
+          "output_difference_mg_per_assigned": -1.7333333333333307,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": -1.7333333333333318,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": -5.199999999999996,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "7",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 6.625,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 6.625,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 6.625,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "8",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -3.6399999999999935,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": -3.6399999999999935,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": -3.6399999999999935,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "9",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 3,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": -3.34,
+          "eclosion_component_mg_per_assigned": -7.260000000000002,
+          "conditional_mass_component_mg_per_assigned": 3.920000000000001,
+          "eclosion_probability_difference": -0.20000000000000007,
+          "conditional_adult_mass_difference_mg": 5.600000000000001,
+          "identity_error_mg_per_assigned": 8.881784197001252e-16
+        }
+      ],
+      "pooled_assigned_individual_accounting": {
+        "output_difference_mg_per_assigned": 1.259090909090908,
+        "eclosion_component_mg_per_assigned": 0.31418282666277675,
+        "conditional_mass_component_mg_per_assigned": 0.9449080824281278,
+        "eclosion_probability_difference": 0.009090909090909038,
+        "conditional_adult_mass_difference_mg": 1.2016172146484863,
+        "identity_error_mg_per_assigned": 3.552713678800501e-15
+      },
+      "missing_mass_sensitivity": {
+        "status": "NOT_NEEDED_COMPLETE_OUTPUT"
+      }
+    },
+    "18:High N-Low N": {
+      "literal_temperature_group": "18",
+      "target_dose": "High N",
+      "reference_dose": "Low N",
+      "paired_family_accounting": {
+        "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+        "n_families": 22,
+        "metrics": {
+          "output_difference_mg_per_assigned": {
+            "family_equal_mean": 5.28659090909091,
+            "descriptive_paired_family_bootstrap_95": [
+              2.2591666666666668,
+              8.354166666666666
+            ],
+            "leave_one_family_out_range": [
+              4.604047619047619,
+              5.949761904761905
+            ],
+            "leave_one_family_out_positive_n": 22,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 17,
+            "observed_family_pair_negative_n": 5,
+            "observed_family_pair_zero_n": 0
+          },
+          "eclosion_component_mg_per_assigned": {
+            "family_equal_mean": -0.40869633838383856,
+            "descriptive_paired_family_bootstrap_95": [
+              -2.9596963383838384,
+              2.033667929292929
+            ],
+            "leave_one_family_out_range": [
+              -0.7968584656084658,
+              0.24993716931216922
+            ],
+            "leave_one_family_out_positive_n": 3,
+            "leave_one_family_out_negative_n": 19,
+            "observed_family_pair_positive_n": 7,
+            "observed_family_pair_negative_n": 6,
+            "observed_family_pair_zero_n": 9
+          },
+          "conditional_mass_component_mg_per_assigned": {
+            "family_equal_mean": 5.695287247474748,
+            "descriptive_paired_family_bootstrap_95": [
+              4.319782828282828,
+              7.166989267676768
+            ],
+            "leave_one_family_out_range": [
+              5.349824735449736,
+              5.93474537037037
+            ],
+            "leave_one_family_out_positive_n": 22,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 22,
+            "observed_family_pair_negative_n": 0,
+            "observed_family_pair_zero_n": 0
+          },
+          "eclosion_probability_difference": {
+            "family_equal_mean": -0.010606060606060612,
+            "descriptive_paired_family_bootstrap_95": [
+              -0.09015151515151516,
+              0.06666666666666667
+            ],
+            "leave_one_family_out_range": [
+              -0.02301587301587302,
+              0.007936507936507933
+            ],
+            "leave_one_family_out_positive_n": 3,
+            "leave_one_family_out_negative_n": 19,
+            "observed_family_pair_positive_n": 7,
+            "observed_family_pair_negative_n": 6,
+            "observed_family_pair_zero_n": 9
+          },
+          "conditional_adult_mass_difference_mg": {
+            "family_equal_mean": 7.400378787878788,
+            "descriptive_paired_family_bootstrap_95": [
+              5.433712121212122,
+              9.533257575757576
+            ],
+            "leave_one_family_out_range": [
+              6.7218253968253965,
+              7.681666666666667
+            ],
+            "leave_one_family_out_positive_n": 22,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 22,
+            "observed_family_pair_negative_n": 0,
+            "observed_family_pair_zero_n": 0
+          }
+        },
+        "max_bootstrap_identity_error_mg_per_assigned": 2.6645352591003757e-15,
+        "max_observed_family_identity_error_mg_per_assigned": 3.552713678800501e-15
+      },
+      "excluded_family_pairs": [
+        {
+          "family": "37",
+          "reason": "UNWEIGHED_ECLOSED_ADULT",
+          "ids": [
+            "475"
+          ]
+        }
+      ],
+      "family_components": [
+        {
+          "family": "1",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 8.020000000000007,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 8.020000000000007,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 8.020000000000007,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "11",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 4.359999999999999,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 4.359999999999999,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 4.359999999999999,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "13",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 10.519999999999996,
+          "eclosion_component_mg_per_assigned": 6.586999999999999,
+          "conditional_mass_component_mg_per_assigned": 3.9329999999999976,
+          "eclosion_probability_difference": 0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 4.369999999999997,
+          "identity_error_mg_per_assigned": 4.440892098500626e-16
+        },
+        {
+          "family": "15",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -3.2799999999999976,
+          "eclosion_component_mg_per_assigned": -6.623499999999998,
+          "conditional_mass_component_mg_per_assigned": 3.3435000000000032,
+          "eclosion_probability_difference": -0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 3.7150000000000034,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "16",
+          "target_assigned": 3,
+          "reference_assigned": 3,
+          "target_eclosed": 3,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 1.5666666666666664,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 1.5666666666666664,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 1.5666666666666664,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "17",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 6,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 6.850000000000001,
+          "eclosion_component_mg_per_assigned": 5.481111111111111,
+          "conditional_mass_component_mg_per_assigned": 1.368888888888888,
+          "eclosion_probability_difference": 0.16666666666666663,
+          "conditional_adult_mass_difference_mg": 1.4933333333333323,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "18",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 12.949999999999996,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 12.949999999999996,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 12.949999999999996,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "19",
+          "target_assigned": 2,
+          "reference_assigned": 2,
+          "target_eclosed": 2,
+          "reference_eclosed": 2,
+          "output_difference_mg_per_assigned": 4.549999999999997,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 4.549999999999997,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 4.549999999999997,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "22",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 3,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 10.05,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 10.05,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 13.400000000000002,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "3",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 6.519999999999996,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 6.519999999999996,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 6.519999999999996,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "36",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 3.8200000000000003,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 3.820000000000002,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 4.775000000000002,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "4",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 19.620000000000005,
+          "eclosion_component_mg_per_assigned": 6.880499999999999,
+          "conditional_mass_component_mg_per_assigned": 12.739500000000005,
+          "eclosion_probability_difference": 0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 14.155000000000005,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "48",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 2,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": -7.919999999999998,
+          "eclosion_component_mg_per_assigned": -12.63,
+          "conditional_mass_component_mg_per_assigned": 4.710000000000002,
+          "eclosion_probability_difference": -0.4,
+          "conditional_adult_mass_difference_mg": 7.850000000000001,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "50",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 3,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 7.75,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 7.749999999999999,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 10.333333333333332,
+          "identity_error_mg_per_assigned": 8.881784197001252e-16
+        },
+        {
+          "family": "52",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 5,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 6.299999999999997,
+          "eclosion_component_mg_per_assigned": 4.578750000000001,
+          "conditional_mass_component_mg_per_assigned": 1.7212499999999986,
+          "eclosion_probability_difference": 0.16666666666666674,
+          "conditional_adult_mass_difference_mg": 2.294999999999998,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "53",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 3,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 1.2333333333333343,
+          "eclosion_component_mg_per_assigned": -5.090972222222221,
+          "conditional_mass_component_mg_per_assigned": 6.324305555555556,
+          "eclosion_probability_difference": -0.16666666666666663,
+          "conditional_adult_mass_difference_mg": 10.841666666666669,
+          "identity_error_mg_per_assigned": 8.881784197001252e-16
+        },
+        {
+          "family": "54",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 2,
+          "reference_eclosed": 1,
+          "output_difference_mg_per_assigned": 14.950000000000003,
+          "eclosion_component_mg_per_assigned": 6.831250000000001,
+          "conditional_mass_component_mg_per_assigned": 8.118750000000002,
+          "eclosion_probability_difference": 0.25,
+          "conditional_adult_mass_difference_mg": 21.650000000000006,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "55",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 3,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -4.916666666666668,
+          "eclosion_component_mg_per_assigned": -9.996666666666668,
+          "conditional_mass_component_mg_per_assigned": 5.079999999999999,
+          "eclosion_probability_difference": -0.33333333333333337,
+          "conditional_adult_mass_difference_mg": 7.619999999999997,
+          "identity_error_mg_per_assigned": 8.881784197001252e-16
+        },
+        {
+          "family": "56",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 2,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": -4.183333333333334,
+          "eclosion_component_mg_per_assigned": -4.8500000000000005,
+          "conditional_mass_component_mg_per_assigned": 0.6666666666666657,
+          "eclosion_probability_difference": -0.16666666666666669,
+          "conditional_adult_mass_difference_mg": 1.5999999999999979,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "7",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 4,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 17.025,
+          "eclosion_component_mg_per_assigned": 7.742708333333333,
+          "conditional_mass_component_mg_per_assigned": 9.282291666666664,
+          "eclosion_probability_difference": 0.25,
+          "conditional_adult_mass_difference_mg": 10.60833333333333,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "8",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 9.160000000000004,
+          "eclosion_component_mg_per_assigned": 6.338499999999999,
+          "conditional_mass_component_mg_per_assigned": 2.821500000000005,
+          "eclosion_probability_difference": 0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 3.135000000000005,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "9",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 3,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -8.64,
+          "eclosion_component_mg_per_assigned": -14.240000000000002,
+          "conditional_mass_component_mg_per_assigned": 5.6000000000000005,
+          "eclosion_probability_difference": -0.4,
+          "conditional_adult_mass_difference_mg": 7.0,
+          "identity_error_mg_per_assigned": 8.881784197001252e-16
+        }
+      ],
+      "pooled_assigned_individual_accounting": {
+        "status": "HOLD_UNWEIGHED_ECLOSED_ADULT",
+        "unweighed_ids": [
+          "475"
+        ]
+      },
+      "missing_mass_sensitivity": {
+        "status": "SCENARIO_ANALYSIS_NOT_AN_IDENTIFIED_FULL_COHORT_ESTIMATE",
+        "unknown_adult_id": "475",
+        "n_families": 23,
+        "affine_output_difference_intercept_mg_per_assigned_at_unknown_mass_zero": 5.8489130434782615,
+        "affine_output_difference_slope_per_mg_unknown_mass": -0.008695652173913044,
+        "mass_mg_at_which_mean_contrast_is_zero": 672.6250000000001,
+        "observed_adult_mass_range_used_only_for_scenarios_mg": [
+          12.2,
+          57.6
+        ],
+        "scenarios": [
+          {
+            "assumed_missing_mass_mg": 12.2,
+            "all_family_mean_output_difference_mg_per_assigned": 5.742826086956522,
+            "descriptive_paired_family_bootstrap_95": [
+              2.5611594202898544,
+              8.793115942028985
+            ]
+          },
+          {
+            "assumed_missing_mass_mg": 57.6,
+            "all_family_mean_output_difference_mg_per_assigned": 5.34804347826087,
+            "descriptive_paired_family_bootstrap_95": [
+              2.2697826086956527,
+              8.26231884057971
+            ]
+          }
+        ],
+        "boundary": "The observed mass range is not a bound on the missing value; no finite upper bound is assumed. Primary decomposition omits the incomplete family pair."
+      }
+    },
+    "25:Medium N-Low N": {
+      "literal_temperature_group": "25",
+      "target_dose": "Medium N",
+      "reference_dose": "Low N",
+      "paired_family_accounting": {
+        "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+        "n_families": 23,
+        "metrics": {
+          "output_difference_mg_per_assigned": {
+            "family_equal_mean": 5.319782608695654,
+            "descriptive_paired_family_bootstrap_95": [
+              1.6294927536231893,
+              9.053260869565218
+            ],
+            "leave_one_family_out_range": [
+              4.264318181818184,
+              6.271590909090912
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 17,
+            "observed_family_pair_negative_n": 6,
+            "observed_family_pair_zero_n": 0
+          },
+          "eclosion_component_mg_per_assigned": {
+            "family_equal_mean": 1.0376727053140093,
+            "descriptive_paired_family_bootstrap_95": [
+              -2.356398550724638,
+              4.479055555555555
+            ],
+            "leave_one_family_out_range": [
+              0.28143055555555513,
+              1.7179911616161612
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 7,
+            "observed_family_pair_negative_n": 6,
+            "observed_family_pair_zero_n": 10
+          },
+          "conditional_mass_component_mg_per_assigned": {
+            "family_equal_mean": 4.282109903381643,
+            "descriptive_paired_family_bootstrap_95": [
+              2.6052548309178754,
+              6.064311594202899
+            ],
+            "leave_one_family_out_range": [
+              3.803539141414143,
+              4.649478535353537
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 19,
+            "observed_family_pair_negative_n": 4,
+            "observed_family_pair_zero_n": 0
+          },
+          "eclosion_probability_difference": {
+            "family_equal_mean": 0.023188405797101443,
+            "descriptive_paired_family_bootstrap_95": [
+              -0.0782608695652174,
+              0.12463768115942031
+            ],
+            "leave_one_family_out_range": [
+              0.0015151515151515097,
+              0.04242424242424242
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 7,
+            "observed_family_pair_negative_n": 6,
+            "observed_family_pair_zero_n": 10
+          },
+          "conditional_adult_mass_difference_mg": {
+            "family_equal_mean": 5.023913043478262,
+            "descriptive_paired_family_bootstrap_95": [
+              2.525652173913045,
+              7.405652173913044
+            ],
+            "leave_one_family_out_range": [
+              4.410757575757577,
+              5.770454545454546
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 19,
+            "observed_family_pair_negative_n": 4,
+            "observed_family_pair_zero_n": 0
+          }
+        },
+        "max_bootstrap_identity_error_mg_per_assigned": 2.6645352591003757e-15,
+        "max_observed_family_identity_error_mg_per_assigned": 7.105427357601002e-15
+      },
+      "excluded_family_pairs": [],
+      "family_components": [
+        {
+          "family": "1",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 28.54,
+          "eclosion_component_mg_per_assigned": 13.729333333333333,
+          "conditional_mass_component_mg_per_assigned": 14.810666666666666,
+          "eclosion_probability_difference": 0.4,
+          "conditional_adult_mass_difference_mg": 18.513333333333332,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "11",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -2.3599999999999994,
+          "eclosion_component_mg_per_assigned": -7.147999999999997,
+          "conditional_mass_component_mg_per_assigned": 4.788,
+          "eclosion_probability_difference": -0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 5.32,
+          "identity_error_mg_per_assigned": 2.6645352591003757e-15
+        },
+        {
+          "family": "13",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 3,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -15.620000000000005,
+          "eclosion_component_mg_per_assigned": -13.929333333333336,
+          "conditional_mass_component_mg_per_assigned": -1.6906666666666696,
+          "eclosion_probability_difference": -0.4,
+          "conditional_adult_mass_difference_mg": -2.113333333333337,
+          "identity_error_mg_per_assigned": 8.881784197001252e-16
+        },
+        {
+          "family": "15",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -2.6199999999999974,
+          "eclosion_component_mg_per_assigned": -7.484499999999998,
+          "conditional_mass_component_mg_per_assigned": 4.864500000000001,
+          "eclosion_probability_difference": -0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 5.405000000000001,
+          "identity_error_mg_per_assigned": 8.881784197001252e-16
+        },
+        {
+          "family": "16",
+          "target_assigned": 3,
+          "reference_assigned": 3,
+          "target_eclosed": 3,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": -0.46666666666666146,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": -0.46666666666666146,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": -0.46666666666666146,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "17",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 6,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 10.649999999999999,
+          "eclosion_component_mg_per_assigned": 5.79472222222222,
+          "conditional_mass_component_mg_per_assigned": 4.855277777777778,
+          "eclosion_probability_difference": 0.16666666666666663,
+          "conditional_adult_mass_difference_mg": 5.296666666666667,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "18",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 3,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 0.875,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 0.8749999999999982,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 1.1666666666666643,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "19",
+          "target_assigned": 2,
+          "reference_assigned": 2,
+          "target_eclosed": 2,
+          "reference_eclosed": 2,
+          "output_difference_mg_per_assigned": 9.299999999999997,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 9.299999999999997,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 9.299999999999997,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "22",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 3,
+          "reference_eclosed": 1,
+          "output_difference_mg_per_assigned": 20.125,
+          "eclosion_component_mg_per_assigned": 17.675,
+          "conditional_mass_component_mg_per_assigned": 2.450000000000003,
+          "eclosion_probability_difference": 0.5,
+          "conditional_adult_mass_difference_mg": 4.900000000000006,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "3",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 9.580000000000005,
+          "eclosion_component_mg_per_assigned": 8.450499999999998,
+          "conditional_mass_component_mg_per_assigned": 1.1295000000000024,
+          "eclosion_probability_difference": 0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 1.2550000000000026,
+          "identity_error_mg_per_assigned": 7.105427357601002e-15
+        },
+        {
+          "family": "36",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 2,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": -9.14,
+          "eclosion_component_mg_per_assigned": -11.240000000000002,
+          "conditional_mass_component_mg_per_assigned": 2.1000000000000005,
+          "eclosion_probability_difference": -0.4,
+          "conditional_adult_mass_difference_mg": 3.5,
+          "identity_error_mg_per_assigned": 8.881784197001252e-16
+        },
+        {
+          "family": "37",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 3,
+          "reference_eclosed": 2,
+          "output_difference_mg_per_assigned": 5.060000000000002,
+          "eclosion_component_mg_per_assigned": 7.059999999999998,
+          "conditional_mass_component_mg_per_assigned": -1.9999999999999964,
+          "eclosion_probability_difference": 0.19999999999999996,
+          "conditional_adult_mass_difference_mg": -3.999999999999993,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "4",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 4.840000000000003,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 4.840000000000001,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 6.050000000000001,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "48",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 2,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": -4.379999999999999,
+          "eclosion_component_mg_per_assigned": -11.82,
+          "conditional_mass_component_mg_per_assigned": 7.44,
+          "eclosion_probability_difference": -0.4,
+          "conditional_adult_mass_difference_mg": 12.399999999999999,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "50",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 5.375000000000007,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 5.375000000000007,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 5.375000000000007,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "52",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 5.233333333333334,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 5.233333333333332,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 7.849999999999998,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "53",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 4,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 0.46666666666666856,
+          "eclosion_component_mg_per_assigned": -5.604583333333337,
+          "conditional_mass_component_mg_per_assigned": 6.071250000000002,
+          "eclosion_probability_difference": -0.16666666666666674,
+          "conditional_adult_mass_difference_mg": 8.095000000000002,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "54",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 3,
+          "reference_eclosed": 1,
+          "output_difference_mg_per_assigned": 17.150000000000002,
+          "eclosion_component_mg_per_assigned": 15.483333333333334,
+          "conditional_mass_component_mg_per_assigned": 1.666666666666666,
+          "eclosion_probability_difference": 0.5,
+          "conditional_adult_mass_difference_mg": 3.333333333333332,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "55",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 6.116666666666667,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 6.116666666666667,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 9.175,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "56",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 3,
+          "reference_eclosed": 1,
+          "output_difference_mg_per_assigned": 9.100000000000001,
+          "eclosion_component_mg_per_assigned": 12.900000000000002,
+          "conditional_mass_component_mg_per_assigned": -3.7999999999999994,
+          "eclosion_probability_difference": 0.33333333333333337,
+          "conditional_adult_mass_difference_mg": -11.399999999999999,
+          "identity_error_mg_per_assigned": 1.3322676295501878e-15
+        },
+        {
+          "family": "7",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 7.150000000000006,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 7.150000000000006,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 7.150000000000006,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "8",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 9.119999999999997,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 9.119999999999997,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 9.119999999999997,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "9",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 8.260000000000002,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 8.260000000000003,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 10.325000000000003,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        }
+      ],
+      "pooled_assigned_individual_accounting": {
+        "output_difference_mg_per_assigned": 5.142727272727271,
+        "eclosion_component_mg_per_assigned": 0.626430947101679,
+        "conditional_mass_component_mg_per_assigned": 4.51629632562559,
+        "eclosion_probability_difference": 0.018181818181818188,
+        "conditional_adult_mass_difference_mg": 5.985452961672468,
+        "identity_error_mg_per_assigned": 3.552713678800501e-15
+      },
+      "missing_mass_sensitivity": {
+        "status": "NOT_NEEDED_COMPLETE_OUTPUT"
+      }
+    },
+    "25:High N-Medium N": {
+      "literal_temperature_group": "25",
+      "target_dose": "High N",
+      "reference_dose": "Medium N",
+      "paired_family_accounting": {
+        "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+        "n_families": 23,
+        "metrics": {
+          "output_difference_mg_per_assigned": {
+            "family_equal_mean": 3.5143478260869556,
+            "descriptive_paired_family_bootstrap_95": [
+              0.3712318840579704,
+              6.596304347826086
+            ],
+            "leave_one_family_out_range": [
+              2.9386363636363626,
+              4.363181818181817
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 15,
+            "observed_family_pair_negative_n": 8,
+            "observed_family_pair_zero_n": 0
+          },
+          "eclosion_component_mg_per_assigned": {
+            "family_equal_mean": 3.001720410628019,
+            "descriptive_paired_family_bootstrap_95": [
+              0.3531865942028989,
+              5.627042270531401
+            ],
+            "leave_one_family_out_range": [
+              2.2350258838383836,
+              3.5766092171717165
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 10,
+            "observed_family_pair_negative_n": 3,
+            "observed_family_pair_zero_n": 10
+          },
+          "conditional_mass_component_mg_per_assigned": {
+            "family_equal_mean": 0.512627415458937,
+            "descriptive_paired_family_bootstrap_95": [
+              -1.3909999999999998,
+              2.5510006038647335
+            ],
+            "leave_one_family_out_range": [
+              0.043504419191919184,
+              0.8726104797979798
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 10,
+            "observed_family_pair_negative_n": 13,
+            "observed_family_pair_zero_n": 0
+          },
+          "eclosion_probability_difference": {
+            "family_equal_mean": 0.08478260869565218,
+            "descriptive_paired_family_bootstrap_95": [
+              0.01086956521739131,
+              0.16014492753623188
+            ],
+            "leave_one_family_out_range": [
+              0.06136363636363637,
+              0.1
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 10,
+            "observed_family_pair_negative_n": 3,
+            "observed_family_pair_zero_n": 10
+          },
+          "conditional_adult_mass_difference_mg": {
+            "family_equal_mean": 0.8852898550724632,
+            "descriptive_paired_family_bootstrap_95": [
+              -1.405289855072464,
+              3.3484057971014494
+            ],
+            "leave_one_family_out_range": [
+              0.4096212121212118,
+              1.2996212121212116
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 10,
+            "observed_family_pair_negative_n": 13,
+            "observed_family_pair_zero_n": 0
+          }
+        },
+        "max_bootstrap_identity_error_mg_per_assigned": 2.4424906541753444e-15,
+        "max_observed_family_identity_error_mg_per_assigned": 3.552713678800501e-15
+      },
+      "excluded_family_pairs": [],
+      "family_components": [
+        {
+          "family": "1",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -2.0,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": -2.0,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": -2.0,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "11",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 4.68,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 4.6800000000000015,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 5.850000000000001,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "13",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 7.760000000000002,
+          "eclosion_component_mg_per_assigned": 6.879166666666668,
+          "conditional_mass_component_mg_per_assigned": 0.8808333333333329,
+          "eclosion_probability_difference": 0.20000000000000007,
+          "conditional_adult_mass_difference_mg": 1.2583333333333329,
+          "identity_error_mg_per_assigned": 4.440892098500626e-16
+        },
+        {
+          "family": "15",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 5.539999999999999,
+          "eclosion_component_mg_per_assigned": 7.776499999999999,
+          "conditional_mass_component_mg_per_assigned": -2.2364999999999995,
+          "eclosion_probability_difference": 0.19999999999999996,
+          "conditional_adult_mass_difference_mg": -2.4849999999999994,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "16",
+          "target_assigned": 3,
+          "reference_assigned": 3,
+          "target_eclosed": 3,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 10.833333333333329,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 10.833333333333329,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 10.833333333333329,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "17",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 6,
+          "reference_eclosed": 6,
+          "output_difference_mg_per_assigned": -2.0999999999999943,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": -2.0999999999999943,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": -2.0999999999999943,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "18",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 4,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 15.75,
+          "eclosion_component_mg_per_assigned": 9.45,
+          "conditional_mass_component_mg_per_assigned": 6.3000000000000025,
+          "eclosion_probability_difference": 0.25,
+          "conditional_adult_mass_difference_mg": 7.200000000000003,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "19",
+          "target_assigned": 2,
+          "reference_assigned": 2,
+          "target_eclosed": 2,
+          "reference_eclosed": 2,
+          "output_difference_mg_per_assigned": 9.000000000000007,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 9.000000000000007,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 9.000000000000007,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "22",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 4,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 9.074999999999996,
+          "eclosion_component_mg_per_assigned": 9.403125,
+          "conditional_mass_component_mg_per_assigned": -0.3281250000000062,
+          "eclosion_probability_difference": 0.25,
+          "conditional_adult_mass_difference_mg": -0.3750000000000071,
+          "identity_error_mg_per_assigned": 2.6645352591003757e-15
+        },
+        {
+          "family": "3",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -15.160000000000004,
+          "eclosion_component_mg_per_assigned": -7.752999999999998,
+          "conditional_mass_component_mg_per_assigned": -7.407000000000004,
+          "eclosion_probability_difference": -0.19999999999999996,
+          "conditional_adult_mass_difference_mg": -8.230000000000004,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "36",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 3,
+          "reference_eclosed": 2,
+          "output_difference_mg_per_assigned": 12.779999999999998,
+          "eclosion_component_mg_per_assigned": 7.104999999999998,
+          "conditional_mass_component_mg_per_assigned": 5.674999999999997,
+          "eclosion_probability_difference": 0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 11.349999999999994,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "37",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 3,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 4.219999999999999,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 4.219999999999999,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 7.033333333333331,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "4",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": -1.3200000000000003,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": -1.319999999999999,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": -1.6499999999999986,
+          "identity_error_mg_per_assigned": 1.3322676295501878e-15
+        },
+        {
+          "family": "48",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 2,
+          "output_difference_mg_per_assigned": 16.18,
+          "eclosion_component_mg_per_assigned": 19.869,
+          "conditional_mass_component_mg_per_assigned": -3.6889999999999996,
+          "eclosion_probability_difference": 0.6,
+          "conditional_adult_mass_difference_mg": -5.27,
+          "identity_error_mg_per_assigned": 4.440892098500626e-16
+        },
+        {
+          "family": "50",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 3,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": -6.700000000000003,
+          "eclosion_component_mg_per_assigned": -9.645833333333336,
+          "conditional_mass_component_mg_per_assigned": 2.9458333333333337,
+          "eclosion_probability_difference": -0.25,
+          "conditional_adult_mass_difference_mg": 3.366666666666667,
+          "identity_error_mg_per_assigned": 8.881784197001252e-16
+        },
+        {
+          "family": "52",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 5,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 2.0500000000000007,
+          "eclosion_component_mg_per_assigned": 5.931250000000002,
+          "conditional_mass_component_mg_per_assigned": -3.881249999999998,
+          "eclosion_probability_difference": 0.16666666666666674,
+          "conditional_adult_mass_difference_mg": -5.174999999999997,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "53",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 6,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 8.31666666666666,
+          "eclosion_component_mg_per_assigned": 11.85138888888889,
+          "conditional_mass_component_mg_per_assigned": -3.534722222222228,
+          "eclosion_probability_difference": 0.33333333333333337,
+          "conditional_adult_mass_difference_mg": -4.241666666666674,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "54",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 3,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 3.099999999999998,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 3.0999999999999996,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 4.133333333333333,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "55",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 3,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": -6.233333333333334,
+          "eclosion_component_mg_per_assigned": -5.013194444444443,
+          "conditional_mass_component_mg_per_assigned": -1.2201388888888898,
+          "eclosion_probability_difference": -0.16666666666666663,
+          "conditional_adult_mass_difference_mg": -2.0916666666666686,
+          "identity_error_mg_per_assigned": 1.1102230246251565e-15
+        },
+        {
+          "family": "56",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 4,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 9.533333333333331,
+          "eclosion_component_mg_per_assigned": 6.004166666666665,
+          "conditional_mass_component_mg_per_assigned": 3.5291666666666646,
+          "eclosion_probability_difference": 0.16666666666666663,
+          "conditional_adult_mass_difference_mg": 6.049999999999997,
+          "identity_error_mg_per_assigned": 2.220446049250313e-15
+        },
+        {
+          "family": "7",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": -7.175000000000004,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": -7.175000000000004,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": -7.175000000000004,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "8",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -0.539999999999992,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": -0.539999999999992,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": -0.539999999999992,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "9",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 3.2399999999999984,
+          "eclosion_component_mg_per_assigned": 7.181999999999998,
+          "conditional_mass_component_mg_per_assigned": -3.9420000000000024,
+          "eclosion_probability_difference": 0.19999999999999996,
+          "conditional_adult_mass_difference_mg": -4.380000000000003,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        }
+      ],
+      "pooled_assigned_individual_accounting": {
+        "output_difference_mg_per_assigned": 3.2090909090909108,
+        "eclosion_component_mg_per_assigned": 3.3938415308096133,
+        "conditional_mass_component_mg_per_assigned": -0.18475062171870482,
+        "eclosion_probability_difference": 0.09090909090909083,
+        "conditional_adult_mass_difference_mg": -0.22834346504559022,
+        "identity_error_mg_per_assigned": 2.3314683517128287e-15
+      },
+      "missing_mass_sensitivity": {
+        "status": "NOT_NEEDED_COMPLETE_OUTPUT"
+      }
+    },
+    "25:High N-Low N": {
+      "literal_temperature_group": "25",
+      "target_dose": "High N",
+      "reference_dose": "Low N",
+      "paired_family_accounting": {
+        "status": "EXECUTED_EXACT_PAIRED_FAMILY_ACCOUNTING",
+        "n_families": 23,
+        "metrics": {
+          "output_difference_mg_per_assigned": {
+            "family_equal_mean": 8.834130434782608,
+            "descriptive_paired_family_bootstrap_95": [
+              5.12449275362319,
+              12.81144927536232
+            ],
+            "leave_one_family_out_range": [
+              7.908409090909092,
+              9.592954545454546
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 18,
+            "observed_family_pair_negative_n": 5,
+            "observed_family_pair_zero_n": 0
+          },
+          "eclosion_component_mg_per_assigned": {
+            "family_equal_mean": 3.7837922705314004,
+            "descriptive_paired_family_bootstrap_95": [
+              0.3252373188405792,
+              7.563964975845409
+            ],
+            "leave_one_family_out_range": [
+              2.757061237373737,
+              4.363690025252525
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 11,
+            "observed_family_pair_negative_n": 5,
+            "observed_family_pair_zero_n": 7
+          },
+          "conditional_mass_component_mg_per_assigned": {
+            "family_equal_mean": 5.050338164251208,
+            "descriptive_paired_family_bootstrap_95": [
+              2.980492753623188,
+              7.264628019323673
+            ],
+            "leave_one_family_out_range": [
+              4.4480808080808085,
+              5.533535353535354
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 19,
+            "observed_family_pair_negative_n": 4,
+            "observed_family_pair_zero_n": 0
+          },
+          "eclosion_probability_difference": {
+            "family_equal_mean": 0.10797101449275362,
+            "descriptive_paired_family_bootstrap_95": [
+              0.011594202898550713,
+              0.21231884057971012
+            ],
+            "leave_one_family_out_range": [
+              0.0787878787878788,
+              0.12424242424242425
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 11,
+            "observed_family_pair_negative_n": 5,
+            "observed_family_pair_zero_n": 7
+          },
+          "conditional_adult_mass_difference_mg": {
+            "family_equal_mean": 5.909202898550726,
+            "descriptive_paired_family_bootstrap_95": [
+              3.460289855072464,
+              8.406086956521738
+            ],
+            "leave_one_family_out_range": [
+              5.345984848484849,
+              6.494848484848486
+            ],
+            "leave_one_family_out_positive_n": 23,
+            "leave_one_family_out_negative_n": 0,
+            "observed_family_pair_positive_n": 19,
+            "observed_family_pair_negative_n": 4,
+            "observed_family_pair_zero_n": 0
+          }
+        },
+        "max_bootstrap_identity_error_mg_per_assigned": 3.552713678800501e-15,
+        "max_observed_family_identity_error_mg_per_assigned": 7.105427357601002e-15
+      },
+      "excluded_family_pairs": [],
+      "family_components": [
+        {
+          "family": "1",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 26.54,
+          "eclosion_component_mg_per_assigned": 13.329333333333333,
+          "conditional_mass_component_mg_per_assigned": 13.210666666666667,
+          "eclosion_probability_difference": 0.4,
+          "conditional_adult_mass_difference_mg": 16.513333333333332,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "11",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 2.3200000000000003,
+          "eclosion_component_mg_per_assigned": -7.732999999999998,
+          "conditional_mass_component_mg_per_assigned": 10.053000000000003,
+          "eclosion_probability_difference": -0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 11.170000000000002,
+          "identity_error_mg_per_assigned": 5.329070518200751e-15
+        },
+        {
+          "family": "13",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": -7.860000000000003,
+          "eclosion_component_mg_per_assigned": -7.090499999999999,
+          "conditional_mass_component_mg_per_assigned": -0.7695000000000036,
+          "eclosion_probability_difference": -0.19999999999999996,
+          "conditional_adult_mass_difference_mg": -0.855000000000004,
+          "identity_error_mg_per_assigned": 6.661338147750939e-16
+        },
+        {
+          "family": "15",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 2.9200000000000017,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 2.9200000000000017,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 2.9200000000000017,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "16",
+          "target_assigned": 3,
+          "reference_assigned": 3,
+          "target_eclosed": 3,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 10.366666666666667,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 10.366666666666667,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 10.366666666666667,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "17",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 6,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 8.550000000000004,
+          "eclosion_component_mg_per_assigned": 5.619722222222221,
+          "conditional_mass_component_mg_per_assigned": 2.9302777777777833,
+          "eclosion_probability_difference": 0.16666666666666663,
+          "conditional_adult_mass_difference_mg": 3.1966666666666725,
+          "identity_error_mg_per_assigned": 4.440892098500626e-16
+        },
+        {
+          "family": "18",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 4,
+          "reference_eclosed": 3,
+          "output_difference_mg_per_assigned": 16.625,
+          "eclosion_component_mg_per_assigned": 9.304166666666667,
+          "conditional_mass_component_mg_per_assigned": 7.320833333333334,
+          "eclosion_probability_difference": 0.25,
+          "conditional_adult_mass_difference_mg": 8.366666666666667,
+          "identity_error_mg_per_assigned": 8.881784197001252e-16
+        },
+        {
+          "family": "19",
+          "target_assigned": 2,
+          "reference_assigned": 2,
+          "target_eclosed": 2,
+          "reference_eclosed": 2,
+          "output_difference_mg_per_assigned": 18.300000000000004,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 18.300000000000004,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 18.300000000000004,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "22",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 4,
+          "reference_eclosed": 1,
+          "output_difference_mg_per_assigned": 29.199999999999996,
+          "eclosion_component_mg_per_assigned": 26.371874999999996,
+          "conditional_mass_component_mg_per_assigned": 2.828124999999999,
+          "eclosion_probability_difference": 0.75,
+          "conditional_adult_mass_difference_mg": 4.524999999999999,
+          "identity_error_mg_per_assigned": 8.881784197001252e-16
+        },
+        {
+          "family": "3",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": -5.579999999999998,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": -5.580000000000002,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": -6.975000000000001,
+          "identity_error_mg_per_assigned": 7.105427357601002e-15
+        },
+        {
+          "family": "36",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 3,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 3.639999999999997,
+          "eclosion_component_mg_per_assigned": -6.755000000000002,
+          "conditional_mass_component_mg_per_assigned": 10.394999999999996,
+          "eclosion_probability_difference": -0.20000000000000007,
+          "conditional_adult_mass_difference_mg": 14.849999999999994,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "37",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 3,
+          "reference_eclosed": 2,
+          "output_difference_mg_per_assigned": 9.280000000000001,
+          "eclosion_component_mg_per_assigned": 7.763333333333331,
+          "conditional_mass_component_mg_per_assigned": 1.5166666666666693,
+          "eclosion_probability_difference": 0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 3.0333333333333385,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "4",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 3.520000000000003,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 3.520000000000002,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 4.400000000000002,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "48",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 11.8,
+          "eclosion_component_mg_per_assigned": 5.382999999999998,
+          "conditional_mass_component_mg_per_assigned": 6.416999999999999,
+          "eclosion_probability_difference": 0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 7.129999999999999,
+          "identity_error_mg_per_assigned": 3.552713678800501e-15
+        },
+        {
+          "family": "50",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 3,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": -1.3249999999999957,
+          "eclosion_component_mg_per_assigned": -8.973958333333334,
+          "conditional_mass_component_mg_per_assigned": 7.64895833333334,
+          "eclosion_probability_difference": -0.25,
+          "conditional_adult_mass_difference_mg": 8.741666666666674,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "52",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 5,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 7.283333333333335,
+          "eclosion_component_mg_per_assigned": 5.277083333333336,
+          "conditional_mass_component_mg_per_assigned": 2.0062500000000005,
+          "eclosion_probability_difference": 0.16666666666666674,
+          "conditional_adult_mass_difference_mg": 2.6750000000000007,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "53",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 6,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 8.783333333333328,
+          "eclosion_component_mg_per_assigned": 5.25111111111111,
+          "conditional_mass_component_mg_per_assigned": 3.532222222222218,
+          "eclosion_probability_difference": 0.16666666666666663,
+          "conditional_adult_mass_difference_mg": 3.853333333333328,
+          "identity_error_mg_per_assigned": 4.440892098500626e-16
+        },
+        {
+          "family": "54",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 3,
+          "reference_eclosed": 1,
+          "output_difference_mg_per_assigned": 20.25,
+          "eclosion_component_mg_per_assigned": 16.516666666666666,
+          "conditional_mass_component_mg_per_assigned": 3.7333333333333325,
+          "eclosion_probability_difference": 0.5,
+          "conditional_adult_mass_difference_mg": 7.466666666666665,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        },
+        {
+          "family": "55",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 3,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": -0.11666666666666714,
+          "eclosion_component_mg_per_assigned": -4.24861111111111,
+          "conditional_mass_component_mg_per_assigned": 4.131944444444443,
+          "eclosion_probability_difference": -0.16666666666666663,
+          "conditional_adult_mass_difference_mg": 7.083333333333332,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "56",
+          "target_assigned": 6,
+          "reference_assigned": 6,
+          "target_eclosed": 4,
+          "reference_eclosed": 1,
+          "output_difference_mg_per_assigned": 18.633333333333333,
+          "eclosion_component_mg_per_assigned": 20.862499999999997,
+          "conditional_mass_component_mg_per_assigned": -2.229166666666667,
+          "eclosion_probability_difference": 0.5,
+          "conditional_adult_mass_difference_mg": -5.350000000000001,
+          "identity_error_mg_per_assigned": 2.6645352591003757e-15
+        },
+        {
+          "family": "7",
+          "target_assigned": 4,
+          "reference_assigned": 4,
+          "target_eclosed": 4,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": -0.02499999999999858,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": -0.02499999999999858,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": -0.02499999999999858,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "8",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 5,
+          "output_difference_mg_per_assigned": 8.580000000000005,
+          "eclosion_component_mg_per_assigned": 0.0,
+          "conditional_mass_component_mg_per_assigned": 8.580000000000005,
+          "eclosion_probability_difference": 0.0,
+          "conditional_adult_mass_difference_mg": 8.580000000000005,
+          "identity_error_mg_per_assigned": 0.0
+        },
+        {
+          "family": "9",
+          "target_assigned": 5,
+          "reference_assigned": 5,
+          "target_eclosed": 5,
+          "reference_eclosed": 4,
+          "output_difference_mg_per_assigned": 11.5,
+          "eclosion_component_mg_per_assigned": 6.149499999999998,
+          "conditional_mass_component_mg_per_assigned": 5.3505,
+          "eclosion_probability_difference": 0.19999999999999996,
+          "conditional_adult_mass_difference_mg": 5.945,
+          "identity_error_mg_per_assigned": 1.7763568394002505e-15
+        }
+      ],
+      "pooled_assigned_individual_accounting": {
+        "output_difference_mg_per_assigned": 8.351818181818182,
+        "eclosion_component_mg_per_assigned": 3.746130584516674,
+        "conditional_mass_component_mg_per_assigned": 4.605687597301503,
+        "eclosion_probability_difference": 0.10909090909090902,
+        "conditional_adult_mass_difference_mg": 5.757109496626878,
+        "identity_error_mg_per_assigned": 4.440892098500626e-15
+      },
+      "missing_mass_sensitivity": {
+        "status": "NOT_NEEDED_COMPLETE_OUTPUT"
+      }
+    }
+  },
+  "boundary": [
+    "This post-result decomposition is an exact accounting identity, not independent evidence of a causal survival or body-size pathway.",
+    "Conditional adult mass is measured among survivors and includes any survivor-selection or sex-composition changes.",
+    "No nutritional-table ID join is used. The 60-row nutrition sample and 660-row cohort remain separate endpoints pending biological linkage validation.",
+    "Literal butterfly-source temperature labels 18/25 are preserved; paper/plant-file labels 18/20 conflict. No temperature causal contrast or relabeling.",
+    "The missing adult's unknown mass is not set to zero in the primary output or decomposition. Recorded sums are explicitly lower bounds; incomplete family pairs are omitted.",
+    "The primary family-equal estimand differs from pooled assigned-larva output. Averaging family-level factors separately generally does not preserve their product; components are computed before averaging.",
+    "Maternal-family resampling does not include uncertainty in host plants, fertilizer/greenhouse implementations, or independent experiments; no population-level meta-effect or wastewater causality.",
+    "Unadjusted exploratory intervals are not multiplicity-adjusted confirmatory tests or proof of an optimal nitrogen dose."
+  ]
+}
